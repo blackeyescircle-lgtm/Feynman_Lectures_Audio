@@ -1,0 +1,3620 @@
+1
+00:00:00,000 --> 00:00:15,000
+ Well, what have we decided? Is this lecture S18 on December 3rd?
+
+2
+00:00:15,000 --> 00:00:24,000
+ Lecture S18, December 3rd, 1962, The Maxwell Equations. Lecture S18, December 3rd, 1962, The Maxwell Equations.
+
+3
+00:00:24,000 --> 00:00:29,000
+ Lecture S18, December 3rd, 1962, The Maxwell Equations.
+
+4
+00:00:29,000 --> 00:00:34,000
+ Lecture S18, December 3rd, 1962, The Maxwell Equations.
+
+5
+00:00:34,000 --> 00:00:39,000
+ To begin today's lecture, I would like to tag something on the end of the last lecture that I didn't get to.
+
+6
+00:00:39,000 --> 00:00:43,000
+ And that, of course, will push something in this lecture on to the next one and so on.
+
+7
+00:00:43,000 --> 00:00:48,000
+ But I'll do it anyway. It's because it's a rather important rule.
+
+8
+00:00:48,000 --> 00:00:55,000
+ The energy we know in the magnetic field, when there are steady currents, is the integral of J dot A.
+
+9
+00:00:55,000 --> 00:01:01,000
+ That was in the lecture last time, but I wanted to give another form for the same thing, which I didn't get to.
+
+10
+00:01:01,000 --> 00:01:12,000
+ Since for steady currents the curl of B is equal to J over epsilon naught C square, this can also be written in terms of B and A.
+
+11
+00:01:12,000 --> 00:01:20,000
+ Now, if you look at it, it writes the hope that you could express it entirely in terms of B, because you have derivatives on A.
+
+12
+00:01:20,000 --> 00:01:23,000
+ Well, of course, fortunately, the derivatives are on the B.
+
+13
+00:01:23,000 --> 00:01:27,000
+ However, let's look at a typical term of this thing expanding.
+
+14
+00:01:27,000 --> 00:01:38,000
+ Well, it turns out this is equal to epsilon naught C square over 2 times the integral of B dot curl A times D volume.
+
+15
+00:01:38,000 --> 00:01:41,000
+ That is that the curl can be swung around.
+
+16
+00:01:41,000 --> 00:01:45,000
+ Now, the reason for that I'll show in just a moment here.
+
+17
+00:01:45,000 --> 00:01:53,000
+ Suppose we take a typical term out of here and say the Z component of the curl begins with a derivative with respect to X of B, Y.
+
+18
+00:01:53,000 --> 00:01:56,000
+ And then it'll be, since the Z component, A, Z.
+
+19
+00:01:56,000 --> 00:02:00,000
+ And there'll be six other terms of this general type.
+
+20
+00:02:00,000 --> 00:02:02,000
+ But let's look at one of these terms.
+
+21
+00:02:02,000 --> 00:02:11,000
+ We have to integrate with respect to X and with respect to Y and Z, which will hold for the end of the thinking.
+
+22
+00:02:11,000 --> 00:02:15,000
+ Here we have an integral with respect to X, of course, Y and Z later.
+
+23
+00:02:15,000 --> 00:02:18,000
+ But let's keep I and Z fixed and integrate with respect to X.
+
+24
+00:02:18,000 --> 00:02:21,000
+ This is an integral that can be done by parts.
+
+25
+00:02:21,000 --> 00:02:30,000
+ We can get B, Y times A, Z minus sign and then plus the integral of B, Y times.
+
+26
+00:02:30,000 --> 00:02:31,000
+ No, not plus.
+
+27
+00:02:31,000 --> 00:02:32,000
+ That's mixed up.
+
+28
+00:02:32,000 --> 00:02:35,000
+ It's plus over here and it's minus over here.
+
+29
+00:02:35,000 --> 00:02:39,000
+ But by integrating the X by parts, we get to here.
+
+30
+00:02:39,000 --> 00:02:46,000
+ Now, supposing that the system is finite, that as we go to infinity, the fields all disappear.
+
+31
+00:02:46,000 --> 00:02:56,000
+ Under those circumstances, since we need this at the limits of X, which is plus or minus infinity, this will be zero.
+
+32
+00:02:56,000 --> 00:03:02,000
+ So if the currents that are generated in the fields are limited in space, then this term is zero.
+
+33
+00:03:02,000 --> 00:03:08,000
+ And then we have converted our different derivatives onto A.
+
+34
+00:03:08,000 --> 00:03:13,000
+ And then, of course, we have dx and we can put back the dy/dz, which gives us back a volume integral.
+
+35
+00:03:13,000 --> 00:03:18,000
+ And so it turns out that every derivative on B can be converted to a derivative on A.
+
+36
+00:03:18,000 --> 00:03:21,000
+ And if you just go through the six terms and convert them,
+
+37
+00:03:21,000 --> 00:03:27,000
+ and then look back to find out whether these combinations of derivatives are something else in vector analysis,
+
+38
+00:03:27,000 --> 00:03:30,000
+ sure enough, they're B dot curl A.
+
+39
+00:03:30,000 --> 00:03:34,000
+ The importance of this is that curl A is equal to B.
+
+40
+00:03:34,000 --> 00:03:36,000
+ So it's B dot B.
+
+41
+00:03:36,000 --> 00:03:43,000
+ So the energy can also be given by the integral of the square of the magnetic field times epsilon 0 C squared over 2,
+
+42
+00:03:43,000 --> 00:03:50,000
+ a formula that's analogous to the formula for electric energy, which is epsilon 0 over 2 times the integral of E squared over the volume.
+
+43
+00:03:50,000 --> 00:03:58,000
+ The reason for emphasizing this is, first, that it's another formula that helps, sometimes easier to use, sometimes the other way around, than this one.
+
+44
+00:03:58,000 --> 00:04:08,000
+ But most important is this, it turns out that in the most, in a dynamic case, when things are not steady currents, this formula for energy is incorrect.
+
+45
+00:04:08,000 --> 00:04:10,000
+ Well, this one happens to be correct.
+
+46
+00:04:10,000 --> 00:04:12,000
+ So I might as well introduce you to the right answer.
+
+47
+00:04:12,000 --> 00:04:16,000
+ And that's the end of yesterday's lecture.
+
+48
+00:04:16,000 --> 00:04:18,000
+ Okay.
+
+49
+00:04:18,000 --> 00:04:29,000
+ Today we begin a lecture on Maxwell's equations, which is to bring us back to the beginning or the first lecture of the course.
+
+50
+00:04:29,000 --> 00:04:35,000
+ The point is that we have been, in fact, studying Maxwell's equations in bits and pieces.
+
+51
+00:04:35,000 --> 00:04:41,000
+ And today we have to put all the pieces back together again, add another piece that we haven't mentioned yet,
+
+52
+00:04:41,000 --> 00:04:43,000
+ and see what we get.
+
+53
+00:04:43,000 --> 00:04:46,000
+ Today's lecture supersedes all previous lectures.
+
+54
+00:04:46,000 --> 00:04:51,000
+ Anything said today which contradicts something said earlier is true.
+
+55
+00:04:51,000 --> 00:04:54,000
+ And that which was said earlier is false.
+
+56
+00:04:54,000 --> 00:04:59,000
+ Because what was said earlier, I'd say, to steady currents, to fixed charges.
+
+57
+00:04:59,000 --> 00:05:05,000
+ And although I've been very careful to say this every time when I wrote an equation that this is for steady currents,
+
+58
+00:05:05,000 --> 00:05:10,000
+ for instance, when I was making this derivation, I said for steady currents, you don't hear that.
+
+59
+00:05:10,000 --> 00:05:12,000
+ And so you learn a wrong equation.
+
+60
+00:05:12,000 --> 00:05:17,000
+ So remember, if they differ from now on, the truth is coming.
+
+61
+00:05:17,000 --> 00:05:25,000
+ And that what was before was an approximation or a special case under certain circumstances only, such as fixed current.
+
+62
+00:05:25,000 --> 00:05:28,000
+ Now, here are the Maxwell equations.
+
+63
+00:05:28,000 --> 00:05:29,000
+ I've written them down as equations.
+
+64
+00:05:29,000 --> 00:05:33,000
+ And for those who can't read equations yet, I've written them in words.
+
+65
+00:05:33,000 --> 00:05:40,000
+ The fact that the words are equivalent to the equations should, by this time, be familiar.
+
+66
+00:05:40,000 --> 00:05:44,000
+ You should be able to read back and forth from one to the other.
+
+67
+00:05:44,000 --> 00:05:53,000
+ Incidentally, I would suggest if you have some time to review the electricity that you've learned so far, that you review it with these equations in mind.
+
+68
+00:05:53,000 --> 00:06:03,000
+ Noticing at every point in where there's a term missing on the review so that you don't over-emphasize or over-learn those things which aren't exactly true.
+
+69
+00:06:03,000 --> 00:06:05,000
+ For example, that the curl E is zero.
+
+70
+00:06:05,000 --> 00:06:08,000
+ Remember, that's only in a steady case and so on.
+
+71
+00:06:08,000 --> 00:06:09,000
+ All right?
+
+72
+00:06:09,000 --> 00:06:18,000
+ So when you review, please pay attention to this list so that you know while you're reviewing what it is, what applies to circumstances which are not general.
+
+73
+00:06:19,000 --> 00:06:26,000
+ Well, the one equation which is general is that divergence of E is the charge over epsilon nought, which we sometimes call Gauss's law.
+
+74
+00:06:26,000 --> 00:06:33,000
+ That holds up that the flux of E through any closed surface is proportional to the charge inside the surface.
+
+75
+00:06:33,000 --> 00:06:40,000
+ And now we have also the law for magnetic fields that the flux of B through any closed surface is always zero.
+
+76
+00:06:41,000 --> 00:06:46,000
+ In addition, Faraday's law, which was recently learned, is correct as it stands and will not be altered.
+
+77
+00:06:47,000 --> 00:06:55,000
+ That is that the curl of E is minus db/dt, that the flux of the B changing produces an E in integration around the circuit.
+
+78
+00:06:56,000 --> 00:07:04,000
+ Finally, however, we have one more that we've been using, which is only valid for steady current and which has to be corrected today.
+
+79
+00:07:05,000 --> 00:07:09,000
+ And that is that the curl of B is J over epsilon nought C square.
+
+80
+00:07:10,000 --> 00:07:11,000
+ It was only valid for steady currents.
+
+81
+00:07:11,000 --> 00:07:14,000
+ There's an additional term dE/dt.
+
+82
+00:07:16,000 --> 00:07:19,000
+ This term was discovered by Maxwell.
+
+83
+00:07:19,000 --> 00:07:29,000
+ What Maxwell did was to take the known laws of electricity, including Faraday's law, and express them in a mathematical form, which you now see here.
+
+84
+00:07:29,000 --> 00:07:31,000
+ He used somewhat different notation.
+
+85
+00:07:31,000 --> 00:07:41,000
+ But as a matter of fact, it's mainly due to Maxwell that the importance of the combinations of derivatives, which we call today the curl and the divergence, have first became apparent.
+
+86
+00:07:41,000 --> 00:07:45,000
+ At any rate, he wrote them down and got up to here.
+
+87
+00:07:47,000 --> 00:07:52,000
+ But as I think we already pointed out, the divergence of B of this side, the being a curl, will be zero.
+
+88
+00:07:52,000 --> 00:08:01,000
+ And therefore, this equation, without the following term here, which was discovered by Maxwell, would have to be, would have to require that the divergence of J is zero.
+
+89
+00:08:02,000 --> 00:08:04,000
+ But what is the divergence of J?
+
+90
+00:08:04,000 --> 00:08:10,000
+ That's the amount of current which leaves a unit volume by flowing out.
+
+91
+00:08:10,000 --> 00:08:20,000
+ Or, in integral form, the integral of divergence of J would be the integral of the normal component of J over a surface.
+
+92
+00:08:20,000 --> 00:08:23,000
+ That's the integral of the divergence of J over a volume.
+
+93
+00:08:23,000 --> 00:08:31,000
+ And let's see what it means to say that the integral of the normal component of the current over any closed surface is zero.
+
+94
+00:08:31,000 --> 00:08:34,000
+ That means that no net current is leaving a surface.
+
+95
+00:08:34,000 --> 00:08:36,000
+ That, in general, is false.
+
+96
+00:08:36,000 --> 00:08:41,000
+ It's possible for charges inside of a box to come out through the walls of the box.
+
+97
+00:08:41,000 --> 00:08:44,000
+ So this isn't equal to zero.
+
+98
+00:08:44,000 --> 00:08:53,000
+ But, in general, is equal to the rate of change with time of the charge inside of the surface.
+
+99
+00:08:53,000 --> 00:08:55,000
+ Minus, because the charge flows out.
+
+100
+00:08:55,000 --> 00:08:59,000
+ In fact, that's what a current-- this is one of the best definitions of J, anyway.
+
+101
+00:08:59,000 --> 00:09:01,000
+ I've written that in differential form.
+
+102
+00:09:01,000 --> 00:09:08,000
+ The divergence of J is minus the rate of change of the charge per unit volume with respect to time.
+
+103
+00:09:08,000 --> 00:09:10,000
+ That's the conservation of charge.
+
+104
+00:09:10,000 --> 00:09:13,000
+ The charge is never lost, this says.
+
+105
+00:09:13,000 --> 00:09:16,000
+ But it doesn't say that the divergence of J is equal to zero.
+
+106
+00:09:16,000 --> 00:09:20,000
+ Well, Maxwell appreciated, therefore, there must be another term over here.
+
+107
+00:09:20,000 --> 00:09:27,000
+ How he obtained that other term, what the right form was and so on, we needn't bother to follow.
+
+108
+00:09:27,000 --> 00:09:29,000
+ I'll tell you how he did, though.
+
+109
+00:09:29,000 --> 00:09:33,000
+ He made a mechanical model which would produce as many of the equations as possible.
+
+110
+00:09:33,000 --> 00:09:37,000
+ And discovered, of course, since a mechanical model has to be self-consistent--
+
+111
+00:09:37,000 --> 00:09:43,000
+ he can't produce inconsistent equations-- that this equation wasn't produced, but it had another term hanging on.
+
+112
+00:09:43,000 --> 00:09:50,000
+ So he was very impressed with the mechanical model, and that made a great deal of difficulty for people to accept the theory,
+
+113
+00:09:50,000 --> 00:09:54,000
+ because the mechanical model was quite peculiar and the origin of this term quite odd.
+
+114
+00:09:54,000 --> 00:10:00,000
+ Nevertheless, the only thing we realize today that counts are the equations themselves and not the mechanical model.
+
+115
+00:10:00,000 --> 00:10:09,000
+ So we take all the scaffolding away and leave the beautiful edifice there, although Maxwell tried to sell it with the scaffolding all intact.
+
+116
+00:10:09,000 --> 00:10:12,000
+ That caused a certain amount of resistance for several years.
+
+117
+00:10:12,000 --> 00:10:17,000
+ However, with the scaffolding removed, there's an extra term here.
+
+118
+00:10:17,000 --> 00:10:26,000
+ Now, I'd like to first show that the extra term is just what's required to straighten out the fact that the divergence of this side is automatically and exactly zero.
+
+119
+00:10:26,000 --> 00:10:28,000
+ So let's check it mathematically.
+
+120
+00:10:28,000 --> 00:10:30,000
+ Let's take the divergence of the last equation.
+
+121
+00:10:30,000 --> 00:10:32,000
+ We get on that side zero.
+
+122
+00:10:32,000 --> 00:10:33,000
+ That's the whole problem.
+
+123
+00:10:33,000 --> 00:10:39,000
+ On the other side, we have the divergence of j over epsilon naught, which used to be zero.
+
+124
+00:10:39,000 --> 00:10:43,000
+ But now we have a new term, which is the divergence of d/dt of e.
+
+125
+00:10:43,000 --> 00:10:47,000
+ Now, you can differentiate with respect to time or space first.
+
+126
+00:10:47,000 --> 00:10:48,000
+ It doesn't make any difference.
+
+127
+00:10:48,000 --> 00:10:53,000
+ The divergence of d/e/dt is the d/dt of the divergence of e.
+
+128
+00:10:53,000 --> 00:10:58,000
+ But another one of Maxwell's equations says that the divergence of e is rho over epsilon zero.
+
+129
+00:10:58,000 --> 00:10:59,000
+ How nice.
+
+130
+00:10:59,000 --> 00:11:01,000
+ Here is rho over epsilon zero.
+
+131
+00:11:01,000 --> 00:11:03,000
+ Epsilon zero is a constant.
+
+132
+00:11:03,000 --> 00:11:08,000
+ And so divergence j plus d rho dt it is that has to be zero.
+
+133
+00:11:08,000 --> 00:11:09,000
+ But that is zero.
+
+134
+00:11:09,000 --> 00:11:12,000
+ That's the conservation of charge.
+
+135
+00:11:12,000 --> 00:11:16,000
+ Therefore, I must impress you on this that you cannot answer a question.
+
+136
+00:11:16,000 --> 00:11:20,000
+ Suppose that suddenly there is no charge and suddenly a charge was created at this point.
+
+137
+00:11:20,000 --> 00:11:23,000
+ What electromagnetic effects are produced?
+
+138
+00:11:23,000 --> 00:11:24,000
+ Nobody knows.
+
+139
+00:11:24,000 --> 00:11:33,000
+ The equations of Maxwell are only consistent in circumstances in which the current and charge satisfy the conservation law.
+
+140
+00:11:33,000 --> 00:11:41,000
+ If I suppose a charge is suddenly created at a point, I have no equations that I know of by which I can calculate what the effects are going to be.
+
+141
+00:11:41,000 --> 00:11:44,000
+ If I say instead, oh, you got that charge from somewhere else.
+
+142
+00:11:44,000 --> 00:11:47,000
+ You had a charge over there, carry it in a wire and put it here.
+
+143
+00:11:47,000 --> 00:11:48,000
+ That's fine.
+
+144
+00:11:48,000 --> 00:11:49,000
+ I took the charge away from there.
+
+145
+00:11:49,000 --> 00:11:51,000
+ I put it here and made a current.
+
+146
+00:11:51,000 --> 00:11:53,000
+ Then the equations are consistent again.
+
+147
+00:11:53,000 --> 00:11:56,000
+ Of course, if the charge is not created from nowhere.
+
+148
+00:11:56,000 --> 00:12:05,000
+ So that's an interesting point that comes up never in practice, because in practice, of course, there always have conserved charges because of the way nature fortunately seems to work.
+
+149
+00:12:05,000 --> 00:12:06,000
+ Well, maybe not.
+
+150
+00:12:06,000 --> 00:12:09,000
+ If nature didn't work that way, we'd find the right equations for non-conserved charges.
+
+151
+00:12:09,000 --> 00:12:14,000
+ Anyway, these are all we've got.
+
+152
+00:12:14,000 --> 00:12:18,000
+ When we added a new term each time to the equation, we went to a lot of trouble.
+
+153
+00:12:18,000 --> 00:12:25,000
+ In fact, several lectures, for instance, in the case of Faraday's law, to describe very carefully what this term alone did.
+
+154
+00:12:25,000 --> 00:12:29,000
+ And so you'd expect now we have several lectures on the effect of this term.
+
+155
+00:12:29,000 --> 00:12:47,000
+ However, instead of several lectures, because it's getting boring doing each term in the equation so long, and also because this term by itself doesn't do much, it turns out, except to straighten out the other equation from time to steady current equation in certain circumstances.
+
+156
+00:12:47,000 --> 00:12:54,000
+ So I'll take just two examples to illustrate how it works sometimes.
+
+157
+00:12:54,000 --> 00:12:56,000
+ It's two examples.
+
+158
+00:12:56,000 --> 00:13:02,000
+ First example, we have a little sphere with radioactive material in it or on it.
+
+159
+00:13:02,000 --> 00:13:09,000
+ And these radioactive material is squirting out alpha particles or charged particles, which are going out.
+
+160
+00:13:09,000 --> 00:13:17,000
+ So if you want, you can have a jello and insert a charge in the center of it with a hypodermic needle and let the charge leak out.
+
+161
+00:13:17,000 --> 00:13:24,000
+ In other words, we have a spherically outgoing current.
+
+162
+00:13:24,000 --> 00:13:26,000
+ Let's make it very definite, however.
+
+163
+00:13:26,000 --> 00:13:27,000
+ Yes, well, it doesn't have to be definite.
+
+164
+00:13:27,000 --> 00:13:31,000
+ There's a current going out, which we'll suppose is spherically symmetrical.
+
+165
+00:13:31,000 --> 00:13:38,000
+ And there's a charge inside, say here, which we'll suppose is changing, of course, because the current is going out.
+
+166
+00:13:38,000 --> 00:13:49,000
+ Evidently, the conservation of current says that the strength of the current times four pi r square, if r is any radius at all, is equal to the mate of change of the total charge inside.
+
+167
+00:13:49,000 --> 00:13:52,000
+ Just practice, just practice.
+
+168
+00:13:52,000 --> 00:13:53,000
+ All right?
+
+169
+00:13:53,000 --> 00:13:57,000
+ Just so you know what currents are and how it works.
+
+170
+00:13:57,000 --> 00:14:01,000
+ No, the problem is, what is the magnetic field produced under these circumstances?
+
+171
+00:14:01,000 --> 00:14:04,000
+ Look, let's take a little region right here.
+
+172
+00:14:04,000 --> 00:14:07,000
+ There's current coming at me, currents coming at me, okay?
+
+173
+00:14:07,000 --> 00:14:10,000
+ So I draw one of those nice loops.
+
+174
+00:14:10,000 --> 00:14:15,000
+ And I say the integral around the closed loop of B is equal to the current through the loop.
+
+175
+00:14:15,000 --> 00:14:19,000
+ So there's current through, so there must be a B going around this way.
+
+176
+00:14:19,000 --> 00:14:24,000
+ Now go ahead, figure out how to do that all around on a sphere.
+
+177
+00:14:24,000 --> 00:14:28,000
+ If the B has to be up this way and down this way, no, it can't be up this way and down this way.
+
+178
+00:14:28,000 --> 00:14:29,000
+ Which way is up?
+
+179
+00:14:29,000 --> 00:14:30,000
+ It's a sphere.
+
+180
+00:14:30,000 --> 00:14:35,000
+ The only possible, well, due to symmetry, the B is clearly zero or else it's radial.
+
+181
+00:14:35,000 --> 00:14:45,000
+ And this says, however, that the tangential component of B must none be zero so that the integral around the closed circuit can equal the J coming through.
+
+182
+00:14:45,000 --> 00:14:46,000
+ Trouble.
+
+183
+00:14:46,000 --> 00:14:47,000
+ Trouble.
+
+184
+00:14:47,000 --> 00:14:48,000
+ Trouble.
+
+185
+00:14:48,000 --> 00:14:49,000
+ Saved.
+
+186
+00:14:49,000 --> 00:14:52,000
+ Because there's an electric field term in the equation, too.
+
+187
+00:14:52,000 --> 00:15:00,000
+ The line integral of the B around the closed ring is equal to the current through.
+
+188
+00:15:00,000 --> 00:15:17,000
+ plus, plus, plus, plus the rate of change with time of the electric flux through.
+
+189
+00:15:17,000 --> 00:15:19,000
+ That's the flux of electric field.
+
+190
+00:15:19,000 --> 00:15:21,000
+ Now, why is there an electric field?
+
+191
+00:15:21,000 --> 00:15:22,000
+ Well, there's a charge inside.
+
+192
+00:15:22,000 --> 00:15:24,000
+ So there's an electric field.
+
+193
+00:15:24,000 --> 00:15:25,000
+ And why is it changing?
+
+194
+00:15:25,000 --> 00:15:26,000
+ Because the charge inside is changing.
+
+195
+00:15:26,000 --> 00:15:29,000
+ The electric field is falling.
+
+196
+00:15:29,000 --> 00:15:35,000
+ Let's find out how much dE/dt is everywhere.
+
+197
+00:15:35,000 --> 00:15:36,000
+ That's easy.
+
+198
+00:15:36,000 --> 00:15:41,000
+ The electric field at a radius r is the total charge over 4 pi epsilon 0 r squared.
+
+199
+00:15:41,000 --> 00:15:43,000
+ I didn't think you'd see that one again.
+
+200
+00:15:43,000 --> 00:15:45,000
+ That's where we began.
+
+201
+00:15:45,000 --> 00:15:47,000
+ Now, at a given place.
+
+202
+00:15:47,000 --> 00:15:49,000
+ Now, it's changing with time.
+
+203
+00:15:49,000 --> 00:15:51,000
+ We want to find the change with time.
+
+204
+00:15:51,000 --> 00:15:58,000
+ Okay, that's 1 over 4 pi r squared epsilon 0 times dq/dt.
+
+205
+00:15:58,000 --> 00:15:59,000
+ Oh, it's minus.
+
+206
+00:15:59,000 --> 00:16:16,000
+ So you see the current under the e/dt terms exactly cancel, especially after I divide the current by epsilon 0.
+
+207
+00:16:16,000 --> 00:16:21,000
+ And it tells me that the curl of b can be chosen 0, is equal 0, not equal to the current.
+
+208
+00:16:21,000 --> 00:16:24,000
+ And that's good because there's no magnetic field in this case.
+
+209
+00:16:24,000 --> 00:16:27,000
+ Here we have an example of a current that produces no field.
+
+210
+00:16:27,000 --> 00:16:32,000
+ Spherical current will produce no field.
+
+211
+00:16:32,000 --> 00:16:33,000
+ Example.
+
+212
+00:16:33,000 --> 00:16:41,000
+ Notice that this difference between this situation and the situations previously discussed is that this is not a steady condition.
+
+213
+00:16:41,000 --> 00:16:43,000
+ This current can't go on forever.
+
+214
+00:16:43,000 --> 00:16:45,000
+ Pretty soon we have rid of the charge.
+
+215
+00:16:45,000 --> 00:16:50,000
+ The current isn't just circulating around, but it's building up charge or taking charge away from somewhere.
+
+216
+00:16:50,000 --> 00:16:53,000
+ Under those circumstances, we need the extra turn.
+
+217
+00:16:53,000 --> 00:16:58,000
+ Case 2.
+
+218
+00:16:58,000 --> 00:17:05,000
+ We have a condenser, a wire, that's running into a pair of plates like a condenser plates.
+
+219
+00:17:05,000 --> 00:17:10,000
+ And so on, you know, just like the picture.
+
+220
+00:17:10,000 --> 00:17:14,000
+ And there's a certain amount of current coming in.
+
+221
+00:17:14,000 --> 00:17:25,000
+ Now we know that the line integral of the magnetic field around here, in fact, we know that the magnetic field should be here, it should be equal to the current divided by 2 pi.
+
+222
+00:17:25,000 --> 00:17:28,000
+ I don't know whether there's a 2 pi or not.
+
+223
+00:17:28,000 --> 00:17:29,000
+ I forget.
+
+224
+00:17:29,000 --> 00:17:30,000
+ R epsilon naught.
+
+225
+00:17:30,000 --> 00:17:32,000
+ Yeah, I guess that's right.
+
+226
+00:17:32,000 --> 00:17:35,000
+ There's a magnetic field that goes around the wire.
+
+227
+00:17:35,000 --> 00:17:41,000
+ Okay, far away from this thing, the magnetic field's going around the wire, going around here.
+
+228
+00:17:41,000 --> 00:17:50,000
+ On the other hand, suppose that we took a plane right through here and took the magnetic field to find the magnetic field out here, far away.
+
+229
+00:17:50,000 --> 00:17:54,000
+ Then we'd say, all right, we have to integrate the magnetic field around.
+
+230
+00:17:54,000 --> 00:18:00,000
+ And the integral of the magnetic field around a closed circuit is equal to the current through the surface.
+
+231
+00:18:00,000 --> 00:18:03,000
+ But there is no current through the surface.
+
+232
+00:18:03,000 --> 00:18:07,000
+ There's just positive charge building up here and negative charge building up there.
+
+233
+00:18:07,000 --> 00:18:12,000
+ And there's no current through the surface, therefore the magnetic field is zero here.
+
+234
+00:18:12,000 --> 00:18:13,000
+ Marvelous effect.
+
+235
+00:18:13,000 --> 00:18:17,000
+ You have a very fine condenser with long wires feeding it.
+
+236
+00:18:17,000 --> 00:18:20,000
+ And that means that the magnetic field over there is something.
+
+237
+00:18:20,000 --> 00:18:24,000
+ But the moment you get exactly in line with the plates, it goes to zero.
+
+238
+00:18:24,000 --> 00:18:26,000
+ So I can make signals by turning the plates.
+
+239
+00:18:26,000 --> 00:18:29,000
+ You know, beep, beep, beep, beep, beep, beep, beep.
+
+240
+00:18:29,000 --> 00:18:34,000
+ And furthermore, it didn't say anything about the surface having to be plane.
+
+241
+00:18:34,000 --> 00:18:38,000
+ Or suppose that the condenser is like that.
+
+242
+00:18:38,000 --> 00:18:39,000
+ Then what do you do?
+
+243
+00:18:39,000 --> 00:18:45,000
+ And furthermore, what happens if you take instead of the surface that has the same loop on the edge,
+
+244
+00:18:45,000 --> 00:18:48,000
+ but take this surface, then there is a current through.
+
+245
+00:18:48,000 --> 00:18:51,000
+ So you get different answers depending on which surface.
+
+246
+00:18:51,000 --> 00:18:52,000
+ Horrible.
+
+247
+00:18:52,000 --> 00:18:56,000
+ All saved by the following term, the DEDT term.
+
+248
+00:18:56,000 --> 00:19:00,000
+ In the region out here, out here, there isn't much change in electric field.
+
+249
+00:19:00,000 --> 00:19:03,000
+ There's practically no electric field and no change.
+
+250
+00:19:03,000 --> 00:19:06,000
+ But in the condenser, there is an electric field.
+
+251
+00:19:06,000 --> 00:19:11,000
+ In fact, an electric field which is equal to charge density on the plates divided by epsilon nought.
+
+252
+00:19:11,000 --> 00:19:15,000
+ Now, is the charge density on the plates changing?
+
+253
+00:19:15,000 --> 00:19:18,000
+ Ha-ha, yes, because there's a current flowing in.
+
+254
+00:19:18,000 --> 00:19:24,000
+ So since there's a current flowing in, the sigma, the surface current is changing.
+
+255
+00:19:24,000 --> 00:19:34,000
+ And the DEDT is equal to the rate of change of sigma with time times one over epsilon nought.
+
+256
+00:19:34,000 --> 00:19:38,000
+ Now, if we take this formula, the line integral of B around this loop,
+
+257
+00:19:38,000 --> 00:19:43,000
+ should equal the total current flowing through the loop, zero,
+
+258
+00:19:43,000 --> 00:19:47,000
+ plus the total flux of electric field through the loop.
+
+259
+00:19:47,000 --> 00:19:50,000
+ Well, I should have calculated the flux first.
+
+260
+00:19:50,000 --> 00:19:51,000
+ Here's the electric field.
+
+261
+00:19:51,000 --> 00:19:55,000
+ And the flux of the electric field is the electric field times the area,
+
+262
+00:19:55,000 --> 00:20:01,000
+ which is equal to sigma A over epsilon nought.
+
+263
+00:20:01,000 --> 00:20:04,000
+ In fact, it's the total charge on the conductor over epsilon nought.
+
+264
+00:20:04,000 --> 00:20:07,000
+ That's the electric flux.
+
+265
+00:20:07,000 --> 00:20:13,000
+ So the rate of change of the electric flux with respect to time is equal to Q dot,
+
+266
+00:20:13,000 --> 00:20:17,000
+ or the rate of change of Q with respect to time times one over epsilon nought.
+
+267
+00:20:17,000 --> 00:20:19,000
+ Now, what's the rate of change of Q?
+
+268
+00:20:19,000 --> 00:20:20,000
+ It's the current.
+
+269
+00:20:20,000 --> 00:20:23,000
+ The rate of change of the charge is the current that's flowing in C,
+
+270
+00:20:23,000 --> 00:20:27,000
+ so that the equation cheats you out of this wonderful paradox.
+
+271
+00:20:27,000 --> 00:20:32,000
+ When you have the surface through here, it makes a flux of electric field,
+
+272
+00:20:32,000 --> 00:20:39,000
+ which is exactly equal to the current that's flowing into the wire, through the wire in such a manner,
+
+273
+00:20:39,000 --> 00:20:45,000
+ that the line integral of B around this loop is the same whether the surface goes through here or through there,
+
+274
+00:20:45,000 --> 00:20:48,000
+ and is exactly the same whether this loop is here or here.
+
+275
+00:20:48,000 --> 00:20:54,000
+ And this wonderful invention of making signals by wiggling the plates of a condenser won't work.
+
+276
+00:20:54,000 --> 00:21:00,000
+ And furthermore, there is no paradoxes or difficulties produced by condenser plates that look like this.
+
+277
+00:21:00,000 --> 00:21:07,000
+ The field produced outside, sufficiently far away from this, is practically the same whether there are condensers, open circuits or not.
+
+278
+00:21:07,000 --> 00:21:17,000
+ Okay, so that's what this term does, and that's all we're going to say about it, but don't forget it.
+
+279
+00:21:17,000 --> 00:21:22,000
+ It's there, otherwise you get crazy answers and silly effects.
+
+280
+00:21:22,000 --> 00:21:25,000
+ It by itself doesn't produce a great deal of interesting things.
+
+281
+00:21:25,000 --> 00:21:27,000
+ I say it by itself.
+
+282
+00:21:27,000 --> 00:21:31,000
+ Faraday's law, all by itself, you can understand an awful lot of wonderful effects,
+
+283
+00:21:31,000 --> 00:21:39,000
+ but this law by itself doesn't seem to produce particularly much.
+
+284
+00:21:39,000 --> 00:21:45,000
+ However, there's a sudden change when we say, when we remove the words by itself.
+
+285
+00:21:45,000 --> 00:21:52,000
+ Put these things together, and then something wonderful happens.
+
+286
+00:21:52,000 --> 00:21:56,000
+ Before I do it though, I'd like to summarize all that is known, or all that was known,
+
+287
+00:21:56,000 --> 00:22:01,000
+ of fundamental classical physics up to 1924.
+
+288
+00:22:01,000 --> 00:22:03,000
+ Well, up till now.
+
+289
+00:22:03,000 --> 00:22:04,000
+ I said classical physics.
+
+290
+00:22:04,000 --> 00:22:06,000
+ The quantum mechanics straightened this out.
+
+291
+00:22:06,000 --> 00:22:11,000
+ But this is all that's known, except for the law of gravity, which you can write down right away,
+
+292
+00:22:11,000 --> 00:22:15,000
+ that the force is equal to those masses times the masses over the square of the distance.
+
+293
+00:22:15,000 --> 00:22:16,000
+ Okay, now I got that.
+
+294
+00:22:16,000 --> 00:22:18,000
+ I should have put it on this board.
+
+295
+00:22:18,000 --> 00:22:24,000
+ But anyway, here are the Maxwell equations, and they're written in a very expanded form here.
+
+296
+00:22:24,000 --> 00:22:26,000
+ I'm not trying to save space even.
+
+297
+00:22:26,000 --> 00:22:30,000
+ Here's the conservation of charge, which is even written in parentheses,
+
+298
+00:22:30,000 --> 00:22:34,000
+ because the moment I have the Maxwell equations, I can deduce the conservation of charge,
+
+299
+00:22:34,000 --> 00:22:35,000
+ but that's a minor matter.
+
+300
+00:22:35,000 --> 00:22:37,000
+ So I'm even being a little redundant.
+
+301
+00:22:37,000 --> 00:22:42,000
+ Then I write the force law, because after all, having all the electric and magnetic fields
+
+302
+00:22:42,000 --> 00:22:45,000
+ doesn't tell me anything until I know what it does to things.
+
+303
+00:22:45,000 --> 00:22:50,000
+ And so given the E and the B, I can find the force on an object moving with velocity V by this law,
+
+304
+00:22:50,000 --> 00:22:52,000
+ where Q is the charge.
+
+305
+00:22:52,000 --> 00:22:58,000
+ Now having a force doesn't tell me anything until I know what happens when a force pushed on something.
+
+306
+00:22:58,000 --> 00:23:02,000
+ And so we have the Newtonian law that the force is a rate of change of the momentum.
+
+307
+00:23:02,000 --> 00:23:03,000
+ Remember that?
+
+308
+00:23:03,000 --> 00:23:04,000
+ Yeah.
+
+309
+00:23:04,000 --> 00:23:05,000
+ And do you know what the momentum is?
+
+310
+00:23:05,000 --> 00:23:11,000
+ It's the mass at rest times the velocity divided by the square root of 1 minus V squared over C square,
+
+311
+00:23:11,000 --> 00:23:13,000
+ where V is the velocity of the object.
+
+312
+00:23:13,000 --> 00:23:17,000
+ That's all that we, of the fundamental physical laws.
+
+313
+00:23:17,000 --> 00:23:19,000
+ And they're all on one block of classical physics.
+
+314
+00:23:19,000 --> 00:23:22,000
+ They're all on one blackboard with the exception of the law of gravitation.
+
+315
+00:23:22,000 --> 00:23:27,000
+ And in a redundant and expanded fashion.
+
+316
+00:23:27,000 --> 00:23:33,000
+ I mean, after all, if you knew what the symbols meant, you could only have to write this stuff, this one.
+
+317
+00:23:33,000 --> 00:23:37,000
+ And this one can be put in one equation to make it look nice.
+
+318
+00:23:37,000 --> 00:23:39,000
+ All right.
+
+319
+00:23:39,000 --> 00:23:41,000
+ So there we are.
+
+320
+00:23:41,000 --> 00:23:43,000
+ That's a great moment.
+
+321
+00:23:43,000 --> 00:23:45,000
+ We have climbed a great peak.
+
+322
+00:23:45,000 --> 00:23:48,000
+ We are on the top of K2.
+
+323
+00:23:48,000 --> 00:23:51,000
+ The Everest is the quantum mechanics.
+
+324
+00:23:51,000 --> 00:23:54,000
+ And, uh, we're going over the pass.
+
+325
+00:23:54,000 --> 00:23:58,000
+ Whether we're going from China to India or from India to China, we leave to you to the side.
+
+326
+00:23:58,000 --> 00:23:59,000
+ It's your choice.
+
+327
+00:23:59,000 --> 00:24:03,000
+ However, we've climbed up the pass and now we go down the other side.
+
+328
+00:24:03,000 --> 00:24:06,000
+ In short, we've been trying to learn what the equations meant.
+
+329
+00:24:06,000 --> 00:24:11,000
+ And now we're going to find out after we've got the whole thing put together and know what they mean,
+
+330
+00:24:11,000 --> 00:24:15,000
+ what things they say that we haven't already studied.
+
+331
+00:24:15,000 --> 00:24:20,000
+ What new things they say that we haven't already studied and trying to understand putting them together.
+
+332
+00:24:20,000 --> 00:24:23,000
+ We've been creeping up to this thing and it's been a great effort.
+
+333
+00:24:23,000 --> 00:24:28,000
+ And now we're going to have nice sailing downhill to see the consequences.
+
+334
+00:24:28,000 --> 00:24:31,000
+ I mean, from a mathematical standpoint, downhill.
+
+335
+00:24:37,000 --> 00:24:39,000
+ Now for the consequences.
+
+336
+00:24:39,000 --> 00:24:42,000
+ They come from the combination of these equations.
+
+337
+00:24:42,000 --> 00:24:43,000
+ The electric equations, particularly.
+
+338
+00:24:43,000 --> 00:24:47,000
+ The mechanical ones we've studied at in Austin.
+
+339
+00:24:47,000 --> 00:24:49,000
+ Of the new terms just added.
+
+340
+00:24:49,000 --> 00:24:51,000
+ And the old ones.
+
+341
+00:24:51,000 --> 00:24:58,000
+ Let's try to find out what would happen in the circumstance, which I've invented to be particularly simple.
+
+342
+00:24:58,000 --> 00:25:05,000
+ Which is one dimensional so that all of the equations have only things varying in one direction.
+
+343
+00:25:05,000 --> 00:25:14,000
+ We suppose that there's a sheet of charge density, which is at first at rest and then is instantaneously given a velocity V.
+
+344
+00:25:14,000 --> 00:25:17,000
+ You may worry about that, but it doesn't make any difference.
+
+345
+00:25:17,000 --> 00:25:20,000
+ You can work out a harder problem where it's slowed up, where it's speeded up.
+
+346
+00:25:20,000 --> 00:25:21,000
+ But we'll take a case.
+
+347
+00:25:21,000 --> 00:25:23,000
+ It's suddenly given a velocity V.
+
+348
+00:25:23,000 --> 00:25:26,000
+ So there suddenly appears a current J.
+
+349
+00:25:26,000 --> 00:25:32,000
+ Or to keep it simple, suppose that there's also a background of opposite sign of charge.
+
+350
+00:25:32,000 --> 00:25:35,000
+ So I get rid of the electrostatic effects.
+
+351
+00:25:35,000 --> 00:25:38,000
+ In other words, all I want is a situation where there's no current.
+
+352
+00:25:38,000 --> 00:25:39,000
+ Then I have a sheet.
+
+353
+00:25:39,000 --> 00:25:41,000
+ And all of a sudden I put current in the sheet.
+
+354
+00:25:41,000 --> 00:25:42,000
+ Okay?
+
+355
+00:25:42,000 --> 00:25:43,000
+ J is in the sheet.
+
+356
+00:25:43,000 --> 00:25:45,000
+ The sheet is very thin.
+
+357
+00:25:45,000 --> 00:25:46,000
+ Say delta is a thickness.
+
+358
+00:25:46,000 --> 00:25:48,000
+ So there's a certain current in a sheet.
+
+359
+00:25:48,000 --> 00:25:50,000
+ What should happen when there's a current in a sheet?
+
+360
+00:25:50,000 --> 00:25:55,000
+ As we know, there's a magnetic field generator which will be up here and down here.
+
+361
+00:25:55,000 --> 00:25:58,000
+ So that the line integral of the magnetic field will equal the current.
+
+362
+00:25:58,000 --> 00:26:05,000
+ I think that that means that the magnetic field times two times the length of an imaginary thing
+
+363
+00:26:05,000 --> 00:26:10,000
+ is equal to the current times delta times L over epsilon naught C squared.
+
+364
+00:26:10,000 --> 00:26:11,000
+ It doesn't make any difference.
+
+365
+00:26:11,000 --> 00:26:14,000
+ There's a certain magnetic field produced by the current.
+
+366
+00:26:18,000 --> 00:26:19,000
+ Okay.
+
+367
+00:26:19,000 --> 00:26:20,000
+ And where is that magnetic field?
+
+368
+00:26:20,000 --> 00:26:24,000
+ Well, if this is an infinite sheet, we would expect the magnetic field to be out here,
+
+369
+00:26:24,000 --> 00:26:26,000
+ further and further, everywhere.
+
+370
+00:26:26,000 --> 00:26:31,000
+ That means that the moment I turned on the magnetic, the current at the point here, for example,
+
+371
+00:26:31,000 --> 00:26:36,000
+ the magnetic field has suddenly changed from zero to a finite value.
+
+372
+00:26:36,000 --> 00:26:37,000
+ That ain't so good.
+
+373
+00:26:37,000 --> 00:26:42,000
+ If the magnetic field has suddenly changed, there should be true or changed in any way.
+
+374
+00:26:42,000 --> 00:26:45,000
+ In fact, there should be tremendous electrical effects.
+
+375
+00:26:45,000 --> 00:26:48,000
+ If it's suddenly changed or changed in any way, there's electrical effects.
+
+376
+00:26:48,000 --> 00:26:49,000
+ I move this.
+
+377
+00:26:49,000 --> 00:26:51,000
+ I'm supposed to get a magnetic field here.
+
+378
+00:26:51,000 --> 00:26:55,000
+ That means there must be electric fields generated when I turned it on.
+
+379
+00:26:55,000 --> 00:27:00,000
+ But if there are electric fields generated, they have to change from zero to something.
+
+380
+00:27:00,000 --> 00:27:03,000
+ And they have to change from zero to something.
+
+381
+00:27:03,000 --> 00:27:08,000
+ And they contribute beside the current J some other corrections to the magnetic field that I got.
+
+382
+00:27:08,000 --> 00:27:09,000
+ See?
+
+383
+00:27:09,000 --> 00:27:11,000
+ So through the various equations, there's a big intermesh.
+
+384
+00:27:11,000 --> 00:27:13,000
+ And we have to re-solve the problem.
+
+385
+00:27:13,000 --> 00:27:18,000
+ I'm going to tell you what the solution is and then show you that there is a solution.
+
+386
+00:27:18,000 --> 00:27:28,000
+ But it's not easy directly by looking at the equations and physical argument alone to directly see that this is in fact the solution of these equations directly.
+
+387
+00:27:28,000 --> 00:27:32,000
+ But I'll show you what the answer is and we'll verify it.
+
+388
+00:27:32,000 --> 00:27:34,000
+ The answer is the following.
+
+389
+00:27:34,000 --> 00:27:38,000
+ That the field B that we talked about here is in fact generated right near here.
+
+390
+00:27:38,000 --> 00:27:39,000
+ It must be.
+
+391
+00:27:39,000 --> 00:27:46,000
+ Because in this tiny loop there's no room for any electric field terms because I have all the current so concentrated in such a thin layer.
+
+392
+00:27:46,000 --> 00:27:52,000
+ But that the field out here at a finite distance is not this at first.
+
+393
+00:27:52,000 --> 00:27:53,000
+ But it's zero.
+
+394
+00:27:53,000 --> 00:27:55,000
+ It stays zero because it doesn't change.
+
+395
+00:27:55,000 --> 00:27:58,000
+ But it waits a while and then it suddenly turns on.
+
+396
+00:27:58,000 --> 00:28:00,000
+ In short, we turn on the current.
+
+397
+00:28:00,000 --> 00:28:03,000
+ The field immediately next to it turns on to B.
+
+398
+00:28:03,000 --> 00:28:07,000
+ But the turning on of B everywhere spreads out from the region.
+
+399
+00:28:07,000 --> 00:28:11,000
+ So let me look immediately then at the solution.
+
+400
+00:28:11,000 --> 00:28:16,000
+ I drawn it in beautiful Technicolor how it's supposed to look.
+
+401
+00:28:16,000 --> 00:28:24,000
+ This blue thing is the sheet where the current is generated and J is a vector current with the sheet of thickness.
+
+402
+00:28:24,000 --> 00:28:27,000
+ At T equals zero, we turn on the current suddenly.
+
+403
+00:28:27,000 --> 00:28:30,000
+ Before T equals zero, the field is zero everywhere.
+
+404
+00:28:30,000 --> 00:28:39,000
+ The fields, both fields B and E are zero also at a distance far enough away.
+
+405
+00:28:39,000 --> 00:28:46,000
+ What happens is that the influence of this current makes its way progressively at a uniform velocity, which turns out to be C.
+
+406
+00:28:46,000 --> 00:28:50,000
+ But for a while, we'll suppose the velocity had some other number, V.
+
+407
+00:28:50,000 --> 00:28:58,000
+ What happens is that the fields that are generated move out in a uniform velocity, say V.
+
+408
+00:28:58,000 --> 00:29:03,000
+ And so there is a delay before the region out here finds out that the current was turned on.
+
+409
+00:29:03,000 --> 00:29:05,000
+ Let's find out how the fields look.
+
+410
+00:29:05,000 --> 00:29:10,000
+ I drew a picture in three dimensions so you can get some appreciation of the geometry.
+
+411
+00:29:10,000 --> 00:29:17,000
+ What happens is that when you move this, you get the magnetic fields that are required by the steady current case.
+
+412
+00:29:17,000 --> 00:29:21,000
+ Now, these magnetic fields exist in the steady current case to infinity.
+
+413
+00:29:21,000 --> 00:29:32,000
+ But in a dynamic situation in which the thing has only been turned on for a finite time, they only exist out to a distance equal to C times T.
+
+414
+00:29:32,000 --> 00:29:33,000
+ There are also electric fields.
+
+415
+00:29:33,000 --> 00:29:40,000
+ There must be electric fields because there are changing magnetic fields.
+
+416
+00:29:40,000 --> 00:29:49,000
+ Well, I was emphasized that this is supposed to be infinite in both directions perpendicular to this line.
+
+417
+00:29:49,000 --> 00:29:50,000
+ It only varies in that direction.
+
+418
+00:29:50,000 --> 00:29:53,000
+ I can't draw an infinite sheet so you can see anything.
+
+419
+00:29:53,000 --> 00:29:55,000
+ So I drew a finite one.
+
+420
+00:29:55,000 --> 00:30:01,000
+ Now, in order to analyze what happens, I take two views of this thing, one looking down.
+
+421
+00:30:01,000 --> 00:30:06,000
+ And you're looking down and here's that sheet coming up at you like so.
+
+422
+00:30:06,000 --> 00:30:09,000
+ And there's magnetic field in this direction.
+
+423
+00:30:09,000 --> 00:30:16,000
+ And that is a picture of the thing.
+
+424
+00:30:16,000 --> 00:30:18,000
+ A situation from the side.
+
+425
+00:30:18,000 --> 00:30:21,000
+ Well, which one is-- it doesn't make any difference which one I start with.
+
+426
+00:30:21,000 --> 00:30:23,000
+ So let's start with the top view.
+
+427
+00:30:23,000 --> 00:30:26,000
+ No, we have-- I'd rather start with the side view.
+
+428
+00:30:26,000 --> 00:30:27,000
+ Excuse me.
+
+429
+00:30:27,000 --> 00:30:30,000
+ Now we take a side view.
+
+430
+00:30:30,000 --> 00:30:40,000
+ Here we see the sheet moving up, the magnetic field into the board here, and out of the board here as drawn over there.
+
+431
+00:30:40,000 --> 00:30:44,000
+ Going into the board, into the board, and nothing out here.
+
+432
+00:30:44,000 --> 00:30:47,000
+ How can that be consistent with the equation?
+
+433
+00:30:47,000 --> 00:30:53,000
+ Let us draw one of those line things that we-- loops that we use to calculate a line integral.
+
+434
+00:30:53,000 --> 00:31:00,000
+ Supposing that the height of the loop is L and see if the-- what the electric field has to be.
+
+435
+00:31:00,000 --> 00:31:12,000
+ Because you see, in this fixed coil here, if this front surface where B exists is moving forward at a velocity V, unknown to be found,
+
+436
+00:31:12,000 --> 00:31:17,000
+ then the flux of B through here, through this loop, is increasing.
+
+437
+00:31:17,000 --> 00:31:18,000
+ Why?
+
+438
+00:31:18,000 --> 00:31:20,000
+ The B is constant.
+
+439
+00:31:20,000 --> 00:31:28,000
+ But the area in which B exists is progressively increasing at a velocity, in fact, V.
+
+440
+00:31:28,000 --> 00:31:31,000
+ How fast is the magnetic flux changing?
+
+441
+00:31:31,000 --> 00:31:40,000
+ By Faraday's law, the curl of the electric field must-- the circulation integral of the electric field must be the rate of change of the flux.
+
+442
+00:31:40,000 --> 00:31:44,000
+ The flux is the amount of B times the area.
+
+443
+00:31:44,000 --> 00:31:51,000
+ The rate of change of the area.
+
+444
+00:31:51,000 --> 00:31:52,000
+ The rate of change of the area is easy.
+
+445
+00:31:52,000 --> 00:31:55,000
+ In a moment, delta T-- this L will move here.
+
+446
+00:31:55,000 --> 00:31:58,000
+ And so you'll get V delta T L.
+
+447
+00:31:58,000 --> 00:32:02,000
+ That is, the line integral of V must be the rate of change of the flux of B.
+
+448
+00:32:02,000 --> 00:32:06,000
+ And the rate of change of the flux of B is B times L times V,
+
+449
+00:32:06,000 --> 00:32:13,000
+ where V is the speed at which the front edge of the region where field is, is moving.
+
+450
+00:32:13,000 --> 00:32:18,000
+ On the other hand, this line integral must equal-- must be the line integral of E.
+
+451
+00:32:18,000 --> 00:32:21,000
+ And I've drawn up with the right sign and everything.
+
+452
+00:32:21,000 --> 00:32:25,000
+ I've drawn a picture where I suppose there's an electric field here, so there will be a line integral.
+
+453
+00:32:25,000 --> 00:32:28,000
+ There's no electric field here.
+
+454
+00:32:28,000 --> 00:32:34,000
+ Any electric field of vertical would cancel out, so it must be up and down here.
+
+455
+00:32:34,000 --> 00:32:39,000
+ So there must be an electric field associated with it, given this way.
+
+456
+00:32:39,000 --> 00:32:45,000
+ And the electric field in size is equal to V times B, therefore, and that would solve the equations all right.
+
+457
+00:32:45,000 --> 00:32:50,000
+ So if there's an electric field in here too, beside the B, then we can get the equation solved.
+
+458
+00:32:50,000 --> 00:32:53,000
+ On the other hand, that's not the only equation.
+
+459
+00:32:53,000 --> 00:32:58,000
+ We have the other equation that the curl of B must be the E/dt plus J.
+
+460
+00:32:58,000 --> 00:33:08,000
+ In order to understand that circumstance, I look down on the picture and I have this picture.
+
+461
+00:33:08,000 --> 00:33:11,000
+ Now I have an electric field going down through here.
+
+462
+00:33:11,000 --> 00:33:19,000
+ The line integral of B is equal in general to the current plus the rate of change of electric flux.
+
+463
+00:33:19,000 --> 00:33:21,000
+ That's the new term.
+
+464
+00:33:21,000 --> 00:33:25,000
+ So we add this term, the rate of change of electric flux.
+
+465
+00:33:25,000 --> 00:33:30,000
+ The current in this particular loop here is 0 because all the current's over here.
+
+466
+00:33:30,000 --> 00:33:37,000
+ And therefore, by using the same argument as before, the line integral of B, this time we know what the B is.
+
+467
+00:33:37,000 --> 00:33:39,000
+ It's B here and there's 0 here and so on.
+
+468
+00:33:39,000 --> 00:33:41,000
+ So it's just B times L.
+
+469
+00:33:41,000 --> 00:33:44,000
+ It's 1 over C squared times the line integral of B.
+
+470
+00:33:44,000 --> 00:33:48,000
+ So it's B times L over C squared, which is the rate of change of the flux of E.
+
+471
+00:33:48,000 --> 00:33:52,000
+ And by the same argument as previously, that's E times L times V.
+
+472
+00:33:52,000 --> 00:33:57,000
+ From which we conclude that 1 over C squared B equals V E.
+
+473
+00:33:57,000 --> 00:34:03,000
+ And therefore, we have a solution in which we have a constant B and a constant E inside.
+
+474
+00:34:03,000 --> 00:34:07,000
+ Both at right angles to the direction in which the thing is moving out.
+
+475
+00:34:07,000 --> 00:34:12,000
+ Such that E is V times B.
+
+476
+00:34:12,000 --> 00:34:14,000
+ Oh, but you can't have everything at the same time.
+
+477
+00:34:14,000 --> 00:34:17,000
+ And that B is C squared V.
+
+478
+00:34:17,000 --> 00:34:18,000
+ That's ridiculous.
+
+479
+00:34:18,000 --> 00:34:19,000
+ Something went upside down.
+
+480
+00:34:19,000 --> 00:34:23,000
+ Yeah, it's C squared times the line integral if you look over somewhere.
+
+481
+00:34:23,000 --> 00:34:24,000
+ It ought to be anyway.
+
+482
+00:34:24,000 --> 00:34:26,000
+ Yeah, C squared times the line integral.
+
+483
+00:34:26,000 --> 00:34:31,000
+ So it's C squared B is equal to V E.
+
+484
+00:34:31,000 --> 00:34:32,000
+ But E is V B.
+
+485
+00:34:32,000 --> 00:34:36,000
+ So V E from the other equation is V squared B.
+
+486
+00:34:36,000 --> 00:34:39,000
+ And V squared equals C squared or V equals C.
+
+487
+00:34:39,000 --> 00:34:48,000
+ In other words, the electrical disturbance, the effects of the electrical disturbance, travel out at a velocity equal to C.
+
+488
+00:34:48,000 --> 00:35:00,000
+ And incidentally, they travel in both directions in this particular problem, and I've drawn it from both sides.
+
+489
+00:35:00,000 --> 00:35:08,000
+ Here's an example at any rate in which the electrical influence from a current propagates at a certain finite velocity equal to C.
+
+490
+00:35:08,000 --> 00:35:13,000
+ Let me go on a moment and ask what happens if I suddenly stop the current.
+
+491
+00:35:13,000 --> 00:35:17,000
+ Oh, gosh, we have to analyze all over again another problem.
+
+492
+00:35:17,000 --> 00:35:18,000
+ Wait.
+
+493
+00:35:18,000 --> 00:35:22,000
+ By the principle of superposition, let's be clever about the thing, huh?
+
+494
+00:35:22,000 --> 00:35:26,000
+ We have the current zero suddenly turned on.
+
+495
+00:35:26,000 --> 00:35:27,000
+ Have the solution here.
+
+496
+00:35:27,000 --> 00:35:34,000
+ Now we're going to add another solution, which is that there's another current, which is zero, and suddenly turned on.
+
+497
+00:35:34,000 --> 00:35:35,000
+ Only later.
+
+498
+00:35:35,000 --> 00:35:36,000
+ Right?
+
+499
+00:35:36,000 --> 00:35:38,000
+ Then what happens to the total current?
+
+500
+00:35:38,000 --> 00:35:40,000
+ The total current of those two added together.
+
+501
+00:35:40,000 --> 00:35:41,000
+ Zero.
+
+502
+00:35:41,000 --> 00:35:42,000
+ Turned on.
+
+503
+00:35:42,000 --> 00:35:43,000
+ Turned off.
+
+504
+00:35:43,000 --> 00:35:45,000
+ Affect the same as.
+
+505
+00:35:45,000 --> 00:35:46,000
+ Current turned on.
+
+506
+00:35:46,000 --> 00:35:48,000
+ Other current turned on going the other way.
+
+507
+00:35:48,000 --> 00:35:54,000
+ Clear that the current turned on going the other way produces all the fields with the signs reversed.
+
+508
+00:35:54,000 --> 00:35:56,000
+ And, of course, delay.
+
+509
+00:35:56,000 --> 00:36:01,000
+ Everything is timed later by the delay time.
+
+510
+00:36:01,000 --> 00:36:03,000
+ What happens then?
+
+511
+00:36:03,000 --> 00:36:08,000
+ Is that we must add to this solution this block of fields marching out.
+
+512
+00:36:08,000 --> 00:36:18,000
+ Another solution with a block of field reversed marching out behind it at the same velocity, with exactly the same fields, but opposite in sign.
+
+513
+00:36:18,000 --> 00:36:20,000
+ In other words, nothing.
+
+514
+00:36:20,000 --> 00:36:38,000
+ In short, we have a little piece of fields, which are held in a block, which have left the current, which travel through space all by themselves, which have disappeared, which have no longer connected to the source, which propagate alone, have become free.
+
+515
+00:36:38,000 --> 00:36:41,000
+ The caterpillar has turned into a butterfly.
+
+516
+00:36:41,000 --> 00:36:42,000
+ The caterpillar has turned into a butterfly.
+
+517
+00:36:42,000 --> 00:36:50,000
+ These things that you crawled up to find about, we suddenly find ourselves flying through space, separated from the charges which produced us.
+
+518
+00:36:50,000 --> 00:36:55,000
+ How can this bundle of electric and magnetic field maintain itself?
+
+519
+00:36:55,000 --> 00:37:08,000
+ By the combination of the two laws, this Faraday's law and the new law here, they cannot help but maintain themselves.
+
+520
+00:37:08,000 --> 00:37:09,000
+ Why?
+
+521
+00:37:09,000 --> 00:37:11,000
+ You want the magnetic field to disappear?
+
+522
+00:37:11,000 --> 00:37:12,000
+ You do?
+
+523
+00:37:12,000 --> 00:37:15,000
+ Then you'll have a changing magnetic field.
+
+524
+00:37:15,000 --> 00:37:17,000
+ So you've got to get an electric field.
+
+525
+00:37:17,000 --> 00:37:18,000
+ Okay, I'll have an electric field.
+
+526
+00:37:18,000 --> 00:37:20,000
+ Now I want the electric field to disappear.
+
+527
+00:37:20,000 --> 00:37:21,000
+ Why not?
+
+528
+00:37:21,000 --> 00:37:22,000
+ Ha!
+
+529
+00:37:22,000 --> 00:37:23,000
+ Then you have a changing electric field.
+
+530
+00:37:23,000 --> 00:37:25,000
+ Then you create a magnetic field.
+
+531
+00:37:25,000 --> 00:37:32,000
+ And so by the perpetual balance or the squishing back and forth between one field and the other, it's impossible for them to disappear.
+
+532
+00:37:32,000 --> 00:37:40,000
+ And so they maintain themselves in a kind of a dance, one making the other, waking the other, making the one, and so on, propagating everywhere through space.
+
+533
+00:37:40,000 --> 00:37:43,000
+ When I make a current, I make a magnetic field.
+
+534
+00:37:43,000 --> 00:37:46,000
+ The increasing magnetic field makes an electric field.
+
+535
+00:37:46,000 --> 00:37:50,000
+ The increasing electric field makes a magnetic field, which makes...
+
+536
+00:37:50,000 --> 00:38:02,000
+ And so we have waves which leave the material at a velocity equal to c.
+
+537
+00:38:02,000 --> 00:38:03,000
+ What was c?
+
+538
+00:38:03,000 --> 00:38:04,000
+ C is the speed of light.
+
+539
+00:38:04,000 --> 00:38:05,000
+ Wait.
+
+540
+00:38:05,000 --> 00:38:13,000
+ From a historical point of view, the c wasn't exactly known to be the speed that light propagates.
+
+541
+00:38:13,000 --> 00:38:19,000
+ That is, you see, when I teach the subject, I like in the beginning to call the things what they are.
+
+542
+00:38:19,000 --> 00:38:21,000
+ So you don't have to learn several things.
+
+543
+00:38:21,000 --> 00:38:32,000
+ I could have carried this around, this c square, and never told you what it was, that it was the speed of light, but just said that we have to determine it numerically by electrical measurements.
+
+544
+00:38:32,000 --> 00:38:33,000
+ What do you mean?
+
+545
+00:38:33,000 --> 00:38:56,000
+ I mean, before we have this term here, in the electrostatics and in electrodynamics, the c square appears because we can ask the force between two charges, that determines this constant epsilon-nought, and the force between two currents, that involves the combination of epsilon-nought c square.
+
+546
+00:38:56,000 --> 00:39:13,000
+ So if I measure the force between two charges and the force between two charges and take a ratio, measuring no light, you know, I'm just measuring forces between wires, carrying currents, and between charges, and take a ratio, I can determine this quantity c squared electrically alone.
+
+547
+00:39:13,000 --> 00:39:18,000
+ You say, yeah, but how did you know that you got the units of current right? Doesn't it depend on the units of current?
+
+548
+00:39:18,000 --> 00:39:19,000
+ Well, no.
+
+549
+00:39:19,000 --> 00:39:28,000
+ Once I make up my mind what the units of charge are, and that's what that dirty epsilon zero is doing in here, anybody can use anything for epsilon zero, because that just involves the units of charge.
+
+550
+00:39:28,000 --> 00:39:35,000
+ Once I determine the units of charge, the units of current are, so and so much charge per second goes through the wire.
+
+551
+00:39:35,000 --> 00:39:42,000
+ I can pile the charge up on a condenser and measure it by the forces generated in an hour of charging.
+
+552
+00:39:42,000 --> 00:39:55,000
+ So the currents unit is not independent of the charge unit, and so with the corresponding unit of current, I can find out how strong are the forces between two wires, and thus determine this ratio c.
+
+553
+00:39:55,000 --> 00:40:07,000
+ In the old days, this was called measuring the ratio of the electrostatic and the electromagnetic units, because when the equations were first written down, they hadn't done this experiment of comparing the two, you see.
+
+554
+00:40:07,000 --> 00:40:19,000
+ They didn't get the units of current at first compared with the units of charge carefully, but when they did it, they discovered that the c involved in this formula is about 3.15 times 10 to the eighth meters per second.
+
+555
+00:40:19,000 --> 00:40:26,000
+ And there was notice that this is very close, accidentally, perhaps to the speed of light, and it was a great mystery.
+
+556
+00:40:26,000 --> 00:40:47,000
+ When Maxwell finished his equations and then found out, like we have just found out, that the effects are propagated with a velocity equal to that c, he could say, of course, that bundles of electric and magnetic fields propagate at a speed which we have measured electrically from previous measurements of 3 or so times 10 to the eighth.
+
+557
+00:40:47,000 --> 00:40:54,000
+ But that's the same as the speed at which light may propagate.
+
+558
+00:40:54,000 --> 00:41:06,000
+ We can scarcely avoid the inference, said Maxwell, that light consists in the transverse undulations of the same medium, which is a cause of electric and magnetic phenomena.
+
+559
+00:41:06,000 --> 00:41:12,000
+ It was one of the great unifications of physics because there was light and there was electricity and magnetism.
+
+560
+00:41:12,000 --> 00:41:17,000
+ They were unified experimentally through Faraday and Ersten, electricity and magnetism.
+
+561
+00:41:17,000 --> 00:41:20,000
+ But all of a sudden light was no longer something else.
+
+562
+00:41:20,000 --> 00:41:31,000
+ It was only electricity and magnetism in this new form, this little piece, this bundle of electrical and magnetic fields which propagate on its own, in its own right, in their own right.
+
+563
+00:41:31,000 --> 00:41:40,000
+ I call your attention to something which, although it appears only in this special solution, turns out to be general so that you can remember.
+
+564
+00:41:40,000 --> 00:41:45,000
+ And that is, you'll notice that the magnetic field is perpendicular to the direction of motion.
+
+565
+00:41:45,000 --> 00:41:50,000
+ And that the electric field is likewise perpendicular to the direction of motion of the waves.
+
+566
+00:41:50,000 --> 00:41:52,000
+ And they are perpendicular to each other.
+
+567
+00:41:52,000 --> 00:41:58,000
+ And furthermore, the electric field is equal to c times the magnetic field in the wave.
+
+568
+00:41:58,000 --> 00:42:11,000
+ And those three facts, that the two fields are transverse to the direction of propagation, and that the electric field is equal to c times the magnetic field, are completely general and do not take only this case.
+
+569
+00:42:11,000 --> 00:42:14,000
+ This special case is a good case.
+
+570
+00:42:14,000 --> 00:42:16,000
+ It tells all about electromagnetic waves.
+
+571
+00:42:16,000 --> 00:42:21,000
+ It's just as a plane wave that came out instead of some kind of complicated spherical distribution.
+
+572
+00:42:21,000 --> 00:42:30,000
+ Now, at the end of this lecture, I would like to do something mathematical.
+
+573
+00:42:30,000 --> 00:42:36,000
+ I want to solve Maxwell's equations, or rather, I want to simplify Maxwell's equations.
+
+574
+00:42:36,000 --> 00:42:38,000
+ You may consider it complicating them.
+
+575
+00:42:38,000 --> 00:42:43,000
+ But if you'll be patient a little bit, they will suddenly be, come out simpler.
+
+576
+00:42:43,000 --> 00:42:53,000
+ Because, although by this time you're thoroughly used to these horrible equations, I don't, or many people have said they're beautiful, I don't find them particularly beautiful.
+
+577
+00:42:53,000 --> 00:42:56,000
+ There are pieces all over that's complicated.
+
+578
+00:42:56,000 --> 00:42:57,000
+ Watch.
+
+579
+00:42:57,000 --> 00:42:58,000
+ We're going to solve them.
+
+580
+00:42:58,000 --> 00:42:59,000
+ Now look.
+
+581
+00:42:59,000 --> 00:43:00,000
+ Start here.
+
+582
+00:43:00,000 --> 00:43:03,000
+ The divergence of B is zero.
+
+583
+00:43:03,000 --> 00:43:11,000
+ That something of B is a vector which has zero divergence, and we know that that implies that the B is the curl of something.
+
+584
+00:43:11,000 --> 00:43:16,000
+ That's the, so if we write this, we've already solved one of Maxwell's equations.
+
+585
+00:43:16,000 --> 00:43:26,000
+ Incidentally, you appreciate that already, that another vector would be just as good if we added a pure gradient to representing the magnetic field B,
+
+586
+00:43:26,000 --> 00:43:30,000
+ because the curl of this extra gradient is zero, and it makes no difference.
+
+587
+00:43:30,000 --> 00:43:31,000
+ We talked about that before.
+
+588
+00:43:31,000 --> 00:43:33,000
+ That's not an important part.
+
+589
+00:43:33,000 --> 00:43:39,000
+ This commentary about what you can do to the A is not an essential to the matter, so don't pay too much attention.
+
+590
+00:43:39,000 --> 00:43:42,000
+ Concentrate on the next stages of the equation.
+
+591
+00:43:42,000 --> 00:43:47,000
+ The next equation I'm going to take is the Faraday law, because it doesn't involve any currents and charges.
+
+592
+00:43:47,000 --> 00:43:49,000
+ Well, never mind the because.
+
+593
+00:43:49,000 --> 00:43:51,000
+ The next equation I'm going to take is the Faraday law.
+
+594
+00:43:51,000 --> 00:43:55,000
+ It says that the curl of E is minus dB/dt.
+
+595
+00:43:55,000 --> 00:44:03,000
+ So I'll differentiate this thing, and since I can either differentiate with respect to time or space first, it makes no difference.
+
+596
+00:44:03,000 --> 00:44:08,000
+ There's Faraday's law.
+
+597
+00:44:08,000 --> 00:44:15,000
+ Oh, but that means that the curl of E plus dA/dt is equal to zero.
+
+598
+00:44:15,000 --> 00:44:18,000
+ Now we solve that one.
+
+599
+00:44:18,000 --> 00:44:21,000
+ A curl of a certain vector is equal to zero.
+
+600
+00:44:21,000 --> 00:44:26,000
+ Therefore, that vector is the gradient of something.
+
+601
+00:44:26,000 --> 00:44:35,000
+ We used to have no Faraday's law, and we had curl E equals zero, and then we decided that E itself was the gradient of something.
+
+602
+00:44:35,000 --> 00:44:39,000
+ And we took it to be minus the gradient of something, just for technical reasons.
+
+603
+00:44:39,000 --> 00:44:41,000
+ We wanted to call it the same thing again.
+
+604
+00:44:41,000 --> 00:44:48,000
+ So that in the electrostatic case, where nothing changed with time and this term disappears, dE will be our old minus gradient phi.
+
+605
+00:44:48,000 --> 00:44:59,000
+ So the next equation is that the electric field is equal to minus gradient phi, as it always was, except because of Faraday's law.
+
+606
+00:44:59,000 --> 00:45:05,000
+ There are new current, new fields, or corrections to the field, which is given by the rate of change of A with respect to t.
+
+607
+00:45:05,000 --> 00:45:09,000
+ Although, we have solved two of Maxwell's equations already.
+
+608
+00:45:09,000 --> 00:45:19,000
+ And we have, to describe the electromagnetic field, four potentials, or rather, a scalar potential phi, and a vector having three components, A.
+
+609
+00:45:19,000 --> 00:45:24,000
+ That's four functions.
+
+610
+00:45:24,000 --> 00:45:33,000
+ It is desirable, it is, uh, one of the points we'd like to make is that you can change the A without changing the fields.
+
+611
+00:45:33,000 --> 00:45:39,000
+ And if I change the A, this is a side remark again, if I change the A by adding chi, I don't change B.
+
+612
+00:45:39,000 --> 00:45:42,000
+ This is just for experts who worry about these matters.
+
+613
+00:45:42,000 --> 00:45:49,000
+ But, I want not to change E either, I want the physics to remain the same.
+
+614
+00:45:49,000 --> 00:45:53,000
+ But if, look, if I change the A, I'll change this term.
+
+615
+00:45:53,000 --> 00:45:56,000
+ And so I change the electric field, something is the matter.
+
+616
+00:45:56,000 --> 00:45:58,000
+ No, wait, wait, wait, wait.
+
+617
+00:45:58,000 --> 00:45:59,000
+ How much do I change this term?
+
+618
+00:45:59,000 --> 00:46:02,000
+ I change it by the gradient of d chi, dt.
+
+619
+00:46:02,000 --> 00:46:04,000
+ That is by the gradient of something.
+
+620
+00:46:04,000 --> 00:46:14,000
+ Oh, if I also change phi concomitantly, if that's the right word, with A by minus, I believe.
+
+621
+00:46:14,000 --> 00:46:19,000
+ If I make the following changes, if somebody has an A and a phi, and solve the problem.
+
+622
+00:46:19,000 --> 00:46:26,000
+ I come along and I use a different A and a phi, in which the A adds a gradient and the phi adds a time derivative of the same function, chi.
+
+623
+00:46:26,000 --> 00:46:28,000
+ Then it'll make the same field, see?
+
+624
+00:46:28,000 --> 00:46:29,000
+ So everything's all right.
+
+625
+00:46:29,000 --> 00:46:35,000
+ I just had to make a little expansion of the rules for this thing, that's all.
+
+626
+00:46:35,000 --> 00:46:45,000
+ This freedom, however, permits us to make a choice on some one function, because we have one free function, chi, in these things.
+
+627
+00:46:45,000 --> 00:46:49,000
+ Previously, we chose to make the divergence of A equal to zero.
+
+628
+00:46:49,000 --> 00:46:52,000
+ If I use that freedom to choose that, to make the equations easier.
+
+629
+00:46:52,000 --> 00:46:54,000
+ We are not going to do that now.
+
+630
+00:46:54,000 --> 00:46:56,000
+ We're going to do something else.
+
+631
+00:46:56,000 --> 00:47:03,000
+ I think the best thing to do, to illustrate why we do that something else, is to find out what happens if we just wait till later to make our choice.
+
+632
+00:47:03,000 --> 00:47:12,000
+ So let's not make any particular choice and start pushing these two equations into the other two equations of Maxwell.
+
+633
+00:47:12,000 --> 00:47:16,000
+ That's the first and last here, in order to see what comes up.
+
+634
+00:47:16,000 --> 00:47:25,000
+ Those, then, will be equations for phi and A, and if we could solve them, then we put the A and the phi back in here and get the fields.
+
+635
+00:47:25,000 --> 00:47:28,000
+ And that's another form of Maxwell's equations exactly equivalent to it.
+
+636
+00:47:28,000 --> 00:47:31,000
+ So we have to find the equations for A and phi.
+
+637
+00:47:31,000 --> 00:47:32,000
+ Okay?
+
+638
+00:47:32,000 --> 00:47:33,000
+ So we begin.
+
+639
+00:47:33,000 --> 00:47:37,000
+ We substitute into the divergence of E equals zero, equals rho.
+
+640
+00:47:37,000 --> 00:47:38,000
+ And then I substitute this.
+
+641
+00:47:38,000 --> 00:47:45,000
+ The divergence of the gradient is the Laplacian, at least it used to be.
+
+642
+00:47:45,000 --> 00:47:46,000
+ It still is.
+
+643
+00:47:46,000 --> 00:47:53,000
+ Minus the rate of change with time of the divergence of A is equal to rho over epsilon zero.
+
+644
+00:47:53,000 --> 00:47:54,000
+ Ha!
+
+645
+00:47:54,000 --> 00:47:56,000
+ There's one of our equations already.
+
+646
+00:47:56,000 --> 00:47:58,000
+ It's not going to be hard to find them.
+
+647
+00:47:58,000 --> 00:48:00,000
+ They were kind of a mess.
+
+648
+00:48:00,000 --> 00:48:01,000
+ Don't bother to copy them down.
+
+649
+00:48:01,000 --> 00:48:03,000
+ I'm going to do something to simplify them.
+
+650
+00:48:03,000 --> 00:48:14,000
+ Now the next equation says that the curl of B minus, if you'll let me do it this way, dE/dt is equal to J.
+
+651
+00:48:14,000 --> 00:48:16,000
+ See, I'm using this equation.
+
+652
+00:48:16,000 --> 00:48:19,000
+ But I want to get all the field-dependent things on this side.
+
+653
+00:48:19,000 --> 00:48:20,000
+ All right.
+
+654
+00:48:20,000 --> 00:48:24,000
+ And now I take the curl of B.
+
+655
+00:48:24,000 --> 00:48:26,000
+ I have to take the curl of the curl.
+
+656
+00:48:26,000 --> 00:48:27,000
+ Oh, well, all right.
+
+657
+00:48:27,000 --> 00:48:32,000
+ The C squared times the curl of the curl of A. Horrible mess.
+
+658
+00:48:32,000 --> 00:48:42,000
+ Minus the time derivative of this is the gradient of d phi dt minus the time derivative of the time derivative of A.
+
+659
+00:48:42,000 --> 00:48:44,000
+ All right?
+
+660
+00:48:44,000 --> 00:48:48,000
+ If you pay enough attention, you won't have to write it down because you can just do the same thing.
+
+661
+00:48:48,000 --> 00:48:50,000
+ At home, by yourself.
+
+662
+00:48:50,000 --> 00:48:55,000
+ Now, the curl of the curl, by using that famous back-cab formula.
+
+663
+00:48:55,000 --> 00:48:58,000
+ We talked about this one before, too.
+
+664
+00:48:58,000 --> 00:49:01,000
+ I can only do it by memorizing it.
+
+665
+00:49:01,000 --> 00:49:06,000
+ At any rate, it turns out to be the gradient of the divergence minus the Laplacian array.
+
+666
+00:49:06,000 --> 00:49:07,000
+ We did it once before.
+
+667
+00:49:07,000 --> 00:49:09,000
+ So let's suppose we can do the same thing again.
+
+668
+00:49:09,000 --> 00:49:13,000
+ I know that's a little bit hurried, but we did it before.
+
+669
+00:49:13,000 --> 00:49:17,000
+ And the point that I'm trying to get to is the final result, not the intermediate step.
+
+670
+00:49:17,000 --> 00:49:19,000
+ Not the intermediate steps.
+
+671
+00:49:19,000 --> 00:49:20,000
+ Good.
+
+672
+00:49:20,000 --> 00:49:22,000
+ All this junk, this plus this.
+
+673
+00:49:22,000 --> 00:49:24,000
+ See, I got this substituted for this.
+
+674
+00:49:24,000 --> 00:49:28,000
+ This all added together is supposed to be equal to J over epsilon naught.
+
+675
+00:49:28,000 --> 00:49:30,000
+ What a horrible set of equations.
+
+676
+00:49:30,000 --> 00:49:32,000
+ A and phi all mixed up equal rho.
+
+677
+00:49:32,000 --> 00:49:35,000
+ A and phi all mixed up equal J.
+
+678
+00:49:35,000 --> 00:49:40,000
+ Now, the thing that we're going to do is make use of our choice to separate the equations
+
+679
+00:49:40,000 --> 00:49:45,000
+ so that the equation for A and for phi are all together the same.
+
+680
+00:49:45,000 --> 00:49:55,000
+ Instead of choosing the divergence of A equals 0, we'll choose it equal to 1 over c squared d phi dt, with a minus sign, I believe.
+
+681
+00:49:55,000 --> 00:50:08,000
+ Now you see what happens is that the gradient of the divergence of A and the gradient of d phi dt will disappear because they cancel if I did this thing right.
+
+682
+00:50:08,000 --> 00:50:10,000
+ I guess I have my sign wrong.
+
+683
+00:50:10,000 --> 00:50:12,000
+ Something else wrong?
+
+684
+00:50:12,000 --> 00:50:13,000
+ Yes, right.
+
+685
+00:50:13,000 --> 00:50:14,000
+ Thank you.
+
+686
+00:50:14,000 --> 00:50:18,000
+ The e dt is made to be subtracted.
+
+687
+00:50:18,000 --> 00:50:20,000
+ And I forgot to change the sign when I subtracted.
+
+688
+00:50:20,000 --> 00:50:22,000
+ So please, let's do this.
+
+689
+00:50:22,000 --> 00:50:23,000
+ That's all so wrong.
+
+690
+00:50:23,000 --> 00:50:24,000
+ What?
+
+691
+00:50:24,000 --> 00:50:29,000
+ All right, anyway.
+
+692
+00:50:29,000 --> 00:50:34,000
+ Yeah, right.
+
+693
+00:50:34,000 --> 00:50:39,000
+ So now I choose del dot A equal plus d phi dt times 1 over c squared.
+
+694
+00:50:39,000 --> 00:50:40,000
+ Then, I don't know.
+
+695
+00:50:40,000 --> 00:50:42,000
+ I lost the signs, okay?
+
+696
+00:50:42,000 --> 00:50:43,000
+ Forget them.
+
+697
+00:50:43,000 --> 00:50:44,000
+ We'll straighten them out at the end.
+
+698
+00:50:44,000 --> 00:50:47,000
+ This term will cancel as you figure out how to do it right.
+
+699
+00:50:47,000 --> 00:50:49,000
+ You can, you know.
+
+700
+00:50:49,000 --> 00:50:53,000
+ And in this term here, I mean, you just have to check the signs.
+
+701
+00:50:53,000 --> 00:50:55,000
+ The idea is straightforward.
+
+702
+00:50:55,000 --> 00:50:58,000
+ If you can't check the signs, you might as well hang up.
+
+703
+00:50:58,000 --> 00:51:03,000
+ Now if you differentiate this, get one over c.
+
+704
+00:51:03,000 --> 00:51:09,000
+ The gradient of A is d phi dt, so the derivative of the gradient is the second derivative.
+
+705
+00:51:09,000 --> 00:51:14,000
+ And if I get all my signs right, here's what comes out.
+
+706
+00:51:14,000 --> 00:51:17,000
+ The following.
+
+707
+00:51:17,000 --> 00:51:20,000
+ It comes out this way.
+
+708
+00:51:20,000 --> 00:51:31,000
+ Laplacian phi minus 1 over c squared times the second derivative of phi with respect to t is equal to minus rho over epsilon zero.
+
+709
+00:51:31,000 --> 00:51:42,000
+ Laplacian of A minus 1 over c squared, the second derivative of A with respect to t is equal to minus j over epsilon zero.
+
+710
+00:51:42,000 --> 00:51:44,000
+ Now they're beautiful.
+
+711
+00:51:44,000 --> 00:51:46,000
+ They're beautiful because first they're nicely separated.
+
+712
+00:51:46,000 --> 00:51:48,000
+ With charge density goes phi.
+
+713
+00:51:48,000 --> 00:51:49,000
+ With current goes A.
+
+714
+00:51:49,000 --> 00:51:53,000
+ Furthermore, although this looks funny, Laplacian ndt.
+
+715
+00:51:53,000 --> 00:51:54,000
+ Unroll it.
+
+716
+00:51:54,000 --> 00:51:55,000
+ Look.
+
+717
+00:51:55,000 --> 00:52:03,000
+ It's the second derivative with respect to x of phi, plus the second derivative with respect to y of phi, plus the second derivative with respect to z of phi.
+
+718
+00:52:03,000 --> 00:52:05,000
+ And so you add t along with the rest.
+
+719
+00:52:05,000 --> 00:52:08,000
+ The c is only to get the units of time and space the same.
+
+720
+00:52:08,000 --> 00:52:10,000
+ And then-- oh, this is a prac too.
+
+721
+00:52:10,000 --> 00:52:12,000
+ Oh, that's-- but it's nice.
+
+722
+00:52:12,000 --> 00:52:16,000
+ This combination is equal to minus rho over epsilon zero.
+
+723
+00:52:16,000 --> 00:52:18,000
+ That's the equation.
+
+724
+00:52:18,000 --> 00:52:22,000
+ And the other equation, I won't bother to expand in this-- out so far.
+
+725
+00:52:22,000 --> 00:52:41,000
+ After you've got these two equations and someday you can solve them, then after you get the A and the phi from these two, then of course you get the B from the curl of A and the E from minus gradient phi minus dA dt.
+
+726
+00:52:41,000 --> 00:52:44,000
+ And this is equivalent to Maxwell's equations.
+
+727
+00:52:44,000 --> 00:52:47,000
+ Exactly equivalent to Maxwell's equations.
+
+728
+00:52:47,000 --> 00:52:53,000
+ Only-- although these look still a little mixed up-- we'll study that later-- they're much simpler looking.
+
+729
+00:52:53,000 --> 00:53:03,000
+ And in fact, it has the great advantage that if you know how to solve this equation, you know how to solve this one in the same way as we did magnetostatics by doing electrostatics for a fake problem.
+
+730
+00:53:03,000 --> 00:53:06,000
+ So we can still do that.
+
+731
+00:53:06,000 --> 00:53:13,000
+ Furthermore, you'll remember from a lecture on sound and the wave equation-- or you may not remember, but you might--
+
+732
+00:53:13,000 --> 00:53:22,000
+ that an equation like this stuff equals zero is the equation of a propagating wave and that the speed of propagation is C.
+
+733
+00:53:22,000 --> 00:53:39,000
+ So in regions where there are no longer any charges and currents even, when places in space where the currents and charges are zero, the solution of these equations is that this equals zero and that the current is equal to zero is not that phi and A equals zero.
+
+734
+00:53:39,000 --> 00:53:41,000
+ I mean, it could be-- that's one solution.
+
+735
+00:53:41,000 --> 00:53:49,000
+ But another solution is that there's some phi and A which are changing in time, but as long as they move out at a speed C and that they're propagating.
+
+736
+00:53:49,000 --> 00:53:55,000
+ So you see here we have the wave equation-- the wave characteristics of the electromagnetic equations are obvious from these equations.
+
+737
+00:53:55,000 --> 00:54:01,000
+ And, uh, in this form, the things are simpler in some respects than in the original form.
+
+738
+00:54:01,000 --> 00:54:06,000
+ For many practical purposes and solving physical problems and so on, we need the original forms.
+
+739
+00:54:06,000 --> 00:54:08,000
+ But we climbed up that.
+
+740
+00:54:08,000 --> 00:54:15,000
+ I am now going down the other side of the past to see those things which look different and to see if we can discover something beautiful.
+
+741
+00:54:15,000 --> 00:54:20,000
+ Well, I have put pearls before you.
+
+742
+00:54:20,000 --> 00:54:25,000
+ It's up to you what you do with them.
+
+743
+00:54:25,000 --> 00:54:40,000
+ And, uh, any change of the flux of each of the--
+
+744
+00:54:40,000 --> 00:54:41,000
+ Yeah.
+
+745
+00:54:41,000 --> 00:54:42,000
+ And, uh--
+
+746
+00:54:42,000 --> 00:54:45,000
+ Come here.
+
+747
+00:54:45,000 --> 00:54:48,000
+ You said that even the flux of each of the--
+
+748
+00:54:48,000 --> 00:54:49,000
+ No.
+
+749
+00:54:49,000 --> 00:54:50,000
+ No.
+
+750
+00:54:50,000 --> 00:54:51,000
+ No.
+
+751
+00:54:51,000 --> 00:54:52,000
+ No.
+
+752
+00:54:52,000 --> 00:54:53,000
+ No.
+
+753
+00:54:53,000 --> 00:54:58,000
+ The flux of E through a loop is the integral--
+
+754
+00:54:58,000 --> 00:55:07,000
+ The integral over a surface through the loop of the normal component of E over the surface area.
+
+755
+00:55:07,000 --> 00:55:10,000
+ That's what I mean by this flux here.
+
+756
+00:55:10,000 --> 00:55:16,000
+ It's true that divergence is the flux from an infinitesimal volume.
+
+757
+00:55:16,000 --> 00:55:20,000
+ But here we're talking about an open-- a closed surface.
+
+758
+00:55:20,000 --> 00:55:23,000
+ The infinitesimal closed surface is a divergent.
+
+759
+00:55:23,000 --> 00:55:29,000
+ But this is the flux through a partial surface that is a piece that has an edge to it.
+
+760
+00:55:29,000 --> 00:55:32,000
+ And, uh, the edge is the loop.
+
+761
+00:55:32,000 --> 00:55:37,000
+ It's-- best thing to do if you're worried about is to look at this one again.
+
+762
+00:55:37,000 --> 00:55:41,000
+ See what it means physically, drawing pictures and so on.
+
+763
+00:55:41,000 --> 00:55:42,000
+ Remember what it means.
+
+764
+00:55:42,000 --> 00:55:50,000
+ And all you see that's happened here is that the E and the B have replaced each other with some constant change.
+
+765
+00:55:50,000 --> 00:55:52,000
+ And then you'll understand what it means.
+
+766
+00:55:52,000 --> 00:55:53,000
+ Yeah.
+
+767
+00:55:53,000 --> 00:55:54,000
+ On this second equation--
+
+768
+00:55:54,000 --> 00:55:55,000
+ Yeah.
+
+769
+00:55:55,000 --> 00:55:56,000
+ Is that a C squared in the basement?
+
+770
+00:55:56,000 --> 00:55:57,000
+ Yes.
+
+771
+00:55:57,000 --> 00:55:58,000
+ Under the J?
+
+772
+00:55:58,000 --> 00:55:59,000
+ Oh.
+
+773
+00:55:59,000 --> 00:56:00,000
+ Oh.
+
+774
+00:56:00,000 --> 00:56:01,000
+ Oh, yeah.
+
+775
+00:56:01,000 --> 00:56:02,000
+ Sorry.
+
+776
+00:56:02,000 --> 00:56:03,000
+ That's right.
+
+777
+00:56:03,000 --> 00:56:04,000
+ I'm sorry.
+
+778
+00:56:04,000 --> 00:56:05,000
+ It's J.
+
+779
+00:56:05,000 --> 00:56:06,000
+ No, that's correct.
+
+780
+00:56:06,000 --> 00:56:07,000
+ I made a mistake.
+
+781
+00:56:07,000 --> 00:56:13,000
+ The reason I made a mistake is I always use units where C equals one and I'm not used to seeing where the C's go.
+
+782
+00:56:13,000 --> 00:56:14,000
+ Okay.
+
+783
+00:56:14,000 --> 00:56:15,000
+ That's very nice.
+
+784
+00:56:15,000 --> 00:56:16,000
+ Yes, sir.
+
+785
+00:56:16,000 --> 00:56:17,000
+ We're right there now.
+
+786
+00:56:17,000 --> 00:56:18,000
+ It's beautiful.
+
+787
+00:56:18,000 --> 00:56:19,000
+ It's beautiful.
+
+788
+00:56:19,000 --> 00:56:30,000
+ In all the textbooks I've seen, they show you these equations and they scream about them being beautiful.
+
+789
+00:56:30,000 --> 00:56:33,000
+ What they know is that the applications are good.
+
+790
+00:56:33,000 --> 00:56:34,000
+ Yeah.
+
+791
+00:56:34,000 --> 00:56:41,000
+ But you can't see it by looking at-- it's a dirty trick to hammer on the guy and say, "Look, if you don't appreciate these, you're doomed."
+
+792
+00:56:41,000 --> 00:56:44,000
+ But how can you appreciate it the first time you look at it?
+
+793
+00:56:44,000 --> 00:56:48,000
+ My own indifference with that is that the vector potential isn't as real as phi yet.
+
+794
+00:56:48,000 --> 00:56:52,000
+ Well, now you'll find that the phi isn't as real as you thought it was.
+
+795
+00:56:52,000 --> 00:56:57,000
+ You see, because the phi is not the energy needed to put a charge somewhere.
+
+796
+00:56:57,000 --> 00:56:58,000
+ How can it be?
+
+797
+00:56:58,000 --> 00:57:00,000
+ Because things are changing with time.
+
+798
+00:57:00,000 --> 00:57:01,000
+ How do you work that out?
+
+799
+00:57:01,000 --> 00:57:04,000
+ Do you carry it instantaneously or do you bring it in slowly?
+
+800
+00:57:04,000 --> 00:57:06,000
+ The fields are always changing with time.
+
+801
+00:57:06,000 --> 00:57:13,000
+ So the moment they begin to change with time, the phi loses its significance and the A never had it and they get much more similar to each other.
+
+802
+00:57:13,000 --> 00:57:19,000
+ Could you, just for me, go over slowly that propagation argument?
+
+803
+00:57:19,000 --> 00:57:20,000
+ Yeah.
+
+804
+00:57:20,000 --> 00:57:21,000
+ Just sketch it in.
+
+805
+00:57:21,000 --> 00:57:25,000
+ Yeah, here we are.
+
+806
+00:57:25,000 --> 00:57:37,000
+ I'm only-- in this argument, I'm not proving that this is the right-- I'm not directly demonstrating this, but I'm showing that this is a solution.
+
+807
+00:57:37,000 --> 00:57:38,000
+ All right?
+
+808
+00:57:38,000 --> 00:57:42,000
+ And in fact, it's the only solution.
+
+809
+00:57:42,000 --> 00:57:48,000
+ I suppose that when this goes up that there's a region in which the fields look like they look here and which moves out with a velocity V.
+
+810
+00:57:48,000 --> 00:57:49,000
+ Some velocity.
+
+811
+00:57:49,000 --> 00:57:50,000
+ Yeah.
+
+812
+00:57:50,000 --> 00:57:58,000
+ And in order to find that velocity, I take the two laws, the Faraday law and the other one, and it goes like this.
+
+813
+00:57:58,000 --> 00:58:09,000
+ That if I take a closed loop and I ask that the line integral of E should equal the rate of change of the flux of B.
+
+814
+00:58:09,000 --> 00:58:13,000
+ The line integral of E is just E times the length.
+
+815
+00:58:13,000 --> 00:58:17,000
+ Now I need the time rate of change of the flux of B.
+
+816
+00:58:17,000 --> 00:58:19,000
+ Why does the flux of B change?
+
+817
+00:58:19,000 --> 00:58:20,000
+ B is constant.
+
+818
+00:58:20,000 --> 00:58:21,000
+ The area changes.
+
+819
+00:58:21,000 --> 00:58:23,000
+ How fast does the area change?
+
+820
+00:58:23,000 --> 00:58:26,000
+ Velocity times the length, right?
+
+821
+00:58:26,000 --> 00:58:29,000
+ So there's B times the rate of change of the area.
+
+822
+00:58:29,000 --> 00:58:32,000
+ You cancel the L's and you get E equal VB.
+
+823
+00:58:32,000 --> 00:58:38,000
+ Well, this picture is a corresponding picture, this way, and it was that way, you see.
+
+824
+00:58:38,000 --> 00:58:45,000
+ And you do the same thing, but the E's and the B's are reversed in the roles, and you're using the last equation instead of the other one.
+
+825
+00:58:45,000 --> 00:58:50,000
+ And so the only difference is that the C square is over here, and the B and E are reversed.
+
+826
+00:58:50,000 --> 00:58:51,000
+ So you get C square B equal VE.
+
+827
+00:58:51,000 --> 00:58:53,000
+ I don't have to go through the drawing here.
+
+828
+00:58:53,000 --> 00:58:57,000
+ So you get C square B equal VE, and E must be VB.
+
+829
+00:58:57,000 --> 00:59:01,000
+ And so that can only be true if V and C are the same.
+
+830
+00:59:01,000 --> 00:59:02,000
+ All right?
+
+831
+00:59:02,000 --> 00:59:08,000
+ And then your argument about placing the negative current at some later times.
+
+832
+00:59:08,000 --> 00:59:09,000
+ That was just to--
+
+833
+00:59:09,000 --> 00:59:10,000
+ That's right.
+
+834
+00:59:10,000 --> 00:59:14,000
+ That's to show you that-- no, it's not a photon.
+
+835
+00:59:14,000 --> 00:59:17,000
+ No, photon is a quantum mechanical idea.
+
+836
+00:59:17,000 --> 00:59:25,000
+ This is an electromagnetic disturbance, light, or electromagnetic wave, or signal from a radio station, or something like that, that goes out.
+
+837
+00:59:25,000 --> 00:59:28,000
+ Of course, in this packet, the fields are constant.
+
+838
+00:59:28,000 --> 00:59:39,000
+ When a radio transmitter transmits, they take the currents and they go, uh, uh, uh, uh, uh, uh, and so you get fields that vary in space, as long as the thing has been turned on.
+
+839
+00:59:39,000 --> 00:59:41,000
+ When it's turned off, the fields don't disappear.
+
+840
+00:59:41,000 --> 00:59:49,000
+ They keep right on going, even though the station is turned off, flying through space, and then they're received at the other end, and they go, uh, uh, um, to the antenna, and so on.
+
+841
+00:59:49,000 --> 00:59:54,000
+ So it brings us right back to the theory we had before, where we were discussing light.
+
+842
+00:59:54,000 --> 00:59:56,000
+ Would you explain it, I think, as the, uh--
+
+843
+00:59:56,000 --> 00:59:57,000
+ What?
+
+844
+00:59:57,000 --> 00:59:59,000
+ You had the current, up, and you turned it on, down, and you turned it on--
+
+845
+00:59:59,000 --> 01:00:00,000
+ No.
+
+846
+01:00:00,000 --> 01:00:02,000
+ I have a current, which is zero.
+
+847
+01:00:02,000 --> 01:00:04,000
+ At a certain time, I turn it on.
+
+848
+01:00:04,000 --> 01:00:05,000
+ Pshhh!
+
+849
+01:00:05,000 --> 01:00:06,000
+ Do I want to turn it on?
+
+850
+01:00:06,000 --> 01:00:07,000
+ Pshhh!
+
+851
+01:00:07,000 --> 01:00:08,000
+ How do I solve the problem?
+
+852
+01:00:08,000 --> 01:00:09,000
+ I've got to solve it all over again.
+
+853
+01:00:09,000 --> 01:00:10,000
+ No.
+
+854
+01:00:10,000 --> 01:00:15,000
+ I imagine a new problem, in which I had a current, which I turned on at a t equals zero.
+
+855
+01:00:15,000 --> 01:00:22,000
+ And then I had, at t equals one hour, another current turned on, equal and opposite.
+
+856
+01:00:24,000 --> 01:00:25,000
+ All right?
+
+857
+01:00:25,000 --> 01:00:30,000
+ Now, the result, the total current, of course, is just the sum of the two, which is just on for an hour and turned off, right?
+
+858
+01:00:30,000 --> 01:00:37,000
+ But the analysis of the fields is the sum of the fields obtained from the first one and from the second one.
+
+859
+01:00:37,000 --> 01:00:39,000
+ Of course, in the end, they should be nothing.
+
+860
+01:00:39,000 --> 01:00:46,000
+ But the first one makes this bump of fields, which runs out, and it's leaving, you know, bleh, leaving all the field behind.
+
+861
+01:00:46,000 --> 01:00:51,000
+ The second one makes another one bleh, on top, but it's opposite in sign, and all the fields are reversed.
+
+862
+01:00:51,000 --> 01:00:53,000
+ And so it leaves zero behind.
+
+863
+01:00:53,000 --> 01:00:58,000
+ So I have a chunk, which is riding along with the front and back going at the same speed.
+
+864
+01:00:58,000 --> 01:01:00,000
+ That's what I was trying to explain.
+
+865
+01:01:04,000 --> 01:01:06,000
+ I always leave out something.
+
+866
+01:01:06,000 --> 01:01:11,000
+ I left out a phrase about the displacement current, that this term is called displacement current, and it's very bad.
+
+867
+01:01:11,000 --> 01:01:13,000
+ It's not a current at all.
+
+868
+01:01:13,000 --> 01:01:15,000
+ And it shouldn't be tried to be understood as a current.
+
+869
+01:01:15,000 --> 01:01:18,000
+ It just has that name because of Maxwell's interpretation.
+
+870
+01:01:18,000 --> 01:01:22,000
+ That's why I said something about Maxwell's interpretation, and then I forgot to.
+
+871
+01:01:22,000 --> 01:01:25,000
+ Why is the displacement a bad matter?
+
+872
+01:01:25,000 --> 01:01:26,000
+ Because it's not a current.
+
+873
+01:01:26,000 --> 01:01:30,000
+ This is a current, a moving charge.
+
+874
+01:01:30,000 --> 01:01:34,000
+ And this term is another term in the equation.
+
+875
+01:01:34,000 --> 01:01:40,000
+ It has been called a displacement current because in Maxwell's day it was a current of some of the guts of his machinery.
+
+876
+01:01:40,000 --> 01:01:47,000
+ But it's not a current of anything, and it's not physically like a current of moving charges.
+
+877
+01:01:47,000 --> 01:01:52,000
+ The only reason it was a current is people have the habits that they like the curl of B to be the total current for some reason.
+
+878
+01:01:52,000 --> 01:01:53,000
+ It isn't.
+
+879
+01:01:53,000 --> 01:01:55,000
+ It's equal to the current plus something else.
+
+880
+01:01:55,000 --> 01:02:00,000
+ So they call the something else a current, so they can then say it is equal to the total current, but that's just silly.
+
+881
+01:02:00,000 --> 01:02:06,000
+ It's a mistake and it's confusing because the displacement current is not a current of charge in any sense.
+
+882
+01:02:06,000 --> 01:02:09,000
+ And so it's much, and no statement could I make that would be right.
+
+883
+01:02:09,000 --> 01:02:14,000
+ For instance, I can't say that the currents and charges completely determine the fields because I don't know.
+
+884
+01:02:14,000 --> 01:02:18,000
+ I have to find the fields in order to determine the currents according to that other definition.
+
+885
+01:02:18,000 --> 01:02:21,000
+ What I mean is real electrical charge.
+
+886
+01:02:21,000 --> 01:02:24,000
+ The conservation of current laws change everything.
+
+887
+01:02:24,000 --> 01:02:25,000
+ It's a mess.
+
+888
+01:02:25,000 --> 01:02:32,000
+ I just leave this as another term in the equation, just like this term is an equation, a term in the equation, without saying any name for it.
+
+889
+01:02:32,000 --> 01:02:37,000
+ We don't call this the magnetic current, a magnetic current or anything like that.
+
+890
+01:02:37,000 --> 01:02:38,000
+ There's no current.
+
+891
+01:02:38,000 --> 01:02:39,000
+ It's just a term.
+
+892
+01:02:39,000 --> 01:02:40,000
+ So that's why.
+
+893
+01:02:40,000 --> 01:02:45,000
+ I think maybe it's just as well that I didn't say anything as to say anything.
+
+894
+01:02:45,000 --> 01:02:46,000
+ Yeah, right.
+
+895
+01:02:46,000 --> 01:02:48,000
+ Than to warn against somebody else saying something.
+
+896
+01:02:48,000 --> 01:02:51,000
+ Because that really isn't a displacement current.
+
+897
+01:02:51,000 --> 01:02:53,000
+ No, there is a displacement.
+
+898
+01:02:53,000 --> 01:02:56,000
+ Well, that's what Maxwell called the displacement current.
+
+899
+01:02:56,000 --> 01:02:58,000
+ There is a displacement current.
+
+900
+01:02:58,000 --> 01:03:02,000
+ He called the thing, the, yes, the total thing, the displacement current.
+
+901
+01:03:02,000 --> 01:03:05,000
+ So in a vacuum, this would be the displacement current.
+
+902
+01:03:05,000 --> 01:03:08,000
+ But that's a bad terminology.
+
+903
+01:03:08,000 --> 01:03:11,000
+ So I gave you just as well I said nothing.
+
+904
+01:03:11,000 --> 01:03:12,000
+ Here.
+
+905
+01:03:12,000 --> 01:03:12,000
+ Here.
+
