@@ -1,0 +1,6891 @@
+﻿1
+00:00:01,522 --> 00:00:04,962
+1962年1月5日，第18讲，
+January 5th, 1962, Lecture 18,
+
+2
+00:00:05,293 --> 00:00:06,960
+二维转动。
+Rotation in Two Dimensions.
+
+3
+00:00:07,000 --> 00:00:11,960
+1962年1月5日，第18讲，
+January 5th, 1962, Lecture 18,
+
+4
+00:00:12,000 --> 00:00:14,960
+二维转动。
+Rotation in Two Dimensions.
+
+5
+00:00:15,000 --> 00:00:19,040
+上一次我们还在
+The last time we were
+
+6
+00:00:19,080 --> 00:00:22,725
+研究质点力学，
+studying the mechanics of points
+
+7
+00:00:23,332 --> 00:00:25,923
+也就是看不到内部结构的
+小粒子的力学。
+or small particles that you
+didn't see the insides of.
+
+8
+00:00:26,632 --> 00:00:30,960
+这学期除了力学之外，
+我们还要讨论很多其他课题。
+And in this term, we're going to discuss
+many different subjects besides mechanics.
+
+9
+00:00:31,000 --> 00:00:36,223
+不过前四讲左右还是讲力学，
+But the first four lectures
+or so will be on mechanics,
+
+10
+00:00:36,788 --> 00:00:38,961
+但不再是简单的质点，
+but not of simple points,
+
+11
+00:00:39,507 --> 00:00:41,911
+而是把力学应用到
+更复杂的物体上。
+but the application of mechanics
+to more complicated things.
+
+12
+00:00:42,672 --> 00:00:44,624
+我想我一开始就向你们保证过，
+And I think I promised
+you at the beginning that
+
+13
+00:00:45,565 --> 00:00:50,000
+当世界变得更复杂时，
+它也会变得更有趣。
+when the world became more complicated,
+it became more interesting.
+
+14
+00:00:50,643 --> 00:00:53,440
+而且我想你们会发现，
+与力学相关的现象，
+And I think you'll find that the phenomena
+that are associated with mechanics
+
+15
+00:00:53,480 --> 00:00:56,960
+当运动的是更复杂的物体
+when it's a more complex
+object that's moving around
+
+16
+00:00:57,000 --> 00:00:59,790
+而不只是一个质点时，
+真的相当惊人。
+rather than just a point
+are really quite striking.
+
+17
+00:01:00,372 --> 00:01:02,948
+它们无非是牛顿定律的组合。
+They are nothing but the
+combinations of Newton's laws.
+
+18
+00:01:03,804 --> 00:01:06,510
+但有时候需要极大的勇气
+But sometimes it takes
+an awful lot of courage
+
+19
+00:01:06,550 --> 00:01:11,517
+和信心，才能相信这一切
+依然是从F=ma推导出来的。
+and confidence to believe that that
+still comes out of f equals ma.
+
+20
+00:01:12,468 --> 00:01:13,610
+当我们处理更复杂的物体时，
+When we deal with more
+complicated objects,
+
+21
+00:01:13,650 --> 00:01:14,960
+它们有好几种不同的情况。
+they have several kinds of things.
+
+22
+00:01:15,000 --> 00:01:18,380
+比如四处流动的水，
+You could have water flowing around
+
+23
+00:01:18,420 --> 00:01:23,000
+旋转的星系，
+还有各种各样的物体。
+and galaxies whirling
+and all kinds of objects.
+
+24
+00:01:23,798 --> 00:01:27,689
+气体流动和水流这类问题
+我们以后再去研究。
+We will have to study things like
+gas flow and water flow later.
+
+25
+00:01:28,889 --> 00:01:31,920
+但一开始最容易分析的物体，
+But the simplest object
+to analyze near the
+
+26
+00:01:31,960 --> 00:01:34,710
+是一种叫做刚体的东西，
+beginning is a sort of a rigid body
+
+27
+00:01:35,226 --> 00:01:36,980
+或者说是正在转动的近乎固体的物体。
+or almost solid object that's turning.
+
+28
+00:01:38,362 --> 00:01:42,960
+不过，我们也会为更复杂的情况
+打下基础。
+However, we'll prepare the groundwork
+for even more complicated circumstances.
+
+29
+00:01:43,000 --> 00:01:47,960
+那么今天这讲的主题就是转动。
+The main subject then of
+today's lecture is rotation.
+
+30
+00:01:48,000 --> 00:01:52,960
+在这一讲里，
+转动仅限于二维情况。
+And the rotation is limited in
+this lecture to two dimensions.
+
+31
+00:01:53,000 --> 00:01:57,050
+请记住这一点，因为这些结论
+必须加以推广，
+Please remember that because the
+things have to be generalized and
+
+32
+00:01:57,090 --> 00:01:58,960
+下一讲我们进入三维时
+就会做这个推广。
+that will happen in the next lecture
+when we go to three dimensions.
+
+33
+00:01:59,000 --> 00:02:01,960
+与普通力学不同，
+Unlike the case of ordinary mechanics,
+
+34
+00:02:02,000 --> 00:02:04,250
+转动相当微妙，
+the rotations are sufficiently subtle
+
+35
+00:02:04,290 --> 00:02:07,000
+除非先建立起良好的直觉，
+否则很难理解它。
+that it's hard to understand it
+unless you first get a good sense.
+
+36
+00:02:07,120 --> 00:02:09,960
+我们先在二维中打下
+扎实的基础。
+We first get a good solid
+grounding in the two dimensions.
+
+37
+00:02:10,000 --> 00:02:15,960
+也就是先研究平面内的转动，
+然后再走出这个平面。
+That is a rotation in a plane first
+and then we'll go out of the plane.
+
+38
+00:02:16,000 --> 00:02:18,110
+关于复杂物体，
+The first interesting theorem
+
+39
+00:02:18,150 --> 00:02:20,137
+我想提到的第一个有趣定理，
+that I would like to mention about
+
+40
+00:02:20,845 --> 00:02:23,960
+大致可以这样看出来。
+complicated objects can
+be seen roughly like this.
+
+41
+00:02:24,000 --> 00:02:27,847
+如果你扔出这样一个东西，
+它算是个挺复杂的物体。
+If you throw something like that,
+it's kind of a complicated object.
+
+42
+00:02:28,630 --> 00:02:32,141
+你知道它走的是抛物线，
+因为我们针对质点学过这些。
+And you know it goes in a parabola because
+we studied all that for a particle.
+
+43
+00:02:33,126 --> 00:02:35,000
+但这不是一个质点。
+But that's not a particle.
+
+44
+00:02:35,040 --> 00:02:36,040
+这简直是一团糟。
+That's a kind of a mess.
+
+45
+00:02:36,080 --> 00:02:37,960
+它又摇晃又抖动什么的。
+It wobbles and it jiggles and so on.
+
+46
+00:02:38,000 --> 00:02:39,960
+不过它还是走抛物线。
+It goes in a parabola though.
+
+47
+00:02:40,000 --> 00:02:41,000
+你们看到了。
+You saw that.
+
+48
+00:02:41,198 --> 00:02:42,960
+到底是什么在走抛物线？
+What goes in a parabola?
+
+49
+00:02:43,000 --> 00:02:47,960
+肯定不是黑板擦角上的那个点，
+因为那个点在不停抖动。
+Certainly not the point on the corner of
+the eraser because that's jiggling about.
+
+50
+00:02:48,000 --> 00:02:50,470
+也不是木棍的末端，
+And neither is it the end of
+the rod of the wooden stick
+
+51
+00:02:50,510 --> 00:02:54,000
+不是木棍的中间，
+也不是黑板擦的中间什么的。
+or the middle of the wooden stick
+or the middle of the eraser or what.
+
+52
+00:02:55,259 --> 00:02:56,977
+但总有某个东西在走抛物线。
+But something goes in a parabola.
+
+53
+00:02:58,488 --> 00:03:02,960
+有一个等效的中心
+沿着抛物线运动。
+And there is an effective center
+which moves in a parabola.
+
+54
+00:03:03,000 --> 00:03:07,620
+因此，关于复杂物体的第一个定理，
+就是要证明
+And so our first theorem about
+complicated objects is to demonstrate
+
+55
+00:03:07,660 --> 00:03:10,220
+存在一个平均位置，
+that there is a mean position,
+
+56
+00:03:10,260 --> 00:03:12,960
+大概就在所有这些东西中间
+这里的某个地方，
+a kind of middle of all of
+this somewhere around here,
+
+57
+00:03:13,000 --> 00:03:15,000
+它在数学上是可以精确定义的。
+which is mathematically definable.
+
+58
+00:03:15,140 --> 00:03:18,380
+它不一定是物体材料本身上的点，
+It isn't necessarily a point
+of the material itself,
+
+59
+00:03:18,420 --> 00:03:20,811
+但它大致就在中间某个地方。
+but it's sort of in the middle somewhere.
+
+60
+00:03:21,215 --> 00:03:24,514
+而这个中间点
+走的就是精确的抛物线。
+And that middle point goes
+exactly in a parabola.
+
+61
+00:03:25,224 --> 00:03:27,960
+这就是质心定理。
+And that's called the theorem
+of the center of mass.
+
+62
+00:03:28,000 --> 00:03:33,960
+它的证明过程，
+就写在第一块黑板上。
+And the proof of it, the demonstration
+of it, is given here on the first board.
+
+63
+00:03:34,000 --> 00:03:35,960
+假设我们考虑任意一个物体。
+Suppose that we consider every object.
+
+64
+00:03:36,000 --> 00:03:39,307
+事实上，要自然地理解
+万物如何运动，我们可以
+In fact, we can understand how
+everything moves naturally by
+
+65
+00:03:39,781 --> 00:03:41,980
+把它看作许多小粒子的总和，
+considering it as a sum of
+lots of little particles,
+
+66
+00:03:42,020 --> 00:03:45,000
+比方说原子，
+它们之间存在各种作用力。
+the atoms, say, with
+various forces among them.
+
+67
+00:03:45,414 --> 00:03:47,960
+设i为一个指标，
+用来表示其中一个粒子。
+Let I represent an index that
+talks about one of the particles.
+
+68
+00:03:48,000 --> 00:03:49,000
+这样的粒子有好几百万个。
+There are millions of them.
+
+69
+00:03:49,040 --> 00:03:51,960
+所以i大约一直数到10的23次方。
+So I goes to 10 to the 23rd or so.
+
+70
+00:03:52,000 --> 00:03:55,960
+那么作用在第i个粒子上的力，
+当然就是
+Then the force on the i-th
+particle is, of course,
+
+71
+00:03:56,000 --> 00:03:58,960
+第i个粒子的质量乘以它的加速度，
+the mass times the acceleration
+of the i-th particle,
+
+72
+00:03:59,000 --> 00:04:00,991
+这里我先只取一维。
+which I'd take a one dimension.
+
+73
+00:04:01,370 --> 00:04:03,960
+但你可以写出所有这些方程，
+x分量、y分量、z分量。
+But you can write all these equations,
+x component, y component, z component.
+
+74
+00:04:04,000 --> 00:04:05,960
+我可以加上矢量符号，随你喜欢。
+I'll put vectors on or whatever you want.
+
+75
+00:04:06,000 --> 00:04:07,000
+你们自己能明白的。
+You'll figure it out.
+
+76
+00:04:07,640 --> 00:04:08,959
+你们可以推广到三维。
+You generalize it to three dimensions.
+
+77
+00:04:10,110 --> 00:04:11,110
+不过我们就只写x。
+But we'll just write x.
+
+78
+00:04:11,150 --> 00:04:13,090
+当然，因为质量是常数——
+Now, of course, since
+the mass is constant--
+
+79
+00:04:13,130 --> 00:04:14,960
+哦，我忘了再说明一件事——
+oh, I forgot to say something else--
+
+80
+00:04:15,000 --> 00:04:17,230
+接下来四讲里我们要讨论的
+that all the work we're
+going to talk about for
+
+81
+00:04:17,270 --> 00:04:21,480
+关于运动物体的全部内容，
+所涉及的物体
+the next four lectures about
+moving objects will be objects
+
+82
+00:04:21,520 --> 00:04:22,520
+其运动中
+that are moving in
+
+83
+00:04:22,560 --> 00:04:25,960
+所有部分的速度都远小于光速。
+which all the parts are moving very
+much smaller than the speed of light.
+
+84
+00:04:26,000 --> 00:04:28,750
+我们全部采用非相对论近似。
+And we'll take the non-relativistic
+approximation of everything.
+
+85
+00:04:29,281 --> 00:04:30,960
+所以在这种情况下，
+质量是常数。
+So under those circumstances,
+the mass is constant.
+
+86
+00:04:31,000 --> 00:04:32,000
+这个式子是对的。
+And this is correct.
+
+87
+00:04:32,040 --> 00:04:33,960
+同样，这个式子当然也是对的。
+And likewise, of course, is this correct.
+
+88
+00:04:34,000 --> 00:04:36,120
+它是物体质量乘以
+It's the second derivative of the mass of
+
+89
+00:04:36,160 --> 00:04:38,752
+它在x方向位置的二阶导数。
+the object times its
+position in the x direction.
+
+90
+00:04:40,080 --> 00:04:41,960
+好，现在如果我们把
+所有粒子受的力加起来——
+Well, now, if we add the total
+force on all the particles--
+
+91
+00:04:42,000 --> 00:04:45,960
+把所有粒子在特定方向上
+受到的力全部相加——
+all the forces on all the particles added
+together in a particular direction--
+
+92
+00:04:46,000 --> 00:04:49,658
+加上矢量符号也行——
+这就是所有Fi的总和。
+you put vectors on it-- that's
+the sum of all the fi's.
+
+93
+00:04:51,180 --> 00:04:53,960
+也就是说，我们对所有指标
+把这些力F加起来。
+That is, over all of the different
+indices, we add these forces, f.
+
+94
+00:04:54,000 --> 00:04:56,937
+如果我们在方程的另一边也相加，
+And if we add on the other
+side of the equation,
+
+95
+00:04:57,446 --> 00:04:59,030
+那你知道，这和
+then you know that you'll
+get the same thing as
+
+96
+00:04:59,070 --> 00:05:01,000
+先相加再求导是一样的。
+if you add before you differentiate.
+
+97
+00:05:01,150 --> 00:05:04,150
+所以，总力就等于
+So therefore, the total
+force is the second
+
+98
+00:05:04,190 --> 00:05:07,607
+各质量乘以各自位置之和的
+二阶导数。
+derivative of the masses times
+their positions added together.
+
+99
+00:05:09,328 --> 00:05:11,910
+现在，所有粒子受的总力
+Now, the total force on all the
+
+100
+00:05:11,950 --> 00:05:15,570
+就等于外力。
+particles is the same
+as the external force.
+
+101
+00:05:16,737 --> 00:05:19,140
+因为尽管黑板擦的粒子上
+有各种各样的力，
+Because although there
+are all kinds of forces on
+
+102
+00:05:19,180 --> 00:05:21,260
+比如绳子的力、
+the particles of the eraser
+because of the string
+
+103
+00:05:21,300 --> 00:05:22,960
+抖动、拉扯和推挤、
+and the wiggling and the
+pullings and pushings
+
+104
+00:05:23,000 --> 00:05:25,025
+原子间作用力，天知道还有什么——
+and the atomic forces and God knows what--
+
+105
+00:05:25,807 --> 00:05:28,000
+我得把它们全加起来，
+这计算可怎么做啊？
+and I have to add all those together,
+how am I going to make the calculation?
+
+106
+00:05:28,150 --> 00:05:30,960
+幸好，我们有作用力与反作用力相等。
+Well, fortunately, we have the
+action and reaction are equal.
+
+107
+00:05:31,000 --> 00:05:33,456
+所以当我把所有粒子加起来时，
+So when I add all the particles together,
+
+108
+00:05:34,021 --> 00:05:36,960
+任何一对粒子之间的相互作用力
+在求和中都会抵消。
+any pair that have forces between
+them, it cancels out in the sum.
+
+109
+00:05:37,000 --> 00:05:39,810
+因此，最终净结果只剩下那些
+And therefore, the net
+result is only those forces
+
+110
+00:05:39,850 --> 00:05:45,070
+来自未被包含在所谓——
+which arise from other particles that
+aren't included in the so-called--
+
+111
+00:05:45,110 --> 00:05:47,000
+不包含在我们所求和的物体中的
+其他粒子所施加的力。
+in whatever object we decide to sum over.
+
+112
+00:05:47,130 --> 00:05:50,380
+所以如果这是对一定数量粒子的求和，
+So if this is the sum over
+certain number of the particles,
+
+113
+00:05:50,420 --> 00:05:51,960
+我们把这些粒子称为物体——
+which we call the objects--
+
+114
+00:05:52,000 --> 00:05:56,520
+也就是说，我把你看到的这些算进去，
+但不算空气，
+that is, I include these things that
+you see, but not the air, for example,
+
+115
+00:05:56,560 --> 00:05:59,090
+也不算我——虽然你也可以
+把这定理用于更大的系统——
+or not me-- although you can mark
+the theorem for a bigger thing--
+
+116
+00:05:59,130 --> 00:06:01,968
+那么作用在整个物体上的外力
+then there's the external
+force on the total object
+
+117
+00:06:02,855 --> 00:06:04,000
+就等于所有力的总和。
+is equal to the sum of all the forces.
+
+118
+00:06:04,040 --> 00:06:05,040
+嗯，这很不错。
+Well, that's nice.
+
+119
+00:06:05,080 --> 00:06:06,960
+这样我们就不用担心内力，
+只看外力就行了。
+So we don't have to worry
+about the external force.
+
+120
+00:06:07,000 --> 00:06:09,969
+现在，要是能把它写成Ma
+那就太棒了。
+Now, it would be fun if
+we could write that as Ma.
+
+121
+00:06:10,241 --> 00:06:12,110
+换句话说，要是我们能把这个式子
+In other words, if we could write this
+
+122
+00:06:12,150 --> 00:06:14,960
+写成总质量乘以某个坐标。
+thing as the total mass
+times some coordinate.
+
+123
+00:06:15,000 --> 00:06:16,300
+好，那我们就硬凑出来。
+Well, let's force it.
+
+124
+00:06:17,480 --> 00:06:18,960
+设M是所有质量的总和。
+Let's say M is the sum of all the masses.
+
+125
+00:06:19,000 --> 00:06:20,694
+这就是总质量。
+That's the total mass.
+
+126
+00:06:21,425 --> 00:06:23,894
+然后，要让它变成MX，你看，
+And then if we're going to
+get that to be Mx, you see,
+
+127
+00:06:24,264 --> 00:06:28,644
+只要我们令MX等于这个和，
+这正是我们所需要的。
+then if we make Mx equal this sum
+here, which is just what we need.
+
+128
+00:06:29,606 --> 00:06:32,983
+当然，如果我们能这样做，
+因为质量之和是常数，
+Then, of course, if we could do this,
+since the sum of the masses is a constant,
+
+129
+00:06:33,363 --> 00:06:35,960
+这就成了MX的二阶导数，
+而M是常数。
+this would be the second derivative
+of Mx and M would be a constant.
+
+130
+00:06:36,000 --> 00:06:38,428
+M就是整个物体的总质量。
+M is just the total
+mass of the whole thing.
+
+131
+00:06:39,206 --> 00:06:41,730
+我们就会发现，外力等于总质量
+And we would find that the
+external forces is the total
+
+132
+00:06:41,770 --> 00:06:45,764
+乘以一个假想点的加速度，
+这个点的位置是大写X。
+mass times the acceleration of imaginary
+point whose location is capital X.
+
+133
+00:06:48,420 --> 00:06:49,420
+而这个假想点的位置
+And the position of the imaginary point
+
+134
+00:06:49,460 --> 00:06:52,960
+可以通过把这两个方程相除得到。
+is given by dividing these two equations.
+
+135
+00:06:53,000 --> 00:06:54,000
+它就是这样给出的。
+It's given this way.
+
+136
+00:06:54,040 --> 00:06:55,530
+如果你稍微研究一下这个式子，
+If you study this a bit,
+
+137
+00:06:55,805 --> 00:06:57,940
+你会发现它的意思是，
+you'll discover that
+what it means is it is
+
+138
+00:06:57,980 --> 00:07:00,907
+它就在物体中间的某个地方。
+a point somewhere in the
+middle of the object.
+
+139
+00:07:01,507 --> 00:07:03,502
+它是x的一种平均值，
+It's a kind of an average value of X in
+
+140
+00:07:03,995 --> 00:07:09,000
+其中各个x的权重或重要程度
+正比于它们的质量。
+which the different X's have weights or
+importances proportional to the masses.
+
+141
+00:07:09,130 --> 00:07:11,550
+所以当某个位置有更多质量时，
+So when there's more mass
+at a certain location,
+
+142
+00:07:11,590 --> 00:07:15,960
+该位置在平均值中
+对大写X的贡献就比其他质量更大。
+that location contributes more in the
+average to capital X than other masses.
+
+143
+00:07:16,000 --> 00:07:17,826
+而且它总是在中间的某个地方。
+And it's somewhere in the middle always.
+
+144
+00:07:19,847 --> 00:07:22,960
+关于这个非常重要的定理，
+我们应该更详细地讨论。
+We should discuss this very
+important theorem in more detail.
+
+145
+00:07:23,000 --> 00:07:25,909
+我会把这部分留到以后的课程里。
+And I will reserve that
+for a later lecture.
+
+146
+00:07:26,595 --> 00:07:27,960
+这安排得确实不太有条理。
+It's really not very well organized.
+
+147
+00:07:28,000 --> 00:07:29,960
+我本该继续讲这个的。
+I should continue to describe this.
+
+148
+00:07:30,000 --> 00:07:31,490
+但我还是想先讲转动，
+But I would like to get to rotation
+
+149
+00:07:31,530 --> 00:07:34,000
+因为安排讲课内容总有些难处。
+because there are certain
+problems of organizing lectures.
+
+150
+00:07:34,120 --> 00:07:36,960
+所以我们以后再回来
+详细讨论这个主题。
+So we'll come back to this
+subject in more detail later.
+
+151
+00:07:37,000 --> 00:07:39,960
+不过，我想先谈两点看法。
+I would like to remark,
+however, on two points.
+
+152
+00:07:40,000 --> 00:07:42,960
+首先，如果外力为零，
+First of all, if the
+external forces are zero,
+
+153
+00:07:43,000 --> 00:07:44,960
+比如它漂浮在太空中，
+so if that were floating in empty space,
+
+154
+00:07:45,000 --> 00:07:48,960
+它可能会旋转、扭动、抖动，
+做各种各样复杂的运动。
+it may whirl and twist and jiggle
+and do all kinds of things.
+
+155
+00:07:49,000 --> 00:07:54,980
+但它的重心，
+这个人为构造并计算出来的位置，
+But the center of gravity, this
+artificially invented calculated position,
+
+156
+00:07:55,020 --> 00:07:56,020
+就在中间某个地方，
+which is somewhere in the middle,
+
+157
+00:07:56,060 --> 00:08:01,000
+如果总外力为零，
+它将以恒定速度运动。
+will move, if the total external
+force is zero, at constant velocity.
+
+158
+00:08:01,150 --> 00:08:06,843
+特别是，举例来说，
+如果它最初静止，就会保持静止。
+In particular, for instance, if it's
+initially at rest, it'll stay at rest.
+
+159
+00:08:08,082 --> 00:08:09,500
+所以如果你有一个盒子
+So that if you have some kind of a box
+
+160
+00:08:09,540 --> 00:08:13,050
+或者宇宙飞船之类的，
+里面还有人等等，
+or spaceship or something
+with people in it and so on,
+
+161
+00:08:13,090 --> 00:08:16,731
+在某一时刻你算出它的重心，
+发现它是静止的，
+and at a certain moment you figure out the
+center of gravity and it's standing still,
+
+162
+00:08:17,686 --> 00:08:19,586
+而且没有外力作用在它上面，
+and no external forces are acting on it,
+
+163
+00:08:20,024 --> 00:08:22,733
+那么这个重心就会继续保持静止。
+then the center of gravity
+will continue to stand still.
+
+164
+00:08:23,696 --> 00:08:25,810
+当然，飞船可能会在太空里
+这样稍微动一动，
+Of course, the spaceship may go
+like this a little bit in space,
+
+165
+00:08:25,850 --> 00:08:28,960
+但那是因为里面的人
+在来回走动。
+but that's because the people are
+walking back and forth inside.
+
+166
+00:08:29,000 --> 00:08:30,910
+当一个人往船头走时，
+So that when one walks toward the front,
+
+167
+00:08:30,950 --> 00:08:33,220
+飞船就会往船尾退，退的程度刚好
+the ship goes toward the
+back in such a way as to
+
+168
+00:08:33,260 --> 00:08:36,960
+使所有质量的平均位置
+保持在完全相同的地方。
+keep the average position of all the
+masses in exactly the same position.
+
+169
+00:08:37,000 --> 00:08:40,230
+因此，火箭推进是绝对不可能的，
+Therefore, rocket propulsion
+is absolutely impossible
+
+170
+00:08:40,270 --> 00:08:43,000
+因为你无法移动重心。
+because you can't move
+the center of gravity.
+
+171
+00:08:43,150 --> 00:08:45,950
+唯一的办法就是作弊，
+But the only way you can do
+it is to cheat and decide
+
+172
+00:08:45,990 --> 00:08:49,960
+决定只推动火箭中
+你感兴趣的那一部分，
+that you only want to propel an
+interesting part of the rocket,
+
+173
+00:08:50,000 --> 00:08:51,960
+把不感兴趣的部分扔掉。
+the uninteresting part you throw away.
+
+174
+00:08:52,000 --> 00:08:56,326
+换句话说，如果这是火箭，
+它的重心速度为零，
+In other words, if this is the rocket with
+zero velocity of the center of gravity
+
+175
+00:08:56,764 --> 00:08:58,960
+我们从尾部喷出一些气体，
+and we spit out some gas out the back end,
+
+176
+00:08:59,000 --> 00:09:02,690
+那么这小团气体可以——
+这是第一张图，
+then this little blob of gas
+can-- this is the first picture,
+
+177
+00:09:02,730 --> 00:09:05,960
+气体就是这里的燃料，
+我是指燃烧之前的。
+the gas is fuel in here,
+I mean before it burned.
+
+178
+00:09:06,000 --> 00:09:07,651
+在第二张图之后，
+And after the second picture,
+
+179
+00:09:08,315 --> 00:09:10,960
+火箭在这里，而气体跑到很远这边，
+气体其实没多少。
+we have the object here and the
+gas way over here, not much gas.
+
+180
+00:09:11,000 --> 00:09:16,250
+但重心如果原来在这里，
+现在依然正好在这里，
+But the center of gravity, if it were
+here before, is still exactly here,
+
+181
+00:09:16,290 --> 00:09:19,960
+比火箭现在的位置更靠后，
+因为气体跑到了这边。
+further back than where it was before
+because this has moved over here.
+
+182
+00:09:20,000 --> 00:09:21,000
+于是我们把感兴趣的那部分
+So we move the part
+
+183
+00:09:21,040 --> 00:09:24,950
+推离不感兴趣的那部分，
+that we're interested in against the
+part that we're not interested in,
+
+184
+00:09:24,990 --> 00:09:26,620
+但如果没有外力，
+最初所有东西的总重心
+but the center of gravity of all the stuff
+
+185
+00:09:26,660 --> 00:09:30,000
+永远不会改变。
+that we started with never changes
+if there's no external forces.
+
+186
+00:09:30,150 --> 00:09:31,900
+好，就像我说的，我们以后还会回来
+Well, I'll come back, as I said,
+
+187
+00:09:31,940 --> 00:09:36,020
+讲重心定理的意义、重要性
+to the meaning and some of the importance
+of the center of gravity theorem
+
+188
+00:09:36,060 --> 00:09:38,080
+和有趣之处，
+and the interest of it later,
+
+189
+00:09:38,120 --> 00:09:40,960
+但现在我们要讨论转动。
+but now we would like
+to talk about rotations.
+
+190
+00:09:41,000 --> 00:09:45,628
+所以，我们先不管重心的运动，
+来看这样一个物体。
+So, disregarding the motion of the center
+of gravity, we have some kind of a thing.
+
+191
+00:09:46,539 --> 00:09:50,648
+我想把它限制在
+平面内运动的情况，
+And I would like to limit it to
+the situation of motion in a plane
+
+192
+00:09:51,676 --> 00:09:55,030
+先不同时操心平动和转动，
+and not worry about this
+at the same time as that,
+
+193
+00:09:55,070 --> 00:09:58,591
+那两件事我们稍后再结合。
+but we'll come up to
+those two things later.
+
+194
+00:09:59,946 --> 00:10:04,960
+那么，我们要讨论的第一种情况
+就是普通的转动。
+Then, the first circumstance that we
+have to discuss is an ordinary rotation.
+
+195
+00:10:05,000 --> 00:10:07,960
+现实中的普通物体
+并不只是单纯转动。
+Now, an ordinary object
+just doesn't rotate.
+
+196
+00:10:08,000 --> 00:10:09,000
+它很复杂。
+It's complicated.
+
+197
+00:10:09,040 --> 00:10:10,960
+它会摇晃、震动、弯曲等等。
+It wobbles and it shakes and
+it bends and everything else.
+
+198
+00:10:11,000 --> 00:10:13,685
+但我们暂时时不时采用一个近似。
+But we'll take an approximation
+for a while on and off.
+
+199
+00:10:14,350 --> 00:10:15,960
+什么时候用、什么时候不用，
+我会告诉你们。
+I'll tell you when I'm
+making it, when I'm not.
+
+200
+00:10:16,000 --> 00:10:18,000
+我会说，我现在讨论的是刚体。
+And I'll say I'm talking
+about a rigid body.
+
+201
+00:10:18,150 --> 00:10:21,920
+意思就是，物体内原子间的力
+非常强，
+That means an object in which the
+forces between the atoms are so strong
+
+202
+00:10:21,960 --> 00:10:24,410
+而且具有某种特性，使得
+and such a character
+that the little forces
+
+203
+00:10:24,450 --> 00:10:26,341
+我用来移动它的小力不会使它弯曲。
+that I make to move it doesn't bend it.
+
+204
+00:10:27,311 --> 00:10:30,000
+因此它在运动过程中
+形状基本保持不变。
+So that the shape stays essentially
+the same as it moves around.
+
+205
+00:10:30,140 --> 00:10:32,480
+所以，如果它只在平面内运动，
+So, if it's only going to move in a plane
+
+206
+00:10:32,520 --> 00:10:35,954
+而且我先不讨论重心的运动，
+and I'm not talking about the
+motion of the center of gravity,
+
+207
+00:10:36,254 --> 00:10:37,706
+那它唯一能做的就只剩一件事，
+there's only one thing left for it to do
+
+208
+00:10:38,202 --> 00:10:40,960
+因为我规定它不能做别的，
+这件事就是转动。
+because I said it wasn't allowed to
+do anything else and that's to turn.
+
+209
+00:10:41,000 --> 00:10:42,902
+所以，我们必须描述它。
+So, we have to describe that.
+
+210
+00:10:44,623 --> 00:10:45,960
+怎么描述呢？
+How do you describe that?
+
+211
+00:10:46,000 --> 00:10:48,960
+嗯，一种方法是它还没——
+如果它只是要——
+Well, one way would be it
+hasn't-- if it's just going to--
+
+212
+00:10:49,000 --> 00:10:50,400
+我们先假设一会儿，我们只是——
+we'll suppose for a while, we're just--
+
+213
+00:10:50,440 --> 00:10:51,960
+先别管那个中心的运动。
+don't worry about the
+motion of the center.
+
+214
+00:10:52,000 --> 00:10:54,000
+这里有某个固定不动的中心。
+There's some center here which stays put.
+
+215
+00:10:54,150 --> 00:10:57,964
+也许它是重心，
+总之它在绕着某个特定的轴转动。
+Maybe it's the center of gravity but it's
+rotating around some particular axis.
+
+216
+00:10:58,703 --> 00:10:59,960
+现在，我们如何定义这个转动？
+Now, how can we define the rotation?
+
+217
+00:11:00,000 --> 00:11:03,225
+这很简单，如果这里是标出的轴，
+It's easy enough if this
+is the axis marked here
+
+218
+00:11:04,078 --> 00:11:06,960
+然后我们在物体上的某个地方
+标记一个点，随便哪里都行。
+and then we mark a point on
+the object somewhere, anywhere.
+
+219
+00:11:07,000 --> 00:11:08,000
+这就是那个物体。
+There's the object.
+
+220
+00:11:08,040 --> 00:11:09,960
+随便取哪个点作为参考都可以。
+Take any point at all for a reference.
+
+221
+00:11:10,000 --> 00:11:11,000
+它只是个记号。
+It's just a label.
+
+222
+00:11:11,040 --> 00:11:12,960
+选哪个点都没关系。
+It doesn't make any difference.
+
+223
+00:11:13,000 --> 00:11:15,660
+那么我只要告诉你
+这个点跑到了哪里，
+Then we can always tell you
+exactly where the object is
+
+224
+00:11:15,700 --> 00:11:17,960
+就能准确告诉你整个物体在哪里。
+if I tell you only where
+this point has gone to.
+
+225
+00:11:18,000 --> 00:11:20,550
+因为如果这个点到了这里，
+而且我告诉你它绕那个轴转动，
+Because if this point has gone to here
+and I told you it was rotating around
+
+226
+00:11:20,590 --> 00:11:25,960
+所以轴还在原处，
+那物体就必定摆在这里。
+that axis so that point's at the same
+place, then the object must go in here.
+
+227
+00:11:26,000 --> 00:11:28,960
+如果我告诉你这个点跑到了这里，
+而轴还在这里，
+If I tell you that this point has gone
+to here and the axis is still here,
+
+228
+00:11:29,000 --> 00:11:30,960
+你就会说这不是刚体。
+you'll tell me that it's not a rigid body.
+
+229
+00:11:31,000 --> 00:11:32,000
+它被拉长了。
+It had a stretch.
+
+230
+00:11:32,040 --> 00:11:33,244
+所以你们当然要记住，
+So, you must remember, of course,
+
+231
+00:11:33,638 --> 00:11:35,906
+在刚体中，这个半径和那个半径
+是相等的。
+that in a rigid body this
+radius is the same as that.
+
+232
+00:11:36,506 --> 00:11:39,319
+所以，唯一剩下能确定位置的量
+就是角度。
+So, the only thing that's left to
+define the position is the angle.
+
+233
+00:11:40,103 --> 00:11:45,255
+因此，转动归根结底
+就是研究角度随时间的变化。
+And so, rotation consists of a study of
+the variations of the angle with time.
+
+234
+00:11:46,000 --> 00:11:47,000
+就这么简单。
+That's all.
+
+235
+00:11:47,040 --> 00:11:49,000
+这就是我们要得出的结论。
+我是说，这不言自明。
+That's what we had to get to.
+I mean, that's self-evident.
+
+236
+00:11:49,040 --> 00:11:50,040
+这可是整堂大课要讲的内容。
+It's big lectures on it.
+
+237
+00:11:50,110 --> 00:11:51,710
+所以，为了讨论转动，
+So, in order to talk about rotation,
+
+238
+00:11:51,750 --> 00:11:53,799
+我们讨论它转过的角度。
+we talk about the angle
+it has turned through.
+
+239
+00:11:54,172 --> 00:11:55,960
+注意，这并不是物体本身
+内部的某个特定夹角。
+Mind you, that's no particular
+angle in the object itself.
+
+240
+00:11:56,000 --> 00:11:58,705
+不是我在物体上画了某个角。
+It isn't that I'm drawing
+some angle on the object.
+
+241
+00:11:59,478 --> 00:12:01,900
+我说的是整个家伙
+I'm talking about the angular
+change of the position
+
+242
+00:12:01,940 --> 00:12:07,960
+从一个时刻到另一个时刻
+位置的角度变化。
+of the whole darn thing
+from one time to another.
+
+243
+00:12:08,000 --> 00:12:11,000
+现在，我们必须算出
+关于这种转动的一些小细节。
+Now, we have to work out a few
+little things about such rotation.
+
+244
+00:12:11,040 --> 00:12:12,040
+首先是它的运动学。
+First, the kinematics of it.
+
+245
+00:12:12,080 --> 00:12:13,960
+角度会随时间变化。
+The angle will change with time.
+
+246
+00:12:14,000 --> 00:12:18,960
+就像我们讨论速度和长度一样，
+事实上，
+And just as we talked about
+velocity and length, in fact,
+
+247
+00:12:19,000 --> 00:12:23,030
+二维转动和一维位移之间
+there's a very interesting relationship
+between rotation in two dimensions
+
+248
+00:12:23,586 --> 00:12:28,750
+存在着非常有趣的对应关系，
+几乎每个物理量都有其对应物。
+and one dimensional displacement in which
+almost every quantity has its analog.
+
+249
+00:12:29,596 --> 00:12:31,740
+我先说第一个，就是角度——
+And I start to make the
+first one is that the angle,
+
+250
+00:12:31,780 --> 00:12:33,960
+它定义了物体转了多少——
+which defines how far it's gone around,
+
+251
+00:12:34,000 --> 00:12:37,960
+取代了距离，
+也就是物体移动了多远。
+is replaces the distance, which
+is how far it moved along.
+
+252
+00:12:38,000 --> 00:12:41,960
+同样地，我们也可以谈论转动的速度。
+And in the same manner, we can
+talk about a velocity of turning.
+
+253
+00:12:42,000 --> 00:12:43,960
+也就是每秒角度变化多少。
+How much the angle changes in a second.
+
+254
+00:12:44,000 --> 00:12:48,000
+就像我们说物体移动多快，
+即每秒移动多少距离一样。
+Just like we talk about how fast the thing
+moves, how much it moves in a second.
+
+255
+00:12:48,150 --> 00:12:52,960
+所以我们把那个叫速度，
+把这个叫角速度。
+So we call this the velocity, and
+we call this the angular velocity.
+
+256
+00:12:53,000 --> 00:12:56,172
+因此我们把角速度定义为
+So we define the angular velocity as the
+
+257
+00:12:56,490 --> 00:12:59,524
+每秒角度变化率的极限。
+limit of the changes in angle per second.
+
+258
+00:13:01,345 --> 00:13:03,960
+如果角度用所谓的弧度来度量，
+If the angle is measured
+in what you call radians,
+
+259
+00:13:04,000 --> 00:13:08,624
+那么这个角速度的单位就是
+每秒多少弧度。
+then this angular velocity will be
+so and so many radians per second.
+
+260
+00:13:09,605 --> 00:13:12,960
+角速度越大，它转得就越快。
+And the bigger the angular
+velocity, the faster it's turning.
+
+261
+00:13:13,000 --> 00:13:16,000
+我是说，角度变化得越快，等等。
+I mean, the faster the
+angle changes, and so on.
+
+262
+00:13:16,150 --> 00:13:17,960
+所以这没什么难的。
+So there's nothing to it.
+
+263
+00:13:18,000 --> 00:13:19,327
+我是说，这完全是类比的。
+I mean, it's exactly analogous.
+
+264
+00:13:20,407 --> 00:13:22,587
+同样地，我们还可以——
+好，我们可以继续。
+In the same manner, we
+can-- well, we can go on.
+
+265
+00:13:23,050 --> 00:13:24,960
+我们可以再求一次导。
+We can differentiate again.
+
+266
+00:13:25,000 --> 00:13:27,960
+我们可以把角速度对时间求导，
+We can differentiate the angular
+velocity with respect to the time,
+
+267
+00:13:28,000 --> 00:13:30,233
+把它叫做角加速度。
+and we could call it the
+angular acceleration.
+
+268
+00:13:31,000 --> 00:13:35,960
+它就是普通加速度的对应物，
+只不过针对的是角度。
+And that would be the analog of the
+ordinary acceleration, only it's an angle.
+
+269
+00:13:36,000 --> 00:13:40,960
+当然，它就是角度对时间的二阶导数，
+And it's, of course, the second derivative
+of the angle with respect to time,
+
+270
+00:13:41,000 --> 00:13:44,179
+单位是每秒平方多少弧度。
+and so and so many radians
+per second per second.
+
+271
+00:13:45,972 --> 00:13:47,000
+运动学部分就这么多。
+That's all there is to the kinematics.
+
+272
+00:13:47,040 --> 00:13:49,100
+而且我觉得——到了现在这个阶段，
+And I don't think it-- in this late stage,
+
+273
+00:13:49,140 --> 00:13:54,758
+不值得花大力气详细讨论这些
+已经足够简单的东西了。
+it's worth discussing in great detail
+these things, which are easy enough.
+
+274
+00:13:55,436 --> 00:13:58,960
+所以我——它们就是
+一维运动的类比。
+So I-- they're just an analog
+to motion in one dimension.
+
+275
+00:13:59,000 --> 00:14:01,960
+当然，当θ等于2π时是个例外，
+Except, of course, when theta equals 2 pi,
+
+276
+00:14:02,000 --> 00:14:03,000
+你回到了原来的位置，
+you're back where you were before,
+
+277
+00:14:03,040 --> 00:14:06,000
+这种情况在直线位移中
+是不会出现的。
+a circumstance which doesn't
+arise in displacement.
+
+278
+00:14:06,130 --> 00:14:07,590
+如果你把它移动17英寸，
+If you move it 17 inches,
+
+279
+00:14:07,630 --> 00:14:11,980
+你不会回到原来的位置，
+除非空间以某种方式弯曲了，
+you're not back where you were before
+unless the space is curved in some manner
+
+280
+00:14:12,020 --> 00:14:14,804
+使得走得足够远最终真的能回来。
+so that we ultimately do come
+back if we go out far enough.
+
+281
+00:14:15,374 --> 00:14:18,024
+不过目前我们对那方面还一无所知。
+But we don't have any knowledge
+on that at the moment.
+
+282
+00:14:19,597 --> 00:14:22,510
+然而，在某一点上我们必须把
+There is, however, at some
+point we have to connect our
+
+283
+00:14:22,550 --> 00:14:26,960
+转动的动力学
+和粒子的动力学定律联系起来。
+dynamics for rotation with the
+laws of dynamics of the particles.
+
+284
+00:14:27,000 --> 00:14:29,010
+所以我得谈谈——
+And so I would have to talk about--
+
+285
+00:14:29,050 --> 00:14:32,290
+我想能说清楚，当角速度为某值时，
+I'd like to be able to talk about
+how a particular particle moves here
+
+286
+00:14:32,854 --> 00:14:34,873
+这里的某一个特定粒子
+是如何运动的。
+when the angular velocity
+is such and such.
+
+287
+00:14:35,739 --> 00:14:37,500
+所以，我们取某一个粒子，
+So, therefore, we take a certain particle
+
+288
+00:14:37,540 --> 00:14:39,831
+它位于离轴这么远的距离r处。
+which is located at a
+distance all out here.
+
+289
+00:14:40,131 --> 00:14:42,960
+比方说，它处于某个位置。
+And let's say a certain-- it has
+a-- it's at a certain location.
+
+290
+00:14:43,000 --> 00:14:45,960
+然后，这是转轴，
+And then it-- it says the axis
+
+291
+00:14:46,000 --> 00:14:49,037
+而粒子在给定时刻的位置
+and the location of
+the particle at a given
+
+292
+00:14:49,373 --> 00:14:52,000
+照惯例用x和y来表示。
+instant was x by y in the usual manner.
+
+293
+00:14:52,150 --> 00:14:57,839
+现在，过了一会儿，
+经过某段时间Δt之后，
+Now, if in a moment later, in a
+certain time later, it's delta t,
+
+294
+00:14:58,384 --> 00:15:00,960
+整个物体的角度转过了Δθ，
+the angle of the whole object
+has turned through delta theta,
+
+295
+00:15:01,000 --> 00:15:03,681
+那么这个质点就会
+跟着它一起转过来。
+then this particle is
+carried with it around.
+
+296
+00:15:04,013 --> 00:15:08,360
+它到轴的距离和之前一样，
+只是被带到了这里。
+It's the same radius away as it was
+before, but it's carried to here.
+
+297
+00:15:09,695 --> 00:15:12,935
+我们首先想知道的是，
+距离 x 变化了多少，
+And the first thing we'd like to know
+is how much the distance x changes
+
+298
+00:15:13,479 --> 00:15:15,965
+以及距离 y 变化了多少。
+and how much the distance y changes.
+
+299
+00:15:17,943 --> 00:15:22,960
+好，我刚才直接写下了答案，
+Well, I just wrote the answer down.
+
+300
+00:15:23,000 --> 00:15:24,960
+还没推导出来。
+I didn't figure it out.
+
+301
+00:15:25,000 --> 00:15:27,886
+如果这段距离叫做 r，
+The-- if this distance is called r,
+
+302
+00:15:28,617 --> 00:15:31,960
+那么这一小段弧长
+就是 r Δθ，
+then the length of this
+thing is r delta theta
+
+303
+00:15:32,000 --> 00:15:34,351
+这是由角度的定义决定的。
+because of the way angles are defined.
+
+304
+00:15:35,668 --> 00:15:37,089
+于是，x 的变化量
+And the change in x, then,
+
+305
+00:15:37,477 --> 00:15:41,022
+就是 r Δθ
+在这个方向上的投影。
+is simply the projection of r
+delta theta in this direction.
+
+306
+00:15:42,538 --> 00:15:47,960
+因为是向内缩进的，
+所以 Δx 取负号。
+So the delta x is minus
+because it's coming in.
+
+307
+00:15:48,000 --> 00:15:50,960
+它是 r Δθ 的一部分，
+A proportion of r delta theta,
+
+308
+00:15:51,000 --> 00:15:55,060
+这个比例就是
+那个小三角形的
+which proportion is the
+opposite over the hypotenuse of
+
+309
+00:15:55,100 --> 00:15:57,960
+对边比斜边，
+做完几何分析就能看出来。
+that little triangle after you
+do all this triangle business.
+
+310
+00:15:58,000 --> 00:16:01,960
+结果发现这个小三角形
+和这里的大三角形相似。
+It turns out that this triangle
+is similar to this big one here.
+
+311
+00:16:02,000 --> 00:16:04,230
+所以这条边与斜边之比，
+And that this side is to the hypotenuse is
+
+312
+00:16:04,270 --> 00:16:07,000
+就等于大三角形中
+这条边与斜边之比。
+the same as this side
+is to this hypotenuse.
+
+313
+00:16:07,150 --> 00:16:10,960
+也就是说比值是 y/r，
+这是个非常简洁的公式。
+That is to say it's y over r,
+which is a nice and simple formula.
+
+314
+00:16:11,000 --> 00:16:15,960
+因此它告诉我们，
+Δx 等于 -y Δθ。
+It says, therefore, that this delta
+x is equal to minus y delta theta.
+
+315
+00:16:16,000 --> 00:16:21,811
+用同样的方法可以算出，
+Δy 等于 +x Δθ。
+And that delta y, if you figure it out
+in the same way, is plus x delta theta.
+
+316
+00:16:22,930 --> 00:16:25,960
+所以物体转动时，
+这些式子就告诉我们
+So when we turn, we have here rules
+that tell us how much the x changes
+
+317
+00:16:26,000 --> 00:16:29,000
+在微小转动下，
+x 和 y 各自变化了多少。
+and how much the y
+changes for small changes.
+
+318
+00:16:29,150 --> 00:16:34,250
+如果物体正以
+给定的角速度转动，
+But if the thing is turning
+at a given angular velocity
+
+319
+00:16:34,290 --> 00:16:40,960
+把式子两边同时除以 Δt，
+我就能发现，
+by dividing both sides of
+this by delta t, I would find,
+
+320
+00:16:41,000 --> 00:16:43,320
+例如，一个质点
+在 x 方向上的速度
+for instance, that the
+velocity in the x direction of
+
+321
+00:16:43,360 --> 00:16:48,000
+等于 -y 乘以角速度。
+a particle is equal to minus
+y times the angular velocity.
+
+322
+00:16:48,150 --> 00:16:52,020
+而这个质点
+在 y 方向上的速度
+And the velocity in the y direction of the
+
+323
+00:16:52,060 --> 00:16:55,376
+等于 x 乘以角速度。
+particle is equal to x
+times the angular velocity.
+
+324
+00:16:57,339 --> 00:17:00,031
+这意味着如果物体
+以某个角速度转动，
+That means if the thing is turning
+with a certain angular velocity,
+
+325
+00:17:02,184 --> 00:17:03,960
+也就是以这个角速度
+在这里绕圈运动，
+it's going around here
+with some angular velocity.
+
+326
+00:17:04,000 --> 00:17:06,867
+这就说明这个物体
+具有某个速度 v。
+That means that this
+object has some velocity v.
+
+327
+00:17:07,797 --> 00:17:12,270
+而这个速度 v 的分量，
+我们刚刚已经算出来了，
+And the components of this velocity
+v have we just worked out as x
+
+328
+00:17:12,310 --> 00:17:13,736
+就是像这样的 x 和 y 乘以 ω。
+and y like that times omega.
+
+329
+00:17:15,412 --> 00:17:17,100
+如果你想知道速度的大小，
+If you want the magnitude of it,
+
+330
+00:17:17,140 --> 00:17:20,000
+可以把分量的平方和开根号。
+you can take the square root
+of the sum of the squares.
+
+331
+00:17:20,150 --> 00:17:24,061
+你会得到 x² + y²，
+也就是 r²。
+You'll get something like x squared
+plus y squared, which is r squared.
+
+332
+00:17:25,650 --> 00:17:26,650
+所以这并不神秘，
+So it's not mysterious
+
+333
+00:17:26,690 --> 00:17:32,369
+速度的大小就是 ωr。
+that the value of the magnitude
+of this velocity is omega r.
+
+334
+00:17:34,000 --> 00:17:35,000
+完全吻合。
+It checks out.
+
+335
+00:17:35,040 --> 00:17:37,539
+它的速率就是 ω 乘以 r。
+And the speed of it is omega times r.
+
+336
+00:17:38,114 --> 00:17:41,894
+这显而易见，
+因为走过的路程是 r Δθ。
+And that's self-evident because the
+distance that it moves is r delta theta.
+
+337
+00:17:42,816 --> 00:17:48,000
+所以每秒走过的路程
+是 r Δθ/Δt，即 rω。
+So the distance it moves per second
+is r delta theta delta t, or r omega.
+
+338
+00:17:48,442 --> 00:17:51,380
+这很容易理解：处于半径 r 处的
+物体，以角速度 ω 转动时，
+And that's very easy that the
+speed of an object at a radius r
+
+339
+00:17:51,420 --> 00:17:54,960
+它的速率就是 ωr。
+when it's turning at angular
+velocity omega is omega r.
+
+340
+00:17:55,000 --> 00:17:58,795
+而这里给出的，
+And the components are given here
+
+341
+00:17:59,210 --> 00:18:03,000
+就是 x 和 y 两个方向的分量。
+of the two components x and y.
+
+342
+00:18:03,647 --> 00:18:06,960
+好，目前我们就讲到这里。
+Now, therefore, we have gone up to this.
+
+343
+00:18:07,000 --> 00:18:08,416
+运动学部分已经搞定了。
+We've got the kinematics.
+
+344
+00:18:09,314 --> 00:18:11,637
+接下来，我们要进入
+动力学部分。
+Now, the next step is
+to go at the dynamics.
+
+345
+00:18:12,352 --> 00:18:14,090
+在动力学中，
+And in the case of dynamics,
+
+346
+00:18:14,130 --> 00:18:17,000
+分析的起点是一个新概念，
+那就是“力”。
+there's a new concept that starts
+the analysis, which is force.
+
+347
+00:18:17,150 --> 00:18:21,803
+于是问题来了：
+我们能不能发明一个概念——
+And so the question is whether
+or not we can invent something--
+
+348
+00:18:22,402 --> 00:18:24,060
+事实证明我们确实能发明，
+which we will invent, it turns out,
+
+349
+00:18:24,100 --> 00:18:28,011
+不然我也不会浪费大家时间——
+我们把它叫做“力矩”，
+or I wouldn't have bothered to waste
+your time-- which we'll call the torque,
+
+350
+00:18:28,578 --> 00:18:32,453
+它与转动的关系，
+就如同力与平动的关系一样。
+which bears the same relationship to
+rotation as force does to movement.
+
+351
+00:18:33,151 --> 00:18:36,000
+对应平动的力，
+就是朝那个方向推一下。
+Now, a force against a
+movement is a push that way.
+
+352
+00:18:36,040 --> 00:18:37,040
+而想要让物体
+And the thing
+
+353
+00:18:37,080 --> 00:18:40,960
+转动起来所需的那个东西——
+就是力矩。
+that you need to make something
+rotate is that-- that's a torque.
+
+354
+00:18:41,000 --> 00:18:42,960
+就像这样拧一下，懂吧？
+This kind of a thing, huh?
+
+355
+00:18:43,000 --> 00:18:44,442
+这就是力矩。
+That's a torque.
+
+356
+00:18:45,074 --> 00:18:46,074
+明白了吗？
+All right?
+
+357
+00:18:46,114 --> 00:18:47,960
+这是对力矩的定性认识。
+Now, that's a torque qualitatively.
+
+358
+00:18:48,000 --> 00:18:49,748
+现在我们来定量地定义力矩。
+Let's get a torque quantitatively.
+
+359
+00:18:50,550 --> 00:18:52,100
+建立这套理论——
+The best way to make the theory--
+
+360
+00:18:52,140 --> 00:18:55,250
+定量建立力矩理论的最佳方式，
+to get to the theory of
+torques quantitatively is
+
+361
+00:18:55,290 --> 00:18:59,960
+就是研究转动物体时
+所做的功。
+to study the work done
+in turning an object.
+
+362
+00:19:00,000 --> 00:19:04,890
+你看，有一种很巧妙的方法
+可以定义力，
+You see, one way of defining a force very
+
+363
+00:19:04,930 --> 00:19:08,460
+完全不用牵涉方向，那就是问：
+nicely without having any
+directions involved is to say,
+
+364
+00:19:08,500 --> 00:19:11,000
+我沿这个方向移动时做了多少功？
+how much work do I do when
+I move the force this way?
+
+365
+00:19:12,116 --> 00:19:14,963
+你做的功等于力乘以移动的距离。
+The work that you do is the force
+times the distance you move it.
+
+366
+00:19:15,654 --> 00:19:17,960
+我们要试着把这个规律
+推广到角度上。
+We're going to try to
+maintain that law for angles.
+
+367
+00:19:18,000 --> 00:19:20,190
+我们要试着这样定义：当我们
+We're going to try to say that the work
+
+368
+00:19:20,230 --> 00:19:22,950
+在有外力作用的情况下
+把物体稍微转动一点时，
+that we do when we turn
+something a little bit
+
+369
+00:19:22,990 --> 00:19:26,000
+所做的功等于力乘以角度——
+when there are forces acting on
+it is the force times the angle--
+
+370
+00:19:26,080 --> 00:19:30,675
+哦抱歉，是等于力矩
+乘以转过的角度。
+I mean, excuse me, is the torque
+times the angle it turns through.
+
+371
+00:19:31,958 --> 00:19:34,400
+换句话说，我们对力矩的定义
+In other words, the definition
+of the torque is going to be
+
+372
+00:19:34,440 --> 00:19:37,780
+将使功的定理有着完全的类比：
+so arranged that the theorem
+of work has an absolute analog
+
+373
+00:19:38,380 --> 00:19:40,960
+平动中是力乘以距离等于功，
+that the force times
+the distance is the work
+
+374
+00:19:41,000 --> 00:19:43,960
+转动中则是力矩乘以角度等于功。
+and the torque times the
+angle is going to be the work.
+
+375
+00:19:44,000 --> 00:19:46,960
+这样就能得出什么是力矩了。
+So that gives us what the torque is.
+
+376
+00:19:47,000 --> 00:19:49,670
+比方说，我们可以考虑
+And we can consider, for instance,
+
+377
+00:19:49,710 --> 00:19:55,000
+一个受各种力作用的刚体，
+它有一个转轴。
+a rigid body of some kind with various
+forces acting on it and an axis.
+
+378
+00:19:55,150 --> 00:19:58,047
+我先举个简单的例子：
+假设上面只受
+And I'll take for a moment the
+simple example that there's only,
+
+379
+00:19:59,289 --> 00:20:00,960
+一个力的作用。
+well, one force, say.
+
+380
+00:20:01,000 --> 00:20:02,960
+当然实际有很多力，
+But there are a lot of forces.
+
+381
+00:20:03,000 --> 00:20:04,000
+这没关系，
+It doesn't make any of it.
+
+382
+00:20:04,040 --> 00:20:05,282
+在前面加个求和符号就行了。
+We put a sum sign in front.
+
+383
+00:20:07,055 --> 00:20:12,960
+假设有好几个力
+分别作用在刚体的不同点上。
+Let's suppose there are several
+forces acting at points on it.
+
+384
+00:20:13,000 --> 00:20:14,960
+现在，我们先集中看其中一个力。
+Now, what would concentrate on one?
+
+385
+00:20:15,000 --> 00:20:19,960
+假设这个力
+作用在某一个点上。
+Suppose that this thing, this force
+is applied at a certain point.
+
+386
+00:20:20,000 --> 00:20:23,261
+具体来说，这个力
+作用在点 (x, y) 上。
+This particular force is
+applied at a point xy.
+
+387
+00:20:24,530 --> 00:20:25,530
+如果我把这个物体
+How much work would be done
+
+388
+00:20:25,570 --> 00:20:28,632
+转过一个很小的角度，
+会做多少功呢？
+if I were to turn the object
+through a very small angle?
+
+389
+00:20:31,410 --> 00:20:32,960
+这很简单。
+Well, that's easy.
+
+390
+00:20:33,000 --> 00:20:38,530
+所做的功等于 x 方向的力
+乘以 x 的变化量，
+The work done is the force in
+the x direction times the change
+
+391
+00:20:38,570 --> 00:20:41,000
+加上 y 方向的力
+乘以 y 的变化量。
+in x plus the force in the y
+direction times the change in y.
+
+392
+00:20:41,150 --> 00:20:45,660
+我刚才在这边费了那么大劲
+去求转动时 x 的变化量
+Well, I went through an awful lot of
+trouble over here to find the changes in x
+
+393
+00:20:45,700 --> 00:20:50,000
+和 y 的变化量，
+其实正是为了用在这里。
+and the changes in y when I turn
+something for this purpose, really.
+
+394
+00:20:51,750 --> 00:20:54,960
+所以我只需要把它们代进去。
+And so I only need to
+substitute that in here.
+
+395
+00:20:55,000 --> 00:20:56,000
+然后就能得到下面的式子。
+And I'll find out the following.
+
+396
+00:20:56,040 --> 00:20:58,960
+因为 Δy = x Δθ，
+Since delta y is x delta theta,
+
+397
+00:20:59,000 --> 00:21:00,170
+我想先把带正号的那一项
+写在前面，
+I'd like to take the plus one first so
+
+398
+00:21:00,210 --> 00:21:03,000
+这样结果开头就是个正号。
+that the answer comes out
+starting with a positive sign.
+
+399
+00:21:03,150 --> 00:21:07,960
+这一项我得到 x Fy Δθ。
+I get f y delta theta for this term.
+
+400
+00:21:08,000 --> 00:21:14,130
+而另一项得到 -y Fx Δθ，
+And for this term, I get
+minus yf sub x delta theta,
+
+401
+00:21:14,170 --> 00:21:17,690
+顺便一提，合并起来就是
+which incidentally is xf sub y
+
+402
+00:21:17,730 --> 00:21:22,000
+(x Fy - y Fx) Δθ。
+minus yf sub x times delta theta.
+
+403
+00:21:22,150 --> 00:21:23,520
+也就是说，我们所做的功
+That is that the amount of work
+
+404
+00:21:23,560 --> 00:21:27,987
+确实正比于转过的角度，
+that we've done is in fact proportional to
+the angle through which we've turned it,
+
+405
+00:21:29,020 --> 00:21:32,000
+只是前面乘了力和距离
+组成的这么个古怪玩意儿。
+but by a funny business with the force
+and the distances and God knows what.
+
+406
+00:21:32,150 --> 00:21:35,169
+我们就把这个古怪玩意儿
+叫做“力矩”，
+And this funny business
+we'll call the torque so
+
+407
+00:21:36,856 --> 00:21:38,960
+这样功的变化量
+就等于力矩乘以角度了。
+that the change in work will
+be the torque times angle.
+
+408
+00:21:39,000 --> 00:21:42,960
+于是我们就得到了
+用力来表示力矩的公式。
+And now we have the relations of
+formula for torque in terms of forces.
+
+409
+00:21:43,000 --> 00:21:44,000
+换句话说，
+In other words,
+
+410
+00:21:44,040 --> 00:21:47,759
+力矩并不是独立于牛顿力学
+之外的全新概念。
+torque is not a new idea and completely
+independent of Newtonian mechanics.
+
+411
+00:21:48,227 --> 00:21:52,975
+力矩可以用力来明确定义，
+就是这里的这个定义式。
+Torque has a definite definition in terms
+of the force, namely this definition.
+
+412
+00:21:55,150 --> 00:21:59,283
+现在，似乎有点难看出
+Now, it looks kind of hard to
+see what the meaning of this
+
+413
+00:21:59,718 --> 00:22:03,529
+x Fy - y Fx 这个组合
+到底有什么物理意义。
+combination of xf sub x through
+f sub y minus yf sub x is.
+
+414
+00:22:04,000 --> 00:22:06,960
+不过，我马上就会讲到它。
+But, well, I'll talk
+about it in just a minute.
+
+415
+00:22:07,000 --> 00:22:10,339
+现在我想先讨论
+有好几个力同时作用的情况。
+I want to talk about the case now
+when there are several forces.
+
+416
+00:22:11,412 --> 00:22:13,148
+当有多个力作用时，
+When there are several forces acting,
+
+417
+00:22:14,292 --> 00:22:17,961
+所做的总功就是
+所有力做功的总和。
+the work that's done is the sum of
+the works done by all the forces.
+
+418
+00:22:19,241 --> 00:22:21,090
+因此功的变化量
+就是把所有力对应的
+And so the change in work will be a whole
+
+419
+00:22:21,130 --> 00:22:24,000
+一大堆项全部加在一起。
+lot of terms all added
+together for all the forces.
+
+420
+00:22:24,150 --> 00:22:26,246
+然而每一项都正比于 Δθ。
+Each of which is proportional,
+however, to delta theta.
+
+421
+00:22:27,056 --> 00:22:28,856
+所以我可以把 Δθ 提出来。
+So I can take the delta theta out.
+
+422
+00:22:30,222 --> 00:22:32,100
+于是我就可以写成这样：
+And therefore, I can have this way,
+
+423
+00:22:32,140 --> 00:22:34,961
+功的变化量
+等于所有力矩之和——
+that the change in the work is
+equal to the sum of all the torques.
+
+424
+00:22:36,018 --> 00:22:39,960
+也就是作用在物体上的
+所有不同力产生的
+The sum of all the different forces,
+all the different ones that are acting.
+
+425
+00:22:40,000 --> 00:22:42,909
+各个力矩之和，再乘以 Δθ。
+And the torque from each
+one times delta theta.
+
+426
+00:22:43,159 --> 00:22:45,998
+我可以把这个和叫做“总力矩”。
+And this I might call the total torque.
+
+427
+00:22:46,391 --> 00:22:48,960
+因此力矩可以直接相加。
+So that the torque's
+aired just by addition.
+
+428
+00:22:49,000 --> 00:22:51,759
+别忘了，这只是因为
+我们是在平面内讨论。
+Don't forget that's only because
+we're working in a plane.
+
+429
+00:22:52,305 --> 00:22:56,960
+这就像一维运动学中，
+力也是直接相加一样。
+It's like one dimensional kinematics where
+the force is simply aired by addition.
+
+430
+00:22:57,000 --> 00:22:58,000
+但这只是在二维平面。
+But it's not.
+
+431
+00:22:58,040 --> 00:22:59,040
+因为只有一个转角。
+It's for one angle.
+
+432
+00:22:59,080 --> 00:23:00,960
+到了三维空间
+情况就会更复杂。
+When it gets more complicated
+in three dimensions.
+
+433
+00:23:01,000 --> 00:23:04,960
+那么这就是作用在物体上的总力矩。
+This then is the total
+torque acting on the object.
+
+434
+00:23:05,000 --> 00:23:07,000
+总力矩乘以 Δθ 就是总功。
+And the total torque
+times delta theta is this.
+
+435
+00:23:07,150 --> 00:23:09,960
+如果你想要一个更完整的表达式，
+And if you want a more
+complete expression,
+
+436
+00:23:10,000 --> 00:23:13,960
+总力矩就是对所有力求和：
+x 乘以
+the total torque is the sum
+for all the forces of x times
+
+437
+00:23:14,000 --> 00:23:17,190
+Fy 减去 y 乘以
+f of y minus y times
+
+438
+00:23:17,230 --> 00:23:22,000
+Fx 的总和。
+f of x for all the forces.
+
+439
+00:23:22,150 --> 00:23:24,884
+我提这个的原因，
+是想免费白赚一个定理。
+The reason I bring that up is I want
+to get free of charge a theorem.
+
+440
+00:23:26,518 --> 00:23:28,374
+我想白赚的这个定理是：
+And the theorem that I want
+to get free of charge is
+
+441
+00:23:29,492 --> 00:23:34,080
+如果一个物体在所有力
+的作用下处于平衡状态，
+that if an object is in
+equilibrium with all the forces,
+
+442
+00:23:34,120 --> 00:23:38,617
+所有力使它保持平衡，
+那么所有力矩的总和为零。
+if all the forces leave it in balance,
+that the total of all the torques is zero.
+
+443
+00:23:39,423 --> 00:23:43,549
+因为若物体处于平衡态，
+微小位移就不会做功。
+Because if an object is in equilibrium,
+no work is done by a small displacement.
+
+444
+00:23:44,634 --> 00:23:47,797
+所以当位移为 Δθ 时，
+ΔW 等于零。
+So the delta w is zero and if
+the displacement is delta theta.
+
+445
+00:23:48,790 --> 00:23:50,960
+因此，所有力矩之和
+必然为零。
+And therefore, the sum of
+all the torques must be zero.
+
+446
+00:23:51,000 --> 00:23:53,090
+所以物体平衡的条件之一，
+So one of the conditions of equilibrium,
+
+447
+00:23:53,130 --> 00:23:55,826
+除了合力为零之外，
+beside the condition that the
+sum of the forces is zero,
+
+448
+00:23:56,600 --> 00:23:58,000
+就是合力矩也为零。
+is that the sum of the torques is zero.
+
+449
+00:23:59,145 --> 00:24:03,456
+好，现在我们来仔细看看
+这个式子在几何上长什么样。
+All right, now let's tackle the question
+of what this looks like more carefully.
+
+450
+00:24:04,550 --> 00:24:08,260
+回到单个力的情况，试着
+从几何上弄清它究竟是什么。
+Go back to one force and try to figure out
+geometrically what this thing amounts to.
+
+451
+00:24:09,467 --> 00:24:12,817
+这是由运动的物体——
+This was the work done by the moving,
+
+452
+00:24:13,658 --> 00:24:15,668
+由转动的物体所做的功。
+by the rotating object.
+
+453
+00:24:16,228 --> 00:24:19,960
+其实我们也可以用一种
+更直接的方式来算出它。
+So we can also figure it out
+in a much more direct way.
+
+454
+00:24:20,000 --> 00:24:21,129
+这里是作用点。
+Here's the point.
+
+455
+00:24:22,235 --> 00:24:25,000
+假设力是朝这个方向作用的。
+And let's suppose this is the
+force acting in this direction.
+
+456
+00:24:25,872 --> 00:24:28,233
+物体转过了一个小角度。
+And the object is
+rotated to a small angle.
+
+457
+00:24:29,000 --> 00:24:30,000
+从这里转到这里。
+Come here to here.
+
+458
+00:24:30,040 --> 00:24:31,923
+做的功是多少？
+What is the work done?
+
+459
+00:24:32,953 --> 00:24:35,960
+你知道，真正起作用的
+只有那个分量——
+Well, you know that the only thing
+that counts is the component that--
+
+460
+00:24:36,000 --> 00:24:38,323
+我们把力画成这样——
+let's draw the force this way--
+
+461
+00:24:40,181 --> 00:24:42,960
+也就是力在位移方向上的分量。
+is the component of force in the
+direction of the displacement.
+
+462
+00:24:43,000 --> 00:24:47,960
+换句话说，只有沿着这个方向的
+力的分量才算数。
+In other words, it's only the component of
+the force in this direction that counts.
+
+463
+00:24:48,000 --> 00:24:50,528
+然后它必须乘以移动的距离。
+And this must be
+multiplied by the distance.
+
+464
+00:24:51,266 --> 00:24:55,465
+如果半径是 r，角度是 Δθ，
+这段距离就是 r Δθ。
+If this is r and this is delta theta,
+this distance is r delta theta.
+
+465
+00:24:56,122 --> 00:24:57,303
+因此，你看，
+And therefore, you see
+
+466
+00:24:58,633 --> 00:25:02,960
+力矩也等于力的切向分量——
+that the torque is also equal to the
+tangential component of the force--
+
+467
+00:25:03,000 --> 00:25:05,960
+所谓切向，我是指垂直于半径，
+by tangential, I mean that
+perpendicular to the radius,
+
+468
+00:25:06,000 --> 00:25:08,934
+朝这个方向的分量——乘以半径。
+this way-- times the radius.
+
+469
+00:25:11,498 --> 00:25:13,960
+换句话说，如果往这边拉，
+In other words, if a
+thing is pulling this way,
+
+470
+00:25:14,000 --> 00:25:16,960
+力矩只取决于沿着
+切线方向的那部分力，
+the torque is only the part of
+the force which is going this way.
+
+471
+00:25:17,000 --> 00:25:19,960
+再按它离轴有多远来加权。
+And that is loaded by how far out it is.
+
+472
+00:25:20,000 --> 00:25:23,679
+这和我们对力矩的直觉
+非常吻合。
+Now, that's got a lot of sense
+compared to our idea of the torque.
+
+473
+00:25:24,073 --> 00:25:28,700
+因为如果力完全是径向的，
+Because if the force
+were completely radial,
+
+474
+00:25:29,507 --> 00:25:32,000
+像这样往外拉，
+根本不会产生任何扭转效果。
+if I pull this way, I
+don't put any twist on it.
+
+475
+00:25:32,150 --> 00:25:33,490
+所以很明显，
+So it's evident
+
+476
+00:25:33,530 --> 00:25:38,798
+扭转效果应当只涉及
+力当中
+that the twisting effect should
+only involve the part of the force
+
+477
+00:25:39,184 --> 00:25:40,718
+不是背离中心向外拉的那部分。
+which isn't pulling out from the center.
+
+478
+00:25:41,613 --> 00:25:43,696
+那就是切向分量，
+所以这完全合理。
+And that means just this
+component, so that's right.
+
+479
+00:25:44,639 --> 00:25:47,659
+此外，很明显如果我去推，
+Now, it's furthermore
+clear that if I push,
+
+480
+00:25:48,878 --> 00:25:53,833
+用同样大小的力，
+在长力臂上能做更多的功，
+I can do much more work with a
+given force on a long arm than
+
+481
+00:25:54,167 --> 00:25:56,000
+而离转轴很近时用力，
+if I try the same force
+very near the axis.
+
+482
+00:25:56,040 --> 00:25:57,040
+几乎起不到什么效果。
+I hardly get any effect.
+
+483
+00:25:57,080 --> 00:25:59,974
+事实上，假如我直接
+推在转轴上，
+In fact, take the case where
+I push right on the axis.
+
+484
+00:26:00,014 --> 00:26:01,014
+那就根本扭不动。
+I'm not twisting at all.
+
+485
+00:26:01,054 --> 00:26:02,960
+我推得离轴越远，
+扭转的效果就越大。
+I get more of a twist.
+
+486
+00:26:03,000 --> 00:26:04,665
+施力点越靠外，效果越强。
+The further out, I push my force.
+
+487
+00:26:05,088 --> 00:26:06,490
+因此扭转的程度，
+And so that the amount of twist
+
+488
+00:26:06,530 --> 00:26:08,962
+也就是力矩，正比于径向距离
+or torque is proportional
+to the radial distance
+
+489
+00:26:09,476 --> 00:26:10,960
+以及力的切向分量。
+and the tangential component of the force.
+
+490
+00:26:11,000 --> 00:26:12,960
+这非常合情合理。
+It makes good sense.
+
+491
+00:26:13,000 --> 00:26:15,240
+你可以自己试着
+做一下几何证明，
+You can-- I'll let you play
+with the geometry to prove
+
+492
+00:26:15,280 --> 00:26:16,960
+来验证这个公式
+和刚才那个完全等价。
+that this formula is
+exactly the same as this.
+
+493
+00:26:17,000 --> 00:26:19,960
+不过就是找找角度关系、
+折腾一下几何罢了，
+But it's just a question of
+taking angles and fooling around.
+
+494
+00:26:20,000 --> 00:26:21,000
+它们是一样的。
+It's the same.
+
+495
+00:26:21,040 --> 00:26:23,300
+它们是完全同一个物理量的
+两种不同表达式。
+They're two different formulas
+for exactly the same thing.
+
+496
+00:26:24,519 --> 00:26:28,140
+而且它还有第三种表达式，
+也非常有意思。
+And there's still a third formula for the
+same thing, which is very interesting.
+
+497
+00:26:30,114 --> 00:26:32,160
+你看，如果你算一下，
+它等于力乘以半径，
+You see, it's the force
+times the radius times the
+
+498
+00:26:32,200 --> 00:26:33,960
+再乘以这里这个夹角的正弦值。
+sine of this angle in
+here, if you figure it out.
+
+499
+00:26:34,000 --> 00:26:35,960
+因为做这个投影正需要它。
+Because that's what you need
+to make this projection.
+
+500
+00:26:36,000 --> 00:26:39,817
+但有趣的是，如果你在这里
+延长画一条直线，
+But a very amusing thing is if
+you draw a straight line here
+
+501
+00:26:40,679 --> 00:26:42,000
+再从原点向它作一条垂线，
+and draw this line down from here to here,
+
+502
+00:26:42,150 --> 00:26:45,771
+这就是到力的作用线的垂直距离，
+which is the perpendicular distance
+to the line of action of the force,
+
+503
+00:26:46,931 --> 00:26:49,697
+我们有时称之为力的“力臂”。
+which we sometimes call
+the lever arm of the force.
+
+504
+00:26:51,067 --> 00:26:53,960
+是垂直距离——不是到作用点，
+而是到作用线的距离。
+The perpendicular-- not this distance,
+but the distance of the line.
+
+505
+00:26:54,000 --> 00:26:55,000
+就是这一段。
+That's just this.
+
+506
+00:26:55,040 --> 00:26:58,604
+这就是力臂。
+It's the lever arm.
+
+507
+00:26:59,275 --> 00:27:00,960
+然后你会希望用相似三角形
+看出这一点。
+Then you see that this, by
+similar triangles, you hope.
+
+508
+00:27:01,000 --> 00:27:02,960
+你坐下来算算角度就能发现，
+You sit down and figure the angles out.
+
+509
+00:27:03,000 --> 00:27:05,759
+这段垂线比半径缩短的比例，
+This is shorter than this by
+just the right proportion,
+
+510
+00:27:06,226 --> 00:27:08,960
+正好等于力的切向分量
+比总力缩短的比例。
+as the tangential part of the force
+is shorter than the total force.
+
+511
+00:27:09,000 --> 00:27:12,960
+因此力矩的公式还可以写成——
+这些都留给你自己去验证——
+And the formula for the torque can also
+be written-- I'll let you check all this--
+
+512
+00:27:13,000 --> 00:27:15,460
+总力的大小，
+as the total force in magnitude,
+
+513
+00:27:15,500 --> 00:27:16,500
+也就是这个力的大小
+the magnitude of the
+
+514
+00:27:16,540 --> 00:27:18,030
+乘以
+force times
+
+515
+00:27:18,070 --> 00:27:24,000
+力臂。
+the lever arm.
+
+516
+00:27:24,150 --> 00:27:27,583
+也就是说，起决定作用的是
+把力的作用线延拓回去时，
+That is, what counts is how far
+out the force is in its effect
+
+517
+00:27:28,618 --> 00:27:30,810
+它偏离原点有多远。
+when you run it back through the origin.
+
+518
+00:27:31,298 --> 00:27:32,887
+这只是同一回事的另一种说法。
+That's just the same thing in another way.
+
+519
+00:27:33,139 --> 00:27:36,289
+不过，多理解一下力矩的
+几何意义很有好处。
+But it's good to get some idea
+of the meaning of the torque.
+
+520
+00:27:38,869 --> 00:27:40,960
+好，
+Now,
+
+521
+00:27:41,000 --> 00:27:47,000
+另外还有几个术语。
+there's also some other words.
+
+522
+00:27:47,150 --> 00:27:50,440
+正因为力矩的概念是把力
+So because of this idea that
+it's the force but weighed
+
+523
+00:27:50,480 --> 00:27:53,960
+按它离轴有多远来加权、
+放大或相乘，
+or strengthened or multiplied
+by how far out it is,
+
+524
+00:27:54,000 --> 00:27:56,290
+离得越远，
+the more effective the force is as far
+
+525
+00:27:56,330 --> 00:27:59,650
+力在产生力矩方面就越有效，
+as the torque is concerned
+when it's further out,
+
+526
+00:28:00,106 --> 00:28:02,960
+所以它在专业上有时也叫
+“力矩”(moment of force)。
+this is sometimes called
+technically the moment of the force.
+
+527
+00:28:03,000 --> 00:28:04,960
+你可能会在别处见到这个词。
+So you may want to see
+those words somewhere.
+
+528
+00:28:05,000 --> 00:28:07,613
+Torque 也被称为
+moment of force（力矩）。
+Torque is called the moment of the force.
+
+529
+00:28:08,026 --> 00:28:10,960
+为什么 moment 这个词
+表示按距离加权，
+Why moment means weighed
+by how far it is out,
+
+530
+00:28:11,000 --> 00:28:13,000
+我也不知道，但它就是这个意思。
+I don't know, but that's what it means.
+
+531
+00:28:13,050 --> 00:28:14,998
+我不知道这个词最初从何而来。
+I don't know where the
+word ever came from.
+
+532
+00:28:15,506 --> 00:28:17,960
+但 moment 就是指
+按离转轴的距离来加权。
+But moment means weighed by how
+far away it is from an axis.
+
+533
+00:28:18,000 --> 00:28:21,960
+所以 moment of force 也是力矩。
+So the moment of force is also the torque.
+
+534
+00:28:22,000 --> 00:28:26,825
+它们是同一个东西。
+It's the same thing.
+
+535
+00:28:27,414 --> 00:28:29,784
+以上讲的是从功出发
+对力矩的定义，
+That has to do with the
+definition of torque from work
+
+536
+00:28:30,000 --> 00:28:31,000
+以及一般性的定义
+and the general definitions,
+
+537
+00:28:31,040 --> 00:28:32,040
+和公式的性质。
+the properties of the formula.
+
+538
+00:28:32,150 --> 00:28:37,960
+它也同样等于 x Fy - y Fx。
+It's also the same as
+Fy times x minus y fx.
+
+539
+00:28:38,000 --> 00:28:39,000
+它们全都是一回事。
+They're all the same.
+
+540
+00:28:41,075 --> 00:28:42,740
+刚才这些都与刚体有关。
+And that had to do with a rigid body.
+
+541
+00:28:43,292 --> 00:28:45,090
+不过，力矩的性质
+Nevertheless, the properties of torques
+
+542
+00:28:45,130 --> 00:28:50,080
+以及它们的数学关系，
+and their mathematical
+relationships are interesting also,
+
+543
+00:28:50,120 --> 00:28:51,960
+即使物体不是刚体也很有意思。
+even when an object is not rigid.
+
+544
+00:28:52,000 --> 00:28:54,042
+我想给你们展示一个
+非常了不起的定理。
+And I want to show you a
+very remarkable theorem.
+
+545
+00:28:55,544 --> 00:28:59,438
+力是一个物理量 p 的变化率，
+我们把 p 叫做动量。
+The force is the rate of change of a
+quantity p, which we call the momentum.
+
+546
+00:29:00,725 --> 00:29:03,878
+这种类比会不会紧密到
+Will it turn out that
+the analogy is so close
+
+547
+00:29:04,332 --> 00:29:06,130
+不仅有与力相对应的力矩，
+that not only is there a
+torque belonging to the force,
+
+548
+00:29:06,170 --> 00:29:08,080
+而且还有某种物理量，
+but there's some kind of a thing
+
+549
+00:29:08,120 --> 00:29:10,602
+在某种程度上表示
+它转得有多快——
+that represent how fast
+it's going around, sort of.
+
+550
+00:29:11,309 --> 00:29:14,960
+不过是绕圈时的：
+不是物体往前滑行时
+But going around, not the
+amount of inertial nyah
+
+551
+00:29:15,000 --> 00:29:16,400
+拥有的那种惯性冲劲（动量），
+that it's got when it's coasting forward,
+
+552
+00:29:16,440 --> 00:29:20,688
+而是因为它旋转而拥有的
+那种惯性冲劲？
+the momentum, but the amount of inertial
+nyah it's got because it's spinning.
+
+553
+00:29:21,580 --> 00:29:23,950
+答案是有的，我们把它叫做 L，
+And the answer is there
+is, and we'll call it L,
+
+554
+00:29:23,990 --> 00:29:26,962
+我们会证明它的存在，
+并找出它的公式。
+and we'll show that it is, and
+we'll find the formula for it.
+
+555
+00:29:28,000 --> 00:29:29,000
+先别管刚才的口误。
+So disregard.
+
+556
+00:29:29,040 --> 00:29:34,980
+现在我不再只讨论刚体，
+而是完全一般性地，
+Now, I'm not talking only about rigid
+bodies anymore, but completely in general,
+
+557
+00:29:35,020 --> 00:29:38,722
+假设有一个受外力作用的系统，
+we'll suppose that there's a
+system on which there's some forces
+
+558
+00:29:39,287 --> 00:29:41,960
+看看各个量会发生什么变化，
+and find out what happens to what
+
+559
+00:29:42,000 --> 00:29:45,508
+看看能不能找出一个“角动量”。
+and see if we can find
+an angular momentum.
+
+560
+00:29:47,150 --> 00:29:48,960
+当然，第一步
+是先取一个物体。
+First, of course, the thing
+to do is to take one object.
+
+561
+00:29:49,000 --> 00:29:51,258
+这是一个质点，质量为 m。
+Here's one particle, a mass n.
+
+562
+00:29:52,575 --> 00:29:53,880
+这里有一个转轴。
+And here's an axis.
+
+563
+00:29:54,000 --> 00:29:55,000
+它不一定在做圆周转动。
+And it's not necessarily rotating.
+
+564
+00:29:55,040 --> 00:29:56,960
+比方说，它沿椭圆运动。
+It's moving, say, an ellipse.
+
+565
+00:29:57,000 --> 00:29:58,960
+比如绕太阳运行的行星，
+或别的什么物体。
+It's a planet or something going
+around the sun or anything.
+
+566
+00:29:59,000 --> 00:30:00,960
+总之它在以某种方式运动。
+It's moving somehow or other.
+
+567
+00:30:01,000 --> 00:30:02,960
+上面有外力作用。
+And there are forces on it.
+
+568
+00:30:03,000 --> 00:30:05,960
+它会加速，遵循我们熟悉的公式：
+And it accelerates, and
+it goes the usual formula
+
+569
+00:30:06,000 --> 00:30:08,550
+力的 x 分量等于质量乘以
+that the x component of
+force is the mass times
+
+570
+00:30:08,590 --> 00:30:10,830
+加速度的 x 分量，如此等等。
+the x component of the
+acceleration, yah, yah, yah, yah.
+
+571
+00:30:12,543 --> 00:30:13,960
+但让我们来看看力矩等于什么。
+But let's see what the torque equals.
+
+572
+00:30:14,000 --> 00:30:16,230
+如果我运气好，我希望能证明
+力矩等于
+The torque order equal the rate of change,
+
+573
+00:30:16,270 --> 00:30:18,960
+角动量的变化率。
+if I'm lucky, of the
+angular momentum, I hope.
+
+574
+00:30:19,000 --> 00:30:22,510
+你看，我想得到这个公式的类比：
+You see, I'm trying to get
+the analog of the formula
+
+575
+00:30:22,550 --> 00:30:26,800
+力等于动量随时间的变化率，
+that the force is the rate of
+change with time of the momentum,
+
+576
+00:30:27,505 --> 00:30:28,960
+更具体地说是在一个方向上。
+more specifically in one direction.
+
+577
+00:30:29,000 --> 00:30:32,000
+更具体地说，
+这是针对平面内的转动。
+More specifically, this is
+for rotation in a plane.
+
+578
+00:30:32,130 --> 00:30:33,960
+这点我开头就说过了，别忘了。
+But I said that at the
+beginning, so don't forget.
+
+579
+00:30:34,000 --> 00:30:35,960
+三维的情况我们以后再处理。
+We'll take care of three dimensions later.
+
+580
+00:30:36,000 --> 00:30:37,831
+一维就已经够难了。
+One dimension's hard enough.
+
+581
+00:30:38,981 --> 00:30:40,960
+所以我们现在想找一个
+类似这样的公式。
+So here we are with wanting a
+formula something like this.
+
+582
+00:30:41,000 --> 00:30:44,960
+不过，想要的东西
+可不能凭空变出来。
+Well, we can't get what
+we want just like that.
+
+583
+00:30:45,000 --> 00:30:47,428
+我的意思是，力矩等于什么
+不能靠瞎猜，
+I mean, what the torque equals isn't
+
+584
+00:30:47,719 --> 00:30:50,736
+我们得老老实实地从头推起。
+something we can just
+start with more honesty.
+
+585
+00:30:51,167 --> 00:30:56,632
+力矩等于 x Fy - y Fx。
+The torque equals x times f
+sub y minus y times f sub x.
+
+586
+00:30:57,700 --> 00:30:59,960
+当力作用在质点上时，
+And when the forces act on the particle,
+
+587
+00:31:00,000 --> 00:31:02,464
+y 方向的力就等于
+the force in the y direction is the
+
+588
+00:31:02,759 --> 00:31:06,827
+质量乘以 y 方向的加速度。
+mass times the acceleration
+in the y direction.
+
+589
+00:31:08,313 --> 00:31:13,260
+而质量——x 方向上的力
+And the mass-- the
+force in the x direction
+
+590
+00:31:13,300 --> 00:31:19,960
+等于质量乘以
+x 方向上的加速度。
+is the mass times the
+acceleration in the x direction.
+
+591
+00:31:20,000 --> 00:31:22,960
+所以就是这个样子。
+So this is what it is.
+
+592
+00:31:23,000 --> 00:31:25,090
+嗯，这看起来可不像
+Well, that doesn't look
+like the derivative
+
+593
+00:31:25,130 --> 00:31:26,960
+某个简单物理量对时间的导数。
+with respect to time of anything simple.
+
+594
+00:31:27,000 --> 00:31:28,960
+要是不是的话，
+我们就寸步难行了。
+And if it isn't, we're
+not going to get anywhere.
+
+595
+00:31:29,000 --> 00:31:30,960
+那它到底是不是呢？
+So is it or isn't it?
+
+596
+00:31:31,000 --> 00:31:33,756
+看着不像，但神奇的是，
+它还真是！
+It doesn't look like it, but
+remarkably enough, it is.
+
+597
+00:31:34,395 --> 00:31:36,120
+你看，假设你去求
+Look, suppose that you were to take the
+
+598
+00:31:36,160 --> 00:31:39,973
+下面这个量对时间的导数。
+derivative with respect to
+time of the following quantity.
+
+599
+00:31:40,504 --> 00:31:45,850
+x m dy/dt 减去 y m dx/dt，
+x m dy dt minus y m dx dt,
+
+600
+00:31:45,890 --> 00:31:49,949
+就当图个乐子。
+just for fun.
+
+601
+00:31:50,568 --> 00:31:53,650
+我是说，我怎么知道
+该取这个量呢？
+I mean, how did I know that this
+was the right quantity to take?
+
+602
+00:31:54,360 --> 00:31:56,305
+我大一的时候也学过力学呀。
+I studied mechanics when
+I was a freshman, too.
+
+603
+00:31:57,542 --> 00:32:01,996
+现在，对这玩意儿求导。
+Now, differentiate this thing.
+
+604
+00:32:02,467 --> 00:32:03,808
+哦，这可太难了。
+Oh, it's terribly difficult.
+
+605
+00:32:04,000 --> 00:32:05,000
+这里面有个乘积呢。
+There's a product in here.
+
+606
+00:32:05,040 --> 00:32:06,960
+好，我们会求乘积的导数。
+Now, we can differentiate product.
+
+607
+00:32:07,000 --> 00:32:08,960
+你求导——首先，
+这个量其实是个常数。
+You differentiate-- first of
+all, this is really a constant.
+
+608
+00:32:09,000 --> 00:32:10,960
+所以我们不用管它。
+So we don't have to worry about that.
+
+609
+00:32:11,000 --> 00:32:12,960
+它会像水过筛子一样直接穿过去。
+That'll come through like
+water through a sieve.
+
+610
+00:32:13,000 --> 00:32:14,960
+这比喻真不错。
+That's a better analogy.
+
+611
+00:32:15,000 --> 00:32:16,000
+与其说像水过筛子，
+Instead of saying like
+water through a sieve,
+
+612
+00:32:16,040 --> 00:32:18,960
+不如说像常数穿过微分号。
+you can say like a constant
+through a differential sign.
+
+613
+00:32:19,000 --> 00:32:20,000
+好。
+Okay.
+
+614
+00:32:20,040 --> 00:32:23,960
+这——这就显得很高级了。
+Now-- Now, that's sophisticated.
+
+615
+00:32:24,000 --> 00:32:26,960
+现在，我们对这个乘积求导。
+Now, we differentiate this product.
+
+616
+00:32:27,000 --> 00:32:31,000
+首先，对第一项求导，
+第二项保持不变。
+And first, we differentiate the first
+term and leave the second term alone.
+
+617
+00:32:31,150 --> 00:32:34,960
+这就得到 dx/dt 乘 dy/dt。
+That gives dx dt dy dt.
+
+618
+00:32:35,000 --> 00:32:36,000
+这是第一项出来的。
+This is from the first term.
+
+619
+00:32:36,040 --> 00:32:37,480
+现在看第二项，
+Now, the second term
+
+620
+00:32:37,520 --> 00:32:41,960
+求导得到的另一部分，
+是对后面那个求导得来的。
+that comes from thus differentiating
+this is obtained by differentiating that.
+
+621
+00:32:42,000 --> 00:32:45,983
+就是 x 乘以 y 对 t 的二阶导数。
+That's x times the second
+derivative of y with respect to t.
+
+622
+00:32:46,458 --> 00:32:49,863
+这两项都来自前面这一整块。
+These two pieces come from this one piece.
+
+623
+00:32:50,909 --> 00:32:54,292
+同样地，后面这一整块
+也会得出两项。
+Likewise, there will be two pieces
+that will come from this one piece.
+
+624
+00:32:55,839 --> 00:32:56,839
+那它们会是什么呢？
+And what will they be?
+
+625
+00:32:57,555 --> 00:32:58,960
+好了，别被这些东西绕晕了。
+Well, let's not get fogged
+up in all this stuff.
+
+626
+00:32:59,000 --> 00:33:01,960
+这一项显然正是我们想要的。
+This piece here is obviously what we want.
+
+627
+00:33:02,000 --> 00:33:03,660
+太棒了。
+That's lovely.
+
+628
+00:33:04,698 --> 00:33:07,000
+而这项是我们不想要的“垃圾”。
+This thing here is dirt
+that we don't want.
+
+629
+00:33:07,730 --> 00:33:11,960
+另一方面，看看那边
+“垃圾”位置上会出现什么。
+On the other hand, look what's going to
+come in the dirt position over there.
+
+630
+00:33:12,000 --> 00:33:14,786
+dy/dt 乘以 dx/dt，你懂的。
+dy dt times dx dt by, you know.
+
+631
+00:33:15,129 --> 00:33:16,243
+这和前面那项一模一样。
+And that's the same as this.
+
+632
+00:33:17,015 --> 00:33:18,960
+所以“垃圾”项就消掉了，对吧？
+So the dirts go out, right?
+
+633
+00:33:19,000 --> 00:33:20,960
+所以这法子才这么妙。
+So that's why it's good.
+
+634
+00:33:21,000 --> 00:33:23,723
+要不然，我也不会
+费劲给你们演示这个了。
+I mean, otherwise, I wouldn't
+bother to have shown it to you.
+
+635
+00:33:24,140 --> 00:33:27,960
+所以力矩确实是
+某个量随时间的变化率。
+So there it is true that the torque is
+the rate of change with time of something.
+
+636
+00:33:28,000 --> 00:33:29,960
+于是我们就重点关注这个量。
+And so we pay attention to the something.
+
+637
+00:33:30,000 --> 00:33:31,000
+我们给它起个名字。
+We give it a name.
+
+638
+00:33:31,040 --> 00:33:32,040
+我们管它叫 L。
+We call it L.
+
+639
+00:33:32,080 --> 00:33:34,960
+把这根讨厌的横线擦掉。
+We erase this horrible line through here.
+
+640
+00:33:35,000 --> 00:33:36,960
+然后说，啊，我们确实有这么个量。
+And say, ah, we do have such a thing.
+
+641
+00:33:37,000 --> 00:33:38,960
+而且我们还有 L 的公式。
+And we even have a formula for L.
+
+642
+00:33:39,000 --> 00:33:40,000
+我把它写下来。
+And I'll write it.
+
+643
+00:33:40,204 --> 00:33:41,945
+L 等于……
+L is equal.
+
+644
+00:33:42,835 --> 00:33:44,000
+如果允许我这么写，
+这就是 L，就在这儿。
+And if you'll let me write
+this is L, right here.
+
+645
+00:33:44,040 --> 00:33:45,386
+这就是 L，这个。
+This is L. This.
+
+646
+00:33:46,150 --> 00:33:49,960
+不过我还要再多走一步，
+因为看起来挺有意思的。
+But I'm going to make one more
+step in it because it seems funny.
+
+647
+00:33:50,000 --> 00:33:52,331
+你看，m dy/dt，
+你知道那是什么吗？
+Look, m dy dt, you know what that is?
+
+648
+00:33:53,124 --> 00:33:54,700
+那是 y 方向上的动量。
+That's the momentum in the y direction.
+
+649
+00:33:55,970 --> 00:33:57,960
+所以我打算把它写得漂亮点。
+And so I'm going to
+write it in a nice way.
+
+650
+00:33:58,000 --> 00:34:00,960
+它是 x 乘以 y 方向的动量，
+It's x times the momentum
+in the y direction
+
+651
+00:34:01,000 --> 00:34:04,960
+减去 y 乘以 x 方向的动量。
+minus y times the momentum
+in the x direction.
+
+652
+00:34:05,000 --> 00:34:06,925
+就是这样。
+That's what it is.
+
+653
+00:34:08,307 --> 00:34:10,960
+我这么写的原因是，
+虽然这证明跟相对论毫无关系，
+The reason I did that was, although the
+proofs have nothing to do with relativity,
+
+654
+00:34:11,000 --> 00:34:15,000
+但我希望给你们一个
+普遍成立的公式来记忆。
+I like to give you the formula to
+remember in a way that's true in general.
+
+655
+00:34:15,618 --> 00:34:17,960
+写成这样就普遍成立，
+哪怕质量会变化也一样。
+And it's true in general this
+way, even if the masses change.
+
+656
+00:34:18,000 --> 00:34:19,960
+不过先别管那些花哨的细节。
+But never mind all that fancy business.
+
+657
+00:34:20,000 --> 00:34:21,632
+这就是 L。
+This is the L.
+
+658
+00:34:22,008 --> 00:34:24,960
+这就是用动量表示的角动量。
+This is the angular momentum
+in terms of the momentum.
+
+659
+00:34:25,000 --> 00:34:28,960
+所以你看，我们确实有
+一个与动量相对应的量。
+And so you see a nice, that we do have
+such a thing to go with the momentum.
+
+660
+00:34:29,000 --> 00:34:31,960
+那它到底是什么呢？
+And what is it?
+
+661
+00:34:32,000 --> 00:34:36,960
+就像力是由这个公式给出的一样，
+Well, just like the force was
+given by this formula here.
+
+662
+00:34:37,000 --> 00:34:39,960
+我们还为力写过一大堆其他公式。
+And we wrote a whole lot of
+other formulas for the force.
+
+663
+00:34:40,000 --> 00:34:43,919
+所以我们有了角动量的这个公式。
+So we have this formula
+for the angular momentum.
+
+664
+00:34:44,661 --> 00:34:46,960
+只要通过类比或几何方法，
+随便你怎么叫都行，
+And by just analogy or geometry
+or whatever you want to call it,
+
+665
+00:34:47,000 --> 00:34:49,960
+你就能推导出它的其他形式。
+you can figure out what
+it is in other forms.
+
+666
+00:34:50,000 --> 00:34:54,960
+比方说，粒子正这样绕圈运动。
+Example, the particle is
+going around this way.
+
+667
+00:34:55,000 --> 00:34:56,867
+比方说，它正朝这边运动。
+It is moving, say, this way.
+
+668
+00:34:57,925 --> 00:34:59,000
+它具有一定的动量。
+It has a certain momentum.
+
+669
+00:34:59,040 --> 00:35:00,462
+设这就是动量矢量。
+Let that be the momentum vector.
+
+670
+00:35:01,639 --> 00:35:04,818
+现在我想知道
+它绕这个轴的角动量是多少。
+Now I want to know what the angular
+momentum is around this axis.
+
+671
+00:35:05,690 --> 00:35:06,690
+答案就是这个。
+Answer, this.
+
+672
+00:35:08,030 --> 00:35:10,180
+或者，只取动量中
+Or, take only the component
+
+673
+00:35:10,220 --> 00:35:13,960
+沿切线方向的分量，
+of the momentum that's tangential
+
+674
+00:35:14,000 --> 00:35:15,000
+再乘以半径。
+and multiply it by the radius.
+
+675
+00:35:15,150 --> 00:35:19,882
+所以它也等于
+动量的切向分量乘以半径。
+So also, it's the tangential component
+of the momentum times the radius.
+
+676
+00:35:20,360 --> 00:35:21,560
+换句话说，对角动量而言，
+In other words, the only thing
+
+677
+00:35:21,600 --> 00:35:23,600
+唯一算数的，完全不是
+that counts for angular
+momentum is nothing to do
+
+678
+00:35:23,640 --> 00:35:25,960
+它离原点远去得有多快，
+with how fast it's going
+away from the origin,
+
+679
+00:35:26,000 --> 00:35:29,637
+而仅仅是它绕着原点
+转动的那部分。
+but only the part of the fact
+that it's going around the origin.
+
+680
+00:35:30,321 --> 00:35:33,864
+只有动量的切向部分
+才对角动量有贡献。
+Only the tangential part of the
+momentum counts for angular momentum.
+
+681
+00:35:35,220 --> 00:35:39,424
+而且，它离得越远，
+角动量就越大。
+Furthermore, the further it is
+out, the more the angular momentum.
+
+682
+00:35:41,461 --> 00:35:43,960
+如果一个重物离得很远，
+想甩动它就更费劲。
+If there's a weight that's very far
+out, it's harder to swing it around.
+
+683
+00:35:44,000 --> 00:35:48,960
+它比靠里的重物
+具有更大的转动惯性。
+It's got more inertia for turning
+than a weight that's closer in.
+
+684
+00:35:49,000 --> 00:35:50,982
+我们过会儿就做个演示。
+We'll do a demonstration in a minute.
+
+685
+00:35:51,592 --> 00:35:56,980
+所以你看，惯性不仅取决于动量，
+So you see that the inertia
+depends on how far out it is,
+
+686
+00:35:57,020 --> 00:35:59,191
+还取决于它离轴有多远。
+as well as what momentum it has.
+
+687
+00:36:01,537 --> 00:36:04,960
+顺便说一句，因为几何关系相同，
+Incidentally, also because of the
+geometrical facts are the same,
+
+688
+00:36:05,000 --> 00:36:08,960
+不管标的是 P 还是 F，
+同样也存在一个力臂。
+whether the thing is labeled P or F,
+it's also true that there's a lever arm.
+
+689
+00:36:09,000 --> 00:36:10,960
+这和力的力臂不是同一个。
+It's not the same as the
+lever arm of the force.
+
+690
+00:36:11,000 --> 00:36:12,590
+你看，每个力臂都取决于
+You see, each lever arm depends on the
+
+691
+00:36:12,630 --> 00:36:14,960
+你要取力臂的那个矢量。
+vector whose lever arm
+you're supposed to take.
+
+692
+00:36:15,000 --> 00:36:16,842
+视情况而定。
+It depends.
+
+693
+00:36:17,222 --> 00:36:20,960
+把动量所在直线向后延长，
+找到那里的垂直距离。
+And you draw the line of the momentum
+back, and you find the distance there.
+
+694
+00:36:21,000 --> 00:36:23,960
+所以你也可以说
+它是动量大小乘以力臂，
+So you can also say it's the magnitude
+of the momentum times the lever arm,
+
+695
+00:36:24,000 --> 00:36:25,960
+但这不是力的力臂，
+but it's not the lever arm of the force.
+
+696
+00:36:26,000 --> 00:36:28,066
+当然，这是动量的“力臂”。
+It's the momentum lever arm, of course.
+
+697
+00:36:29,000 --> 00:36:30,000
+道理也是一样的。
+It's also the same.
+
+698
+00:36:30,040 --> 00:36:31,040
+我就能算出角动量。
+I can get a momentum.
+
+699
+00:36:31,080 --> 00:36:35,000
+于是你有了三个公式，
+就像前面那个也有三个公式一样。
+So you have three formulas, just like
+you have three formulas for the other.
+
+700
+00:36:39,613 --> 00:36:44,670
+好，我现在想谈的
+Well, I now would like to
+
+701
+00:36:44,710 --> 00:36:46,000
+不是一条单独的线，
+talk not about a single line,
+
+702
+00:36:46,150 --> 00:36:48,960
+也不是单个物体。
+not about a single object.
+
+703
+00:36:49,000 --> 00:36:52,960
+这堂课我讲得有点乱，
+I have some difficulty of
+being organized this lecture,
+
+704
+00:36:53,000 --> 00:36:54,610
+所以有些内容我过会儿
+so I'll have some of
+these things I'll come
+
+705
+00:36:54,650 --> 00:36:57,415
+再回来讲得更细致些。
+back to in a little bit
+better detail later.
+
+706
+00:36:58,222 --> 00:36:59,960
+不过我们先不看单个——
+But let's take the case not of a single--
+
+707
+00:37:00,000 --> 00:37:02,978
+哦，好吧，我还是先讲一个
+单个物体的例子。
+oh, well, I'll do one
+case with a single object.
+
+708
+00:37:04,293 --> 00:37:05,960
+我们就看下面这个情况。
+And we'll do the following case.
+
+709
+00:37:06,000 --> 00:37:09,000
+假设一颗行星正绕着太阳转。
+Suppose that a planet
+is going around the sun.
+
+710
+00:37:09,150 --> 00:37:14,960
+在这种情况下，
+力是指向哪个方向的？
+Under those circumstances,
+which direction is the force?
+
+711
+00:37:15,000 --> 00:37:17,569
+力的方向是指向太阳的。
+The force is in the
+direction toward the sun.
+
+712
+00:37:18,336 --> 00:37:21,000
+那么，物体受到的力矩是多少？
+What, then, is the torque on the object?
+
+713
+00:37:22,115 --> 00:37:24,000
+力矩等于力乘以力臂，
+而力臂为零。
+The torque is the force times
+the lever arm, lever arm zero.
+
+714
+00:37:24,150 --> 00:37:26,520
+或者说，力矩是力垂直于
+Or the torque is the component of
+
+715
+00:37:26,560 --> 00:37:30,960
+矢径的分量——根本没有。
+force perpendicular to
+the-- there isn't any.
+
+716
+00:37:31,000 --> 00:37:32,000
+没有力矩。
+There's no torque.
+
+717
+00:37:33,271 --> 00:37:35,960
+因此，绕太阳运动的物体
+Therefore, the angular
+momentum of the thing
+
+718
+00:37:36,000 --> 00:37:38,422
+其角动量必须保持恒定。
+going around the sun must remain constant.
+
+719
+00:37:39,637 --> 00:37:40,855
+那我们来看看，这意味着什么？
+So let's see, what does that mean?
+
+720
+00:37:42,186 --> 00:37:44,960
+这意味着如果某一刻
+它正朝某个方向运动——
+That means that if, in a
+moment, it's moving somehow--
+
+721
+00:37:45,000 --> 00:37:46,960
+我这儿不太够地方画速度矢量。
+I haven't got quite enough
+room to draw the velocity.
+
+722
+00:37:47,000 --> 00:37:50,894
+嗯，好吧，就画这儿——
+行，这就是速度。
+Well, yeah, let it-- all
+right, there's the velocity.
+
+723
+00:37:51,471 --> 00:37:52,471
+在上面某个位置。
+Up there somewhere.
+
+724
+00:37:53,696 --> 00:37:55,960
+我重画张好点的图。
+I'll draw a better picture.
+
+725
+00:37:56,000 --> 00:37:59,960
+在某一时刻，速度沿这个方向的分量，
+In a given moment, if the only-- that
+the component of velocity this way,
+
+726
+00:38:00,000 --> 00:38:03,960
+也就是速度的切向分量乘以质量——
+the tangential component of
+the velocity times the mass--
+
+727
+00:38:04,000 --> 00:38:05,505
+这就是那个方向上的动量——
+that's the momentum in that direction--
+
+728
+00:38:06,290 --> 00:38:10,960
+再乘以半径是个常数，
+因为这就是角动量。
+times the radius will be constant,
+because that's the angular momentum.
+
+729
+00:38:11,000 --> 00:38:13,960
+而角动量的变化率就是力矩。
+And the rate of change of the
+angular momentum is the torque.
+
+730
+00:38:14,000 --> 00:38:16,960
+在这个问题里，力矩为零。
+And in this problem, the torque is zero.
+
+731
+00:38:17,000 --> 00:38:19,500
+信不信由你，所有那些粉笔的
+Believe it or not, the
+center of gravity of all
+
+732
+00:38:19,540 --> 00:38:23,960
+重心运动完全符合
+各碎片所受合力的规律。
+that chalk moved in accordance with
+the total force on all the pieces.
+
+733
+00:38:24,000 --> 00:38:27,222
+不过——那是个很复杂的力。
+Now-- that's a complicated force, though.
+
+734
+00:38:28,180 --> 00:38:32,630
+如果没有力矩，这就是常数，
+而这里确实没有力矩。
+Now, this is a constant if there was
+no torque, and there is no torque.
+
+735
+00:38:34,664 --> 00:38:35,960
+当然，质量也是常数。
+Of course, the mass is also a constant.
+
+736
+00:38:36,000 --> 00:38:37,574
+所以实际上，这就意味着
+So in practice, it means only
+
+737
+00:38:38,010 --> 00:38:40,960
+切向速度乘以半径是个常数。
+that the tangential velocity
+times the radius is a constant.
+
+738
+00:38:41,000 --> 00:38:42,960
+看看这意味着什么，挺有意思的。
+It's interesting to see what that means.
+
+739
+00:38:43,000 --> 00:38:44,000
+我想给你们演示一下，
+I want to show you
+
+740
+00:38:44,738 --> 00:38:47,780
+这其实是你们对行星运动
+早就知道的规律。
+that that's something you already
+knew for the motion of a planet.
+
+741
+00:38:48,747 --> 00:38:52,944
+因为假设你考虑
+一小段时间 Δt。
+Because suppose you consider a
+small amount of time, delta T.
+
+742
+00:38:53,000 --> 00:38:54,000
+行星会移动多远？
+How far will the planet move?
+
+743
+00:38:54,040 --> 00:38:55,960
+它会从这里移动到这里。
+It moves from here to here.
+
+744
+00:38:56,000 --> 00:38:59,218
+那它会扫过多少面积呢？
+But how much area will it sweep through?
+
+745
+00:39:00,936 --> 00:39:04,966
+嗯，忽略掉相比大块面积
+微不足道的那一小块，
+Well, disregarding a very tiny area
+compared to the much longer area here,
+
+746
+00:39:05,390 --> 00:39:07,723
+它其实就是底乘以高。
+it's simply this how is
+this base times the height.
+
+747
+00:39:08,529 --> 00:39:11,494
+换句话说，扫过的面积
+In other words, the area
+that's swept through
+
+748
+00:39:12,066 --> 00:39:15,950
+等于半径乘以这段距离，
+will be equal to the
+radius times this distance,
+
+749
+00:39:16,229 --> 00:39:20,383
+也就是切向速度乘以时间。
+which is the velocity that's
+tangential times the time.
+
+750
+00:39:22,180 --> 00:39:25,960
+因此给定时间内的面积变化
+So that the area change in a given time
+
+751
+00:39:26,000 --> 00:39:27,960
+正比于角动量，而角动量恒定。
+is proportional to the angular
+momentum, but that's constant.
+
+752
+00:39:28,000 --> 00:39:32,924
+这意味着在相等的时间 Δt 内，
+扫过的面积变化也相等。
+That means that in equal amounts,
+delta T, the change is an area equal.
+
+753
+00:39:33,635 --> 00:39:36,960
+所以“相等时间扫过相等面积”
+正是角动量守恒定律
+So equal areas in equal
+times is a word description
+
+754
+00:39:37,000 --> 00:39:40,586
+的一种文字表述，
+of the statement of the law of
+conservation of angular momentum.
+
+755
+00:39:41,673 --> 00:39:46,030
+再加上这个力不产生力矩，
+And plus that there's no
+torque produced by the force,
+
+756
+00:39:46,070 --> 00:39:47,960
+使得总角动量保持不变。
+so that the total angular
+momentum stays constant.
+
+757
+00:39:48,000 --> 00:39:50,090
+于是角动量就等于质量乘以
+The angular momentum
+then is the mass times
+
+758
+00:39:50,130 --> 00:39:52,000
+每秒扫过面积的变化率。
+the rate of change of area per second.
+
+759
+00:39:52,150 --> 00:39:55,150
+所以相等时间扫过相等面积
+And so equal areas in equal
+
+760
+00:39:55,190 --> 00:39:58,635
+就是由此推导出来的。
+time is a consequence of that.
+
+761
+00:39:59,843 --> 00:40:03,960
+好，我们已经讲得够远了。
+Now, that's pretty far.
+
+762
+00:40:04,000 --> 00:40:05,000
+确实推进了不少。
+We've gone pretty far.
+
+763
+00:40:05,040 --> 00:40:06,040
+我还要再讲一件事。
+I want one more thing.
+
+764
+00:40:06,080 --> 00:40:09,960
+我得讲讲当物体包含
+大量组成部分时会怎样。
+I have to talk about what happens
+when there is a large number of parts.
+
+765
+00:40:10,000 --> 00:40:14,376
+就像我刚才抛到空中的
+那个由好多块组成的怪东西。
+When an object is made like that
+nutty thing that I threw up of pieces.
+
+766
+00:40:16,217 --> 00:40:18,272
+对于整堆碎片，这都成立。
+All over the whole lot
+of pieces, that is sound.
+
+767
+00:40:19,410 --> 00:40:21,382
+当一个物体由许多部分组成时，
+When an object is made
+of a whole lot of pieces,
+
+768
+00:40:22,000 --> 00:40:24,485
+有很多力作用在许多部分上。
+there is a whole lot of forces
+acting and a lot of parts.
+
+769
+00:40:25,516 --> 00:40:27,090
+当然，我们就能推导出，
+Now we would be able to deduce, of course,
+
+770
+00:40:27,130 --> 00:40:29,960
+绕任意轴作用在第 i 个
+质点上的力矩——
+that around any axis to
+torque on the i-th particle,
+
+771
+00:40:30,000 --> 00:40:31,590
+也就是第 i 个质点所受的力
+which you know is the force on the i-th
+
+772
+00:40:31,630 --> 00:40:33,960
+乘以那个外力的力臂——
+particle times the lever
+arm of that force outside,
+
+773
+00:40:34,000 --> 00:40:39,960
+等于第 i 个质点角动量的变化率。
+is equal to the rate of change of the
+angular momentum of the i-th particle.
+
+774
+00:40:40,000 --> 00:40:41,490
+而第 i 个质点的角动量
+等于第 i 个质点的动量
+And the angular momentum of the
+i-th particle is the momentum of
+
+775
+00:40:41,530 --> 00:40:45,843
+乘以径向距离、切向分量等等。
+the i-th particle times its radial
+distance, tangential component and so on.
+
+776
+00:40:47,126 --> 00:40:48,126
+所以这是成立的。
+So this is true.
+
+777
+00:40:48,665 --> 00:40:50,960
+但现在假设我们把所有质点加起来，
+But now suppose we add it for
+all the particles together
+
+778
+00:40:51,000 --> 00:40:53,960
+称之为总力矩。
+and call it the total torque.
+
+779
+00:40:54,000 --> 00:40:59,960
+那它就等于所有质点的
+L_i 之和的变化率。
+Then this will be the rate of change
+of the sum of all the particles l i.
+
+780
+00:41:00,000 --> 00:41:02,960
+这就定义了一个新量，
+我们称之为总 L，
+And that defines a new thing
+which we'll call total l,
+
+781
+00:41:03,000 --> 00:41:06,781
+或简称为 L，即总角动量。
+or just l, the total angular momentum.
+
+782
+00:41:07,387 --> 00:41:10,000
+我们知道物体的总动量
+是各部分动量之和。
+We know about total momentum of an
+object is the sum of all the parts.
+
+783
+00:41:10,150 --> 00:41:11,750
+同样，总角动量也是
+And so the total angular momentum of the
+
+784
+00:41:11,790 --> 00:41:13,960
+所有部分角动量的总和。
+sum of the angular
+momentum of all the parts.
+
+785
+00:41:14,000 --> 00:41:17,646
+于是，总 L 的变化率
+Now, the rate of change of the total l
+
+786
+00:41:20,810 --> 00:41:22,000
+就等于总力矩。
+then is the total torque.
+
+787
+00:41:22,040 --> 00:41:23,960
+嗯，总力矩是个很复杂的东西。
+Well, the total torque
+is a complicated thing.
+
+788
+00:41:24,000 --> 00:41:28,000
+里面有各种内力作用，
+各种力，乱七八糟的。
+There's all those internal actions and
+all these forces and everything else.
+
+789
+00:41:29,659 --> 00:41:33,027
+但如果按牛顿的作用力与
+反作用力定律来说，
+But if we take Newton's law of
+action and reaction to say this,
+
+790
+00:41:34,230 --> 00:41:35,975
+作用力与反作用力大小相等，
+that the action and reaction are equal
+
+791
+00:41:36,999 --> 00:41:40,000
+方向相反且沿同一条直线，
+and directed exactly
+opposite along the same line,
+
+792
+00:41:40,527 --> 00:41:46,000
+他就是这么说的，
+就算没说也该这么说。
+which is what he said or
+should have said if he didn't.
+
+793
+00:41:46,060 --> 00:41:48,832
+其实我在牛顿著作里没找到这句。
+I haven't been able to find
+it in Newton, actually.
+
+794
+00:41:49,761 --> 00:41:50,960
+但他某处暗中默认了这一点。
+But he somewhere tacitly assumes it.
+
+795
+00:41:51,000 --> 00:41:52,000
+换句话说，
+In other words,
+
+796
+00:41:52,040 --> 00:41:56,250
+如果两质点间的力
+不仅大小相等、方向相反，
+if between two particles the forces
+are not only equal but opposite,
+
+797
+00:41:56,290 --> 00:41:57,928
+还沿着同一条直线，
+they'll be directed along the same line.
+
+798
+00:41:58,443 --> 00:42:00,145
+看，这种就不满足条件。
+See, this doesn't satisfy the condition.
+
+799
+00:42:01,140 --> 00:42:02,777
+那其实不满足作用反作用规律。
+That's not actually equal reaction.
+
+800
+00:42:03,567 --> 00:42:04,960
+它们必须沿着同一条直线。
+They have to be directed in the same line.
+
+801
+00:42:05,000 --> 00:42:10,250
+那么这两个力矩，即这个对那个
+产生的力矩和那个对这个产生的，
+Then the two torques, the torque on this
+object produced by that and the torque of
+
+802
+00:42:10,290 --> 00:42:12,960
+就会大小相等、方向相反，
+that object produced on this
+will be equal and opposite
+
+803
+00:42:13,733 --> 00:42:16,620
+因为它们对任意轴的力臂相等。
+because the leather arms
+from any axis are equal.
+
+804
+00:42:18,160 --> 00:42:19,575
+所以力矩就相互抵消了。
+So that torques balance out.
+
+805
+00:42:20,553 --> 00:42:22,354
+内力矩相互抵消了。
+Internal torques balance out.
+
+806
+00:42:23,252 --> 00:42:25,109
+于是我们得到了一个了不起的定理：
+And so we have the remarkable theorem
+
+807
+00:42:25,860 --> 00:42:26,980
+总角动量的变化率
+that the rate of change of the total
+
+808
+00:42:27,020 --> 00:42:30,960
+只等于外力矩。
+angular momentum is only
+equal to the external torque.
+
+809
+00:42:31,000 --> 00:42:32,000
+搞定。
+There.
+
+810
+00:42:32,040 --> 00:42:34,000
+现在总算有进展了。
+因为我们需要的，
+Now we're getting somewhere.
+Because what we need, of course,
+
+811
+00:42:34,040 --> 00:42:37,930
+是一个针对大物体的定理，
+让我们不必去管内部构造。
+is a theorem for big objects that we don't
+have to look at the internal machinery.
+
+812
+00:42:38,657 --> 00:42:40,110
+这就是大物体的定理：
+And here's a theorem for big objects
+
+813
+00:42:40,150 --> 00:42:43,485
+外力矩等于总角动量的变化率。
+that the external torque is the rate of
+change of the total angular momentum.
+
+814
+00:42:45,625 --> 00:42:48,990
+现在我想试着演示一下这些东西。
+Now I'd like to try to
+demonstrate some of these things.
+
+815
+00:42:49,773 --> 00:42:51,000
+我猜现在还不到演示的时候。
+I guess I'm not supposed to yet.
+
+816
+00:42:51,150 --> 00:42:52,676
+我还得先证明另一件事。
+I have to prove something else.
+
+817
+00:42:56,087 --> 00:42:58,204
+时间快不够了，但我尽量。
+And the time is running out, but I'll try.
+
+818
+00:43:01,091 --> 00:43:03,960
+我们需要处理的一个重要情况，
+One case of importance
+that we have to work with
+
+819
+00:43:04,000 --> 00:43:07,960
+是求刚体的总角动量——
+is to find the total angular
+momentum for a rigid object
+
+820
+00:43:08,000 --> 00:43:11,535
+也就是一个形状固定、
+只是在转动的物体。
+that is an object of a definite
+shape that's just turning around.
+
+821
+00:43:12,408 --> 00:43:16,115
+假设有个几何尺寸固定的物体，
+Suppose that there's an object that's
+fixed in its dimensions in geometry,
+
+822
+00:43:16,564 --> 00:43:18,093
+正在绕轴转动。
+which is rotating around.
+
+823
+00:43:19,041 --> 00:43:20,860
+于是物体的各个部分
+So that there are various parts of the
+
+824
+00:43:20,900 --> 00:43:23,298
+彼此之间保持着相同的相对位置。
+object bear with one another
+all the same relationship.
+
+825
+00:43:24,513 --> 00:43:27,949
+现在我们来求所有部分的总角动量。
+Now let's try to find the total
+angular momentum of all the parts.
+
+826
+00:43:30,406 --> 00:43:35,790
+如果其中一个质点质量为 m_i，
+位置在 (x_i, y_i)，
+If the mass of one of the objects is m i
+and its position is locations at x i y i,
+
+827
+00:43:36,567 --> 00:43:39,553
+那么问题就是求出它的角动量。
+then the problem is to find
+the angular momentum of that.
+
+828
+00:43:40,005 --> 00:43:42,000
+因为总角动量就是它们的总和。
+Because the total angular
+momentum is the sum of them all.
+
+829
+00:43:42,808 --> 00:43:44,564
+第 i 个质点的角动量
+The angular momentum of the i-th one
+
+830
+00:43:45,214 --> 00:43:49,442
+等于它的动量——不对，是质量
+will be the momentum, the mass rather,
+
+831
+00:43:51,100 --> 00:43:56,260
+乘以第 i 个的 y 方向速度——
+哦，再乘以——
+times the velocity in the y direction
+of the i-th, of the, oh, multiplied by,
+
+832
+00:43:56,300 --> 00:44:02,127
+抱歉，是 x 乘质量乘 y 方向速度，
+excuse me, it's x times the mass times
+the velocity in the y direction minus
+
+833
+00:44:03,038 --> 00:44:09,000
+减去 y 乘质量乘第 i 个质点的
+x 方向速度。
+y times the mass times the velocity in
+the x direction of the i-th particle.
+
+834
+00:44:09,150 --> 00:44:12,074
+这和我们上面写的式子完全一样。
+That's just the same thing we set up here.
+
+835
+00:44:14,084 --> 00:44:16,090
+至于速度，我们刚才在黑板上算过，
+But the velocities we had
+worked out on a blackboard,
+
+836
+00:44:16,130 --> 00:44:18,870
+现在找不着了——不，在这儿呢。
+which is now lost, like, no, it's here.
+
+837
+00:44:19,000 --> 00:44:20,000
+乖，别动。
+Down, boy.
+
+838
+00:44:20,040 --> 00:44:23,583
+x 方向的速度是 -yω。
+Here's the velocity in the
+x direction minus y omega.
+
+839
+00:44:24,116 --> 00:44:27,915
+所以这一项就是 -y_i ω。
+So this thing is minus y i omega.
+
+840
+00:44:28,855 --> 00:44:32,423
+而转动时 y 方向的速度是 xω。
+And this one in turning the velocity
+in the y direction is x omega.
+
+841
+00:44:33,476 --> 00:44:36,940
+因此，我们得出
+And therefore, we find out
+
+842
+00:44:36,980 --> 00:44:40,010
+这等于 m_i 乘以
+that this is m i times x
+
+843
+00:44:40,050 --> 00:44:45,960
+(x_i² + y_i²) 再乘以 ω。
+i squared plus y i squared times omega.
+
+844
+00:44:46,000 --> 00:44:49,960
+也就是说，对做圆周运动的物体，
+That is, for an object
+going around in a circle,
+
+845
+00:44:50,000 --> 00:44:52,150
+角动量等于质量乘以
+the angular momentum is the mass times the
+
+846
+00:44:52,190 --> 00:44:54,626
+到转轴距离的平方再乘以 ω。
+square of the distance
+from this axis times omega.
+
+847
+00:44:55,482 --> 00:44:57,850
+如果刚体里有很多质点一起转动，
+And if there's a lot of objects
+going around in a solid body
+
+848
+00:44:57,890 --> 00:45:00,045
+它们都有相同的 ω，
+so they all have the same omega,
+
+849
+00:45:01,716 --> 00:45:04,030
+那么把这个式子加起来，
+then by adding this equation,
+
+850
+00:45:04,070 --> 00:45:05,779
+我们就发现可以写成
+we find that we can write
+
+851
+00:45:06,185 --> 00:45:10,856
+角动量等于某个量乘以 ω。
+that the angular momentum is equal
+to something or other times omega.
+
+852
+00:45:11,972 --> 00:45:13,130
+而那个“某个量”
+And the something
+
+853
+00:45:13,170 --> 00:45:17,980
+就是所有质点的
+or other is the sum for
+all of the particles
+
+854
+00:45:18,020 --> 00:45:20,288
+各自质量乘以
+of the mass of each times the
+
+855
+00:45:21,520 --> 00:45:26,000
+到转轴距离平方的总和。
+square of the distance from the axis.
+
+856
+00:45:26,150 --> 00:45:30,200
+这正是“动量等于质量乘速度”
+So this is the analog of the law
+
+857
+00:45:30,295 --> 00:45:35,315
+这一规律的对应形式。
+that momentum is mass times velocity.
+
+858
+00:45:36,234 --> 00:45:37,960
+速度被换成了角速度。
+Velocity is replaced by angular velocity.
+
+859
+00:45:38,000 --> 00:45:41,380
+你看，质量被换成了这个新东西，
+And you see the mass is
+replaced by this new thing,
+
+860
+00:45:41,420 --> 00:45:43,960
+我们称之为转动惯量。
+which we call the moment of inertia.
+
+861
+00:45:44,000 --> 00:45:45,000
+为啥叫这名，我也不知道。
+Why, I don't know.
+
+862
+00:45:45,040 --> 00:45:48,000
+这就是与质量相对应的物理量。
+That's the thing that's
+analogous to the mass.
+
+863
+00:45:48,150 --> 00:45:54,050
+它表示物体具有转动的惯性，
+It says that the thing has inertia for
+turning, which depends not for turning,
+
+864
+00:45:54,090 --> 00:45:58,874
+不仅取决于质量，
+还取决于它们离转轴有多远。
+not just on the masses, but on how
+far away they are from the axis.
+
+865
+00:45:59,292 --> 00:46:01,467
+所以如果你拿两个质量相同的物体，
+So that if you take two
+objects of the same mass,
+
+866
+00:46:02,257 --> 00:46:05,130
+把其中一个的质量
+放得离转轴更远，
+and one of them you put the
+masses further away from the axis,
+
+867
+00:46:05,170 --> 00:46:08,806
+它的转动惯性就会更大。
+the inertia for turning will be higher.
+
+868
+00:46:09,554 --> 00:46:11,862
+用这台仪器就能演示这一点。
+And this is demonstrated
+by this piece of equipment.
+
+869
+00:46:12,178 --> 00:46:15,240
+有个重物因为要带动这东西转动，
+There's a weight which is
+kept from going down too fast
+
+870
+00:46:15,280 --> 00:46:17,708
+所以不会下落得太快。
+because it has to turn this thing around.
+
+871
+00:46:18,087 --> 00:46:21,741
+但你看它加速得有多快。
+But you see how fast the thing speeds up.
+
+872
+00:46:22,655 --> 00:46:25,385
+接下来，我不改变任何砝码的重量。
+Now the next time, I'm not going
+to change anybody's weight.
+
+873
+00:46:26,073 --> 00:46:27,299
+所有砝码的重量都一样。
+All the weights will be the same.
+
+874
+00:46:28,000 --> 00:46:31,210
+我唯一要改变的
+And the only thing I'm
+going to change is the
+
+875
+00:46:31,250 --> 00:46:34,578
+是通过改变离轴距离
+来改变转动惯量。
+moment of inertia by changing
+the distance away from the axis.
+
+876
+00:46:35,600 --> 00:46:37,702
+你们刚才看到它加速得多快了。
+And you saw how fast it
+speeded up that time.
+
+877
+00:46:40,247 --> 00:46:43,033
+现在我们把同样的装置放到外侧，
+And now we'll take the
+same proposition out here,
+
+878
+00:46:44,248 --> 00:46:47,466
+让两个重物离转轴远得多，
+where the two masses are much
+further away from the axis,
+
+879
+00:46:48,140 --> 00:46:51,960
+这样随距离平方增大的惯性
+就会大得多。
+so that the inertia, which goes as a
+square of the distance, is much higher.
+
+880
+00:46:52,000 --> 00:46:55,620
+于是你看，它启动起来
+比刚才慢得多，
+Then you see that it starts up
+much slower than it did before
+
+881
+00:46:55,660 --> 00:46:58,646
+因为它抵抗转动的惯性大得多。
+because it has a lot more
+inertia against turning.
+
+882
+00:46:59,149 --> 00:47:02,180
+转动惯量就是抵抗转动的惯性。
+A moment of inertia is
+inertia against turning
+
+883
+00:47:02,220 --> 00:47:05,000
+它等于所有质量乘以
+and is the sum of the contributions of all
+
+884
+00:47:05,040 --> 00:47:08,578
+各自到转轴距离平方的
+贡献之和。
+the masses times the distance
+squared from the axis.
+
+885
+00:47:09,282 --> 00:47:11,745
+因此，质量和转动惯量之间
+There is therefore one
+very important difference,
+
+886
+00:47:12,414 --> 00:47:16,635
+有一个非常重要的区别，
+而且其实非常有趣。
+which is very delightful in fact,
+between mass and moment of inertia.
+
+887
+00:47:17,405 --> 00:47:19,527
+物体的质量永远不会改变。
+The mass of an object never changes.
+
+888
+00:47:20,022 --> 00:47:21,960
+但物体的转动惯量
+是可以改变的。
+But the moment of inertia
+of an object can be changed.
+
+889
+00:47:22,000 --> 00:47:26,960
+我是说，我可以先有一个
+转动惯量，然后把身体收拢。
+I mean, I could have a certain moment
+of inertia and then move myself in.
+
+890
+00:47:27,000 --> 00:47:30,960
+比如我张开双臂，把重物
+伸到外侧，再把它们收回来。
+Say my arms are further out, the
+weights are out, I bring the weights in.
+
+891
+00:47:31,000 --> 00:47:32,960
+这样改变的是距离的平方，
+而不是质量。
+Then they change the square
+of the distance, not the mass.
+
+892
+00:47:33,000 --> 00:47:35,000
+我改变了转动惯量。
+I change the moment of inertia.
+
+893
+00:47:35,150 --> 00:47:38,157
+于是，各种奇妙的事情
+就会随之发生。
+And therefore, all kinds of
+wonderful things will happen.
+
+894
+00:47:39,934 --> 00:47:43,161
+比方说，我们来考虑一下
+For example, let's consider the law of
+
+895
+00:47:44,454 --> 00:47:49,960
+在这样一种情况下
+角动量守恒定律的表现：
+the conservation of angular
+momentum in a circumstance
+
+896
+00:47:50,000 --> 00:47:55,000
+物体的转动惯量
+从一个值变成另一个值。
+where a thing changes its moment of
+inertia from one value to another.
+
+897
+00:47:55,740 --> 00:48:00,250
+在没有外力矩的情况下，
+也就是说如果力矩为零，
+And then under circumstances where there
+are no torques, if the torque is zero,
+
+898
+00:48:00,290 --> 00:48:02,751
+我指的是外力矩为零，
+that's the external torque, I mean,
+
+899
+00:48:03,284 --> 00:48:05,890
+外力矩等于总角动量的
+变化率。
+is the rate of change of
+the total angular momentum.
+
+900
+00:48:06,278 --> 00:48:09,972
+也就是转动惯量乘以
+欧米伽的变化率。
+That's the rate of change of the
+moment of inertia times omega.
+
+901
+00:48:12,097 --> 00:48:14,860
+假设我取两个状态，
+物体一直在旋转，
+Suppose I take two circumstances
+where a thing is going around,
+
+902
+00:48:14,900 --> 00:48:16,920
+始终没有任何外力矩作用。
+there's never any external torque going.
+
+903
+00:48:17,340 --> 00:48:19,160
+在某个初始状态下，
+At a certain initial condition,
+
+904
+00:48:19,200 --> 00:48:21,590
+它以很大的转动惯量
+it's going around with a big moment of
+
+905
+00:48:21,630 --> 00:48:24,106
+和很低的角速度
+欧米伽 1 转动。
+inertia at a low angular
+velocity, omega 1.
+
+906
+00:48:25,000 --> 00:48:26,000
+这就是它的角动量。
+That's the angular momentum.
+
+907
+00:48:26,040 --> 00:48:30,260
+然后我通过把身体收拢，
+改变了转动惯量。
+And then I change the moment of inertia
+by pulling myself together, say.
+
+908
+00:48:31,434 --> 00:48:34,000
+那么这个乘积
+必须保持不变，
+Then this product, which
+has to stay the same
+
+909
+00:48:34,040 --> 00:48:37,670
+因为总角动量
+必须保持不变。
+because the total angular
+momentum has to stay the same.
+
+910
+00:48:38,238 --> 00:48:41,171
+所以等这一切结束，
+我改变了转动惯量之后，
+So after the ball is over,
+after I've changed my inertia,
+
+911
+00:48:42,332 --> 00:48:46,650
+我有了新的 I2，就必须有
+新的欧米伽 2 让两者相等。
+I will have I2 and I have to have a new
+omega 2 so that these two are equal.
+
+912
+00:48:47,150 --> 00:48:52,924
+因此，如果我减小转动惯量，
+就必须增大角速度。
+Thus, if I reduce the moment of inertia,
+I have to increase the angular velocity.
+
+913
+00:48:53,485 --> 00:48:56,818
+所以我们这里有一张小转台，
+一张可以坐的椅子，
+And so we've got a little table
+here to sit on, a chair to sit on,
+
+914
+00:48:57,889 --> 00:48:58,889
+它的特点是
+which has the feature
+
+915
+00:48:59,423 --> 00:49:02,960
+绕竖直轴几乎没有摩擦力，
+因此无法施加力矩。
+that no torque can be exerted
+around the vertical axis
+
+916
+00:49:03,000 --> 00:49:04,526
+因为它几乎是无摩擦的。
+because it's frictionless nearly.
+
+917
+00:49:05,608 --> 00:49:09,219
+我打算先给自己增加
+很大的转动惯量，办法是
+And I'm going to start out and give myself
+a lot of moment of inertia by taking,
+
+918
+00:49:09,665 --> 00:49:13,000
+除了我本身的转动惯量，
+再加上这两个重物的——
+beside my own moment of inertia, the
+moment of inertia these two weights--
+
+919
+00:49:13,070 --> 00:49:15,960
+我举不了太久——
+把它们向外伸直举着。
+I can't hold them out
+very long-- held out.
+
+920
+00:49:16,000 --> 00:49:17,508
+这样我就有很大的转动惯量。
+So I have a big moment of inertia.
+
+921
+00:49:18,128 --> 00:49:20,960
+然后我把两个重物收回来，
+减小我的转动惯量。
+Then I pull the two weights in, and
+I'll reduce my moment of inertia.
+
+922
+00:49:21,000 --> 00:49:23,981
+当然，理论告诉我们
+我会转得更快。
+And, of course, the theory
+says I'll go around faster.
+
+923
+00:49:25,467 --> 00:49:29,000
+我们来看看是不是真的这样。
+So we'll see if it's true.
+
+924
+00:49:29,414 --> 00:49:32,960
+要是转得太快，我会摔倒。
+If I go around too fast, I fall over.
+
+925
+00:49:33,000 --> 00:49:36,960
+好，我把重物伸到外侧，
+然后开始转起来。
+So I put the weights out here,
+and I start to go around.
+
+926
+00:49:37,000 --> 00:49:38,000
+接着我把它们收回来。
+And then I pull them in.
+
+927
+00:49:38,040 --> 00:49:39,040
+你们看，我确实转得更快了。
+You see, and I do go faster.
+
+928
+00:49:39,080 --> 00:49:43,000
+转动惯量小时我就慢下来，
+转动惯量大时就加快。
+And then I slow up when I go to a low
+moment of inertia and speed up at high.
+
+929
+00:49:43,122 --> 00:49:44,122
+好的。
+All right.
+
+930
+00:49:44,162 --> 00:49:45,960
+课还没讲完呢。
+课还没讲完。
+The lecture isn't over yet.
+Lecture isn't over yet.
+
+931
+00:49:46,000 --> 00:49:47,000
+课还没讲完。
+Lecture isn't over yet.
+
+932
+00:49:47,040 --> 00:49:49,000
+不过，其实也算讲完了。
+还有一个要点我想——
+However, it really is over.
+There's another point that I--
+
+933
+00:49:49,040 --> 00:49:50,510
+还有一件小事我想
+there's another little thing I
+
+934
+00:49:50,550 --> 00:49:52,820
+跟你们
+want to
+
+935
+00:49:52,860 --> 00:49:58,960
+说一说。
+tell you about.
+
+936
+00:49:59,000 --> 00:50:04,410
+这事关——是这样的，
+我迄今给你们讲的所有课，
+This has to do-- this is-- all the
+lectures I've been giving you so far are,
+
+937
+00:50:04,450 --> 00:50:06,000
+就我能力所及，全都是真的。
+as best of my ability, all true.
+
+938
+00:50:06,150 --> 00:50:10,960
+接下来我要说的东西
+可能是真的，也可能不是。
+What I have to-- what I have to
+say now may or may not be true.
+
+939
+00:50:11,000 --> 00:50:12,960
+这得靠你们自己去判断。
+It's up to you to figure out.
+
+940
+00:50:13,000 --> 00:50:15,960
+我要你们集中全部注意力，
+I want you to pay strict attention
+
+941
+00:50:16,000 --> 00:50:18,431
+用上你们作为科学家的
+全部观察力，
+and use all your powers
+of observation as a
+
+942
+00:50:19,166 --> 00:50:21,960
+去推敲这里面
+到底在搞什么名堂。
+scientist to deduce what
+the hell is going on.
+
+943
+00:50:22,000 --> 00:50:27,250
+事情是这样的，
+有个得克萨斯州的人——
+Now, what happened was
+that some man from Texas--
+
+944
+00:50:27,290 --> 00:50:28,960
+我总是收到各种信。
+always getting letters.
+
+945
+00:50:29,000 --> 00:50:33,000
+这位得州老兄来信说，
+他发明了一个装置。
+And this guy from Texas sends a
+letter that he's got a device.
+
+946
+00:50:33,120 --> 00:50:36,406
+其实，有一次我去其中一栋
+学生宿舍吃饭时，
+In fact, some of the fellows
+showed me one similar gadget in a--
+
+947
+00:50:37,257 --> 00:50:38,960
+有几个小伙子就给我看过
+一个类似的小玩意。
+when I went to eat at one
+of the houses one time.
+
+948
+00:50:39,000 --> 00:50:42,961
+它能靠自己
+把自己提起来。
+It's got a device for lifting
+itself up by its own bootstraps.
+
+949
+00:50:44,357 --> 00:50:46,884
+他解释说，这东西
+对火箭飞船会非常有用。
+So I explained that-- so it would be
+very useful, you see, for rocket ships.
+
+950
+00:50:47,000 --> 00:50:48,000
+你把它装进火箭里，
+You put it in the rocket.
+
+951
+00:50:48,040 --> 00:50:49,960
+根本不用往后喷任何东西，
+You don't have to spit
+anything out the back.
+
+952
+00:50:50,000 --> 00:50:52,497
+它就能直接推动火箭前进。
+It just drives the rocket forward, see.
+
+953
+00:50:53,062 --> 00:50:56,101
+于是我给他解释了
+守恒定律——我是说，
+So I explain about the
+conservation of-- I mean,
+
+954
+00:50:56,490 --> 00:50:57,950
+质心定理
+the center of gravity theorem
+
+955
+00:50:57,990 --> 00:51:00,810
+以及动量守恒之类的道理。
+and the conservation of
+momentum and God knows what.
+
+956
+00:51:01,216 --> 00:51:03,888
+结果他回信把我们这些
+搞学术的人数落了一顿。
+And he just writes back something
+about you academic people.
+
+957
+00:51:04,190 --> 00:51:05,960
+说你们对自己的定理
+和理论太笃定了，
+You're so sure of your
+theorems and all this stuff.
+
+958
+00:51:06,000 --> 00:51:07,894
+从来不肯看看真实的设计。
+You never look at the real design.
+
+959
+00:51:08,529 --> 00:51:09,842
+而且，这家伙管它叫
+Furthermore, the guy calls it the
+
+960
+00:51:10,741 --> 00:51:14,130
+“伟大自推进机器”，
+而且全是大写字母——
+great self-propelling machine
+with capital letters--
+
+961
+00:51:14,170 --> 00:51:16,960
+大写 G、大写 S、
+大写 P、大写 M。
+capital G, capital S,
+capital P, capital M.
+
+962
+00:51:17,000 --> 00:51:20,000
+就是“伟大自推进机器”。
+So it's the great self-propelling machine.
+
+963
+00:51:20,150 --> 00:51:23,950
+好吧，反正我和这位
+“伟大发明家”——大写 G，
+Well, anyway, this great
+inventor-- capital G,
+
+964
+00:51:23,990 --> 00:51:27,960
+大写 I——来来回回
+通了好几封信。
+capital I-- we had several
+letters back and forth.
+
+965
+00:51:28,000 --> 00:51:29,000
+但完全谈不到一块去。
+And it's getting nowhere.
+
+966
+00:51:29,040 --> 00:51:30,960
+我一直跟他说，
+这东西无论如何行不通。
+And I'm telling him, anyway,
+it isn't going to work.
+
+967
+00:51:31,000 --> 00:51:32,707
+他说，那你们最好造一个。
+And he says, well, you better build it.
+
+968
+00:51:33,000 --> 00:51:34,000
+我可不想造这玩意。
+And I don't want to build it.
+
+969
+00:51:34,040 --> 00:51:35,907
+不过你们也知道这种事。
+But you know how those things are.
+
+970
+00:51:36,328 --> 00:51:38,000
+他在那边是搞石油的，
+He's in oil over there.
+
+971
+00:51:38,040 --> 00:51:39,040
+认识石油界的大人物。
+He knows somebody in oil.
+
+972
+00:51:39,080 --> 00:51:40,960
+这事就这么绕了一圈，
+And it works its way around.
+
+973
+00:51:41,000 --> 00:51:43,960
+最后通过校董会传话过来，
+说最好还是造一个，
+It comes through the trustees
+that it would be a good idea
+
+974
+00:51:44,000 --> 00:51:47,610
+好向大家证明这人的东西
+其实根本不管用。
+if we did show this guy's thing
+up that it didn't really work.
+
+975
+00:51:48,349 --> 00:51:51,000
+所以我们只好把它造了出来。
+And so we had to make the thing.
+
+976
+00:51:51,470 --> 00:51:53,960
+于是查理·安德斯
+在迈耶的指导下，
+So Charlie Anders, under
+the direction of Mayer,
+
+977
+00:51:54,000 --> 00:51:57,130
+严格按照规格，
+照着那人寄来的图纸，
+built this thing in exact specifications,
+
+978
+00:51:57,170 --> 00:51:58,960
+把这东西造了出来。
+according to the drawings
+that this man sent.
+
+979
+00:51:59,000 --> 00:52:01,960
+就这样，我们造出了
+这个自推进——
+And so we have built
+this self-propelling--
+
+980
+00:52:02,000 --> 00:52:08,000
+伟大自推进机器，
+现在就把它搬上来。
+the great self-propelling
+machine, which we'll bring up.
+
+981
+00:52:14,000 --> 00:52:15,000
+就是这台机器。
+That's the machine.
+
+982
+00:52:15,040 --> 00:52:16,960
+你们来猜猜里面装了什么。
+You'll figure out what's in it.
+
+983
+00:52:17,000 --> 00:52:18,000
+听见声音了吗？
+Hear it?
+
+984
+00:52:18,040 --> 00:52:20,000
+哦，等等，我们还得装完。
+Oh, wait. We have to finish it.
+
+985
+00:52:20,090 --> 00:52:21,090
+它还需要组装一下。
+It has to be assembled.
+
+986
+00:52:31,000 --> 00:52:33,000
+设计图上就是这么画的。
+That's what the design indicated.
+
+987
+00:52:35,000 --> 00:52:36,000
+好的。
+All right.
+
+988
+00:52:36,040 --> 00:52:37,040
+你拿着它。
+You take it.
+
+989
+00:52:37,080 --> 00:52:39,000
+我来拿。现在小心点。
+I'll take it. So take it easy now.
+
+990
+00:52:39,040 --> 00:52:40,040
+拿稳了，轻点。
+Handle it light now.
+
+991
+00:52:41,070 --> 00:52:42,070
+控制好它。
+Control it.
+
+992
+00:52:43,376 --> 00:52:45,539
+现在我站到这上面，
+给你们演示它怎么推进我。
+So I get on here and I show
+you that it propels me.
+
+993
+00:52:49,130 --> 00:52:51,960
+我往这边转它，
+你们看，它就带着我转起来。
+If I turn it this way, it
+makes me go around, you see.
+
+994
+00:52:52,000 --> 00:52:53,000
+如果我停下，它就停下。
+And if I stop, it stops.
+
+995
+00:52:53,040 --> 00:52:55,960
+如果我再往这边转，
+它又带着我转起来了。
+And if I turn it this way,
+it makes me go around again.
+
+996
+00:52:56,000 --> 00:52:57,960
+现在你们可能不相信。
+Now, you may not believe this.
+
+997
+00:52:58,000 --> 00:53:01,960
+你们可能觉得这些
+傻乎乎的翅片根本没用。
+You may think that these silly fins that
+you see here have nothing to do with it.
+
+998
+00:53:02,000 --> 00:53:03,000
+慢点。
+Take it easy.
+
+999
+00:53:03,040 --> 00:53:05,000
+慢点。我们把这些翅片
+换个方向装。
+Take it easy. So we'll
+turn the fins around.
+
+1000
+00:53:05,040 --> 00:53:07,986
+我们把它们从前面拆下来，
+We'll take them off the front
+
+1001
+00:53:08,263 --> 00:53:11,590
+装到
+and put them
+
+1002
+00:53:11,630 --> 00:53:15,960
+后面去。
+on the back.
+
+1003
+00:53:16,000 --> 00:53:17,000
+顺便一提，看看这设计。
+Incidentally, look at the design of this.
+
+1004
+00:53:17,150 --> 00:53:19,960
+查理·安德斯真是位
+手艺精湛的机械师。
+But Charlie Enders is
+an excellent machinist.
+
+1005
+00:53:20,000 --> 00:53:23,960
+嘿，这上面的条纹
+都快蹭掉了。
+So we-- hey, the stripes
+are coming off here.
+
+1006
+00:53:24,000 --> 00:53:27,000
+好，我们把它装到后面。
+So we put it on the back.
+
+1007
+00:53:27,520 --> 00:53:31,960
+按理说，现在效果
+应该正好反过来才对。
+And, of course, it ought to
+be the other way around now.
+
+1008
+00:53:32,000 --> 00:53:33,000
+不过我们走着瞧。
+But we'll see.
+
+1009
+00:53:33,373 --> 00:53:35,000
+真正起作用的就是这些翅片。
+It's really the fins that do it.
+
+1010
+00:53:39,000 --> 00:53:41,000
+这玩意还真挺难驾驭的。
+It's a hard thing to handle here.
+
+1011
+00:53:42,406 --> 00:53:43,960
+哦，又转起来了。
+Oh, there it goes.
+
+1012
+00:53:44,000 --> 00:53:45,000
+还是同样的翅片。
+It's the same fins.
+
+1013
+00:53:45,040 --> 00:53:46,960
+我看你们现在笑不出来了吧。
+I see the laughter isn't so great now.
+
+1014
+00:53:47,000 --> 00:53:48,000
+你们真的开始发愁了。
+You're really worried about that.
+
+1015
+00:53:51,150 --> 00:53:53,960
+我们试着估算了一下这个力。
+Now, we tried to estimate the force.
+
+1016
+00:53:54,000 --> 00:53:56,870
+那人说他的机器
+能产生自身重量 80% 的推力。
+The man said his machine
+gave 80% of its weight.
+
+1017
+00:53:57,160 --> 00:53:59,960
+这台看起来大概只有
+百分之五六十左右。
+This seems to be more like
+60 or 50 or something.
+
+1018
+00:54:00,000 --> 00:54:01,960
+好了，你拿住了吗？
+And so we-- have you got it?
+
+1019
+00:54:02,000 --> 00:54:03,960
+是不是——哦。
+Is it-- oh.
+
+1020
+00:54:04,000 --> 00:54:05,000
+好的。
+All right.
+
+1021
+00:54:05,040 --> 00:54:07,000
+瞧，它能把自己撑起来。
+There. You see, it holds itself up.
+
+1022
+00:54:07,040 --> 00:54:08,040
+它真的管用。
+It really works.
+
+1023
+00:54:09,000 --> 00:54:11,000
+嗯，你们还想要求什么呢？
+Well, I mean, what else do you want?
+
+1024
+00:54:13,000 --> 00:54:14,000
+就是有点难保持平衡。
+It's hard to balance it.
+
+1025
+00:54:21,150 --> 00:54:25,760
+现在，你们的任务就是
+Now, your problem is to
+
+1026
+00:54:25,800 --> 00:54:29,000
+弄清楚那个盒子里有什么。
+figure out what's in that box.
+
+1027
+00:54:31,000 --> 00:54:33,000
+我们不会告诉你们里面是什么。
+We won't tell you what's in the box.
+
+1028
+00:54:34,000 --> 00:54:37,960
+但我们完全允许你们
+随便去研究它。
+But you'll have all the
+permission you want to study.
+
+1029
+00:54:38,000 --> 00:54:39,000
+太棒了。
+It's great.
+
+1030
+00:54:39,040 --> 00:54:45,000
+你们可以把这些翅片拿去
+仔细研究，看它怎么工作的。
+You'll have these fins for careful study
+if you want to figure out how it works.
+
+1031
+00:54:46,000 --> 00:54:47,000
+非常感谢。
+Thank you very much.
+
+1032
+00:54:51,000 --> 00:54:52,000
+谢谢。
+Thank you.
+
+1033
+00:54:52,040 --> 00:54:54,000
+谢谢，谢谢。
+Thank you. Thank you.
+
+1034
+00:54:54,040 --> 00:54:55,040
+谢谢。
+Thank you.
+
+1035
+00:55:02,000 --> 00:55:03,000
+哦，这就对了。
+Oh, there you go.
+
+1036
+00:55:05,000 --> 00:55:06,000
+稍等一下。
+Hold on a second.
+
+1037
+00:55:06,040 --> 00:55:07,960
+稍等一下。稍等一下。
+Hold on a second. Hold on a second.
+
+1038
+00:55:08,000 --> 00:55:09,000
+稍等一下。
+Hold on a second.
+
+1039
+00:55:09,040 --> 00:55:11,000
+哦，对。哦，对。
+Oh, yeah. Oh, yeah.
+
+1040
+00:55:12,000 --> 00:55:13,960
+听着，那机器很精密的。
+Listen, that's a delicate machine.
+
+1041
+00:55:14,000 --> 00:55:15,000
+现在把它放下来。
+Now, put that down.
+
+1042
+00:55:15,040 --> 00:55:17,000
+什么？这主意不错。
+What? That's an idea.
+
+1043
+00:55:17,040 --> 00:55:18,040
+嗯，那是——
+Well, that's--
+
+1044
+00:55:21,000 --> 00:55:22,000
+什么？
+What?
+
+1045
+00:55:22,040 --> 00:55:23,960
+什么？什么？
+What? What?
+
+1046
+00:55:24,000 --> 00:55:25,000
+什么？
+What?
+
+1047
+00:55:25,040 --> 00:55:26,960
+哎呀，我本来有个问题。
+Oh, my. I had a question.
+
+1048
+00:55:27,000 --> 00:55:28,000
+也许算不上是个问题。
+Maybe it's not a question.
+
+1049
+00:55:28,040 --> 00:55:29,040
+也许我只是随手
+给你们写了个想法。
+Maybe I just was writing
+a thought for you guys.
+
+1050
+00:55:29,455 --> 00:55:30,960
+你怎么得出——哦，Δx 是 0。
+How did you get-- Oh, delta x is O.
+
+1051
+00:55:31,000 --> 00:55:33,000
+不，这一项移到这里，
+No, this one went to here.
+
+1052
+00:55:33,130 --> 00:55:34,130
+那一项移到这里。
+And this one went to here.
+
+1053
+00:55:39,000 --> 00:55:40,000
+哦，就是这样。
+Oh, that's it.
+
+1054
+00:55:40,040 --> 00:55:41,960
+哦，就是这样。就是这样。
+Oh, that's it. Oh, that's it.
+
+1055
+00:55:42,000 --> 00:55:43,000
+哦，就是这样。
+Oh, that's it.
+
+1056
+00:55:43,040 --> 00:55:45,000
+哦，也许算不上是个问题。
+Oh. Maybe it's not a question.
+
+1057
+00:55:45,040 --> 00:55:46,040
+也许我只是随手
+给你们写了个想法。
+Maybe I just was writing
+a thought for you guys.
+
+1058
+00:55:46,080 --> 00:55:47,960
+你怎么得出——哦，Δx 是 0。
+How did you get-- Oh, delta x is O.
+
+1059
+00:55:48,000 --> 00:55:49,960
+不，这一项移到这里，
+No, this one went to here.
+
+1060
+00:55:50,000 --> 00:55:52,960
+那一项移到这里。
+And this one went to here.
+
+1061
+00:55:53,000 --> 00:55:54,000
+Δy 等于 x Δθ。
+Delta y is x delta theta.
+
+1062
+00:55:54,040 --> 00:55:56,000
+仅此而已。哦，就是这样。
+That's all. Oh, that's it.
+
+1063
+00:55:56,040 --> 00:55:57,040
+哦，好吧。
+Oh, okay.
+
+1064
+00:55:57,080 --> 00:55:58,960
+我刚才就是——对。
+That's where I was-- Yeah.
+
+1065
+00:55:59,000 --> 00:56:00,000
+我刚才说的就是这个。
+That's where I was talking about.
+
+1066
+00:56:00,040 --> 00:56:02,000
+对，哦，这有可能。
+Yeah. Oh, that's possible.
+
+1067
+00:56:02,040 --> 00:56:03,960
+你知道盒子里是什么，
+以及到底发生了什么吗？
+Do you know what's in the box
+and exactly what happened?
+
+1068
+00:56:04,000 --> 00:56:05,000
+我明白了。
+I see.
+
+1069
+00:56:05,040 --> 00:56:06,960
+等你弄明白——很棒，迪克。
+Figure it out when you-- Very nice, Dick.
+
+1070
+00:56:07,000 --> 00:56:08,000
+说盒子里装了个迪恩驱动器，
+听起来还挺古怪的。
+Pretty odd to say you have
+a dean drive in the box.
+
+1071
+00:56:08,040 --> 00:56:09,040
+对，对，对。
+Yeah, yeah, yeah.
+
+1072
+00:56:09,080 --> 00:56:10,960
+你就这么安安静静
+躺在那儿，
+And all you do-- You're sitting here
+sitting here sitting here sitting in bed
+
+1073
+00:56:11,000 --> 00:56:12,000
+盒子里装着个迪恩驱动器。
+and a dean drive in the box.
+
+1074
+00:56:12,040 --> 00:56:14,000
+对，对，我明白了。
+Yeah, yeah. I see.
+
+1075
+00:56:14,040 --> 00:56:15,040
+我明白了。
+I see.
+
+1076
+00:56:15,080 --> 00:56:16,960
+等你弄明白——很棒，迪克。
+Figure it out when you-- Very nice, Dick.
+
+1077
+00:56:17,000 --> 00:56:18,000
+说盒子里装了个迪恩驱动器，
+听起来还挺古怪的。
+Pretty odd to say you have a dean
+drive in the box and all you do.
+
+1078
+00:56:18,040 --> 00:56:19,040
+对，对。
+Yeah, yeah.
+
+1079
+00:56:19,080 --> 00:56:20,960
+迪恩驱动器，对，就是这个。
+Dean drive, yeah. That's where I go.
+
+1080
+00:56:21,000 --> 00:56:22,000
+老式的蒸汽喷射器。
+The old steam jet.
+
+1081
+00:56:22,040 --> 00:56:23,960
+迪恩就是那位伟大发明家。
+Dean is the great inventor. Yeah.
+
+1082
+00:56:24,000 --> 00:56:25,000
+伟大发明家，大写 G。
+Great invented the capital G.
+
+1083
+00:56:25,040 --> 00:56:26,960
+对，下次我给你们看
+里面到底是什么。
+Yeah. I'll show you
+what's inside next time.
+
+1084
+00:56:27,000 --> 00:56:28,000
+也许他正要跟我说话呢。
+Maybe he's going to talk to me.
+
+1085
+00:56:28,040 --> 00:56:29,960
+哦，我想问你件事。
+Oh. I wanted to ask you something.
+
+1086
+00:56:30,000 --> 00:56:31,000
+嗯。
+Yeah.
+
+1087
+00:56:31,040 --> 00:56:32,960
+我想问你件事，谢谢。
+I wanted to ask you something. Thank you.
+
+1088
+00:56:33,000 --> 00:56:34,000
+你刚才那个自推进演示不错。
+You had a great self-propelling.
+
+1089
+00:56:34,040 --> 00:56:35,960
+我稍微安静了一点。
+对，对，对。
+I got a little quiet with
+it. Yeah, yeah, yeah, yeah.
+
+1090
+00:56:36,000 --> 00:56:37,000
+直到我把翅片调转方向前，
+一切都挺顺利的。
+It was going all right until
+I turned the fins around.
+
+1091
+00:56:37,040 --> 00:56:39,000
+挺安静的，人们都在问。
+They were quiet, you know. People ask.
+
+1092
+00:56:39,040 --> 00:56:41,960
+你介不介意我们——
+你们想跟我聊什么？
+Do you mind if we-- Do you mind if we--
+What do you guys want to talk to me about?
+
+1093
+00:56:42,000 --> 00:56:43,000
+也许你们想跟我聊聊这个？
+Maybe you guys want to
+talk to me about that?
+
+1094
+00:56:43,040 --> 00:56:44,960
+哦，我想问你件事。
+Oh. I wanted to ask you something.
+
+1095
+00:56:45,000 --> 00:56:46,000
+我想问你件事。
+I wanted to ask you something.
+
+1096
+00:56:46,040 --> 00:56:47,960
+对，我想问你件事，谢谢。
+Yeah, I wanted to ask
+you something. Thank you.
+
+1097
+00:56:48,000 --> 00:56:49,000
+你刚才那个自推进演示不错。
+You had a great self-propelling.
+
+1098
+00:56:49,040 --> 00:56:51,000
+我稍微安静了一点。
+对，对，对。
+I got a little quiet with
+it. Yeah, yeah, yeah.
+
+1099
+00:56:51,040 --> 00:56:53,960
+直到我把翅片调转方向前，
+一切都挺顺利的。
+It was going all right until
+I turned the fins around.
+
+1100
+00:56:54,000 --> 00:56:57,000
+当时挺安静的，你知道。
+They were quiet, you know.
+
+1101
+00:56:57,150 --> 00:57:00,380
+你介不介意我们
+Do you mind if we,
+
+1102
+00:57:00,420 --> 00:57:06,960
+在整理讲义的时候
+把这几个符号改一下？
+in the writing this up,
+change these things here?
+
+1103
+00:57:07,000 --> 00:57:08,000
+什么？
+What?
+
+1104
+00:57:08,040 --> 00:57:09,960
+不知道，我是从书上抄的。
+No idea. I got this out of the book.
+
+1105
+00:57:10,000 --> 00:57:11,000
+哪本书？
+What book?
+
+1106
+00:57:11,040 --> 00:57:12,040
+教材里用的是 L。
+The textbook used L.
+
+1107
+00:57:12,080 --> 00:57:13,960
+我本来打算用 J。
+I was going to use J.
+
+1108
+00:57:14,000 --> 00:57:15,000
+哦，真希望你当初用了 J。
+Oh, I wish you had.
+
+1109
+00:57:15,040 --> 00:57:17,000
+哦，抱歉。对，对。
+Oh, I'm sorry. Yeah, yeah.
+
+1110
+00:57:17,040 --> 00:57:18,960
+我更倾向于管这个叫 L。
+I would prefer to call this L.
+
+1111
+00:57:19,000 --> 00:57:20,000
+哦，不。
+Oh, no.
+
+1112
+00:57:20,040 --> 00:57:21,960
+咱们别那样。
+Let's not do that.
+
+1113
+00:57:22,000 --> 00:57:26,000
+不管怎样，我还是希望
+采用——
+Well, in any case, I would
+like to use what the--
+
+1114
+00:57:26,150 --> 00:57:29,960
+采用 IUPAP 委员会推荐的符号。
+what the IUPAP committee recommended.
+
+1115
+00:57:30,000 --> 00:57:32,960
+哦，他们用的是什么，L 吗？
+Oh, and what is-- what do they use, L?
+
+1116
+00:57:33,000 --> 00:57:34,000
+我想他们用的是 L。
+I think they use L.
+
+1117
+00:57:34,040 --> 00:57:36,960
+那可糟了，因为——
+用 L 不好吗？
+Well, that's bad because
+that-- Is it L bad?
+
+1118
+00:57:37,000 --> 00:57:38,000
+嗯，非常不好。
+Well, it's very bad.
+
+1119
+00:57:38,040 --> 00:57:39,960
+我本该提前问清楚的，
+因为我们把这叫作 L。
+I should have found out
+before because we call this L.
+
+1120
+00:57:40,000 --> 00:57:41,960
+现在这样会把学生搞糊涂的。
+And that's just going
+to throw them off now.
+
+1121
+00:57:42,000 --> 00:57:43,000
+我可以改掉其中一个。
+I can change one of them.
+
+1122
+00:57:43,040 --> 00:57:45,960
+书上——我本来打算叫它 J。
+The book-- I was going to call it J.
+
+1123
+00:57:46,000 --> 00:57:47,000
+对。
+Yeah.
+
+1124
+00:57:47,040 --> 00:57:48,960
+我写笔记时一直用的就是 J。
+And I had written my notes with J.
+
+1125
+00:57:49,000 --> 00:57:50,000
+后来我查了书。
+And I looked in the book.
+
+1126
+00:57:50,040 --> 00:57:51,040
+张力。
+Tension.
+
+1127
+00:57:51,080 --> 00:57:54,000
+嗯，用它表示动能。
+Well, tension for Kennedy Kennedy.
+
+1128
+00:57:54,130 --> 00:57:57,960
+转动刚体时
+你总得用上动能符号。
+You're going to want to have
+Kennedy Kennedy for rotating bodies.
+
+1129
+00:57:58,000 --> 00:57:59,000
+哦。
+Oh.
+
+1130
+00:57:59,040 --> 00:58:00,960
+你总不想满黑板
+到处都写着 KE 吧。
+And you don't want to have
+KE all over the place.
+
+1131
+00:58:01,000 --> 00:58:02,000
+好吧。
+All right.
+
+1132
+00:58:02,040 --> 00:58:05,960
+书里力矩用的是 Tau。
+Well, they use Tau in the book.
+
+1133
+00:58:06,000 --> 00:58:07,960
+嗯，这个我倒不太清楚。
+Well, I don't know about that.
+
+1134
+00:58:08,000 --> 00:58:09,960
+不过那样有什么问题吗？
+But what's wrong with that?
+
+1135
+00:58:10,000 --> 00:58:11,960
+只是我——真不巧——
+Well, it's only that I--unfortunately--
+
+1136
+00:58:12,000 --> 00:58:14,000
+要是你一开始跟我说好，
+本来倒也没什么。
+it would have been all right
+if you had started me on it.
+
+1137
+00:58:14,120 --> 00:58:15,260
+但真不巧我——对，好吧，
+But it's unfortunate that I-- Yeah, well,
+
+1138
+00:58:15,300 --> 00:58:16,960
+早知道我们该早点碰头。
+抱歉。
+I thought we should have got
+together sooner. I'm sorry.
+
+1139
+00:58:17,000 --> 00:58:18,000
+我没考虑到这个问题。
+I didn't think about that problem.
+
+1140
+00:58:18,040 --> 00:58:19,040
+嗯。
+Yeah.
+
+1141
+00:58:20,000 --> 00:58:21,000
+我们回头再接着聊。
+We'll talk some more about it.
+
+1142
+00:58:21,040 --> 00:58:22,920
+不过我觉得也没差太远。对。
+Well, I don't think we're
+so far into it. Yeah.
+
+1143
+00:58:22,960 --> 00:58:23,960
+好的。
+All right.
+
+1144
+00:58:24,000 --> 00:58:26,000
+嗯，嗨，罗布。
+Yeah. Hi, Rob.
+
+1145
+00:58:26,040 --> 00:58:29,960
+关于总角动量 L 的计算，
+你怎么算我刚才说的那个？
+On the calculation of L total, how
+would you calculate what I was?
+
+1146
+00:58:30,000 --> 00:58:33,960
+就是把各质量乘以
+到转轴距离的平方加起来。
+By this-- Just adding the masses
+times the distances from the axis.
+
+1147
+00:58:34,000 --> 00:58:35,960
+实际操作中怎么算，
+我们以后再讲。
+We'll talk about that, how
+to do it in practice later.
+
+1148
+00:58:36,000 --> 00:58:37,000
+哦，好吧。
+Oh, all right.
+
+1149
+00:58:37,150 --> 00:58:40,960
+把每一块质量乘以
+距离的平方再加到一起。
+Take each mass and multiply by the square
+of the distance I had them together.
+
+1150
+00:58:41,000 --> 00:58:42,960
+对，不过那当然
+得用积分来算。
+Yeah, but it was-- Have
+to integrate, of course.
+
+1151
+00:58:43,000 --> 00:58:44,000
+对，我刚才也在想这个。
+Yeah, that's what I was thinking about.
+
+1152
+00:58:44,040 --> 00:58:45,040
+嗯。
+Yeah.
+
+1153
+00:58:45,080 --> 00:58:47,960
+我没来得及讲，因为我最后
+想演示这个蠢玩意。
+I didn't have time because I wanted to
+show this damn fool thing at the end.
+
+1154
+00:58:48,000 --> 00:58:49,960
+而且时间没卡准。
+And I didn't quite time it.
+
+1155
+00:58:50,000 --> 00:58:51,000
+嗯？
+Huh?
+
+1156
+00:58:51,040 --> 00:58:54,960
+对，免得你们一直惦记着。
+Yeah, because you'd be
+still worrying about it.
+
+1157
+00:58:55,000 --> 00:58:56,000
+我也不知道。
+I don't know.
+
+1158
+00:58:56,040 --> 00:58:59,960
+我觉得——那你明白
+它是怎么工作的了吗？
+I think-- Well, how do you--do
+you understand how it worked?
+
+1159
+00:59:00,000 --> 00:59:01,000
+明白，非常清楚。
+Yeah, very well.
+
+1160
+00:59:01,040 --> 00:59:02,960
+我这样拿着它的时候，
+怎么就让我转起来了？
+How did it work when I held it
+like this that I went around?
+
+1161
+00:59:03,000 --> 00:59:05,000
+嗯，这里面有——让我想想。
+Well, you got--well, let's see.
+
+1162
+00:59:05,150 --> 00:59:06,960
+陀螺仪——对，没错。
+The gyroscope-- Yeah, exactly.
+
+1163
+00:59:07,000 --> 00:59:08,000
+你应该自己推敲一下。
+You should figure it out.
+
+1164
+00:59:08,040 --> 00:59:11,230
+你看，要是你仔细推敲细节，
+而不是随口说一句，
+You see, if you figure it in
+detail, instead of saying, oh,
+
+1165
+00:59:11,270 --> 00:59:13,960
+“我知道，里面就是个陀螺仪”，
+那收获就完全不一样了。
+I know, it's just a gyroscope or
+something, that's a different story.
+
+1166
+00:59:14,000 --> 00:59:15,960
+只要仔细琢磨到底发生了什么，
+But just figure in detail what happened.
+
+1167
+00:59:16,000 --> 00:59:17,960
+你就能学到东西。
+Then you'll learn something.
+
+1168
+00:59:18,000 --> 00:59:20,960
+我是说，扣住细节。
+I mean, in detail.
+
+1169
+00:59:21,000 --> 00:59:22,000
+里面到底是什么？
+What was in there?
+
+1170
+00:59:22,040 --> 00:59:23,040
+它是朝哪个方向拿着的？
+Which way was it held?
+
+1171
+00:59:23,080 --> 00:59:25,960
+为什么我能把东西
+转过来之类的？
+Why was I able to turn
+things around and so on?
+
+1172
+00:59:26,000 --> 00:59:27,000
+就这些。
+That's all.
+
+1173
+00:59:27,040 --> 00:59:31,709
+这就是留给你们的问题。
+That's the question.
+
+1174
+00:59:32,993 --> 00:59:34,000
+这就是留给你们的问题。
+That's the question.
+
+1175
+00:59:34,040 --> 00:59:35,040
+这就是留给你们的问题。
+That's the question.
+

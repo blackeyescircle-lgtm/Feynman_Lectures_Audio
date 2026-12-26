@@ -1,0 +1,6506 @@
+﻿1
+00:00:01,325 --> 00:00:03,640
+1962年1月19日，
+January 19, 1962,
+
+2
+00:00:03,680 --> 00:00:06,393
+第22讲，谐振子。
+lecture 22, The Harmonic Oscillator.
+
+3
+00:00:07,390 --> 00:00:11,648
+1962年1月19日，第22讲。
+January the 19th, 1962, lecture 22.
+
+4
+00:00:26,080 --> 00:00:29,400
+我接着上一讲继续。
+I'm continuing last lecture.
+
+5
+00:00:29,450 --> 00:00:31,400
+我接着上一讲再讲几——
+I'm continuing the last
+lecture for a few--
+
+6
+00:00:31,440 --> 00:00:33,871
+补充一两个我结尾时
+遗漏的要点。
+I make one or two more points
+that I left out at the end.
+
+7
+00:00:34,463 --> 00:00:37,240
+当然，这么做就会挤压本讲内容，
+如此循环没完没了。
+And that, of course, is squeeze
+this lecture and so on ad infinitum.
+
+8
+00:00:37,280 --> 00:00:38,520
+这可是个很坏的习惯。
+It's a very bad thing to do.
+
+9
+00:00:38,560 --> 00:00:40,265
+就像他们做的预算一样。
+It's like the budget that they've planned.
+
+10
+00:00:42,468 --> 00:00:45,440
+我们当时讨论的问题是
+The questions that we were discussing were
+
+11
+00:00:45,480 --> 00:00:48,552
+角动量和转动的各种效应。
+the various effects of
+angular momentum and rotation.
+
+12
+00:00:49,324 --> 00:00:51,140
+我还提到了一些应用。
+And I mentioned some applications.
+
+13
+00:00:51,180 --> 00:00:54,330
+但除此之外，天文学中还有
+一些非常有趣的问题
+But in addition, there's some very
+interesting problems in astronomy
+
+14
+00:00:54,370 --> 00:00:56,265
+与角动量有关。
+that have to do with angular momentum.
+
+15
+00:00:56,713 --> 00:00:59,415
+太阳系最显著的特征之一——嗯，
+One of the most striking characteristics
+of the solar system-- well,
+
+16
+00:01:00,111 --> 00:01:02,880
+最早人们发现一切都在
+沿椭圆轨道运行等等。
+it was first discovered that everything
+goes around in ellipses and so on.
+
+17
+00:01:02,920 --> 00:01:07,368
+而这最终可以通过
+万有引力定律来理解。
+And that was understandable,
+ultimately, by the law of gravitation.
+
+18
+00:01:07,810 --> 00:01:08,810
+但太阳系中还有许多
+But there are a whole lot of
+
+19
+00:01:08,850 --> 00:01:12,670
+其他的简化特征，很奇特，
+other simplifications in the
+solar system, peculiar things,
+
+20
+00:01:12,710 --> 00:01:16,059
+那就是所有行星似乎都
+大致在同一个平面内公转。
+which are that all the planets seem to
+go around in roughly the same plane.
+
+21
+00:01:17,100 --> 00:01:19,120
+而且只有一两个例外，
+And with one or two exceptions only,
+
+22
+00:01:19,160 --> 00:01:22,000
+它们都从东向西——
+或者说从西向东转，总之，
+they go around from east to
+west-- or from west east, anyway.
+
+23
+00:01:22,130 --> 00:01:25,289
+就像地球从西向东转一样。
+The same way around west
+to east on the Earth.
+
+24
+00:01:26,023 --> 00:01:27,200
+一切都朝同一个方向转动。
+Everything turns the same way.
+
+25
+00:01:27,240 --> 00:01:29,580
+绕行星运转的卫星，
+除了少数例外，
+The moons that go around the
+planets, with few exceptions,
+
+26
+00:01:29,620 --> 00:01:32,246
+也都朝同一个方向转动，等等。
+turn around the same way, and so on.
+
+27
+00:01:32,610 --> 00:01:33,960
+这是个很有趣的问题。
+And it's an interesting question.
+
+28
+00:01:34,000 --> 00:01:37,336
+当然，这与太阳系是如何
+变成今天这个样子的有关，
+Of course, that has something to do with
+how the solar system got the way it is
+
+29
+00:01:38,312 --> 00:01:41,180
+而在研究太阳系是如何
+形成的过程中，
+and in studying how the solar
+system got the way it is.
+
+30
+00:01:41,220 --> 00:01:43,586
+最重要的考量之一
+One of the most important considerations
+
+31
+00:01:44,537 --> 00:01:47,301
+就是对角动量的考量。
+is the consideration of angular momentum.
+
+32
+00:01:48,046 --> 00:01:51,137
+如果你想象一大团尘埃或气体
+之类的东西在凝聚，
+If you imagine a whole lot of dust
+or gas or something condensing,
+
+33
+00:01:52,045 --> 00:01:55,925
+在引力作用下收缩，
+哪怕它一开始只有一点点运动，
+contracting as a result of gravitation,
+even if it has a small amount of motion,
+
+34
+00:01:56,475 --> 00:02:00,780
+因为那些外臂向内收缩，
+而角动量保持守恒，
+because those arms are coming in and the
+angular momentum is maintained constant
+
+35
+00:02:00,820 --> 00:02:02,952
+转动惯量又在迅速减小，
+and the moment of inertia
+is going down rapidly,
+
+36
+00:02:03,410 --> 00:02:04,967
+角速度就必然会增大。
+the angular velocity has to increase.
+
+37
+00:02:06,031 --> 00:02:09,626
+也许行星的形成仅仅是
+出于这种必然性，
+And it's possible that the planets are
+merely the result of this necessity,
+
+38
+00:02:10,429 --> 00:02:12,640
+它必须时不时地把角动量
+甩出去一些，
+that it has to dump its
+angular momentum from time
+
+39
+00:02:12,680 --> 00:02:14,360
+才能继续进一步收缩。
+to time in order to be able
+to contract still further.
+
+40
+00:02:14,400 --> 00:02:15,400
+我不知道。
+I don't know.
+
+41
+00:02:15,440 --> 00:02:16,440
+我们都不知道。
+We don't know.
+
+42
+00:02:16,480 --> 00:02:19,650
+但确实，太阳系中95%的
+角动量都在行星身上，
+But it is true that 95%
+of the angular momentum in
+
+43
+00:02:19,690 --> 00:02:22,220
+而不在太阳上。
+the solar system is in the
+planets and not in the sun.
+
+44
+00:02:22,260 --> 00:02:25,733
+太阳确实在自转，
+但它只占总角动量的5%。
+The sun is spinning all right, but it's
+only got 5% of the total angular momentum.
+
+45
+00:02:27,266 --> 00:02:30,640
+太阳系起源的问题
+已经被讨论过很多次了，
+The problems of the origin of the solar
+system have been discussed many times,
+
+46
+00:02:31,407 --> 00:02:33,040
+但至今仍未被完全解析。
+but it is still not analyzed.
+
+47
+00:02:33,170 --> 00:02:37,380
+一团微微旋转的气体
+是如何收缩的？
+How does a gas or a contract
+that is slightly rotating?
+
+48
+00:02:37,420 --> 00:02:42,072
+或者一堆旋转的尘埃
+是如何聚拢到一起的？
+Or how does a pile of dust fall
+together when it's rotating?
+
+49
+00:02:42,714 --> 00:02:46,353
+大多数研究在开头都会
+口头上提一句角动量。
+Most considerations, they pay lip service
+at the beginning to the angular momentum.
+
+50
+00:02:46,942 --> 00:02:48,900
+可真到具体分析的时候，
+他们又把它忽略了。
+Then when they make the
+analysis, they disregard it.
+
+51
+00:02:48,940 --> 00:02:51,208
+但很明显，这肯定与它有关。
+But it's pretty clear that it
+has something to do with it.
+
+52
+00:02:51,768 --> 00:02:54,920
+天文学中的另一个大难题
+Another serious problem
+in astronomy has to do
+
+53
+00:02:54,960 --> 00:02:58,845
+则与星系、星云的演化有关。
+with the development of
+the galaxies, the nebulae.
+
+54
+00:02:59,550 --> 00:03:02,198
+是什么决定了它们的形状？
+What determines their form?
+
+55
+00:03:02,482 --> 00:03:04,298
+能把灯关一下，
+放这张幻灯片吗？
+Can we turn off the lights
+and show this slide?
+
+56
+00:03:04,985 --> 00:03:07,920
+在这张幻灯片上，
+有四五个星云。
+On this particular slide, we
+have four or five nebulae.
+
+57
+00:03:08,344 --> 00:03:10,818
+这是专门挑选的一片天区，
+And it was a specially
+selected part of the sky
+
+58
+00:03:11,147 --> 00:03:13,620
+在这里你可以看到
+四五——四种不同的类型。
+where you see four or
+five-- four different types.
+
+59
+00:03:14,259 --> 00:03:17,641
+这里是最著名的普通旋涡星系，
+很像我们自己的银河系。
+Here's the famous type of an
+ordinary spiral, much like our own.
+
+60
+00:03:18,810 --> 00:03:21,539
+这是一个特殊的旋涡星系，
+这边拖着长长的尾巴。
+This is a special spiral
+which has long tails out here.
+
+61
+00:03:21,940 --> 00:03:22,940
+这也是一个旋涡星系。
+This is a spiral.
+
+62
+00:03:22,980 --> 00:03:25,360
+仔细看的话，我觉得
+这叫棒旋星系。
+If you look at it right, it's
+called, I think, a barred spiral.
+
+63
+00:03:25,400 --> 00:03:27,080
+有一根小棒从这里
+一直延伸到这里。
+There's a little bar going
+out from here to here.
+
+64
+00:03:27,454 --> 00:03:31,010
+而绕着它转的那个环，
+And then the ring that
+goes around it is not the
+
+65
+00:03:31,050 --> 00:03:33,841
+并不像刚才那个那样
+带有拖在后面的旋臂。
+same kind of trailing tails
+as it has in this case.
+
+66
+00:03:34,630 --> 00:03:39,300
+这里是一个椭圆——我不知道
+他们管这种星云叫什么。
+And here's an elliptic-- I don't know
+what they call this kind of a nebula.
+
+67
+00:03:39,340 --> 00:03:40,760
+它根本不是旋涡星云。
+It isn't a spiral nebula at all.
+
+68
+00:03:40,800 --> 00:03:44,640
+它甚至连伸出来的旋臂都没有。
+It hasn't even got the arms that come out.
+
+69
+00:03:44,680 --> 00:03:45,680
+那叫什么名字来着？
+What's the name of that?
+
+70
+00:03:46,120 --> 00:03:47,120
+弥漫星云。
+Diffuse nebulae.
+
+71
+00:03:47,160 --> 00:03:48,526
+不，我不记得名字了。
+No, I don't remember the name.
+
+72
+00:03:50,059 --> 00:03:51,994
+椭圆星云，对，问题就在这。
+Elliptical nebulae, yeah, problem.
+
+73
+00:03:52,742 --> 00:03:57,700
+问题是，它们彼此之间
+到底有什么区别？
+And the question is, what is the
+difference from one to the other?
+
+74
+00:03:57,740 --> 00:04:00,320
+它们是怎么变得不一样的？
+How do they get different?
+
+75
+00:04:00,360 --> 00:04:01,700
+区别可能在哪里呢？
+What can the differences be?
+
+76
+00:04:01,740 --> 00:04:03,840
+当然，可能是因为
+它们的质量不同。
+They could be, of course,
+that the masses are different.
+
+77
+00:04:03,970 --> 00:04:05,810
+如果你一开始的质量不同，
+And if you started with
+different amounts of mass,
+
+78
+00:04:06,276 --> 00:04:07,662
+最终就会得到不同的形态。
+you'd come out with different conditions.
+
+79
+00:04:08,259 --> 00:04:09,540
+这不太可能。
+That's not very likely.
+
+80
+00:04:09,580 --> 00:04:11,060
+我的意思是，这倒也有可能。
+I mean, it's likely possible.
+
+81
+00:04:11,100 --> 00:04:13,612
+但最有可能、几乎可以
+完全确定的是，
+But most likely, and it's
+perfect, almost certainly clear,
+
+82
+00:04:14,217 --> 00:04:18,122
+这种旋涡特征肯定与
+角动量有关。
+that this spiral character has something
+to do with the angular momentum.
+
+83
+00:04:19,036 --> 00:04:22,400
+因此，最初那团气体和尘埃
+的凝聚过程，
+And so the condensation of the
+original masses of gas and dust,
+
+84
+00:04:22,440 --> 00:04:23,740
+天知道它是怎么开始的。
+and God knows how it started.
+
+85
+00:04:23,780 --> 00:04:25,980
+但无论你假设它是
+怎么开始的，
+But whatever you assume
+that it started with,
+
+86
+00:04:26,020 --> 00:04:28,742
+它们彼此之间的差异，
+最终几乎肯定
+the differences from one to
+the other must be ultimately
+
+87
+00:04:29,120 --> 00:04:32,476
+要由初始角动量的差异来解释。
+almost certainly explained by differences
+in the initial angular momentum.
+
+88
+00:04:33,447 --> 00:04:35,455
+另一种可能是
+它们的年龄不同。
+Another possibility is that
+there are different ages.
+
+89
+00:04:36,208 --> 00:04:38,591
+如果这些星云代表
+不同的演化阶段，
+If these nebulae represent
+different stages,
+
+90
+00:04:38,955 --> 00:04:40,619
+这也是有些人提出的观点，
+which is what some people have proposed,
+
+91
+00:04:41,266 --> 00:04:43,180
+那就意味着这些星云
+处于不同的年龄，
+that would mean that the nebulae
+are all at different ages,
+
+92
+00:04:43,220 --> 00:04:47,268
+这当然会对我们的宇宙观
+或宇宙学理论产生巨大影响。
+which has, of course, a dramatic effect
+on our idea or theory of the universe.
+
+93
+00:04:47,790 --> 00:04:49,560
+宇宙是在某一时刻
+一起大爆炸产生的，
+Was it all an explosion at one time,
+
+94
+00:04:49,600 --> 00:04:52,060
+然后所有气体凝聚形成了
+不同的星云，
+and all the gas then condensed
+the formula different nebulae,
+
+95
+00:04:52,100 --> 00:04:53,625
+如果是这样，它们的年龄
+岂不就都一样了？
+then it would all have
+to have the same age?
+
+96
+00:04:54,320 --> 00:04:58,180
+还是说它们在太空中不断由
+碎屑持续形成，
+Or are they constantly being formed
+from debris perpetually in space,
+
+97
+00:04:58,220 --> 00:05:00,220
+如果是那样，它们就可能
+拥有不同的年龄。
+in which case they could
+have different ages.
+
+98
+00:05:00,748 --> 00:05:02,405
+因此，真正理解这些星云
+的形成，
+And so a real understanding
+of the formation
+
+99
+00:05:02,889 --> 00:05:05,320
+是一个力学问题，
+of these nebulae is a
+problem in mechanics,
+
+100
+00:05:05,360 --> 00:05:08,312
+也可以说是涉及角动量的问题，
+if you will, and one
+involving angular momentum,
+
+101
+00:05:08,605 --> 00:05:10,360
+而且至今仍未解决。
+and one which is still not solved.
+
+102
+00:05:10,400 --> 00:05:13,320
+物理学家真该为自己
+感到羞愧。
+It's rather a shame that physicists
+should be ashamed of themselves.
+
+103
+00:05:13,360 --> 00:05:16,660
+天文学家一直在问：
+你们为什么不算算看会发生什么
+Astronomists keep saying, why don't
+you figure out for us what will happen
+
+104
+00:05:16,700 --> 00:05:20,502
+当一大堆杂物在引力下聚拢
+并旋转的时候？
+if you have a big mass of junk pulled
+together by gravity and spinning?
+
+105
+00:05:20,960 --> 00:05:23,520
+你们能理解这些形状吗？
+And can you understand these shapes?
+
+106
+00:05:23,560 --> 00:05:25,760
+却从来没人回答他们。
+And nobody ever answers them.
+
+107
+00:05:25,800 --> 00:05:28,079
+请把灯打开。
+Have the lights, please.
+
+108
+00:05:28,688 --> 00:05:32,900
+这个概念——正如我们
+多次提到的，在量子力学中，
+The concept-- the in quantum mechanics,
+as we've mentioned several times,
+
+109
+00:05:32,940 --> 00:05:35,204
+基本定律 F = ma 失效了。
+the fundamental laws f equals ma fail.
+
+110
+00:05:36,000 --> 00:05:37,639
+不过，有些东西依然成立。
+Nevertheless, some things remain.
+
+111
+00:05:38,140 --> 00:05:40,366
+能量守恒定律依然成立。
+The law of conservation of energy remains.
+
+112
+00:05:40,829 --> 00:05:43,000
+动量守恒定律依然成立。
+The law of conservation
+of momentum remains.
+
+113
+00:05:43,040 --> 00:05:45,930
+而角动量守恒定律
+And the law of conservation of angular
+
+114
+00:05:45,970 --> 00:05:49,588
+也以一种非常优美的形式
+继续成立，
+momentum also remains
+in a very beautiful form
+
+115
+00:05:50,024 --> 00:05:52,651
+并且深深扎根于
+量子力学的核心之中。
+and very deep in the heart
+of the quantum mechanics.
+
+116
+00:05:53,330 --> 00:05:55,090
+因此，角动量是量子力学
+So that angular momentum is a central
+
+117
+00:05:55,130 --> 00:05:57,103
+分析中的一个核心特征。
+feature in the analysis
+in quantum mechanics.
+
+118
+00:05:57,680 --> 00:06:01,000
+事实上，这也是我们在力学中
+花这么大力气研究它的原因之一
+And that's, in fact, one of the main
+reasons for going so far into it--
+
+119
+00:06:01,040 --> 00:06:03,320
+在力学中深入研究它，
+原因之一就是
+one of the reasons for going
+far into it in mechanics
+
+120
+00:06:03,360 --> 00:06:07,000
+为了能够理解原子中的现象。
+in order to be able to understand
+the phenomena in atoms.
+
+121
+00:06:07,040 --> 00:06:09,840
+在原子的情形中，它与经典力学
+之间一个有趣的区别
+In the case of atoms, one of
+the interesting differences,
+
+122
+00:06:09,880 --> 00:06:12,499
+当然在于下面这一点。
+of course, from classical
+mechanics is this.
+
+123
+00:06:13,032 --> 00:06:15,900
+在经典力学中，只要让物体
+以不同的速度旋转，
+That although in classical mechanics,
+by spinning things at different speeds,
+
+124
+00:06:15,970 --> 00:06:19,190
+一个给定的物体就可以拥有
+任意大小的角动量。
+a given object can have arbitrary
+amounts of angular momentum.
+
+125
+00:06:19,827 --> 00:06:23,280
+但在量子力学中，沿某个
+特定轴（比如说），
+It turns out that in quantum
+mechanics, along a specific axis, say,
+
+126
+00:06:23,737 --> 00:06:26,900
+角动量不能取任意值，
+the angular momentum cannot be arbitrary
+
+127
+00:06:26,940 --> 00:06:29,960
+而必须从一个值跳到另一个值。
+but must change from
+one value to the other.
+
+128
+00:06:30,000 --> 00:06:34,716
+它所能取的值之间相差一个
+普朗克常数除以 2π——
+The values that it can have can differ by
+one unit of Planck's constant over 2 pi--
+
+129
+00:06:35,440 --> 00:06:37,485
+也就是 ħ，普朗克常数除以 2π。
+h bar, Planck's constant over 2 pi.
+
+130
+00:06:37,560 --> 00:06:38,560
+换句话说，
+In other words,
+
+131
+00:06:38,600 --> 00:06:42,137
+沿竖直轴的角动量只能取
+这个量（普朗克常数除以 2π）的
+the angular momentum along the vertical
+axis can be either integral values
+
+132
+00:06:42,832 --> 00:06:47,990
+整数倍或半整数倍。
+or half integral values of this
+magnitude, Planck's constant over 2 pi.
+
+133
+00:06:48,300 --> 00:06:49,580
+而这正是量子力学中
+And this is one of the deeper
+
+134
+00:06:49,620 --> 00:06:52,392
+与角动量相关的深层原理之一。
+principles of quantum mechanics
+associated with angular momentum.
+
+135
+00:06:53,248 --> 00:06:55,027
+最后，还有一个有趣的点是，
+Finally, an interesting point is
+
+136
+00:06:55,799 --> 00:06:58,460
+我们所认为的基本粒子——
+比如电子，
+that what we think of as a
+fundamental particle-- the electron,
+
+137
+00:06:58,500 --> 00:07:00,780
+至少我们今天认为它是
+一种基本粒子，
+at least we think of it today
+as a fundamental particle,
+
+138
+00:07:00,820 --> 00:07:04,940
+再简单不过了——但它依然
+具有内禀角动量。
+as simple as it can be-- nevertheless
+has intrinsic angular momentum.
+
+139
+00:07:05,427 --> 00:07:08,250
+我们不仅把它想象成
+一个点电荷，
+We picture the thing not
+only as a point charge,
+
+140
+00:07:08,290 --> 00:07:09,539
+而且是一个点电荷
+but a point charge
+
+141
+00:07:10,204 --> 00:07:14,176
+某种意义上是具有角动量的
+真实物体的极限情况。
+that is a sort of limit of a real
+object that has angular momentum.
+
+142
+00:07:15,288 --> 00:07:18,698
+电子确实具有量子化的角动量。
+The electron does have a
+quantized angular momentum.
+
+143
+00:07:20,070 --> 00:07:21,820
+这就好像它类似于
+It is as though it is analog to,
+
+144
+00:07:21,860 --> 00:07:24,836
+经典理论中绕自身轴旋转的物体。
+in the classical theory, an
+object spinning on its axis.
+
+145
+00:07:26,217 --> 00:07:27,217
+但又不完全一样。
+Not exactly.
+
+146
+00:07:27,748 --> 00:07:31,380
+结果发现它类似于
+最简单的陀螺，
+It turns out that it's analogous
+to the simplest kind of gyro,
+
+147
+00:07:31,855 --> 00:07:34,740
+你可以想象它在旋转——
+in which you would imagine
+that it's spinning--
+
+148
+00:07:34,780 --> 00:07:37,120
+它绕主轴的转动惯量很小，
+it's got a small moment of
+inertia about the main axis,
+
+149
+00:07:37,160 --> 00:07:40,700
+却转得飞快，因此拥有
+有限大小的角动量，
+and it's spinning so fast that
+it has a finite angular momentum,
+
+150
+00:07:40,740 --> 00:07:41,756
+就像陀螺一样。
+just like a gyro does.
+
+151
+00:07:42,302 --> 00:07:44,120
+但我们在经典力学中
+总是做的——
+But the thing that we
+always do in classical--
+
+152
+00:07:44,160 --> 00:07:47,210
+我们在经典力学的一级近似中
+会忽略掉
+where we first approximation in
+classical mechanics to neglect
+
+153
+00:07:47,250 --> 00:07:50,297
+由于进动而产生的那部分
+转动惯量，
+the moments of inertia due
+to precession around here,
+
+154
+00:07:50,720 --> 00:07:52,692
+这一点对于电子来说
+似乎是严格成立的。
+that seems to be exactly
+true for the electron.
+
+155
+00:07:53,251 --> 00:07:54,560
+换句话说，电子看起来就像
+In other words, the electron seems to be
+
+156
+00:07:54,600 --> 00:07:58,130
+一个转动惯量无穷小的陀螺，
+like a gyroscope of
+infinitesimal moment of inertia,
+
+157
+00:07:58,520 --> 00:08:01,921
+以无穷大的角速度旋转，
+从而具有有限的角动量。
+spinning at infinite angular velocity
+so as to have a finite angular momentum.
+
+158
+00:08:02,640 --> 00:08:03,640
+这是一个极限情况。
+It's a limiting case.
+
+159
+00:08:03,680 --> 00:08:05,695
+它和陀螺不完全相同。
+It's not exactly the same as a gyro.
+
+160
+00:08:06,712 --> 00:08:11,360
+它甚至更简单，
+但依然是个奇特的现象。
+It's even simpler, but
+it's still a curiosity.
+
+161
+00:08:11,400 --> 00:08:13,240
+还有另一件事我原本打算讲的，
+One other item I had
+intended to talk about,
+
+162
+00:08:13,280 --> 00:08:16,520
+我现在不讲了，留到以后
+专门用一整节课来讲。
+I will not talk about, but save for
+a complete lecture some other time.
+
+163
+00:08:16,560 --> 00:08:20,520
+那涉及到物理学中
+左手和右手定则的问题，
+And that has to do with the question
+of right and left hand rules in physics
+
+164
+00:08:20,560 --> 00:08:23,940
+它们的任意性，以及它们
+到底是不是任意的。
+and their arbitrary character and
+whether or not they are arbitrary.
+
+165
+00:08:23,980 --> 00:08:24,980
+不过我们现在不讨论这个。
+But we won't discuss that now.
+
+166
+00:08:25,793 --> 00:08:27,422
+上一讲的内容到此结束。
+That's the end of the last time's lecture.
+
+167
+00:08:27,902 --> 00:08:29,203
+现在我开始今天这一讲。
+Now I begin this time's lecture.
+
+168
+00:08:29,940 --> 00:08:30,940
+我们要换个主题了，
+We're changing the subject,
+
+169
+00:08:30,980 --> 00:08:33,750
+这次我们要讨论的是谐振子。
+and we're discussing this
+time, the harmonic oscillator.
+
+170
+00:08:35,028 --> 00:08:40,416
+你在学习物理学时，可以把它
+划分成一系列学科，
+Now, when you study your physics, you
+can cut it up into a series of subjects,
+
+171
+00:08:41,090 --> 00:08:44,250
+比如力学、电学、量子力学、
+such as mechanics, and
+electricity, and quantum mechanics,
+
+172
+00:08:44,290 --> 00:08:46,600
+光学、核物理等等。
+and optics, and nuclear
+physics, and so on.
+
+173
+00:08:46,640 --> 00:08:49,540
+你可能会想着一门接一门地学，
+And you can expect to study
+one subject after the other,
+
+174
+00:08:49,580 --> 00:08:51,100
+一个接一个地掌握。
+and learn one after the other.
+
+175
+00:08:51,140 --> 00:08:52,992
+我们刚刚算是学完了力学。
+And we've just gone
+through sort of mechanics.
+
+176
+00:08:54,050 --> 00:08:56,192
+但一件奇怪的事一再发生。
+But a strange thing
+occurs again and again.
+
+177
+00:08:56,898 --> 00:09:00,450
+那就是，在不同领域中
+And that is that the equations
+
+178
+00:09:00,490 --> 00:09:04,990
+推出来的方程往往完全相同，
+which come out in different
+fields are often all exactly
+
+179
+00:09:05,030 --> 00:09:06,869
+或者几乎完全相同。
+or almost exactly the same.
+
+180
+00:09:07,758 --> 00:09:10,632
+因此，各种现象在不同领域中
+都有其类似物。
+So that phenomena have
+analogs in different fields.
+
+181
+00:09:11,643 --> 00:09:16,760
+举个最简单的例子，
+声波的传播就是类似的。
+To take the simplest example, the
+propagation of sound waves is analogous.
+
+182
+00:09:16,800 --> 00:09:20,557
+虽然有区别，但它类似于
+光波的传播。
+There are differences, but it's analogous
+to the propagation of light waves.
+
+183
+00:09:21,124 --> 00:09:24,913
+所以当你深入研究声学时，
+And so when you find yourself
+studying acoustics in great detail,
+
+184
+00:09:25,900 --> 00:09:27,560
+你会发现你所做的大量工作
+you'll discover that a
+great deal of the work
+
+185
+00:09:27,600 --> 00:09:29,400
+其实和你深入讨论光学时
+要做的事情
+that you do is the same
+as you would be doing
+
+186
+00:09:29,440 --> 00:09:31,484
+是一样的。
+if you were discussing
+optics in great detail.
+
+187
+00:09:34,899 --> 00:09:39,037
+因此，研究某一个特定领域中的
+现象实例，
+So that a study of an example of a
+phenomenon in one particular field
+
+188
+00:09:39,889 --> 00:09:41,870
+能让你获得真正的知识，
+may permit you real knowledge to an
+
+189
+00:09:41,910 --> 00:09:43,914
+并将你的知识拓展到其他领域。
+extension of your knowledge
+into other fields.
+
+190
+00:09:44,980 --> 00:09:48,600
+最好一开始就意识到这一点：
+这种拓展是完全可行的。
+Now, it's best to realize this from the
+first, that the extension is possible.
+
+191
+00:09:48,730 --> 00:09:50,810
+否则，你可能无法理解
+Because otherwise, you
+might not understand the
+
+192
+00:09:50,850 --> 00:09:52,400
+为什么要花这么多时间和精力
+reason for spending a great deal of time
+
+193
+00:09:52,440 --> 00:09:55,830
+去研究力学中这么一个
+看似很小的部分，
+and energy on one apparently
+small part of mechanics,
+
+194
+00:09:55,870 --> 00:09:58,660
+而不去体会这样一个事实：
+我们正在研究的现象
+for example, without appreciating
+the fact that the phenomena
+
+195
+00:09:58,700 --> 00:10:03,860
+在许多其他地方都有着
+如此紧密的对应。
+which we're studying has such close
+analogs in so many other places.
+
+196
+00:10:03,900 --> 00:10:06,750
+而这个主题——我们要讨论的
+所有主题中，没有比这更典型的了
+Now, this subject-- there's no
+subject that we're going to discuss,
+
+197
+00:10:06,790 --> 00:10:09,540
+也就是振动，更具体地说，
+谐振子，
+oscillation, or more specifically,
+the harmonic oscillator,
+
+198
+00:10:09,580 --> 00:10:12,580
+正是这样一个例子。
+is indeed such an example.
+
+199
+00:10:12,620 --> 00:10:15,690
+虽然我们从力学例子开始，
+比如弹簧上的重物，
+Although we start with a mechanical
+example of a weight on a spring
+
+200
+00:10:15,730 --> 00:10:18,903
+或者小幅摆动的单摆，
+或其他机械装置，
+or a pendulum of a small swing
+or other mechanical devices,
+
+201
+00:10:19,379 --> 00:10:21,454
+但我们真正研究的是一个
+微分方程。
+we're really studying a
+differential equation.
+
+202
+00:10:22,400 --> 00:10:25,661
+一个在物理学和其他科学中
+反复出现的方程。
+Equation which comes up again and again
+in physics and in the other sciences.
+
+203
+00:10:26,386 --> 00:10:28,850
+事实上，这个方程处于
+An equation, in fact,
+which is at the heart of
+
+204
+00:10:28,890 --> 00:10:32,423
+如此多现象的核心，
+非常值得你仔细研究。
+so many phenomena that its close
+study is well worth your while.
+
+205
+00:10:34,130 --> 00:10:36,830
+简单列举一下涉及这个方程的
+各种现象，
+To give a quick resume of a
+number of phenomena involving the
+
+206
+00:10:36,870 --> 00:10:39,329
+我们讲的有弹簧和重物的振动，
+equation we talk about are the
+oscillations of a spring and a weight,
+
+207
+00:10:40,184 --> 00:10:43,387
+电荷在电路中来回晃荡的振荡，
+the oscillations of charge slopping
+back and forth in an electric circuit,
+
+208
+00:10:44,582 --> 00:10:48,073
+比如说音叉的振动——
+the vibrations of, say, a tuning fork,
+
+209
+00:10:48,567 --> 00:10:50,161
+它能产生声波，
+which is generating sound waves,
+
+210
+00:10:51,630 --> 00:10:54,748
+原子中电子的类似振动——
+the analogous vibration of
+the electrons in an atom,
+
+211
+00:10:55,705 --> 00:10:57,012
+它能产生光波，
+which generates light waves,
+
+212
+00:10:59,528 --> 00:11:02,500
+量子力学的方程在很多方面
+也与
+the equations of quantum
+mechanics turn out in very many
+
+213
+00:11:02,540 --> 00:11:05,155
+谐振子的方程相似，
+ways to be similar to the
+equations of harmonic oscillators,
+
+214
+00:11:08,032 --> 00:11:10,995
+伺服系统追踪振荡的方程，
+the equations for hunting
+of a servo system.
+
+215
+00:11:11,523 --> 00:11:13,612
+比如试图调节温度的恒温器，
+For instance, a thermostat
+trying to adjust the temperature.
+
+216
+00:11:15,650 --> 00:11:18,366
+化学反应中的复杂相互作用，
+Complicated interactions
+of chemical reactions.
+
+217
+00:11:19,805 --> 00:11:22,960
+细菌的生长及其与所消耗食物
+之间的相互作用，
+The growth of bacteria in
+its interaction with the food
+
+218
+00:11:23,000 --> 00:11:25,434
+以及它产生的毒素等等，
+that it uses and the poisons
+which it produces, and so on.
+
+219
+00:11:25,939 --> 00:11:30,608
+还有狐狸吃兔子、
+兔子吃草等等——
+Or produce-- or the foxes eating,
+the rabbits eating grass, and so on--
+
+220
+00:11:31,249 --> 00:11:34,605
+所有这些都会产生一组
+彼此非常相似的方程。
+all produce a set of equations which
+are very similar to one another.
+
+221
+00:11:35,460 --> 00:11:39,526
+因此，这就是我们如此详细地
+研究这一现象的原因。
+And it's, therefore, a reason why we
+study this phenomenon in such detail.
+
+222
+00:11:40,020 --> 00:11:43,929
+我宁愿说，在某种意义上
+我们已经离开了力学，
+I'd rather then say we have essentially
+left mechanics in a certain sense,
+
+223
+00:11:44,695 --> 00:11:47,736
+只是在研究一个来自力学的
+具体例子。
+but we're studying a particular
+example that comes from mechanics.
+
+224
+00:11:48,893 --> 00:11:50,800
+也就是说，我们不会再回到
+力学这个主题上去了，
+That is, we're not going to return
+to the subject of mechanics,
+
+225
+00:11:50,840 --> 00:11:53,660
+而是会顺着这个例子，
+but we're going to expand this
+example to electrical phenomena
+
+226
+00:11:53,700 --> 00:11:55,486
+把它拓展到电学现象等等。
+and so on as we go along.
+
+227
+00:11:56,860 --> 00:11:58,351
+能产生这个微分方程最简形式的
+The simple mechanical example
+
+228
+00:11:58,922 --> 00:12:02,440
+最简单的力学例子——
+that produces the simplest example
+of this differential equation.
+
+229
+00:12:02,480 --> 00:12:03,760
+我应该定义一下，人们称之为
+I should define it they call
+
+230
+00:12:03,800 --> 00:12:06,658
+常系数线性微分方程。
+linear differential equations
+with constant coefficients.
+
+231
+00:12:07,476 --> 00:12:08,720
+但我们先取最简单的一个，
+But we take the simplest one,
+
+232
+00:12:08,760 --> 00:12:14,978
+那就是弹簧——
+弹簧上的一个重物。
+and that is a spring--
+a weight on a spring.
+
+233
+00:12:15,244 --> 00:12:17,500
+首先，弹簧会伸长
+以平衡重力。
+First, the spring stretches
+to balance the gravity.
+
+234
+00:12:17,540 --> 00:12:18,960
+现在，在重力都平衡掉之后，
+And now, after that's all balanced,
+
+235
+00:12:19,000 --> 00:12:24,260
+我们讨论重物偏离平衡位置的位移
+we discuss the deflection of the
+weight from the equilibrium position
+
+236
+00:12:24,300 --> 00:12:25,300
+并把它记作 x。
+and call it x.
+
+237
+00:12:25,340 --> 00:12:26,340
+我们只考虑一维情况。
+We say one dimension.
+
+238
+00:12:27,510 --> 00:12:29,092
+我们假设弹簧是完美的，
+And we suppose that a spring is perfect,
+
+239
+00:12:30,220 --> 00:12:33,440
+完美满足胡克定律，
+在这种情况下，
+satisfies Hooke's law
+perfectly, in which case,
+
+240
+00:12:33,480 --> 00:12:35,300
+把重物拉回去的力
+the force which is pulling back
+
+241
+00:12:35,340 --> 00:12:38,574
+与弹簧伸长的长度成正比。
+when the spring is stretched is
+proportional to the stretch length.
+
+242
+00:12:39,667 --> 00:12:43,390
+也就是说，拉伸弹簧时的力，
+我们假设是 -kx，
+That is, the force on stretching a
+spring, we'll suppose, is minus kx,
+
+243
+00:12:43,430 --> 00:12:45,847
+其中的负号提醒你
+它是往回拉的。
+where the minus sign reminds
+you that it pulls it back.
+
+244
+00:12:47,740 --> 00:12:50,180
+如果我们想求出动力学运动，
+And if we try to find
+the dynamical motion,
+
+245
+00:12:50,220 --> 00:12:52,460
+就会发现质量乘以加速度
+we find that the mass
+times the acceleration,
+
+246
+00:12:52,500 --> 00:12:55,020
+当然必须等于 -kx。
+of course, must equal minus kx.
+
+247
+00:12:58,529 --> 00:13:01,520
+为了先把我们在做的事情弄清楚，
+暂且考虑一下，
+Just to get clear what we're
+doing, just for a moment,
+
+248
+00:13:01,560 --> 00:13:03,760
+假设我们改变时间的单位
+或者别的什么。
+suppose we change the
+units of time or something.
+
+249
+00:13:03,800 --> 00:13:04,800
+我想我们可以这么做。
+I guess that we'll do it.
+
+250
+00:13:05,131 --> 00:13:08,860
+使得 m 和 k 恰好都等于 1，
+或者它们的比值为 1 之类。
+So that it happens that m and k are both
+1, or their ratio is 1, or something.
+
+251
+00:13:08,900 --> 00:13:11,700
+所以首先，我们先看这个情况。
+So first, let's look at this.
+
+252
+00:13:11,740 --> 00:13:13,840
+之后我们再回到带有 k 和 m 的
+正确形式。
+Later, we come back to the right
+one with the k's and m's in it.
+
+253
+00:13:14,420 --> 00:13:16,660
+其实就是正确的式子里
+这里会有个 k/m。
+It's just that the right thing
+would have a k over m here.
+
+254
+00:13:16,700 --> 00:13:18,458
+我们姑且设 k/m 等于 1。
+And we just say k over m is 1, say.
+
+255
+00:13:19,882 --> 00:13:23,046
+现在，这个方程我们之前
+已经详细分析过了，
+Now, this equation, we've
+already analyzed in detail,
+
+256
+00:13:23,920 --> 00:13:27,110
+在我们刚引入力学的时候，
+用数值方法分析过。
+numerically, when we first
+introduced the subject of mechanics.
+
+257
+00:13:27,575 --> 00:13:30,400
+我们解过这个方程来求运动。
+We solved this equation
+to find the motion.
+
+258
+00:13:30,440 --> 00:13:31,740
+我们已经讨论过这个运动了。
+We've already discussed the motion.
+
+259
+00:13:31,870 --> 00:13:33,846
+当你放手时，它就上下振动。
+Now, when you let go, it goes
+up and down and oscillates.
+
+260
+00:13:35,552 --> 00:13:38,580
+我们用数值方法算出了一条曲线，
+看起来大概像这样。
+And we found a curve, numerically,
+that looked something like this.
+
+261
+00:13:38,620 --> 00:13:42,310
+如果它最初偏离平衡位置，
+它会降下来，穿过这里。
+And if it started initially displaced,
+it would come down, go through here.
+
+262
+00:13:42,565 --> 00:13:43,620
+当时我们没有继续往下算。
+And we didn't follow any further.
+
+263
+00:13:43,660 --> 00:13:47,381
+但当然，你知道，
+它就会一直这样运动下去。
+But of course, you know, I
+mean, it just keeps doing this.
+
+264
+00:13:48,542 --> 00:13:49,680
+就像你把那个重物往下拉，
+And as if you pull down that weight,
+
+265
+00:13:49,720 --> 00:13:51,847
+或者把这个东西往旁边推，
+它就会振动。
+or if you push this thing
+sideways, it oscillates.
+
+266
+00:13:52,958 --> 00:13:55,874
+你知道，我们得演示一下
+弹簧上的重物确实会振动。
+You know, it will have to demonstrate
+that a weight on a spring oscillate.
+
+267
+00:13:57,038 --> 00:14:01,270
+虽然我们当时是数值计算的，
+但我们发现，比如说，
+Now, although we calculated this
+numerically, we found, for instance,
+
+268
+00:14:01,310 --> 00:14:03,080
+它在 1.5 的位置穿过这个点。
+that it went through this point at 1, 5.
+
+269
+00:14:03,120 --> 00:14:06,388
+如果你翻看那堂动力学课的笔记，
+你会发现，
+Turns out, if you look at the
+notes of this lecture on dynamics,
+
+270
+00:14:06,992 --> 00:14:10,668
+根据我们的数值分析，
+它是在 1.570 穿过这里的。
+that this crosses at 1, 5, 7, 0,
+according to our numerical analysis.
+
+271
+00:14:11,450 --> 00:14:12,882
+所以如果你算一下，
+So that if you figure that out,
+
+272
+00:14:13,898 --> 00:14:18,260
+这意味着整个周期
+是这一段的四倍。
+that means that the whole
+cycle is four of these.
+
+273
+00:14:18,300 --> 00:14:21,301
+随后就会出现周期运动，
+一个周期大约是它的四倍。
+Then there's a periodic motion
+with a cycle about four of these.
+
+274
+00:14:22,670 --> 00:14:25,942
+不过这是在我们还没怎么
+学微积分时用数值算出来的。
+But this was done numerically
+before we knew much calculus.
+
+275
+00:14:26,090 --> 00:14:27,090
+与此同时，
+In the meantime,
+
+276
+00:14:27,130 --> 00:14:29,340
+你们在数学系肯定也
+一直在学些新东西。
+you must have been learning something
+in the mathematics department.
+
+277
+00:14:29,470 --> 00:14:30,787
+我就姑且假设是这样吧。
+And I'll assume that that's the case.
+
+278
+00:14:32,540 --> 00:14:34,460
+而且你们也许能猜出
+这样一个函数，
+And that you might be able
+to guess at a function which,
+
+279
+00:14:34,500 --> 00:14:37,783
+对它求两次导数后，
+等于它自身再加个负号。
+when differentiated twice, is
+equal to itself with a minus sign.
+
+280
+00:14:38,941 --> 00:14:40,159
+如果猜不出来，我来告诉你们。
+If you can't guess, I'll tell you.
+
+281
+00:14:41,578 --> 00:14:44,179
+其实有直接的方法
+可以求出这个东西。
+There are ways of getting at
+this thing in a direct fashion.
+
+282
+00:14:44,702 --> 00:14:48,500
+但那些方法比直接知道
+答案是什么还要复杂。
+But they are more complicated than
+having to know what the answer is.
+
+283
+00:14:48,630 --> 00:14:50,806
+答案就是 cos t。
+The answer is cosine t.
+
+284
+00:14:51,267 --> 00:14:53,150
+如果你对 cos t 求导。
+If you differentiate cosine t.
+
+285
+00:14:54,213 --> 00:14:55,880
+如果 x 等于 cos t，
+If x is cosine t,
+
+286
+00:14:55,920 --> 00:15:00,860
+那么 dx/dt 就等于 -sin t。
+then dx dt is equal to minus sine t.
+
+287
+00:15:00,900 --> 00:15:03,020
+而 x 对 t 的二阶导数
+And the second derivative
+of x with respect to t
+
+288
+00:15:03,060 --> 00:15:05,620
+就是对 sin 求导，
+结果是 cos t。
+is a derivative of the
+sine, which is cosine t.
+
+289
+00:15:05,660 --> 00:15:08,008
+前面的负号保留下来，
+也就是 -x。
+And that minus sine
+remains, which is minus x.
+
+290
+00:15:08,488 --> 00:15:12,379
+因此，这个方程的一个解
+就是 cos t。
+And therefore, a solution of this
+equation is that it should be cosine t.
+
+291
+00:15:13,328 --> 00:15:18,602
+事实上，这就是那个解——
+在 t=0 时从 x=1 开始。
+And this is, in fact, the solution--
+it starts at t equals 0 with x equal 1.
+
+292
+00:15:19,565 --> 00:15:24,211
+这就是我们一开始的解——
+初始速度为 0。
+And that was the solution that we
+began with-- an initial velocity, 0.
+
+293
+00:15:25,012 --> 00:15:27,701
+这也是我们做数值计算时
+作为起点的那个解。
+And that was the solution that we
+started when we did our numerical work.
+
+294
+00:15:28,224 --> 00:15:29,807
+既然现在知道它是 cos t 了，
+And now that we know it's cosine t,
+
+295
+00:15:30,160 --> 00:15:35,026
+我们就能算出它穿过这里
+所需的准确时间。
+we can calculate a correct value for
+the time at which it should cross here.
+
+296
+00:15:35,440 --> 00:15:37,116
+什么时候 x 等于 0 呢？
+At what time is x equal 0?
+
+297
+00:15:37,818 --> 00:15:40,060
+嗯，t 为多少时 cos t 为 0？
+Well, what t is cosine 0?
+
+298
+00:15:40,100 --> 00:15:45,284
+答案是 90 度或 π/2，
+也就是 1.571，其实是 08。
+The answer is 90 degrees or pi over
+2, which is 1, 5, 7, 1, actually, 08.
+
+299
+00:15:46,185 --> 00:15:48,080
+所以我们最后一位算错了，
+So we got it wrong in the last figure
+
+300
+00:15:48,120 --> 00:15:49,751
+这是数值分析的误差导致的。
+because of the errors
+of numerical analysis.
+
+301
+00:15:50,735 --> 00:15:52,669
+但已经非常接近了。
+But it was very close.
+
+302
+00:15:53,020 --> 00:15:54,816
+你看，我们已经是在算 π 了。
+So you see we're already computing pi.
+
+303
+00:15:55,081 --> 00:15:56,214
+我们已经把 π 算出来了。
+We have computed pi.
+
+304
+00:15:57,221 --> 00:15:59,321
+现在，为了再深入一点，
+Now, to go a little
+further with the thing,
+
+305
+00:16:01,026 --> 00:16:04,823
+我们要把单位等都放回去，
+来求解最初的问题。
+we'd like to solve the original problem
+with put back all these units and so on.
+
+306
+00:16:06,880 --> 00:16:09,537
+而且你们还想知道，
+这是否是唯一的解。
+And you also want to know
+if that's the only solution.
+
+307
+00:16:10,812 --> 00:16:13,300
+首先，你们可能会想，
+也许我们能通过
+First of all, you think maybe we can get
+
+308
+00:16:13,340 --> 00:16:16,500
+给它乘上某个数，
+来得到其他的常数。
+these other constants here by
+multiplying this by something.
+
+309
+00:16:16,540 --> 00:16:20,414
+那我们来试试这个式子，
+x = a cos t。
+So let's try to get this
+equation, x equal a cosine t.
+
+310
+00:16:21,610 --> 00:16:22,610
+如果把它代入方程，
+If we put that in,
+
+311
+00:16:22,650 --> 00:16:28,376
+就会发现 dx/dt 等于
+-a sin t。
+then we find the x dt is equal
+to a sine t with a minus sign.
+
+312
+00:16:28,909 --> 00:16:33,854
+而 x 对 t 的二阶导数
+等于 -a cos t。
+And the second derivative of x with
+respect to t is equal to minus a cosine t.
+
+313
+00:16:34,401 --> 00:16:35,966
+这又变回原来的 x 了。
+And that's the same as x again.
+
+314
+00:16:36,508 --> 00:16:39,975
+于是我们惊恐地发现，
+我们没能得到新方程，
+And so we discovered to our horror that we
+didn't succeed in getting this equation,
+
+315
+00:16:40,360 --> 00:16:41,769
+反而又回到了原来的方程。
+but we got this equation again.
+
+316
+00:16:43,310 --> 00:16:46,080
+这就是线性方程的第一条原理。
+That's the first principle
+of linear equations.
+
+317
+00:16:46,120 --> 00:16:50,100
+也就是说，如果你把
+方程的规模翻倍，
+And that is this, that if you
+double the size of the equation
+
+318
+00:16:50,140 --> 00:16:52,260
+或者乘上任意其他常数，
+or multiply it by any other constant,
+
+319
+00:16:52,300 --> 00:16:56,235
+如果你有了一个解，
+乘上任何数后它依然是解。
+if you had a solution and you multiplied
+it by any number, it's again a solution.
+
+320
+00:16:57,471 --> 00:16:59,075
+数学上的原因很清楚。
+The mathematical reason is clear.
+
+321
+00:16:59,481 --> 00:17:02,930
+如果 x 是解，我把方程两边
+同时乘以，比方说，
+If x is a solution and I multiply
+both sides of this equation, say,
+
+322
+00:17:02,970 --> 00:17:07,201
+乘以 a，你会发现 ax 的
+二阶导数也是 -ax。
+by a, you see that the second
+derivative of ax is also minus ax.
+
+323
+00:17:07,890 --> 00:17:10,420
+因此，ax 同样是原方程
+And therefore, ax is just
+as good a solution of
+
+324
+00:17:10,460 --> 00:17:13,780
+关于 x 的一个完全有效的解。
+the original equation for
+x as x was or whatever.
+
+325
+00:17:13,820 --> 00:17:14,857
+总之，你们明白这个意思了。
+Anyway, you see the idea.
+
+326
+00:17:16,908 --> 00:17:18,500
+它的物理意义如下。
+The physics of it is the following.
+
+327
+00:17:18,540 --> 00:17:23,000
+如果弹簧上挂着重物，
+我把它往下拉两倍远，
+If I have a spring on a weight
+and I pull it down twice as far,
+
+328
+00:17:23,040 --> 00:17:24,443
+弹簧的拉力就变成两倍。
+the force is twice as much.
+
+329
+00:17:25,716 --> 00:17:27,931
+由此产生的加速度
+也变成两倍大。
+The resulting acceleration
+is twice as great.
+
+330
+00:17:28,890 --> 00:17:32,140
+在给定时间内获得的
+速度也变成两倍大。
+The velocity it acquires in a
+given time is twice as great.
+
+331
+00:17:32,180 --> 00:17:34,831
+这段时间内走过的
+距离也变成两倍大。
+The distances covered in
+the time are twice as great.
+
+332
+00:17:35,264 --> 00:17:37,271
+但因为往下拉了两倍远，
+它也必须走两倍的距离
+But they have to cover
+twice as great a distance
+
+333
+00:17:37,667 --> 00:17:40,410
+才能回到原来的起始位置。
+because it's pulled down twice as far
+in order to get back to the beginning.
+
+334
+00:17:40,795 --> 00:17:42,350
+所以它回到起点
+And so it takes the same time to
+
+335
+00:17:42,390 --> 00:17:45,440
+所花的时间是相同的，
+与振幅无关。
+get back to the beginning,
+irrespective of the amplitude.
+
+336
+00:17:45,480 --> 00:17:47,360
+换句话说，对于线性方程，
+In other words, with a linear equation,
+
+337
+00:17:47,634 --> 00:17:50,689
+无论运动幅度有多大，
+它的模式都是一样的，
+the motion is the same
+pattern no matter how strong,
+
+338
+00:17:51,860 --> 00:17:54,811
+只要它是自由运动，
+没有受到额外的力。
+if it's freely, if it's a free up
+thing without any extra forces on it.
+
+339
+00:17:56,287 --> 00:17:58,640
+所以如果我翻倍——
+这么做是不对的。
+So that if I double-- so that
+was the wrong thing to do.
+
+340
+00:17:58,770 --> 00:18:02,180
+这只说明了我可以给解
+乘上任意的常数。
+It only taught me that I can multiply
+the equation, the solution, by anything.
+
+341
+00:18:02,538 --> 00:18:05,162
+但它还是同一个方程的解，
+而不是新方程的解。
+But it's a solution of the same
+equation, not a different equation.
+
+342
+00:18:05,697 --> 00:18:07,970
+好，经过一番摸索尝试，
+想要得到
+Well, after a little cut
+and try to try to get to
+
+343
+00:18:08,010 --> 00:18:11,137
+带不同常数的方程，
+我直接告诉你们结果吧。
+an equation with a different constant
+here, I'll tell you what comes out.
+
+344
+00:18:12,040 --> 00:18:14,499
+结果证明，你必须把
+时间的尺度放进去。
+It turns out that you must
+put in the scale of time.
+
+345
+00:18:15,054 --> 00:18:18,040
+换句话说，这个方程
+有如下形式的解。
+In other words, this equation has
+a solution of the following form.
+
+346
+00:18:18,080 --> 00:18:20,979
+比如，cos(ωt)。
+For example, cosine of omega t.
+
+347
+00:18:21,610 --> 00:18:23,362
+我要把它叫做 ω₀，
+I'm going to call this omega 0
+
+348
+00:18:24,417 --> 00:18:27,462
+因为讲完之前我们还会
+用到很多个 ω。
+because we're going to have a
+lot of omegas before we're done.
+
+349
+00:18:28,010 --> 00:18:31,990
+这个 ω 并不是什么
+旋转物体的角速度。
+This omega is not a angular
+velocity of any spinning body.
+
+350
+00:18:33,030 --> 00:18:34,090
+但如果不允许一个字母
+表示多个物理量，
+But we run out of letters
+
+351
+00:18:34,130 --> 00:18:38,120
+字母根本不够用。
+if we're not allowed to use the
+same letter for more than one thing.
+
+352
+00:18:38,160 --> 00:18:40,289
+所以我还是打算在这里用它，
+So I prefer to use it anyway in here,
+
+353
+00:18:41,043 --> 00:18:43,980
+尽管它并不是
+旋转物体的角速度。
+in spite of the fact that it's not the
+angular velocity of a rotating object.
+
+354
+00:18:44,020 --> 00:18:45,623
+我就是想在这个方程里
+用这个字母。
+It's a letter I want to
+use in this equation.
+
+355
+00:18:47,625 --> 00:18:48,720
+我在这里加个下标 0，
+The reason I put an O here is
+
+356
+00:18:48,760 --> 00:18:51,120
+是因为讲完之前我们还会
+遇到很多其他的 ω。
+because we're going to have lots
+of omegas before we're finished.
+
+357
+00:18:51,200 --> 00:18:52,200
+我想把它们区分开。
+And I want to distinguish them.
+
+358
+00:18:52,240 --> 00:18:55,298
+所以请记住，ω₀ 是
+这个振子的频率。
+So let's remember omega O is the
+frequency of this oscillator.
+
+359
+00:18:56,765 --> 00:18:58,460
+现在我们把它代进方程试试。
+Now we try this thing in here.
+
+360
+00:18:58,500 --> 00:19:00,280
+这一次我们就成功多啦。
+And this time we get
+a little more success.
+
+361
+00:19:00,320 --> 00:19:06,685
+因为 dx/dt 等于
+-a ω₀ sin(ω₀t)。
+Because dx dt is minus a
+omega 0 times sine omega 0 t.
+
+362
+00:19:07,438 --> 00:19:12,040
+而 x 对 t 的二阶导数
+And the second derivative
+of x with respect to t
+
+363
+00:19:12,080 --> 00:19:16,534
+就是 -a ω₀² cos(ω₀t)。
+is minus a omega 0
+squared cosine omega 0 t.
+
+364
+00:19:18,031 --> 00:19:21,440
+而这里的 a cos(ω₀t) 就是 x。
+And this thing, a cosine omega 0 t is x.
+
+365
+00:19:21,480 --> 00:19:24,080
+所以这就等于 -ω₀² x。
+So that's minus omega 0 squared x.
+
+366
+00:19:24,200 --> 00:19:27,840
+这样，我们终于解出了
+真正想解的那个方程。
+So at last we've solved the equation
+that we really wanted to solve.
+
+367
+00:19:27,880 --> 00:19:29,774
+这个解——准确说是一个解——
+The solution-- a solution, rather--
+
+368
+00:19:30,120 --> 00:19:34,529
+满足 x 对 t 的二阶导数
+等于 -ω₀x——
+of the second derivative of x with
+respect to t equals minus omega 0 x--
+
+369
+00:19:35,120 --> 00:19:37,384
+不对，是 -ω₀²x，这个解就是
+no, omega 0 squared x is
+
+370
+00:19:37,979 --> 00:19:41,227
+任意常数乘以 cos(ω₀t)。
+any constant times cosine omega 0 t.
+
+371
+00:19:42,769 --> 00:19:45,700
+我们这里的这个方程
+和刚才那个是一样的，
+The equation that we have here
+is the same equation as this,
+
+372
+00:19:45,740 --> 00:19:47,710
+只不过 ω₀ 对应 k/m。
+except that omega 0 is k over m.
+
+373
+00:19:48,770 --> 00:19:53,783
+于是，抛开那个没有
+带入任何常数的解，
+And so, taking away the solution that
+was without all the constants in it,
+
+374
+00:19:54,200 --> 00:19:55,500
+我们发现，这
+we find that this is,
+
+375
+00:19:55,540 --> 00:19:56,940
+事实上就是那个解，
+in fact, the solution,
+
+376
+00:19:56,980 --> 00:20:02,440
+但 ω₀ 的数值
+是由方程本身决定的。
+but that the value of omega 0
+is determined by the equation.
+
+377
+00:20:02,480 --> 00:20:07,019
+而且 ω₀ 必须等于
+k/m 的平方根。
+And it must be that omega 0 is
+the square root of k over m.
+
+378
+00:20:08,085 --> 00:20:09,464
+这样两边才能完全一致。
+So that this will be the same as that.
+
+379
+00:20:12,140 --> 00:20:16,115
+好，接下来我们要看看
+ω₀ 的物理意义是什么。
+Well, the next thing we have to look at is
+the physical significance of the omega 0.
+
+380
+00:20:18,010 --> 00:20:22,309
+上次我们发现——你们知道
+余弦函数会不断重复，
+Last time, we found-- you know that
+the cosine function repeats itself
+
+381
+00:20:23,060 --> 00:20:25,465
+每当角度变化 2π 时
+它就会重复一次。
+when the angle that it refers to is 2 pi.
+
+382
+00:20:26,890 --> 00:20:28,860
+所以这个运动也会重复。
+So this thing will repeat.
+
+383
+00:20:28,900 --> 00:20:33,760
+无论是什么运动，
+当这里的相位——
+Whatever motion it is, it'll go through
+a complete cycle when the phase here--
+
+384
+00:20:33,800 --> 00:20:36,360
+这个角度有时就叫做相位。
+this angle is called sometimes the phase.
+
+385
+00:20:36,400 --> 00:20:37,805
+我可能一不小心也会这么叫。
+I may accidentally call it that.
+
+386
+00:20:38,061 --> 00:20:40,460
+到时候你们就知道我在说什么了。
+Then you'll know what I'm talking about.
+
+387
+00:20:40,500 --> 00:20:42,585
+而这里的相位，
+这个随时间变化的相位，
+And the phase, the
+time-dependent phase here,
+
+388
+00:20:43,500 --> 00:20:47,120
+当这个角度变化 2π 时，
+相位就移动了 2π。
+is shifted by 2 pi when
+this angle changes by 2 pi.
+
+389
+00:20:47,250 --> 00:20:51,925
+为了让角度变化 2π，
+你可以问：需要多少时间？
+In order to change this angle by 2 pi,
+you can ask, how much time do you need?
+
+390
+00:20:52,978 --> 00:20:57,440
+如果把这个时间记作大写 T，
+And if that time is called capital T
+
+391
+00:20:57,480 --> 00:21:01,110
+也就是从头到尾完成
+一次完整运动的周期，
+and is the period of one complete
+motion from the beginning to the end,
+
+392
+00:21:01,150 --> 00:21:02,150
+并回到完全相同的状态，
+back to the same condition,
+
+393
+00:21:02,866 --> 00:21:09,324
+那你就能看出，
+必然满足 ω₀T = 2π。
+then you can see that this must
+be such that omega 0 T is 2 pi.
+
+394
+00:21:09,719 --> 00:21:12,783
+也就是说，ω₀ 乘以周期
+刚好对应角度转过一周，
+That is, omega 0 times the period must
+account for one cycle of the angle,
+
+395
+00:21:13,681 --> 00:21:15,300
+之后一切就会重复自身。
+and then everything will repeat itself.
+
+396
+00:21:15,430 --> 00:21:20,358
+所以如果我把小 t 增加大 T，
+So if I increase little t by capital T,
+
+397
+00:21:20,762 --> 00:21:24,440
+这个角度就会加上 ω₀T。
+I'll add to this angle omega 0 capital T.
+
+398
+00:21:24,480 --> 00:21:26,640
+换句话说，就是给角度
+加上了 2π。
+In other words, I'll
+add to the angle 2 pi.
+
+399
+00:21:26,680 --> 00:21:28,601
+你们都知道余弦函数的性质，
+Now, you all know that
+the cosine is so that
+
+400
+00:21:29,754 --> 00:21:32,374
+角度加上 2π 之后，
+函数值不会有任何变化。
+if you add 2 pi to the angle,
+it doesn't make any difference.
+
+401
+00:21:33,342 --> 00:21:35,957
+因此，这就是它的周期。
+And therefore, that's the period.
+
+402
+00:21:36,938 --> 00:21:41,620
+或者换算一下，
+T 等于 2π/ω。
+Or, if you play around,
+T is 2 pi over omega.
+
+403
+00:21:41,660 --> 00:21:45,254
+好，所以它等于
+2π 乘以根号下 m/k。
+OK, so it's 2 pi on the
+square root of m over k.
+
+404
+00:21:46,322 --> 00:21:47,670
+这意味着如果质量更大，
+It means if we had a heavier mass,
+
+405
+00:21:47,710 --> 00:21:50,023
+它在弹簧上来回振动
+所花的时间就会更长。
+it would take longer to oscillate
+back and forth on a spring.
+
+406
+00:21:50,867 --> 00:21:52,160
+嗯，这是因为它的惯性更大，
+Well, that's because it's got more inertia
+
+407
+00:21:52,200 --> 00:21:54,806
+而在弹簧不变的情况下
+所受的力是相同的。
+and the forces are the same
+when I keep the spring the same.
+
+408
+00:21:56,208 --> 00:21:58,010
+要让它动起来再拉回来，
+自然需要更长的时间。
+And it takes longer to
+get it moving in order
+
+409
+00:21:58,050 --> 00:21:59,831
+让它回到原点——诸如此类。
+to get it to come back to the-- and so on.
+
+410
+00:22:00,669 --> 00:22:03,725
+如果弹簧更硬，
+它弹回来就会更快，对吧？
+Or if the spring is stronger,
+it'll be quicker to get back, huh?
+
+411
+00:22:04,223 --> 00:22:07,815
+没错，弹簧越硬周期越短，
+这完全符合直觉。
+And that's right, the period is less
+if the spring is stronger, so it's OK.
+
+412
+00:22:08,746 --> 00:22:12,476
+注意，弹簧振子的振动周期
+Notice that the period of
+oscillation of a weight on a spring
+
+413
+00:22:13,018 --> 00:22:16,220
+完全不取决于它是如何启动的，
+does not depend in any way
+on how it has been started,
+
+414
+00:22:17,027 --> 00:22:19,815
+也不取决于你往下拉了多远，
+how far down you've pulled it,
+
+415
+00:22:20,360 --> 00:22:24,020
+它与 a 无关。
+it doesn't depend upon a.
+
+416
+00:22:24,083 --> 00:22:27,200
+你从方程里也求不出 a 来。
+And there's no way to
+get a out of anything.
+
+417
+00:22:27,240 --> 00:22:28,420
+ω 是确定下来的。
+The omega is determined.
+
+418
+00:22:28,460 --> 00:22:29,580
+周期也是确定下来的。
+The period is determined.
+
+419
+00:22:29,921 --> 00:22:32,903
+但振动的幅度大小
+并不是由这个方程决定的。
+But the size of the oscillation is
+not determined by this equation.
+
+420
+00:22:33,504 --> 00:22:36,417
+事实上，它取决于
+你最初是怎么松手的，
+It's determined, in fact,
+by how you let go of it,
+
+421
+00:22:37,840 --> 00:22:40,305
+也就是我们所说的
+初始条件或起始条件。
+by what we call the initial
+or starting conditions.
+
+422
+00:22:45,070 --> 00:22:47,310
+其实，我还没有完全
+Actually, I haven't quite finished in
+
+423
+00:22:47,350 --> 00:22:49,806
+找出最一般形式的解。
+getting the most general
+possible solution.
+
+424
+00:22:50,377 --> 00:22:53,166
+如果你继续尝试，
+还会找到其他的解。
+If you kept playing around,
+you'd find other solutions.
+
+425
+00:22:53,891 --> 00:22:54,947
+这一点很明显。
+And that's pretty clear.
+
+426
+00:22:54,987 --> 00:22:55,987
+为什么呢？
+Why?
+
+427
+00:22:56,027 --> 00:23:00,780
+因为我这里列出的所有情况
+都是这个样子的。
+Because all of the cases that I
+have here, they look like this.
+
+428
+00:23:00,820 --> 00:23:02,422
+对每个 a，曲线都这样走。
+For each a, they go like this.
+
+429
+00:23:03,854 --> 00:23:06,864
+但完全有可能，比方说，
+物体在起点处位于 0，
+But it's possible, for instance,
+that the thing with the start at 0,
+
+430
+00:23:07,295 --> 00:23:09,300
+然后有人突然踢了它一脚。
+and that somebody just
+gave it an impulse of kick.
+
+431
+00:23:09,340 --> 00:23:10,700
+所以在 t=0 时，位移是 0。
+So at t equals 0, it was 0.
+
+432
+00:23:10,740 --> 00:23:12,989
+但它有一定的初速度，
+于是就上下摆动起来。
+But it had some speed,
+so it swung up and down.
+
+433
+00:23:13,530 --> 00:23:15,100
+这就不能用 cos 来表示了。
+And that's not represented by a cosine.
+
+434
+00:23:15,140 --> 00:23:17,568
+当然，你们知道这可以用
+例如 sin 来表示。
+Of course, you know that's
+represented, for instance, by a sine.
+
+435
+00:23:19,609 --> 00:23:21,095
+或者换一种说法，
+Or to put it another way,
+
+436
+00:23:21,525 --> 00:23:26,670
+如果这个 cos 是一个解，
+if this cosine is a solution,
+
+437
+00:23:26,710 --> 00:23:29,230
+那下面这点岂不是显而易见：
+then isn't it obviously true that
+
+438
+00:23:29,270 --> 00:23:31,780
+如果我碰巧在某个时刻
+走进房间——
+if I were to happen to walk
+into the room at a time t--
+
+439
+00:23:31,910 --> 00:23:35,001
+我以为那是 t=0，
+只是换了个 t=0 的零点。
+what I thought was t equals 0,
+just use a different t equals 0.
+
+440
+00:23:35,380 --> 00:23:40,813
+所以我说在这种情况下，
+它还是会照常运动下去。
+And so I'd say in this condition,
+it will keep on going just the same.
+
+441
+00:23:41,660 --> 00:23:44,020
+因此，这不可能是
+最一般的解。
+And therefore, this can't be
+the most general solution.
+
+442
+00:23:44,060 --> 00:23:48,460
+我们肯定可以把时间的
+起点往前后平移，
+It must be possible to
+shift the beginning of time,
+
+443
+00:23:48,500 --> 00:23:50,200
+也就是从我开始计时的那一刻。
+so to speak, from when I calculate it.
+
+444
+00:23:50,240 --> 00:23:54,460
+举个例子，如果我这样写，
+As an example, if I measured--
+if I could write it this way,
+
+445
+00:23:54,500 --> 00:23:59,740
+其中 t₀ 是某个常数，
+那它同样也是一个解。
+where t is some constant,
+that's also a solution.
+
+446
+00:23:59,780 --> 00:24:01,086
+你把它代进去，就能验证。
+If you'll substitute it, it'll check.
+
+447
+00:24:01,547 --> 00:24:03,140
+不过在数学上这其实是一回事。
+But it amounts to the same mathematically.
+
+448
+00:24:03,180 --> 00:24:04,980
+这个解有很多种写法。
+There are many ways of
+writing the solution.
+
+449
+00:24:05,552 --> 00:24:07,898
+有时候人们也会
+用另一种方式来写。
+Another way of writing it
+is to write this sometime.
+
+450
+00:24:08,749 --> 00:24:10,166
+如果 δ 是任意常数——
+If delta is any constant--
+
+451
+00:24:10,773 --> 00:24:13,625
+这刚好对应把时间原点
+稍微平移了一点点——
+it just happens to correspond to shifting
+the origin of time a little bit--
+
+452
+00:24:14,260 --> 00:24:16,379
+那么这个式子也是方程的解。
+then this is also a solution here.
+
+453
+00:24:19,460 --> 00:24:23,840
+而且，如果你把
+And furthermore, if you will expand cosine
+
+454
+00:24:23,880 --> 00:24:26,840
+含时项加常数的余弦展开，
+of a time-dependent thing plus a constant,
+
+455
+00:24:26,880 --> 00:24:30,840
+你们知道两角和的余弦等于
+you know the cosine of a sum
+of two angles is cosine of
+
+456
+00:24:30,880 --> 00:24:34,671
+两角余弦之积
+减去两角正弦之积。
+one times cosine of the other minus
+sine of one sine of the other.
+
+457
+00:24:35,254 --> 00:24:36,989
+所以你会得到某个数
+So you'll find some number
+
+458
+00:24:38,069 --> 00:24:40,136
+乘以 cos(ω₀t)，
+or other times cosine of omega 0 t
+
+459
+00:24:41,250 --> 00:24:44,887
+再加上另一个数
+乘以 sin(ω₀t)。
+plus another number
+times sine of omega 0 t.
+
+460
+00:24:46,860 --> 00:24:49,940
+所有这些形式，
+Any one of these forms are all
+
+461
+00:24:49,980 --> 00:24:54,242
+都是完全一般解的
+合法写法。
+possible writings of the
+completely general solution.
+
+462
+00:24:55,100 --> 00:24:56,380
+也就是说，这个微分方程
+That is, every solution
+
+463
+00:24:56,420 --> 00:24:58,010
+在世上存在的每一个解，
+that exists in the world of this
+
+464
+00:24:58,050 --> 00:25:00,648
+都可以写成这种形式。
+differential equation can
+be written in this form.
+
+465
+00:25:01,480 --> 00:25:02,480
+什么？
+What?
+
+466
+00:25:02,520 --> 00:25:03,520
+写成这种形式。
+In this form.
+
+467
+00:25:03,560 --> 00:25:04,560
+什么？
+What?
+
+468
+00:25:04,600 --> 00:25:08,140
+写成这种形式，它们都等价。
+In this form, they're all equivalent.
+
+469
+00:25:08,260 --> 00:25:11,440
+每种写法里，都有两个
+未知常数需要确定。
+In each case, there are two
+unknown constants to determine.
+
+470
+00:25:11,480 --> 00:25:13,540
+我是说，ω₀ 并不是
+一个未知常数。
+I mean, the omega 0 is
+not an unknown constant.
+
+471
+00:25:13,580 --> 00:25:15,090
+ω₀ 是由这个事实决定的：
+And omega 0 is determined from the fact
+
+472
+00:25:15,130 --> 00:25:16,840
+我们要求它必须满足这个方程。
+that we said it had to
+solve this equation.
+
+473
+00:25:16,880 --> 00:25:18,880
+方程里的参数是已知常数。
+And the equation is like a known constant.
+
+474
+00:25:18,920 --> 00:25:19,920
+它固定在方程里了。
+It's fixed in it.
+
+475
+00:25:20,488 --> 00:25:23,385
+我说的未知，是指那些
+取决于初始条件的量。
+By unknown, I mean things depending
+on the starting conditions.
+
+476
+00:25:24,220 --> 00:25:28,260
+所以这里有两个常数要确定——
+a 和 b。
+So we have here two constants
+to determine-- a and b.
+
+477
+00:25:28,390 --> 00:25:32,351
+这里也有两个常数，
+大写 A 和 δ。
+We have here also two
+constants, capital A and delta.
+
+478
+00:25:33,200 --> 00:25:37,260
+同样地，这里是大写 A 和 t₀。
+We have here likewise, capital A and t0.
+
+479
+00:25:37,300 --> 00:25:39,322
+我们把这留作一个小练习，
+And we leave it as a quick exercise
+
+480
+00:25:39,781 --> 00:25:42,000
+去找出这些不同常数
+之间的换算关系。
+to get the connection between
+the various constants.
+
+481
+00:25:42,040 --> 00:25:43,040
+这并不是很重要。
+It's not very important.
+
+482
+00:25:43,080 --> 00:25:44,840
+它们只是同一件事的
+不同写法而已。
+There's just different ways
+of writing the same thing.
+
+483
+00:25:44,880 --> 00:25:49,880
+不过很明显，比如其中一条
+关系就是 δ = -ωt₀。
+But it's obvious that one rule is that
+delta is minus omega t0, for instance.
+
+484
+00:25:50,010 --> 00:25:51,890
+或者如果你想从这里推到这里，
+Or if you want to go from here to here,
+
+485
+00:25:51,930 --> 00:25:56,640
+你会发现 A cos δ 就是
+我在下一行里写的 A。
+then you can see that A cosine delta
+is what I've called A in the next line.
+
+486
+00:25:56,680 --> 00:26:00,820
+而 -A sin δ 就是
+我在下一行里写的 B。
+And that minus A sine delta is what
+I've called B in the next line.
+
+487
+00:26:04,887 --> 00:26:06,420
+其中有些量有专门的名称。
+Some of these things have names.
+
+488
+00:26:06,460 --> 00:26:07,820
+这个我们已经讲过了。
+We've already talked about this.
+
+489
+00:26:07,860 --> 00:26:10,500
+这叫做角频率。
+This is called the angular frequency.
+
+490
+00:26:10,540 --> 00:26:12,818
+ω₀ 叫做角频率。
+Omega 0 is called the angular frequency.
+
+491
+00:26:13,390 --> 00:26:15,270
+它表示在每一秒内，
+It's the number of radians of phase,
+
+492
+00:26:15,310 --> 00:26:19,695
+相位在一个周期里
+变化的弧度数。
+which are changed in
+the cycle in a second.
+
+493
+00:26:21,360 --> 00:26:22,828
+它是由问题本身决定的。
+And that is determined by the problem.
+
+494
+00:26:24,308 --> 00:26:27,520
+但其他的常数
+不是由方程决定的，
+But the other constants are
+not determined by the equation,
+
+495
+00:26:27,560 --> 00:26:29,313
+而是由它如何启动决定的。
+I mean, but by how it started.
+
+496
+00:26:29,880 --> 00:26:32,300
+在这些常数中，有这一个，
+And those constants have this one,
+
+497
+00:26:32,340 --> 00:26:35,480
+用来衡量振动的最大高度。
+which measures the maximum
+height of oscillation.
+
+498
+00:26:35,520 --> 00:26:38,034
+大写 A 就是振动的最大高度。
+A is the maximum height
+of oscillation, capital A.
+
+499
+00:26:39,150 --> 00:26:41,998
+这叫做振动的振幅。
+And that's called the
+amplitude of the oscillation.
+
+500
+00:26:45,920 --> 00:26:49,320
+而这里的常数 δ，
+And this constant delta here is
+
+501
+00:26:49,360 --> 00:26:53,129
+有时叫做振动的相位。
+sometimes called the
+phase of the oscillation.
+
+502
+00:26:53,830 --> 00:26:57,780
+但这容易引起混淆，因为
+另一些人把整个式子叫做相位，
+But that's a confusion, because other
+people call this whole thing the phase
+
+503
+00:26:57,820 --> 00:27:00,740
+并说相位会随时间变化。
+and say the phase changes with time.
+
+504
+00:27:00,780 --> 00:27:01,780
+你也可以说
+You might say
+
+505
+00:27:01,820 --> 00:27:02,820
+这是一个相对于某个
+that this is a phase
+
+506
+00:27:02,860 --> 00:27:08,500
+定义好的零点的相移，
+shifted from some zero defined thing,
+
+507
+00:27:10,500 --> 00:27:11,500
+不过我们换个说法吧。
+but let us put it differently.
+
+508
+00:27:11,540 --> 00:27:15,181
+不同的 δ 确实对应
+处于不同相位的运动。
+For different deltas correspond
+to motions in different phases.
+
+509
+00:27:15,520 --> 00:27:16,520
+这没错。
+That's true.
+
+510
+00:27:16,560 --> 00:27:20,060
+但要不要把 δ 叫做相位，
+那就是另一回事了。
+But whether we want to call delta D
+phase or not, that's another question.
+
+511
+00:27:20,100 --> 00:27:24,933
+我们叫它——我也不知道
+该叫它什么好。
+We call it-- I don't know what to call it.
+
+512
+00:27:27,520 --> 00:27:28,520
+现在，这件事——
+Now, the fact
+
+513
+00:27:28,560 --> 00:27:33,460
+这里面出现了余弦函数，
+that there are cosines
+
+514
+00:27:33,500 --> 00:27:35,500
+这一事实暗示着
+involved in this thing suggests
+
+515
+00:27:35,540 --> 00:27:39,783
+它可能与圆周运动之间
+存在着某种纯粹的——
+that there might be some
+relationship to circles purely--
+
+516
+00:27:40,689 --> 00:27:42,549
+我是说，当然是人为构造的联系，
+I mean, artificial, of course,
+
+517
+00:27:42,973 --> 00:27:45,262
+因为直线运动里
+本来并没有圆。
+because there's no circle
+involved in a linear motion.
+
+518
+00:27:46,160 --> 00:27:47,160
+我没开玩笑。
+I'm not joking.
+
+519
+00:27:47,200 --> 00:27:48,380
+这里面确实没有圆。
+There's no circle involved.
+
+520
+00:27:48,420 --> 00:27:49,511
+它只是上上下下地运动。
+It just goes up and down.
+
+521
+00:27:50,261 --> 00:27:54,620
+但从数学上看，这个微分方程
+的解就是一个余弦函数。
+But mathematically, it's a cosine, the
+answer, for the differential equation.
+
+522
+00:27:54,660 --> 00:27:58,211
+所以不妨问一句：它是否以
+某种方式与圆有关联呢？
+So it is interesting to ask, is it
+in some way related to a circle?
+
+523
+00:27:58,658 --> 00:28:00,260
+我想向你们指出一件
+And I would like to point
+out to you something
+
+524
+00:28:00,300 --> 00:28:02,140
+你们可能没意识到的事。
+that you probably didn't realize.
+
+525
+00:28:02,180 --> 00:28:03,180
+事实上，我们之前
+And now we have, in fact,
+
+526
+00:28:03,220 --> 00:28:08,515
+在讲力学的时候，
+就已经解过这个微分方程了。
+already solved that differential
+equation when we were doing mechanics.
+
+527
+00:28:09,159 --> 00:28:10,345
+只是我们当时没指出来。
+But we never pointed it out.
+
+528
+00:28:10,602 --> 00:28:12,640
+现在我想指出，
+我们已经解过它了，
+And now I'd like to point out
+that we've already solved it,
+
+529
+00:28:12,680 --> 00:28:13,680
+而且一切都对得上。
+and everything's all right.
+
+530
+00:28:13,720 --> 00:28:16,950
+因为假设我们有一个
+Because suppose that we had the motion
+
+531
+00:28:16,990 --> 00:28:19,963
+做圆周运动的质点。
+of a particle going in a circle.
+
+532
+00:28:20,980 --> 00:28:22,651
+这个我们已经彻底分析过了。
+So that we've completely analyzed.
+
+533
+00:28:23,481 --> 00:28:26,786
+如果质点在某一点的速度
+比方说是 v，
+If the particle's velocity
+is, say, v at a certain point,
+
+534
+00:28:27,260 --> 00:28:29,680
+或者我们先说这个角度——
+or let's say for a moment that the angle--
+
+535
+00:28:29,720 --> 00:28:31,418
+嗯，假设它从这里的 0 开始，
+well, let's say it starts from 0 here,
+
+536
+00:28:31,751 --> 00:28:34,621
+这样这个角度就与时间成正比。
+so that this angle is
+proportional to the time.
+
+537
+00:28:35,189 --> 00:28:38,500
+为了省事，我就不另起名了——
+有啥说啥，直截了当。
+And to cut corners, I wouldn't call it
+by anything-- I'd call a spade a spade.
+
+538
+00:28:38,540 --> 00:28:41,402
+就假设这个角度是 ω₀t 吧。
+Well, let's say that
+this angle is omega 0 t.
+
+539
+00:28:42,730 --> 00:28:46,619
+那么质点绕圈时，
+这里的 θ 就是 ω₀t。
+Then this theta here is
+omega 0 t as it goes around.
+
+540
+00:28:47,179 --> 00:28:51,361
+如果圆的半径叫做 r，
+那么这里的速度，
+Then the velocity here, if the
+radius of this circle is called r,
+
+541
+00:28:52,289 --> 00:28:57,215
+质点绕圆周运动的速度
+当然就是 r ω₀。
+then the velocity that it goes around
+the circle at is, of course, r omega 0.
+
+542
+00:28:58,958 --> 00:29:00,583
+因为 ω₀ 就是半径的角速度。
+Because that's the angular
+velocity of the radius.
+
+543
+00:29:03,272 --> 00:29:07,447
+至于加速度——我们知道
+存在一个指向圆心的加速度。
+The acceleration-- we know that there's an
+acceleration, and it's toward the center.
+
+544
+00:29:10,841 --> 00:29:15,360
+而这个加速度大小是 v²/r，
+And the acceleration is v squared over r,
+
+545
+00:29:15,400 --> 00:29:19,560
+顺便说一下，它就等于
+ω₀² r。
+and which, incidentally,
+is omega 0 squared r.
+
+546
+00:29:19,600 --> 00:29:22,280
+而加速度矢量
+就沿着这条线。
+And the vector for the
+acceleration is along this line.
+
+547
+00:29:25,020 --> 00:29:26,020
+现在，我们来看看。
+Now, let's see.
+
+548
+00:29:26,260 --> 00:29:30,340
+我们还知道位置 x——
+在某一给定时刻，
+We also know that the position
+x-- at a given moment,
+
+549
+00:29:30,380 --> 00:29:34,654
+我们把水平距离叫作 x，
+竖直距离叫作 y。
+let's call the distance horizontally
+x, the vertical distance y.
+
+550
+00:29:34,935 --> 00:29:36,820
+那么在任意时刻，比如 x，
+That at any moment, x, for example,
+
+551
+00:29:37,205 --> 00:29:41,120
+就等于圆的半径
+乘以 cos(ω₀t)。
+is the radius of the circle
+times the cosine of omega 0 t.
+
+552
+00:29:41,160 --> 00:29:43,685
+y 就是半径乘以正弦。
+Y is the radius times the sine.
+
+553
+00:29:46,880 --> 00:29:48,296
+那么，加速度呢？
+Now, what about the acceleration?
+
+554
+00:29:48,980 --> 00:29:52,107
+加速度的 x 分量是什么？
+What is the acceleration x component?
+
+555
+00:29:52,680 --> 00:29:56,000
+你们知道，那就是
+x 对 t 的二阶导数。
+Well, you know, that's the second
+derivative of x with respect to t.
+
+556
+00:29:56,040 --> 00:29:57,040
+没错。
+That's right.
+
+557
+00:29:57,720 --> 00:30:00,332
+但我们已经算出来了，
+因为我们可以用几何方法算。
+But we've already worked that out,
+because we can do it geometrically.
+
+558
+00:30:01,930 --> 00:30:05,200
+你看，我们知道
+加速度是沿着这个方向的。
+You see, we know that the
+acceleration is in this direction.
+
+559
+00:30:05,240 --> 00:30:08,860
+所以它的 x 分量——
+这就是 x 的定义，
+And so that the x component--
+this is the definition of the x,
+
+560
+00:30:08,900 --> 00:30:12,340
+但我们也从矢量算出
+它有这么大的量值。
+but we also worked it out from the
+vector that we have this magnitude.
+
+561
+00:30:12,380 --> 00:30:16,067
+而它在 x 方向的分量
+当然就是，
+And the component of it in
+the x direction is, of course,
+
+562
+00:30:16,488 --> 00:30:18,240
+加速度的大小，
+the magnitude of the acceleration,
+
+563
+00:30:18,280 --> 00:30:19,693
+也就是我刚在这里算出的，
+which I've just worked out here,
+
+564
+00:30:21,877 --> 00:30:25,300
+再乘以投影角。
+times the projection angle.
+
+565
+00:30:25,430 --> 00:30:27,182
+所以在这个问题里
+我想是 cos θ，
+So I think it's cosine
+theta in this problem,
+
+566
+00:30:30,915 --> 00:30:32,780
+带个负号，
+因为它在负方向上。
+with a minus sign, because
+it's on a negative.
+
+567
+00:30:35,942 --> 00:30:41,100
+而 r cos θ——θ 是 ω₀t——
+r cos θ 就是 x。
+Now, r cosine theta-- theta is
+omega 0 t-- r cosine theta is x.
+
+568
+00:30:41,140 --> 00:30:43,577
+所以这就等于 -ω₀² x。
+So this is minus omega 0 squared x.
+
+569
+00:30:44,563 --> 00:30:46,984
+换句话说，
+当粒子在做圆周运动时，
+In other words, when a
+particle is moving in a circle,
+
+570
+00:30:48,510 --> 00:30:51,780
+运动的水平分量
+具有一个水平加速度，
+the horizontal component of motion
+has a horizontal acceleration,
+
+571
+00:30:51,820 --> 00:30:55,701
+它总是正比于
+偏离圆心的水平位移。
+which is always proportional to the
+horizontal displacement from the center.
+
+572
+00:30:57,756 --> 00:31:00,800
+位置与加速度之间的
+关系正是
+The relationship between the
+position and the acceleration is
+
+573
+00:31:00,840 --> 00:31:03,139
+圆周运动中的那种关系。
+that for a motion in a circle.
+
+574
+00:31:04,500 --> 00:31:06,940
+当然，我们也已经有了
+圆周运动的解。
+And of course, we also have the
+solution for motion in a circle.
+
+575
+00:31:07,070 --> 00:31:10,421
+对于圆周运动，
+x 是某个常数乘以 ω₀t。
+For motion in a circle, x is
+a constant times omega 0 t.
+
+576
+00:31:10,759 --> 00:31:13,196
+这个关系并不依赖于
+圆的半径，
+This relation doesn't depend
+upon the radius of the circle,
+
+577
+00:31:13,615 --> 00:31:16,902
+因此在任意半径的圆里，
+你解的都是同一个方程。
+so that in any circle of any
+radius, you solve the same equation.
+
+578
+00:31:19,145 --> 00:31:25,850
+所以出于几个原因，我们预期
+弹簧上重物上下往复的运动
+So for several reasons, we expect that the
+motion of a weight on a spring going up
+
+579
+00:31:26,732 --> 00:31:29,819
+最终会正比于
+cos(ω₀t)，
+and down will turn out to be
+proportional to cosine omega 0 t,
+
+580
+00:31:30,600 --> 00:31:33,960
+事实上，它和你在
+另一种情况下看到的运动完全一样：
+and will, in fact, be exactly
+the same motion as you would get
+
+581
+00:31:34,000 --> 00:31:36,920
+就是如果你去观察
+一个在圆周上转动的物体
+if you would look at the x component of
+
+582
+00:31:36,960 --> 00:31:40,030
+其位置的 x 分量。
+the position of an object
+rotating in a circle.
+
+583
+00:31:40,923 --> 00:31:41,923
+结果会是一样的。
+It'll come out the same.
+
+584
+00:31:42,405 --> 00:31:46,840
+为了验证这一点，我们做了个演示，
+来展示重物在弹簧上
+So as a check on that, we have made a
+demonstration to show that the motion up
+
+585
+00:31:46,880 --> 00:31:50,564
+上下往复的运动，
+与这个在圆周上转动的物体
+and down of a weight
+on a spring is the same
+
+586
+00:31:52,552 --> 00:31:55,665
+的运动是完全一样的。
+motion as this is a thing
+going around in a circle.
+
+587
+00:31:56,432 --> 00:31:59,051
+我们用弧光灯
+把它投影到那边的屏幕上，
+We have an arc light to project
+it on the screen over there
+
+588
+00:31:59,562 --> 00:32:03,200
+这样我们就只看到 x 分量。
+so that we get only the x component.
+
+589
+00:32:03,240 --> 00:32:06,660
+如果一切顺利，
+我把这个重物往下拉。
+Then if all goes well,
+I'll pull this weight down.
+
+590
+00:32:07,750 --> 00:32:09,860
+然后它的运动——
+如果我在合适的时机松手，
+And then it's motion-- if
+I let go at the right time,
+
+591
+00:32:09,900 --> 00:32:11,225
+而且一切都调整妥当的话，
+and if everything is right,
+
+592
+00:32:12,006 --> 00:32:14,447
+它已经仔细调好了，
+所以频率是对得上的。
+it's been carefully adjusted
+so that the frequency is right.
+
+593
+00:32:16,397 --> 00:32:18,805
+它应该几乎完全
+跟着另一个一起动。
+It should follow the
+other one almost exactly.
+
+594
+00:32:19,255 --> 00:32:21,357
+呃，这个时机
+还不是完全对。
+Well, it's not the timing
+isn't exactly right.
+
+595
+00:32:22,254 --> 00:32:23,412
+它慢慢就错开了。
+It gets out of whack slowly.
+
+596
+00:32:27,517 --> 00:32:29,610
+一个稍微——不，
+应该相当接近才对。
+One is a little-- no, it
+ought to be pretty close.
+
+597
+00:32:33,810 --> 00:32:36,550
+那是——开始没放对。
+That's-- started wrong.
+
+598
+00:32:37,580 --> 00:32:38,580
+让我再试一次。
+Let me try it again.
+
+599
+00:32:38,620 --> 00:32:40,377
+我不觉得我一开始错得那么离谱。
+I doubt that I started very wrong.
+
+600
+00:32:47,220 --> 00:32:49,740
+相当不错了。
+It's pretty good.
+
+601
+00:32:49,889 --> 00:32:53,665
+最大的问题在于要让
+The big problem is to get
+
+602
+00:32:54,259 --> 00:32:56,810
+转动装置的计时
+与弹簧的固有频率
+the timing of the rotator exactly
+
+603
+00:32:56,850 --> 00:33:00,700
+的计时完全一致。
+the same as the timing of the
+natural frequency of the spring.
+
+604
+00:33:03,326 --> 00:33:05,900
+通过这个相当粗糙的演示，
+So with that rather crude demonstration,
+
+605
+00:33:05,940 --> 00:33:09,457
+结果证明这东西确实
+按余弦函数在振荡。
+it turns out that the thing does
+oscillate as a cosine function.
+
+606
+00:33:10,140 --> 00:33:11,724
+如果你愿意，也可以去核对
+You can also check, if you wish,
+
+607
+00:33:12,190 --> 00:33:15,700
+我们得到的数值解
+与这个余弦函数，
+the numerical solution which we
+obtain with the cosine function
+
+608
+00:33:15,830 --> 00:33:19,751
+看看跟之前那讲比
+是不是吻合得非常好。
+and see from that other earlier lecture
+whether it checks out very well.
+
+609
+00:33:22,598 --> 00:33:28,280
+关于这个振子，
+我还有几点要补充，
+I have a few more remarks to make
+
+610
+00:33:28,320 --> 00:33:30,900
+然后再进入下一个主题。
+about this oscillator before
+I take up another subject.
+
+611
+00:33:30,940 --> 00:33:33,580
+但下一个主题需要一个演示，
+But the other subject
+requires a demonstration,
+
+612
+00:33:33,620 --> 00:33:36,880
+那套装置需要一点时间
+才能运转起来。
+the machinery of which takes
+a little time to get going.
+
+613
+00:33:37,010 --> 00:33:41,418
+所以请让我先把它启动起来，
+再告诉你们要注意看什么。
+So if you'll let me get this thing started
+for you and tell you what to notice.
+
+614
+00:33:51,974 --> 00:33:52,974
+这东西的开关在哪儿？
+Where's the switch for this?
+
+615
+00:34:01,713 --> 00:34:04,960
+我们这里有的
+是一个受迫谐振子。
+What we have here is a
+driven harmonic oscillator.
+
+616
+00:34:05,090 --> 00:34:06,940
+这是一个给它施加力的驱动器。
+This is a driver that puts a force on it.
+
+617
+00:34:06,980 --> 00:34:08,873
+这和自由谐振子不一样。
+That's not the same as a
+free harmonic oscillator.
+
+618
+00:34:09,400 --> 00:34:11,500
+我们一会儿就会讨论
+这个受迫振子。
+And we're going to discuss the
+driven oscillator in a minute.
+
+619
+00:34:11,540 --> 00:34:13,548
+但我得等那边的东西
+先稳定下来。
+But I have to wait till something
+settles down over there.
+
+620
+00:34:14,080 --> 00:34:16,641
+现在如果大家把注意力
+转回我这里，我就继续讲，
+And I'll continue, if you
+will now pay attention to me,
+
+621
+00:34:17,120 --> 00:34:22,320
+等下我们讲课再回到它那儿。
+and we'll come back to
+that with a lecture.
+
+622
+00:34:22,360 --> 00:34:26,135
+继续讲课，
+我想指出一件事。
+Continuing with the lecture, I
+would like to point out something.
+
+623
+00:34:26,943 --> 00:34:31,750
+因为圆周运动
+在数学上联系如此紧密——
+Because the motion in the circle is
+so closely related mathematically--
+
+624
+00:34:31,790 --> 00:34:35,280
+只是数学上——它们本身并不一样。
+only mathematically-- it's not the same.
+
+625
+00:34:35,320 --> 00:34:36,915
+弹簧里只有上下运动。
+And it's only up and down in the spring.
+
+626
+00:34:37,563 --> 00:34:39,636
+但数学形式和圆周运动一样——
+But the mathematics is
+the same as in a circle--
+
+627
+00:34:40,352 --> 00:34:45,591
+也就是借助额外的分量，
+我们可以分析振荡运动，
+that the extra component that we
+can analyze oscillatory motions,
+
+628
+00:34:46,680 --> 00:34:49,691
+只要我们常常假想
+它们在沿着一个虚拟的圆运动。
+if we would imagine them going
+in an artificial circle often.
+
+629
+00:34:50,380 --> 00:34:54,462
+换句话说，虽然距离 y
+在圆周问题里有实际意义，
+In other words, although the distance y,
+which means something in this problem,
+
+630
+00:34:55,511 --> 00:34:59,562
+在弹簧问题里却毫无意义，
+但如果我们人为地加上，
+means nothing in that problem,
+if we artificially add,
+
+631
+00:35:00,374 --> 00:35:03,209
+给这个问题补上
+另一个关于 y 的方程，
+supplement this problem with
+another equation with y,
+
+632
+00:35:04,857 --> 00:35:08,860
+把两者合在一起，我们就能用
+圆周运动来分析一切，
+and put the two together, we'll be able to
+analyze everything with circular motions,
+
+633
+00:35:08,900 --> 00:35:12,420
+这比去折腾微分方程
+要容易得多。
+which is a lot easier than doing
+fiddling around a differential equation.
+
+634
+00:35:12,550 --> 00:35:16,400
+而且这能大大提高效率。
+And it turns out to be a great
+deal increase in efficiency.
+
+635
+00:35:16,440 --> 00:35:20,440
+实现这一点的技巧
+就是使用复数，
+The trick for doing this
+is to use complex numbers,
+
+636
+00:35:20,480 --> 00:35:23,680
+这个内容我下次课再讲。
+a subject which I'll discuss
+in another lecture next time.
+
+637
+00:35:25,344 --> 00:35:29,688
+虽然我们今天不讲这种
+能加快数学分析速度的改进方法，
+Though we won't discuss this improvement
+in the speed of mathematical analysis,
+
+638
+00:35:30,119 --> 00:35:33,140
+也就是利用圆周的方法，
+which can be made by using circles,
+
+639
+00:35:33,270 --> 00:35:36,357
+现在我们还是按部就班，
+now we'll just keep going at the
+
+640
+00:35:37,483 --> 00:35:40,260
+用最基础、最直接的方式
+来分析它。
+low level with just straightforwardly
+analyzing this thing.
+
+641
+00:35:42,540 --> 00:35:45,140
+关于这个，
+我想讲的下一件事
+The next point that I wanted to make about
+
+642
+00:35:45,180 --> 00:35:49,440
+是什么决定了这些常数，
+this is the question of what
+determines these constants,
+
+643
+00:35:49,480 --> 00:35:51,760
+也就是 a、b，或者大写 A 和 δ。
+A and B or capital A or delta.
+
+644
+00:35:51,800 --> 00:35:55,820
+答案当然取决于
+我是怎么让它开始运动的。
+And of course, the answer is the
+question of how I start the thing.
+
+645
+00:35:55,950 --> 00:35:58,840
+如果我只给一个小位移
+让它开始运动，
+If I start the motion with
+just a small displacement,
+
+646
+00:35:58,880 --> 00:36:00,060
+那就是一种振荡。
+that's one kind of oscillation.
+
+647
+00:36:00,100 --> 00:36:01,379
+如果我通过敲它一下来启动——
+If I start it by giving it a hit--
+
+648
+00:36:02,146 --> 00:36:04,563
+不该那样，
+我们暂时不关心那种情况。
+that shouldn't do this, we're
+not interested in at the moment.
+
+649
+00:36:05,160 --> 00:36:06,600
+我们会得到另一种运动。
+We get a different kind of motion.
+
+650
+00:36:06,640 --> 00:36:09,920
+所以如果我在下面启动它，
+松手时往上推一把，
+And so if I start it down here
+and push it up when I let go,
+
+651
+00:36:09,960 --> 00:36:11,600
+我又会得到另一种运动。
+I get still a different motion.
+
+652
+00:36:11,640 --> 00:36:17,700
+而这些常数，小写 a 和 b，
+或者大写 A 和 δ，
+And the constants, little a and
+little b, or capital A and delta,
+
+653
+00:36:17,740 --> 00:36:20,380
+或者任何其他写法，
+or any other one way of putting it,
+
+654
+00:36:20,420 --> 00:36:22,640
+当然都是由
+它启动的方式决定的。
+are determined, of course,
+by the way it started.
+
+655
+00:36:22,680 --> 00:36:26,100
+除此之外，它们不由
+这个系统的物理规律决定。
+And they are not determined by the
+physics of the situation otherwise.
+
+656
+00:36:26,140 --> 00:36:27,361
+它们被称为初始条件。
+They're called the initial conditions.
+
+657
+00:36:27,932 --> 00:36:32,270
+所以我想把初始条件
+和这些常数联系起来。
+So I would like to remind-- to connect
+the initial conditions with the constants.
+
+658
+00:36:32,781 --> 00:36:34,886
+事实证明，你用哪种形式
+来做都可以，
+You can do it in any one
+of the forms, it turns out,
+
+659
+00:36:35,290 --> 00:36:38,880
+而对我想要的这个特例，
+用这里的形式最简单。
+to be the easiest here for the
+particular case that I want.
+
+660
+00:36:38,920 --> 00:36:44,623
+假设在 t = 0 时，
+我以初始位移 x₀ 启动。
+Suppose that at t equals 0, I have
+started with an initial displacement x0.
+
+661
+00:36:45,360 --> 00:36:47,600
+x 等于 x₀。
+x is equal to x0.
+
+662
+00:36:47,640 --> 00:36:49,054
+这就是起始位移。
+That's the starting displacement.
+
+663
+00:36:49,460 --> 00:36:53,880
+至于速度，
+它以某个速度 v₀ 开始。
+And the velocity, it starts
+at a certain velocity v0.
+
+664
+00:36:54,010 --> 00:36:55,658
+这就是我能启动它的
+最一般的方式。
+And that's the most
+general way I can start it.
+
+665
+00:36:56,760 --> 00:36:59,565
+我不能同时决定
+起始加速度，
+I can't determine the acceleration
+that I started with 2,
+
+666
+00:37:00,077 --> 00:37:02,717
+因为一旦我告诉你它在哪儿，
+加速度就由弹簧决定了。
+because that's determined by the
+spring once I tell you where it is.
+
+667
+00:37:03,176 --> 00:37:04,982
+所以这就是我启动它的
+最一般方式。
+So this is the general
+way that I can start it.
+
+668
+00:37:05,320 --> 00:37:06,921
+假设它就是这样启动的。
+And suppose that it was started this way.
+
+669
+00:37:07,346 --> 00:37:10,860
+那我能确定大写 A 和 δ，
+或者小写 a 和 b 吗？
+Can I then determine capital A and
+delta, or little a and little b?
+
+670
+00:37:11,420 --> 00:37:12,420
+我选简单的情况。
+I'll take the easy case.
+
+671
+00:37:12,460 --> 00:37:13,815
+我来算小写 a 和小写 b。
+I'll calculate little a and little b.
+
+672
+00:37:14,700 --> 00:37:16,624
+这就是 t = 0 时的情况。
+This is the situation at t equals 0.
+
+673
+00:37:17,550 --> 00:37:19,661
+因此，通解必须满足这个条件。
+Therefore, the general
+solution must satisfy this.
+
+674
+00:37:20,465 --> 00:37:23,640
+首先，我拿出 x 的方程。
+So first, I take my equation for x.
+
+675
+00:37:23,680 --> 00:37:28,050
+x = a cos(ωt) + b sin(ωt)。
+x equal a cosine omega
+t plus b sine omega t.
+
+676
+00:37:28,518 --> 00:37:31,600
+顺便说一句，我迟早
+都会需要速度，
+Incidentally, I'm going to need
+the velocity sooner or later,
+
+677
+00:37:31,640 --> 00:37:33,140
+所以我就在这里直接求导。
+so let me just differentiate here.
+
+678
+00:37:33,180 --> 00:37:36,470
+ω—— -ω₀ a
+Omega-- omega 0 a
+
+679
+00:37:36,510 --> 00:37:40,520
+sin(ω₀t)
+sine omega 0 t
+
+680
+00:37:40,560 --> 00:37:44,180
+加上 b ω₀ cos(ω₀t)。
+plus b omega 0 cosine omega 0 t.
+
+681
+00:37:44,310 --> 00:37:45,684
+这对所有 t 都成立。
+Now, that's general for all t.
+
+682
+00:37:46,108 --> 00:37:48,558
+但我知道
+它在 t = 0 时是什么。
+But I have knowledge about
+what it is at t equals 0.
+
+683
+00:37:49,350 --> 00:37:53,480
+所以如果我把 t = 0
+代入这个方程，会怎样？
+So if I put t equals 0 into
+this equation, what happens?
+
+684
+00:37:53,520 --> 00:37:57,850
+我得到 x₀，
+因为前面说了 t = 0 时是 x。
+I get x0, because that's what
+the guy said x was at t equals 0.
+
+685
+00:37:58,140 --> 00:38:00,420
+然后我得到 a 乘以 cos 0。
+And then I get a times the cosine of 0.
+
+686
+00:38:00,460 --> 00:38:03,265
+需要知道的是，
+cos 0 等于 1。
+It's necessary to know
+that the cosine of 0 is 1.
+
+687
+00:38:03,948 --> 00:38:07,158
+同样需要知道的是，
+sin 0 等于 0。
+And it's likewise necessary to
+know that the sine of 0 is 0.
+
+688
+00:38:08,575 --> 00:38:12,356
+所以当我把 t = 0 代入这里时，
+我得到 a 和 0。
+So that when I substitute in here,
+a particular case 0, I get a and 0.
+
+689
+00:38:13,282 --> 00:38:15,920
+然后对于速度，我有 v₀。
+And then for the velocity, I have v0.
+
+690
+00:38:15,960 --> 00:38:17,701
+这就是它在 t = 0 时的值。
+That's this thing at t equals 0.
+
+691
+00:38:18,490 --> 00:38:20,336
+而这一次正弦项是 0。
+And then the sine is 0 this time.
+
+692
+00:38:20,600 --> 00:38:23,451
+而另一项是 1。
+And the other one is 1.
+
+693
+00:38:23,734 --> 00:38:24,850
+所以这非常简单。
+And so this was very easy.
+
+694
+00:38:25,182 --> 00:38:26,526
+你可以编出更难的题目。
+You can make harder problems up.
+
+695
+00:38:26,848 --> 00:38:30,000
+我相信总会有人
+编出这类题来考你们的。
+And I'm sure you'll find
+somebody making them up for you.
+
+696
+00:38:30,040 --> 00:38:33,361
+总之，在这个特例里
+我们的解是 a = x₀。
+Anyway, our solution in this
+particular case is a is equal x0.
+
+697
+00:38:33,740 --> 00:38:36,107
+而 b = v₀ / ω₀。
+And that b is v0 over omega 0.
+
+698
+00:38:37,540 --> 00:38:41,120
+其他常数你都可以
+用任何你喜欢的方式来求。
+And you can determine all the other
+constants any other way you want.
+
+699
+00:38:41,160 --> 00:38:44,442
+由 a 和 b，你就能算出
+大写 A 和 δ，等等。
+From the a and the b, you can get
+capital A and delta, and so on.
+
+700
+00:39:02,120 --> 00:39:04,280
+接下来——还有一点。
+The next-- the other-- one more point now.
+
+701
+00:39:04,320 --> 00:39:05,520
+我们的求解到此结束。
+That's the end of our solution.
+
+702
+00:39:05,560 --> 00:39:08,183
+但在物理上还有一件
+很有趣的事值得检验。
+But there is one physically
+interesting thing to check.
+
+703
+00:39:08,790 --> 00:39:10,382
+那就是检验能量守恒，
+And that's to check the
+conservation of energy,
+
+704
+00:39:11,713 --> 00:39:12,900
+因为这里没有摩擦损耗。
+because there's no frictional losses.
+
+705
+00:39:12,940 --> 00:39:14,727
+它应该满足能量守恒。
+It ought to check the
+conservation of energy.
+
+706
+00:39:15,099 --> 00:39:16,659
+所以看看它是否成立
+会很有意思。
+And so it's interesting
+to see if it works.
+
+707
+00:39:17,374 --> 00:39:20,300
+要做到这一点，你可以这样做，
+用这个公式和那个公式。
+And for doing that, you can do it this
+way, with this formula and this formula.
+
+708
+00:39:20,340 --> 00:39:22,460
+或者你愿意的话，
+用其他任何形式都行。
+Or if you want, you can do
+it with any of the others.
+
+709
+00:39:22,500 --> 00:39:24,660
+我在讲课时总是挑最简单的。
+And I always pick out the
+easiest one for the lecture.
+
+710
+00:39:25,055 --> 00:39:26,380
+我就用这里的这个公式。
+I'll use this formula here.
+
+711
+00:39:28,014 --> 00:39:32,400
+那么 x 等于 A cos——
+哒哒哒，是什么来着？
+Then x is equal to A cosine--
+da, da, da, da, what?
+
+712
+00:39:32,440 --> 00:39:34,495
+ω₀t + δ。
+Omega 0 t plus delta.
+
+713
+00:39:35,859 --> 00:39:38,740
+然后 dx/dt，也就是速度，
+Then dx dt, the velocity,
+
+714
+00:39:38,780 --> 00:39:44,720
+等于 A ω₀ 乘以
+sin(ω₀t + δ)。
+is equal to A omega 0 times the
+sine of omega 0 t plus delta.
+
+715
+00:39:44,760 --> 00:39:47,580
+现在，我们来算出
+动能是多少，
+Now, let's find out what
+the kinetic energy is
+
+716
+00:39:47,620 --> 00:39:49,144
+势能又是多少。
+and what the potential energy is.
+
+717
+00:39:53,090 --> 00:39:54,090
+我还有别的幻灯片吗？
+Have I got any more slides?
+
+718
+00:39:55,200 --> 00:39:56,200
+嗯？
+Huh?
+
+719
+00:39:56,240 --> 00:39:57,240
+没有了。好。
+No. OK.
+
+720
+00:40:03,364 --> 00:40:06,140
+那我先来计算势能。
+So I calculate the potential energy first.
+
+721
+00:40:09,780 --> 00:40:12,200
+在任意时刻它都是 1/2 kx²，
+And that's 1/2 kx squared at any moment,
+
+722
+00:40:12,240 --> 00:40:17,440
+其中 x 是位移，
+k 是弹簧的劲度系数。
+where x is the displacement and
+k is this constant of the spring.
+
+723
+00:40:17,480 --> 00:40:19,220
+如果我把这个 x 代进去，
+And if I put in this x for that,
+
+724
+00:40:19,260 --> 00:40:22,860
+我得到 1/2 kA²
+I get 1/2 kA square
+
+725
+00:40:22,900 --> 00:40:26,345
+cos²(ωt + δ)。
+cosine squared omega t plus delta.
+
+726
+00:40:26,720 --> 00:40:29,145
+势能的大小
+当然不是恒定的。
+The constant of potential energy
+is, of course, not constant.
+
+727
+00:40:29,780 --> 00:40:31,820
+当它被拉下来时，
+有很多势能。
+When it's pulled down, it's
+a lot of potential energy.
+
+728
+00:40:31,860 --> 00:40:34,860
+当它经过零点时，
+没有势能。
+When it passes through zero,
+there's no potential energy.
+
+729
+00:40:34,900 --> 00:40:37,260
+当它向上摆动并压缩弹簧时，
+When it swings up and
+squashes on the spring,
+
+730
+00:40:37,300 --> 00:40:38,838
+又有很多势能了。
+there's lots of potential energy again.
+
+731
+00:40:39,197 --> 00:40:41,700
+所以势能自然永远不会为负。
+So the potential energy never
+goes negative, naturally.
+
+732
+00:40:41,740 --> 00:40:43,973
+它必须——弹簧里
+总是有一些能量的。
+It has to-- it always is
+some energy in the spring.
+
+733
+00:40:44,373 --> 00:40:46,587
+但弹簧里的能量
+会上下起伏。
+But the amount of energy in
+the spring goes up and down.
+
+734
+00:40:47,830 --> 00:40:51,010
+另一方面，动能是 1/2 mv²。
+The kinetic energy, on the
+other hand, is 1/2 mv square.
+
+735
+00:40:51,440 --> 00:40:53,700
+把这个 v 的公式代进去，
+And by putting this formula for v in here,
+
+736
+00:40:53,740 --> 00:40:55,430
+我得到 m ω₀² A²
+I get m omega 0 square a
+
+737
+00:40:55,470 --> 00:41:01,280
+sin²(ω₀t + δ)。
+squared sine squared omega 0 t plus delta.
+
+738
+00:41:01,320 --> 00:41:02,600
+现在，当它到达
+摆动的最大位置时，
+Now, the kinetic energy is 0
+
+739
+00:41:02,640 --> 00:41:05,605
+动能是 0，
+因为此时没有速度。
+when it's at the maximum in a
+swing because there's no velocity.
+
+740
+00:41:07,260 --> 00:41:09,680
+相反，当它经过 0 点时
+动能达到最大，
+On the other hand, it's maximal
+when it's passing through 0
+
+741
+00:41:09,720 --> 00:41:11,380
+因为那时它运动得最快。
+because that is moving as fast as it can.
+
+742
+00:41:12,290 --> 00:41:14,020
+所以动能看起来像这样。
+And so the kinetic energy looks like this.
+
+743
+00:41:14,060 --> 00:41:17,300
+这里为 0，然后到最大，
+再到 0，再到最大。
+It's 0 here and it goes
+to a maximum 0 maximum.
+
+744
+00:41:17,340 --> 00:41:18,808
+它跟另一个正好相反。
+And it does the opposite of the other one.
+
+745
+00:41:19,894 --> 00:41:21,743
+但总能量应该是个常数。
+But the total energy
+ought to be a constant.
+
+746
+00:41:22,861 --> 00:41:25,195
+在你们发疯似的去把
+这两项相加之前，
+And before you go crazy
+trying to add these two,
+
+747
+00:41:25,978 --> 00:41:30,884
+请注意，k 等于 m ω₀²。
+please note that k
+equals m omega 0 squared.
+
+748
+00:41:31,950 --> 00:41:35,679
+这就是这里的关系，
+That's for the relationship here,
+
+749
+00:41:36,634 --> 00:41:41,718
+换算回 k 就是
+k = m ω₀²。
+which when translated back into
+k is equal to m omega 0 square.
+
+750
+00:41:43,000 --> 00:41:46,464
+如果我在这里用上它，
+前面的系数就相同了。
+And if I use that in here, the
+coefficient in front is the same.
+
+751
+00:41:47,000 --> 00:41:50,360
+而正弦平方和余弦平方
+相加当然等于 1。
+And the sine square and cosine
+square, of course, add to 1.
+
+752
+00:41:50,400 --> 00:41:53,860
+所以总能量是 1/2
+So the total energy is 1/2
+
+753
+00:41:53,900 --> 00:41:56,724
+m ω₀² A²。
+m omega 0 square a square.
+
+754
+00:41:58,550 --> 00:42:02,520
+能量取决于振幅的平方。
+The energy depends on the
+square of the amplitude.
+
+755
+00:42:02,560 --> 00:42:06,876
+如果拉伸量加倍，
+振荡的能量就变成四倍。
+If I have twice the stretch, I have an
+oscillation with four times the energy.
+
+756
+00:42:08,140 --> 00:42:13,420
+平均势能是最大值的一半，
+The average potential energy
+is half of the maximum
+
+757
+00:42:13,460 --> 00:42:14,688
+因此也是总能量的一半。
+and therefore, half the total.
+
+758
+00:42:15,800 --> 00:42:20,350
+而平均动能也是
+总能量的一半——平均值。
+And the average kinetic energy is
+half the total energy-- the average.
+
+759
+00:42:20,780 --> 00:42:22,962
+但它们会来回转换。
+But they exchange back and forth.
+
+760
+00:42:27,680 --> 00:42:30,880
+我最好赶快讲下一部分，
+下节课我会再回来
+I'd better run on to something
+I come back in the next lecture
+
+761
+00:42:30,920 --> 00:42:32,744
+对某些地方多加强调。
+and make some more emphasis on something.
+
+762
+00:42:33,198 --> 00:42:35,390
+不过因为我这里
+正好摆着这套装置。
+But I have a-- because I
+have the apparatus here.
+
+763
+00:42:35,848 --> 00:42:40,520
+接下来我想讨论的是
+受迫谐振子。
+The next thing I want to discuss
+is the forced harmonic oscillator.
+
+764
+00:42:40,560 --> 00:42:43,112
+也就是有外力作用
+在上面的谐振子。
+And that is one in which there's
+an external force acting.
+
+765
+00:42:44,100 --> 00:42:45,800
+那么它的方程就是下面这样。
+And the equation then is the following.
+
+766
+00:42:46,206 --> 00:42:48,910
+ma 等于
+mA is equal to the
+
+767
+00:42:48,950 --> 00:42:52,869
+弹簧劲度系数乘以位移，
+spring constant times the displacement,
+
+768
+00:42:53,750 --> 00:42:57,179
+再加上一个从外部施加的
+额外作用力，
+plus an additional force which
+is being added from the outside,
+
+769
+00:42:58,700 --> 00:43:00,590
+它可能是时间的某个函数。
+and which may be some
+function of the time.
+
+770
+00:43:01,230 --> 00:43:03,634
+我们想弄清楚
+在这种情况下会发生什么。
+And we'd like to find out what
+happens under those circumstances.
+
+771
+00:43:05,621 --> 00:43:09,220
+这个额外的力可以是
+各种各样的函数，
+This additional force can
+have all kinds of functions,
+
+772
+00:43:09,260 --> 00:43:11,721
+随时间变化，
+有各种可能性。
+depending on the time, all
+kinds of possibilities.
+
+773
+00:43:13,031 --> 00:43:14,860
+我们要分析的第一种——
+The first one that we will analyze--
+
+774
+00:43:14,900 --> 00:43:18,880
+也是我们在这里必须分析的——
+是一种非常简单的情况。
+and we have to analyze
+here-- is a very simple one.
+
+775
+00:43:18,920 --> 00:43:22,943
+我们假设所施加的力
+是在振荡的。
+We suppose that the force which
+is being applied is oscillating.
+
+776
+00:43:24,328 --> 00:43:27,813
+它一推一拉，一推一拉，
+晃来晃去。
+It goes push, pull,
+push, pull, slop, slurp.
+
+777
+00:43:30,121 --> 00:43:34,760
+但注意，这里的 ω
+不一定等于 ω₀。
+But I notice this omega is
+not necessarily omega 0.
+
+778
+00:43:34,800 --> 00:43:36,360
+它由我自己控制。
+I have it under my own control.
+
+779
+00:43:36,400 --> 00:43:38,869
+这种晃动可以在
+不同的频率下进行。
+The slop, slurp is done
+at different frequencies.
+
+780
+00:43:40,170 --> 00:43:44,239
+所以我试着把这项放进来
+求解这个方程。
+So I tried to solve this equation
+with this special thing in here.
+
+781
+00:43:45,681 --> 00:43:47,600
+请原谅我就不把它写进去了。
+Please excuse me if I don't write it in.
+
+782
+00:43:48,080 --> 00:43:49,080
+直接代进去就行。
+Just substitute.
+
+783
+00:43:49,120 --> 00:43:51,180
+我没时间把它写进去了。
+I haven't got time to write it in.
+
+784
+00:43:51,220 --> 00:43:52,320
+你把那个代到这里来代替这个。
+You put that in here for this.
+
+785
+00:43:52,360 --> 00:43:53,520
+好，就这样。
+OK. There.
+
+786
+00:43:53,560 --> 00:43:54,560
+代进去了。
+It's in.
+
+787
+00:43:54,600 --> 00:43:58,682
+现在的问题是，
+解是什么？
+Now, the question is,
+what is the solution?
+
+788
+00:43:59,660 --> 00:44:01,080
+一个特解——
+One special solution--
+
+789
+00:44:01,120 --> 00:44:05,570
+更一般的情况我们稍后讨论——
+是下面这个，
+and we'll discuss the more general
+cases later-- is the following,
+
+790
+00:44:05,610 --> 00:44:09,720
+即 x 等于某个常数
+乘以 cos(ωt)，
+is that x is equal to some
+constant times cosine omega t,
+
+791
+00:44:09,760 --> 00:44:11,940
+其中这个常数有待确定。
+where the constant will be determined.
+
+792
+00:44:11,980 --> 00:44:15,761
+换句话说，我们可以设想，
+如果我们一直来回推这个东西，
+In other words, we might suppose that if
+we kept pushing this thing back and forth,
+
+793
+00:44:16,112 --> 00:44:20,404
+它就会跟着我们推的节奏
+同样来回晃动。
+it would follow back and forth in
+the same slop, slurp as we pushed it.
+
+794
+00:44:21,020 --> 00:44:22,235
+不管怎样，我们先试试看。
+We'll try that anyway.
+
+795
+00:44:22,491 --> 00:44:24,586
+我们把它代进这里试一试。
+And we put this in, and we try it in here.
+
+796
+00:44:25,453 --> 00:44:28,499
+代进去之后，我们得到 mc，
+When we substitute it in here, we get mc,
+
+797
+00:44:28,909 --> 00:44:33,300
+余弦的二阶导数
+还是余弦。
+the second derivative of
+cosine is cosine again.
+
+798
+00:44:33,340 --> 00:44:37,733
+事实上，这就是整个问题的关键
+——负 ω²。
+In fact, that's the clue to the
+whole-- minus omega squared.
+
+799
+00:44:38,660 --> 00:44:39,680
+这是 ω，不是 ω₀。
+That's omega, not 0.
+
+800
+00:44:39,720 --> 00:44:41,680
+这就是这一项。
+That's this term.
+
+801
+00:44:41,720 --> 00:44:44,292
+这一项是负 k。
+This thing is minus k.
+
+802
+00:44:45,496 --> 00:44:48,840
+现在，对于 k，
+我想写成 m ω₀²，
+Now, for k, I'd like to
+put m omega 0 squared
+
+803
+00:44:48,880 --> 00:44:51,640
+这样你们最后能更好地理解方程。
+so you'll understand the
+equation better at the end.
+
+804
+00:44:51,680 --> 00:44:54,228
+m ω₀²，那其实就是 k。
+The m omega 0 squared, that's just k.
+
+805
+00:44:54,620 --> 00:44:57,942
+然后代入 x，
+也就是 c cos(ω₀t)。
+And then we put x, which
+is c cosine omega 0 t.
+
+806
+00:44:59,210 --> 00:45:01,149
+不，在这个问题里是 ωt，
+是 ωt。
+No, omega t in this problem, omega t.
+
+807
+00:45:02,077 --> 00:45:07,553
+然后代入外力，还是老样子，
+f₀ cos(ωt)。
+And then we put the force, which is
+still the same, f 0 cosine omega t.
+
+808
+00:45:08,547 --> 00:45:12,197
+因为到处都有余弦项，
+我可以把它约掉。
+Now, because the cosine is
+everywhere, I can divide it out.
+
+809
+00:45:12,786 --> 00:45:14,792
+这就说明它确实是方程的解。
+And that shows that it
+is, in fact, the solution.
+
+810
+00:45:15,747 --> 00:45:21,813
+约掉之后就会有解，
+只要你把 c 选得恰到好处，
+And there will be a solution if you divide
+it out, provided you pick c just right,
+
+811
+00:45:22,716 --> 00:45:27,410
+答案就是 c 必须等于
+外力除以
+and the answer is that c
+must be the force divided by
+
+812
+00:45:27,450 --> 00:45:32,641
+m 乘以 (ω₀² - ω²)，
+m times omega 0 squared
+minus omega squared,
+
+813
+00:45:33,594 --> 00:45:35,008
+即外力的大小。
+the strength of the force.
+
+814
+00:45:36,890 --> 00:45:38,290
+这就是我们这个运动的答案，
+That's the answer to our motion,
+
+815
+00:45:38,330 --> 00:45:40,860
+它以与外力相同的频率振荡，
+that it oscillates at the
+same frequency as the force,
+
+816
+00:45:42,472 --> 00:45:47,000
+但它的振幅取决于
+外力的频率
+but with an amplitude which depends
+on the frequency of the force
+
+817
+00:45:47,040 --> 00:45:49,680
+以及振子固有运动的频率。
+and the frequency of the natural
+motion of the oscillator.
+
+818
+00:45:49,810 --> 00:45:50,810
+它首先表明，
+It first says that
+
+819
+00:45:54,133 --> 00:45:58,100
+如果 ω 非常小，
+if omega is very small,
+
+820
+00:45:58,140 --> 00:46:00,230
+或者说相比 ω₀ 非常小，
+or say very small compared to omega 0,
+
+821
+00:46:00,270 --> 00:46:03,620
+即你推得比固有频率慢，
+that you move slower than
+the natural frequency,
+
+822
+00:46:03,660 --> 00:46:06,660
+那么位移和力的方向
+是相同的。
+that the displacement and the
+force are in the same direction.
+
+823
+00:46:06,790 --> 00:46:11,640
+如果我慢慢地来回推它，
+它就会跟着我动。
+If I move very slowly and push it
+back and forth, it will follow me.
+
+824
+00:46:11,680 --> 00:46:12,680
+而另一方面，
+If, on the other hand,
+
+825
+00:46:12,720 --> 00:46:15,212
+如果我非常快地来回晃动，
+非常快地施加力，
+I shake it back and forth very
+fast, apply the force very fast,
+
+826
+00:46:15,960 --> 00:46:20,500
+高于固有频率时，
+它告诉我 c 是负的。
+then it tells me that the c is negative
+if I'm above the natural frequency.
+
+827
+00:46:20,540 --> 00:46:23,309
+我们把这个叫做
+谐振子的固有频率，
+We call this the natural frequency
+of the harmonic oscillator,
+
+828
+00:46:23,606 --> 00:46:25,267
+而这是外加频率。
+and this is the applied frequency.
+
+829
+00:46:25,720 --> 00:46:29,534
+如果外加频率高于
+振子的固有频率，
+If the applied frequency is above the
+natural frequency of the oscillator,
+
+830
+00:46:29,967 --> 00:46:31,636
+那么式子表明 c 是负的，
+then it says that the c is negative,
+
+831
+00:46:31,974 --> 00:46:34,241
+我希望这里演示的
+正是这个现象。
+and that's what I hope is
+being demonstrated here.
+
+832
+00:46:34,720 --> 00:46:39,060
+仔细看的话，
+它的运动方向与位移相反。
+If you look closely, the thing
+moves opposite the displacement.
+
+833
+00:46:39,190 --> 00:46:40,438
+这里在产生一个力，
+This is generating a force,
+
+834
+00:46:40,888 --> 00:46:44,860
+而它与力的方向相反，
+因为现在频率相对较高。
+and this moves opposite the force because
+we are at relatively high frequency.
+
+835
+00:46:44,900 --> 00:46:49,840
+而且频率高到
+分母变得相当大，
+And we are at such a high frequency
+that the denominator is pretty big,
+
+836
+00:46:49,880 --> 00:46:50,925
+所以运动幅度不大。
+and there's not much motion.
+
+837
+00:46:52,506 --> 00:46:56,334
+现在我们从另一边
+把它调到低频，
+Now we turn it from the
+opposite side to low frequency,
+
+838
+00:47:00,063 --> 00:47:01,520
+让我们重新启动它。
+and let's get the thing started.
+
+839
+00:47:01,560 --> 00:47:03,962
+我怎么确定它够低了呢？
+Where do I make sure it's low enough?
+
+840
+00:47:05,621 --> 00:47:06,656
+嗯，这应该够低了。
+Yeah, it ought to be low enough.
+
+841
+00:47:07,914 --> 00:47:09,884
+我再重新启动它，
+让它……这很容易。
+And I'll start it again
+and let it-- it's easy.
+
+842
+00:47:13,606 --> 00:47:16,980
+我们得花几分钟
+让它稳定下来。
+It should-- we should take a few
+minutes to let it settle down.
+
+843
+00:47:17,020 --> 00:47:19,240
+这背后的原因
+我们下次课再学，
+The reason for all of that
+we'll learn next time,
+
+844
+00:47:19,280 --> 00:47:22,920
+只有当初始条件恰到好处，
+这才是完整的解。
+that this is only the solution
+if things are started just right.
+
+845
+00:47:22,960 --> 00:47:27,160
+否则就会有一部分
+过一会儿才衰减掉。
+Otherwise, there's a part
+which dies out after a while.
+
+846
+00:47:27,290 --> 00:47:29,530
+不管怎样，等它稳定后，
+At any rate, after this settles down,
+
+847
+00:47:29,570 --> 00:47:32,888
+我们会发现 c 和 f
+是同号的。
+we should discover that the c
+is in the same sign as the f.
+
+848
+00:47:34,107 --> 00:47:37,440
+但根据这个公式，
+还会出现非常奇妙的现象。
+But according to this formula, a very
+remarkable thing should also occur.
+
+849
+00:47:37,570 --> 00:47:38,570
+那就是，
+And that is that
+
+850
+00:47:38,814 --> 00:47:44,180
+如果 ω 几乎等于 ω₀，
+c 就会趋近于无穷大。
+if omega is almost exactly the same as
+omega zero, the c approaches infinity.
+
+851
+00:47:44,220 --> 00:47:47,510
+因此，如果我能调节
+外力的频率，
+And so if I could adjust
+the frequency of the
+
+852
+00:47:47,550 --> 00:47:51,494
+让它恰好与固有频率同步，
+force to be right in time
+with the natural frequency,
+
+853
+00:47:51,880 --> 00:47:53,780
+那我就会得到一个
+极大的位移，
+then I should get an
+enormous displacement,
+
+854
+00:47:53,820 --> 00:47:54,820
+我们很快就会演示这个。
+which we will soon demonstrate.
+
+855
+00:47:54,860 --> 00:47:59,960
+任何推过小孩荡秋千的人
+都很清楚这一点。
+This is well known to anybody who has
+a child that he pushes on a swing.
+
+856
+00:48:00,000 --> 00:48:02,180
+闭着眼睛胡乱按某个速度
+去推是不行的。
+It does not do very
+well to close your eyes
+
+857
+00:48:02,220 --> 00:48:04,500
+胡乱推一气可没用。
+and push at a certain speed at random.
+
+858
+00:48:04,630 --> 00:48:09,360
+如果你碰巧踩准了时机，
+那就没问题。
+If you happen to get the
+right timing, you're OK.
+
+859
+00:48:09,400 --> 00:48:11,880
+小孩的秋千就会荡得很高。
+And then the kid's swing goes very high.
+
+860
+00:48:11,920 --> 00:48:13,200
+但如果你时机不对，
+But if you have the wrong timing,
+
+861
+00:48:13,240 --> 00:48:16,580
+有时该拉的时候你在推，
+诸如此类。
+then sometimes you're pushing when
+you should be pulling and so on.
+
+862
+00:48:16,620 --> 00:48:17,620
+那就荡不起来。
+And it doesn't work.
+
+863
+00:48:17,810 --> 00:48:19,340
+所以这一切就是说，
+So all this is is that
+
+864
+00:48:19,380 --> 00:48:24,920
+当振动时机恰到好处时，
+那个……怎么回事？
+when the oscillation is just in the
+right timing, the-- what happened?
+
+865
+00:48:24,960 --> 00:48:25,960
+它停下来了？
+It stopped moving?
+
+866
+00:48:28,263 --> 00:48:29,263
+太快了吗？
+Too fast?
+
+867
+00:48:30,940 --> 00:48:33,009
+嗯，我只想演示
+它是同相位的。
+Well, it's in phase is
+all I wanted to show.
+
+868
+00:48:33,400 --> 00:48:37,615
+也就是说，产生的位移
+与力的方向一致。
+That is, the resulting displacement
+is in the same direction as the force.
+
+869
+00:48:39,240 --> 00:48:40,414
+现在我把它调到……
+Now I turn it to the--
+
+870
+00:48:41,039 --> 00:48:46,820
+我们反复调试找到的
+非常接近 ω₀ 的位置。
+what we have found by fiddling
+around is very close to omega zero.
+
+871
+00:48:46,950 --> 00:48:50,960
+我希望……当然马达发热
+会导致频率变化等等。
+I hope-- of course, the motor
+warms up and it changes and so on.
+
+872
+00:48:51,000 --> 00:48:52,801
+但我们看看
+是不是调得很接近了。
+But we'll see if we
+haven't got it very close.
+
+873
+00:49:01,963 --> 00:49:03,319
+刚才说是 14 还是 12？
+What was it, 14 or 12?
+
+874
+00:49:06,539 --> 00:49:07,539
+13.5，是的，先生。
+13 and a half, yes, sir.
+
+875
+00:49:17,610 --> 00:49:24,200
+越接近，
+The closer we get,
+
+876
+00:49:26,769 --> 00:49:28,799
+振幅就越大……嗯？
+the bigger-- hmm?
+
+877
+00:49:37,982 --> 00:49:38,982
+他知道有多少个周期。
+He knows how many cycles it is.
+
+878
+00:49:39,584 --> 00:49:42,850
+他之前把一切固定住，
+测出了 ω₀，
+He measured omega naught before
+by holding everything still
+
+879
+00:49:42,890 --> 00:49:43,890
+通过观察它的自由振动。
+and watching it oscillate.
+
+880
+00:49:44,960 --> 00:49:45,960
+好，这是多少？
+Okay, what's that?
+
+881
+00:49:46,000 --> 00:49:47,000
+嗯？
+Huh?
+
+882
+00:49:48,011 --> 00:49:49,011
+还是太快？
+Still fast?
+
+883
+00:49:52,340 --> 00:49:54,350
+那我往下调一格，调到
+Well, I'll turn it down a notch to a place
+
+884
+00:49:54,390 --> 00:49:56,274
+你刚才说稍微慢了点
+的那个位置。
+where you told me it was
+a little slow before.
+
+885
+00:51:06,280 --> 00:51:07,280
+我往下调一格。
+I'll turn it down a notch.
+
+886
+00:51:07,320 --> 00:51:09,280
+我往下调一格。
+我往下调一格。
+I'll turn it down a notch.
+I'll turn it down a notch.
+
+887
+00:51:09,320 --> 00:51:10,320
+我往下调一格。
+I'll turn it down a notch.
+
+888
+00:51:13,617 --> 00:51:14,617
+我没调到正好。
+I didn't get it just right.
+
+889
+00:51:16,799 --> 00:51:17,799
+接近了吗？
+Is it close?
+
+890
+00:51:21,980 --> 00:51:26,040
+按理说振幅应该增大才对。
+It should build up, it says here.
+
+891
+00:51:26,080 --> 00:51:28,040
+但它没有。
+But it doesn't.
+
+892
+00:51:28,080 --> 00:51:29,640
+复杂之处在于，
+The complication has to do with this,
+
+893
+00:51:29,680 --> 00:51:33,493
+除了受迫运动之外，
+上面还叠加了自由振动。
+that beside this forced motion,
+there's also a free oscillation on top.
+
+894
+00:51:34,320 --> 00:51:37,280
+除了这个运动，
+还有像这样的附加解。
+Beside this motion, there's an
+additional solution like this.
+
+895
+00:51:37,320 --> 00:51:38,980
+当这个频率非常接近
+另一个频率时，
+And when this is very close to that one,
+
+896
+00:51:39,110 --> 00:51:42,440
+两者之间会产生拍频，
+这就不好办了。
+you get kind of beats between
+the two, which makes it hard.
+
+897
+00:51:42,480 --> 00:51:47,105
+我们本该等一会儿，
+直到原来的振动衰减掉。
+And we should have waited a while until
+the original oscillation dies out.
+
+898
+00:51:47,702 --> 00:51:50,180
+我们可以加点阻尼
+让它衰减掉，
+We can get it to die out by
+putting more damping on a thing
+
+899
+00:51:50,220 --> 00:51:51,547
+虽然方程里还没包含阻尼。
+which we haven't got in the equation.
+
+900
+00:51:52,730 --> 00:51:54,060
+但也许这是最好的办法。
+But perhaps that's the best thing to do.
+
+901
+00:51:54,100 --> 00:51:56,404
+我来做个操作，
+I'll do something
+
+902
+00:51:57,026 --> 00:51:59,166
+原理我们下次再解释。
+which will be explained next time.
+
+903
+00:52:01,952 --> 00:52:03,003
+现在频率对了。
+That's the right frequency now.
+
+904
+00:52:12,123 --> 00:52:13,123
+下次再讲这个内容时，
+We'll try to get it in better
+
+905
+00:52:15,255 --> 00:52:18,800
+我们会尽量把它调得更准。
+adjustment for you next time we give this.
+
+906
+00:52:18,840 --> 00:52:21,800
+总之，如果我们能让 ω
+足够接近 ω₀，
+At any rate, if we can get
+omega close enough to omega 0,
+
+907
+00:52:21,840 --> 00:52:25,000
+理论上振幅应该会
+上升到一个非常大的值。
+it should theoretically
+rise to a very large value.
+
+908
+00:52:25,040 --> 00:52:27,434
+如果让 ω 严格等于 ω₀，
+If you make omega
+exactly equal to omega 0,
+
+909
+00:52:27,740 --> 00:52:30,640
+你会发现它应该以
+无穷大的振幅振动，
+you find that it should oscillate
+with an infinite amplitude,
+
+910
+00:52:30,680 --> 00:52:32,460
+这当然是不可能的。
+which is, of course, impossible.
+
+911
+00:52:32,590 --> 00:52:36,242
+之所以没到无穷大，
+是因为方程出了些偏差。
+And the reason it doesn't is because
+something goes wrong with the equation.
+
+912
+00:52:36,700 --> 00:52:39,425
+实际情况中还有其他项，
+比如摩擦项和其他力，
+There are some other terms,
+frictional terms and other forces,
+
+913
+00:52:39,880 --> 00:52:41,548
+没有写在这个方程里，
+which are not here in real practice,
+
+914
+00:52:42,102 --> 00:52:45,370
+所以振幅不会
+so that the amplitude doesn't
+
+915
+00:52:45,410 --> 00:52:50,040
+出于某种原因达到无穷大。
+reach infinity for some other reason.
+
+916
+00:52:50,170 --> 00:52:51,860
+也可能是弹簧断了。
+And it may be that the springs break.
+
+917
+00:52:51,900 --> 00:52:55,340
+还可能有许多其他情况。
+And it may be many other possibilities.
+
+918
+00:52:55,380 --> 00:52:58,914
+我想强调一个重点，
+I would like to emphasize
+one important point,
+
+919
+00:52:59,462 --> 00:53:03,180
+这一切严格成立的
+全部条件是，
+that the entire condition for
+all of this to be exactly true is
+
+920
+00:53:03,220 --> 00:53:06,200
+位移必须严格……
+that the displacements be exactly--
+
+921
+00:53:06,240 --> 00:53:09,308
+也就是力必须严格
+与位移成正比。
+that the forces be exactly
+proportional to the displacement.
+
+922
+00:53:09,860 --> 00:53:13,646
+对于真实弹簧并非严格成立
+——嘿，他现在调对了。
+That's not true exactly-- hey,
+he's got it now-- in a real spring.
+
+923
+00:53:14,845 --> 00:53:20,065
+但在力不严格满足
+这个关系的场合，
+But in other circumstances where the
+forces aren't exactly equal to this,
+
+924
+00:53:20,419 --> 00:53:22,788
+我们得到的解
+当然就不是精确的。
+then the solutions that we
+have are, of course, not exact.
+
+925
+00:53:23,316 --> 00:53:27,530
+但理想振子的条件就是，
+But the condition for
+perfect oscillators is
+
+926
+00:53:27,570 --> 00:53:30,064
+这是一个精确的方程。
+that this is an exact equation.
+
+927
+00:53:30,880 --> 00:53:31,880
+哦，好。
+Oh, good.
+
+928
+00:53:32,170 --> 00:53:33,170
+你达到共振了。
+You hit resonance.
+
+929
+00:53:33,667 --> 00:53:35,040
+这就叫达到共振。
+This is called hitting resonance.
+
+930
+00:53:35,080 --> 00:53:37,445
+当你让 ω 等于固有频率，
+When you make omega the same
+as the natural frequency
+
+931
+00:53:37,860 --> 00:53:41,480
+得到极大的响应时，
+这就是达到共振。
+and you get a tremendous response,
+that's hitting resonance.
+
+932
+00:53:41,520 --> 00:53:44,140
+这个现象非常重要，比如，
+And the phenomenon is very
+important, for example,
+
+933
+00:53:44,180 --> 00:53:46,990
+用于调谐收音机，
+到时候我们就会学到。
+for tuning radios, as we
+will find out in due time.
+
+934
+00:53:48,860 --> 00:53:49,860
+今天就到这里。
+That's all.
+
+935
+00:53:49,900 --> 00:53:50,900
+谢谢大家。
+Thank you.
+
+936
+00:53:58,622 --> 00:53:59,622
+你现在弄得挺好的。
+You're doing good now.
+
+937
+00:54:03,620 --> 00:54:04,620
+现在可以了。
+Now it's OK.
+
+938
+00:54:13,570 --> 00:54:15,980
+对，他现在弄对了。
+Yeah, he's got it now.
+
+939
+00:54:16,020 --> 00:54:17,020
+他现在弄对了。
+He's got it now.
+
+940
+00:54:17,060 --> 00:54:18,060
+对，对。
+Yeah, yeah.
+
+941
+00:54:18,100 --> 00:54:20,160
+这玩意到底跑哪去了？
+Where the hell is it?
+
+942
+00:54:20,200 --> 00:54:21,980
+哦，比之前的位置
+低了好多。
+Oh, way down-- way down
+from where it was before.
+
+943
+00:54:22,020 --> 00:54:23,020
+我还以为他正看着呢。
+I thought he was just looking at it.
+
+944
+00:54:23,060 --> 00:54:24,980
+漂移了好多，本来 14，
+现在只有 11 了。
+It drifted a lot. It was
+14-- now it's only 11.
+
+945
+00:54:25,020 --> 00:54:27,020
+对，我还以为你
+已经在看着它了。
+Yeah. I thought you were
+already looking at it.
+
+946
+00:54:27,060 --> 00:54:28,060
+因为我不知道
+你刚才怎么调的。
+Because I didn't know
+how you were doing that.
+
+947
+00:54:28,100 --> 00:54:29,400
+你重复测了，他有表。
+You repeated it. He had a watch.
+
+948
+00:54:29,440 --> 00:54:31,040
+他知道频率……好吧。
+He knew the frequency of the-- All right.
+
+949
+00:54:31,080 --> 00:54:32,080
+相位开始错开了。
+He's getting out of phase.
+
+950
+00:54:32,120 --> 00:54:33,120
+是啊，频率显然漂移了。
+Yeah, it drifts,
+apparently, the frequency.
+
+951
+00:54:33,160 --> 00:54:36,980
+对，我把小磁铁往下放点，
+就能产生阻尼。
+Yeah, I put this little magnet
+further down, and it makes damping.
+
+952
+00:54:37,020 --> 00:54:38,020
+阻尼。
+Damping.
+
+953
+00:54:38,060 --> 00:54:39,620
+阻尼。但我们想要零阻尼，
+或者接近零阻尼。
+Damping. But we should-- we want it
+with zero damping, or nearly zero.
+
+954
+00:54:39,660 --> 00:54:40,660
+那样更有代表性。
+It would be more representative.
+
+955
+00:54:40,700 --> 00:54:42,620
+我不喜欢在另一个上作弊。
+我不喜欢在另一个上作弊。
+I don't like to cheat on the other one.
+I don't like to cheat on the other one.
+
+956
+00:54:42,660 --> 00:54:43,660
+我不喜欢在另一个上作弊。
+I don't like to cheat on the other one.
+
+957
+00:54:43,700 --> 00:54:44,700
+我不喜欢在另一个上作弊。
+I don't like to cheat on the other one.
+
+958
+00:54:56,790 --> 00:54:58,620
+你调了磁阻尼吗？
+Do you shift magnetic damping?
+
+959
+00:54:58,660 --> 00:55:03,620
+对，我把小磁铁往下放点，
+就能产生阻尼。
+Yeah, I put this little magnet
+further down, and it makes damping.
+
+960
+00:55:03,660 --> 00:55:08,620
+但我们想要零阻尼或接近零，
+这样更有代表性。
+But we want it with zero damping, or
+nearly zero, to be more representative.
+
+961
+00:55:08,660 --> 00:55:11,620
+我不喜欢在方程上作弊。
+I don't like to cheat on the equation.
+
+962
+00:55:11,660 --> 00:55:12,660
+但那样就有点难搞。
+But then it's a little hard.
+
+963
+00:55:12,700 --> 00:55:17,620
+它需要花长得多时间
+才能进入受迫运动，
+It takes a lot longer for it
+to get into this forced motion
+
+964
+00:55:17,660 --> 00:55:19,620
+让另一部分衰减掉。
+and for the other part to die out.
+
+965
+00:55:19,660 --> 00:55:22,234
+不过讲到那里再解释吧。
+But we'll explain that when we get to it.
+
+966
+00:55:26,790 --> 00:55:30,620
+这是干什么用的？
+What's the purpose of it?
+
+967
+00:55:30,660 --> 00:55:34,620
+这是为了确保……
+为了让你得到一个力。
+That's to make sure that-- that's
+to make that you get a force.
+
+968
+00:55:34,660 --> 00:55:37,426
+打个比方，它在一个框里，
+The idea is, in a way of
+speaking, it's in a frame,
+
+969
+00:55:37,714 --> 00:55:41,620
+盒子来回移动，
+这就等价于施加一个力。
+which box is moving back and forth, and
+that's equivalent to applying a force.
+
+970
+00:55:41,660 --> 00:55:44,506
+如果把这边固定住，
+效果也是一样的，
+If this were held fixed,
+it would work the same way,
+
+971
+00:55:45,250 --> 00:55:48,620
+只不过力的大小只有
+移动那端所得的一半。
+except the amount of force would be just
+half of what you get from displacing that.
+
+972
+00:55:48,660 --> 00:55:49,660
+仅此而已。
+That's all.
+
+973
+00:55:49,700 --> 00:55:51,040
+这只是为了……让你更……
+It's just to-- so you'll be more--
+
+974
+00:55:51,080 --> 00:55:53,620
+通过测量那边，
+更准确地知道力是多少。
+know more accurately what the
+force is by measuring that.
+
+975
+00:55:53,660 --> 00:55:55,578
+如果没有那个，
+你就得除以二。
+If you didn't have that,
+you'd have to divide by two.
+
+976
+00:55:56,170 --> 00:55:59,847
+你看，你把那头拉出来时，
+就在弹簧上施加了力。
+You see, when you pull that out,
+you put a force on a spring.
+
+977
+00:56:00,916 --> 00:56:02,425
+这边的力只有一半。
+And the force on this is half as much.
+
+978
+00:56:02,733 --> 00:56:04,388
+但有了这个小装置，
+就正好抵消修正了。
+But with this gadget,
+it comes out to fix it.
+
+979
+00:56:04,676 --> 00:56:05,676
+仅此而已。
+That's all.
+
+980
+00:56:08,215 --> 00:56:10,620
+这跟……这只是……
+不，它只是往回动。
+This has nothing to-- this is
+just-- No, it just moves back.
+
+981
+00:56:10,660 --> 00:56:12,494
+只是整个框架在来回移动。
+It's just this whole framework
+has moved back and forth.
+
+982
+00:56:12,835 --> 00:56:16,620
+所以这只是为了
+消掉一个因子 2，
+And so it's more-- it's only
+to get rid of a factor two
+
+983
+00:56:16,660 --> 00:56:18,358
+让它更对称，仅此而已。
+and to make it more
+symmetrical, but it's all.
+
+984
+00:56:18,660 --> 00:56:19,660
+它减少了其他麻烦。
+It reduces other complications.
+
+985
+00:56:21,660 --> 00:56:22,660
+弹簧。
+The spring.
+
+986
+00:56:22,700 --> 00:56:24,660
+最重要的是他们会好奇
+它为什么在那里。
+Most important is what they--
+they wonder why it's there.
+
+987
+00:56:24,780 --> 00:56:25,780
+是啊，它撞得很厉害。
+Yeah, well, it's going very hard.
+
+988
+00:56:25,820 --> 00:56:27,620
+你加了点阻尼。阻尼。
+You got some damping. Damping.
+
+989
+00:56:27,660 --> 00:56:28,660
+好吧。
+All right.
+
+990
+00:56:28,700 --> 00:56:29,700
+我把阻尼拿掉。
+I'll take off the damping.
+
+991
+00:56:29,740 --> 00:56:31,620
+好，行。
+All right. Yeah.
+
+992
+00:56:31,660 --> 00:56:32,660
+振幅在增大了。
+Building up.
+
+993
+00:56:32,700 --> 00:56:34,620
+在衰减。没有。
+It's dying out. No.
+
+994
+00:56:34,660 --> 00:56:35,660
+没有。
+No.
+
+995
+00:56:35,700 --> 00:56:37,620
+没有，还没。
+No. Not yet.
+
+996
+00:56:37,660 --> 00:56:38,660
+很好。
+Good.
+
+997
+00:56:38,700 --> 00:56:40,402
+好，好。
+All right. All right.
+
+998
+00:56:40,660 --> 00:56:41,660
+我把阻尼拿掉。
+I'll take off the damping.
+
+999
+00:56:41,700 --> 00:56:42,700
+好。
+All right.
+
+1000
+00:56:46,660 --> 00:56:48,620
+轰隆，咚，咚，咚，咚，咚。
+Vroom, dum, dum, dum, dum, dum.
+
+1001
+00:56:48,660 --> 00:56:49,660
+轰隆，咚，咚，咚。
+Vroom, dum, dum, dum.
+
+1002
+00:56:49,700 --> 00:56:52,620
+每一下都荡得更高了吗？
+Is it going higher each shot?
+
+1003
+00:56:52,660 --> 00:56:53,660
+对。
+Yeah.
+
+1004
+00:56:54,660 --> 00:56:55,660
+在增大了。
+Building up.
+
+1005
+00:56:55,700 --> 00:56:56,914
+在增大了。在衰减。
+Building up. It's dying out.
+
+1006
+00:56:57,792 --> 00:56:58,792
+没有。
+No.
+
+1007
+00:56:58,832 --> 00:57:00,446
+没有，并没有。
+No. It's not.
+
+1008
+00:57:00,750 --> 00:57:01,750
+还没。
+Not yet.
+
+1009
+00:57:01,790 --> 00:57:03,563
+没有，好吧。
+No. All right.
+
+1010
+00:57:03,660 --> 00:57:04,660
+我想你之前已经撞到了。
+I think you've hit it earlier.
+
+1011
+00:57:04,700 --> 00:57:05,700
+没有。
+No.
+
+1012
+00:57:07,660 --> 00:57:08,660
+还在往上升。
+It's going up.
+
+1013
+00:57:08,700 --> 00:57:10,660
+小心，小心。
+Look out. Look out.
+
+1014
+00:57:10,700 --> 00:57:11,700
+小心。
+Look out.
+
+1015
+00:57:12,660 --> 00:57:13,660
+啪！
+Smash.
+
+1016
+00:57:13,700 --> 00:57:14,700
+对。
+Yeah.
+
+1017
+00:57:14,740 --> 00:57:16,620
+我本来就该调成这样。
+That's the way I should have had it.
+
+1018
+00:57:16,660 --> 00:57:18,760
+问题是当初我们调得很准，
+What happened is we set it carefully,
+
+1019
+00:57:18,800 --> 00:57:22,620
+上次还在 14，
+现在掉到 11 了。
+and it was at 14 last time,
+and now it's down at 11.
+
+1020
+00:57:22,660 --> 00:57:25,620
+所以那玩意显然漂移了，
+我没法对准刻度。
+So apparently that thing drifted,
+and I couldn't get the setting.
+
+1021
+00:57:25,660 --> 00:57:26,660
+哇。
+Wow.
+
+1022
+00:57:26,700 --> 00:57:27,700
+哇。
+Wow.
+
+1023
+00:57:27,740 --> 00:57:28,740
+是啊。
+Yeah.
+
+1024
+00:57:28,780 --> 00:57:30,620
+你看，没有阻尼，
+它就一直荡到弹簧……
+You see there's no damping, and
+it just goes until the spring.
+
+1025
+00:57:30,660 --> 00:57:31,660
+是啊。
+Yeah.
+
+1026
+00:57:31,700 --> 00:57:33,660
+一直荡到弹簧撑不住。
+你看它就这样。
+Until the spring fails.
+You see when it's just.
+
+1027
+00:57:33,700 --> 00:57:34,700
+是啊。
+Yeah.
+
+1028
+00:57:34,740 --> 00:57:36,055
+当弹簧在这儿直接塌了，
+它就……
+When the spring just
+collapses here, then it's.
+
+1029
+00:57:37,290 --> 00:57:38,290
+哇。
+Wow.
+
+1030
+00:57:39,660 --> 00:57:40,660
+你得小心点。
+You must be careful.
+
+1031
+00:57:40,700 --> 00:57:42,620
+哦，你调得更好了。
+Oh. You got it better.
+
+1032
+00:57:42,660 --> 00:57:43,660
+没。
+No.
+
+1033
+00:57:43,700 --> 00:57:45,620
+我早该那样调。就是这样。
+I should have had it like that. That's it.
+
+1034
+00:57:45,660 --> 00:57:46,660
+现在你真看清楚了。
+Now you really see it.
+
+1035
+00:57:46,700 --> 00:57:47,700
+啊。
+Ah.
+
+1036
+00:57:47,740 --> 00:57:49,620
+还在往外挑呢。
+Still getting picked.
+
+1037
+00:57:49,660 --> 00:57:50,660
+是啊。
+Yeah.
+
+1038
+00:57:50,700 --> 00:57:52,620
+哦，它撞上了。
+Oh. It's got.
+
+1039
+00:57:52,660 --> 00:57:53,660
+它基本上在哐当作响。
+It is essentially clonking.
+
+1040
+00:57:53,700 --> 00:57:55,560
+看，它在推了。
+Look. It's pushing.
+
+1041
+00:57:55,660 --> 00:57:56,660
+哦。
+Oh.
+
+1042
+00:57:56,700 --> 00:57:58,122
+哦，哦。
+Oh. Oh.
+
+1043
+00:57:58,714 --> 00:57:59,714
+哦。
+Oh.
+
+1044
+00:58:00,660 --> 00:58:01,660
+好吧。
+Okay.
+
+1045
+00:58:01,700 --> 00:58:03,660
+要冲到无穷大了，对吧？是啊。
+You're going to infinity, right? Yeah.
+
+1046
+00:58:03,700 --> 00:58:04,700
+好。
+Okay.
+
+1047
+00:58:04,740 --> 00:58:06,620
+在撞坏之前关掉它。
+Turn it off before it gets there.
+
+1048
+00:58:06,660 --> 00:58:07,660
+注意看。
+Notice.
+
+1049
+00:58:07,700 --> 00:58:08,700
+别动它。
+Leave it.
+
+1050
+00:58:08,740 --> 00:58:10,620
+别动，别动。
+Leave it. Leave it.
+
+1051
+00:58:10,660 --> 00:58:11,660
+它需要相当长的时间才会……
+It takes quite a while for it to.
+
+1052
+00:58:11,700 --> 00:58:13,660
+得花一会儿才能衰减掉。
+It's got. It takes a while to die out.
+
+1053
+00:58:13,700 --> 00:58:14,700
+对。
+Yeah.
+
+1054
+00:58:15,660 --> 00:58:16,660
+他改了频率。
+He changed the frequency.
+
+1055
+00:58:16,700 --> 00:58:18,540
+哦，会有有趣的事发生。
+Oh. Some interesting things will happen.
+
+1056
+00:58:18,660 --> 00:58:19,660
+你怎么不等它砸烂再关？
+Why didn't you wait until it's smashed?
+
+1057
+00:58:19,700 --> 00:58:20,636
+嗯，本来就该
+这样演示的。
+Well, that was the way it was
+supposed to be demonstrated.
+
+1058
+00:58:20,676 --> 00:58:21,676
+我们只是刚才没对准。
+We just didn't quite get it.
+
+1059
+00:58:21,716 --> 00:58:23,660
+抱歉，问题在于
+我调的幅度不够大。
+Sorry. Well, the trouble is
+I didn't move far enough.
+
+1060
+00:58:23,700 --> 00:58:24,700
+你一直跟我说太高了。
+You kept telling me it's too high.
+
+1061
+00:58:24,740 --> 00:58:26,161
+但我以为只差一点，
+所以只调了半格。
+But I thought a little bit.
+So I moved it a half a notch.
+
+1062
+00:58:27,660 --> 00:58:28,660
+我没想到要往下调。
+I didn't think to move it down.
+
+1063
+00:58:28,700 --> 00:58:30,660
+差太多了，而且太……
+It's too much. And it's too.
+
+1064
+00:58:30,700 --> 00:58:31,700
+太敏感了。
+It's too touchy.
+
+1065
+00:58:31,826 --> 00:58:32,826
+我们得把这些东西拆开看看。
+We've got to open these things up.
+
+1066
+00:58:32,866 --> 00:58:34,620
+对，对。
+Yeah. Yeah.
+
+1067
+00:58:34,660 --> 00:58:35,660
+对。
+Yeah.
+
+1068
+00:58:35,700 --> 00:58:37,620
+不过他调对的时候，
+跑得真好，不是吗？
+But when he got it good,
+it really went fine. Huh?
+
+1069
+00:58:37,660 --> 00:58:38,660
+我还有 10 个。
+I got 10 more.
+
+1070
+00:58:38,700 --> 00:58:40,620
+对，我想……
+Yeah. I think.
+
+1071
+00:58:40,660 --> 00:58:41,660
+那这电路往下调还稳吗？
+Well, is the circuit stable enough down?
+
+1072
+00:58:41,700 --> 00:58:42,700
+是电路稳定性问题，
+还是单纯电路不稳？
+Is it the circuit stability
+or just the circuit stability?
+
+1073
+00:58:42,740 --> 00:58:45,660
+肯定是电路稳定性问题，
+因为电阻在……
+It must be the circuit stability
+because the resistance is.
+
+1074
+00:58:45,790 --> 00:58:46,954
+把这些东西拆开看看。
+open these things up.
+
+1075
+00:58:47,916 --> 00:58:50,545
+不过他调对的时候，
+跑得真好。
+But when he got it good,
+it really went fine.
+
+1076
+00:58:51,198 --> 00:58:52,198
+我们还有 10 个槽位可以干这个。
+We've got 10 more slots to do that.
+
+1077
+00:58:52,794 --> 00:58:57,889
+对，我想……
+那这电路往下调还稳吗……
+Yeah, I think-- Well, is the
+circuit stable enough down--
+
+1078
+00:58:58,389 --> 00:58:59,420
+是电路稳定性问题吗？
+is it the circuit stability?
+
+1079
+00:58:59,460 --> 00:59:00,993
+肯定是电路不稳定，
+因为他们……
+It must be the circuit
+instability, because they--
+
+1080
+00:59:07,274 --> 00:59:08,740
+哦不，那是频率问题。
+Oh, no, that's the frequency.
+
+1081
+00:59:08,780 --> 00:59:11,060
+它应该是恒定的。
+It should be permanent.
+
+1082
+00:59:11,100 --> 00:59:12,353
+这是个同步电机。
+This is a synchronous motor.
+
+1083
+00:59:12,792 --> 00:59:13,980
+不，它里面有反馈。
+No, it's got a feedback.
+
+1084
+00:59:14,100 --> 00:59:15,100
+它里面有个反馈机构。
+It's got a feedback mechanism in it.
+
+1085
+00:59:17,238 --> 00:59:22,000
+不是，电机的电动势
+反馈进了这个电路。
+That's-- no, the EMF from the
+motor feeds back into this circuit.
+
+1086
+00:59:22,040 --> 00:59:23,040
+进到直流电机里吗？
+To the DC motor?
+
+1087
+00:59:23,080 --> 00:59:24,361
+对。
+Yeah.
+
+1088
+00:59:24,401 --> 00:59:25,401
+嗯，它是……
+Well, it's--
+

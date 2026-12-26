@@ -1,0 +1,6884 @@
+﻿1
+00:00:01,381 --> 00:00:03,110
+10 月 27 日，
+October 27,
+
+2
+00:00:03,150 --> 00:00:07,720
+1961 年，第 10 讲。
+1961, lecture 10.
+
+3
+00:00:07,760 --> 00:00:13,680
+1961 年 10 月 27 日，第 10 讲。
+October 27, 1961, lecture 10.
+
+4
+00:00:13,720 --> 00:00:18,157
+1961 年 10 月 27 日，第 10 讲，
+动量守恒。
+October 27, 1961, lecture
+10, conservation of momentum.
+
+5
+00:00:18,920 --> 00:00:23,916
+1961 年 10 月 27 日，第 10 讲，
+动量守恒。
+October 27, 1961, lecture
+10, conservation of momentum.
+
+6
+00:00:24,910 --> 00:00:26,430
+很明显，
+Clearly,
+
+7
+00:00:26,470 --> 00:00:32,057
+周二不会有课了。
+there won't be any lecture Tuesday.
+
+8
+00:00:32,792 --> 00:00:34,380
+嘿，
+Hey,
+
+9
+00:00:34,420 --> 00:00:40,440
+讲义呢？
+what are the notes?
+
+10
+00:00:40,480 --> 00:00:43,020
+讲义——哦。
+The notes-- oh.
+
+11
+00:00:43,060 --> 00:00:48,103
+今天的课讲的是
+Today's lecture is on
+
+12
+00:00:50,734 --> 00:00:54,740
+动量
+the conservation
+
+13
+00:00:54,880 --> 00:00:55,880
+守恒。
+of momentum.
+
+14
+00:00:57,348 --> 00:01:01,587
+如果已知牛顿定律，
+它把力和加速度联系起来，
+If you're given the laws of Newton, which
+relate the force to the acceleration,
+
+15
+00:01:02,147 --> 00:01:04,900
+那么原则上任何力学问题都能解。
+then any problem in mechanics
+can be solved in principle.
+
+16
+00:01:06,969 --> 00:01:10,125
+比如对几个粒子，
+你可以用数值方法。
+For instance, for a few particles,
+you can use the numerical methods.
+
+17
+00:01:12,167 --> 00:01:15,040
+计算机也能帮上忙。
+And the computers will help.
+
+18
+00:01:15,080 --> 00:01:17,920
+但在这门课里，
+我们要继续深入学习牛顿定律。
+But we're going to go on in this
+course and study Newton's laws further.
+
+19
+00:01:17,960 --> 00:01:18,960
+为什么呢？
+Why?
+
+20
+00:01:19,072 --> 00:01:20,820
+因为有大量的问题——
+Because there are a large
+number of problems--
+
+21
+00:01:20,860 --> 00:01:22,400
+有很多要点需要讲清楚。
+there are a large number
+of points to be made.
+
+22
+00:01:22,440 --> 00:01:23,440
+有几个原因。
+Several reasons.
+
+23
+00:01:23,480 --> 00:01:27,080
+首先，有一些非常简单的运动情况，
+First, there are exceedingly
+simple cases of motion in
+
+24
+00:01:27,120 --> 00:01:29,700
+它们不仅可以不用数值方法——
+which can be analyzed not
+by numerical methods--
+
+25
+00:01:29,740 --> 00:01:31,254
+嗯，除了数值方法之外——
+well, in addition to
+the numerical methods--
+
+26
+00:01:31,788 --> 00:01:33,920
+还可以直接用数学分析来求解。
+also by direct mathematical analysis.
+
+27
+00:01:33,960 --> 00:01:38,121
+比如，你们知道自由落体
+下落距离是 16 乘 t 平方英尺。
+For example, you know that a falling
+body falls 16 times t square feet.
+
+28
+00:01:38,952 --> 00:01:41,780
+虽然加速度是每秒每秒 32 英尺，
+Although the acceleration is
+32 feet per second per second,
+
+29
+00:01:41,820 --> 00:01:44,494
+你也可以用数值方法算出它的运动，
+and you could figure out the
+motion by numerical method,
+
+30
+00:01:44,972 --> 00:01:47,652
+但直接分析并求出通解要容易得多。
+it's much easier to analyze it
+and find the answer in general.
+
+31
+00:01:48,120 --> 00:01:49,430
+同样地，
+In the same way,
+
+32
+00:01:49,470 --> 00:01:54,620
+虽然我们能用数值方法
+算出谐振子的解，
+although we can work out the solution of a
+harmonic oscillator by numerical methods,
+
+33
+00:01:54,660 --> 00:01:58,760
+但也完全可以解析地证明
+答案就是 cos t。
+it's also possible to show analytically
+that the answer is cosine t.
+
+34
+00:01:58,800 --> 00:02:00,380
+所以费那么大劲去算那些算术
+And so it's rather useless to go to all
+
+35
+00:02:00,420 --> 00:02:03,230
+其实挺没必要的，
+明明有别的办法得到答案。
+that arithmetical trouble when there's
+another way of getting at the answer.
+
+36
+00:02:03,820 --> 00:02:04,820
+同样地，
+In the same manner,
+
+37
+00:02:04,933 --> 00:02:10,800
+单个天体在引力下绕太阳的运动
+是一个完美的椭圆。
+the motion of one body around the sun
+and gravitation is a perfect ellipse.
+
+38
+00:02:10,840 --> 00:02:13,340
+虽然数值上可以逐点计算，
+Although it's possible
+numerically to get point by point
+
+39
+00:02:13,380 --> 00:02:14,888
+看出曲线的大致形状，
+and see the general shape of the curve,
+
+40
+00:02:15,300 --> 00:02:17,728
+但能直接得出精确公式也不错。
+it's nice to be able to
+get the exact formula too.
+
+41
+00:02:18,594 --> 00:02:21,080
+不过，实际问题中真的很少
+However, there are very
+few problems really
+
+42
+00:02:21,120 --> 00:02:23,511
+有能用解析法精确求解的。
+which can be solved exactly by analysis.
+
+43
+00:02:25,314 --> 00:02:26,610
+比如，一旦
+And soon as, for example,
+
+44
+00:02:26,650 --> 00:02:31,117
+弹簧的力不再正比于位移，
+而是更复杂，
+the spring has a force not proportional
+to the displacement but more complicated,
+
+45
+00:02:31,601 --> 00:02:33,660
+那你就必须回到数值方法。
+then you must go back
+to the numerical method.
+
+46
+00:02:33,800 --> 00:02:37,420
+又比如绕太阳转的不止一个天体，
+Or if there's more than one
+body going around the sun
+
+47
+00:02:37,460 --> 00:02:39,404
+使得天体总数变成三个，
+so that the total number
+of bodies is three,
+
+48
+00:02:39,925 --> 00:02:42,824
+那解析法就得不出简单的结果公式，
+then analysis can't produce a
+simple formula for the result,
+
+49
+00:02:43,227 --> 00:02:44,698
+必须靠数值方法来算。
+and it must be done numerically.
+
+50
+00:02:45,218 --> 00:02:47,040
+这就是著名的三体问题。
+That's the famous three-body problem.
+
+51
+00:02:47,080 --> 00:02:51,264
+从历史上看，人们花了很久才意识到
+Historically very interesting how long
+it took people to appreciate the fact
+
+52
+00:02:51,689 --> 00:02:54,901
+数学分析的能力也许是有限的，
+that maybe the powers of
+mathematical analysis were limited
+
+53
+00:02:55,229 --> 00:02:57,157
+你不得不采用数值方法，
+这很有意思。
+and that you'd have to
+do numerical methods.
+
+54
+00:02:57,422 --> 00:02:59,380
+今天，我们用数值方法解决了大量
+Today, we do an enormous
+number of problems
+
+55
+00:02:59,420 --> 00:03:02,111
+无法解析求解的问题。
+that can't be done analytically
+by numerical methods.
+
+56
+00:03:02,660 --> 00:03:04,950
+而过去被认为极难的
+And the old three-body problem
+which is supposed to be
+
+57
+00:03:04,990 --> 00:03:08,840
+三体问题，现在人们提都不提，
+直接就用
+so difficult is passed by without
+even mention in exactly the manner
+
+58
+00:03:08,880 --> 00:03:11,060
+我们上节课演示过的方法解决了，
+that we indicated here
+in the last lecture,
+
+59
+00:03:11,100 --> 00:03:12,637
+也就是做足够多的算术运算。
+namely by doing enough arithmetic.
+
+60
+00:03:15,196 --> 00:03:20,000
+但也存在另一些情况，你看，
+But there are also other situations
+where we cannot-- you see,
+
+61
+00:03:20,040 --> 00:03:22,235
+简单的问题我们可以用解析法，
+either the simple problems
+we can do by analysis,
+
+62
+00:03:22,580 --> 00:03:25,672
+中等难度的用数值算术方法。
+the medium problems by
+numerical arithmetic methods.
+
+63
+00:03:27,280 --> 00:03:30,320
+然而非常复杂的问题，
+这两种方法都行不通。
+The very complicated problems, however,
+we can't do by either of the methods.
+
+64
+00:03:30,360 --> 00:03:34,691
+复杂的问题，比如两辆汽车相撞，
+A complicated problem is, for instance,
+the collision of two automobiles,
+
+65
+00:03:35,154 --> 00:03:36,340
+或者气体的运动，
+or even the motion of a gas,
+
+66
+00:03:36,380 --> 00:03:37,920
+因为里面有几百万个粒子，
+because there's millions of particles,
+
+67
+00:03:37,960 --> 00:03:41,340
+在计算中带上那么多变量
+简直太荒唐了。
+and it would be ridiculous to carry
+that many variables in the calculations.
+
+68
+00:03:41,380 --> 00:03:45,620
+你不可能带上 10 的 23 次方
+那么多变量。
+You can't carry that many variables
+as 10 to the 23rd variables.
+
+69
+00:03:45,660 --> 00:03:48,680
+所以像气体的运动、一块铁，
+So anything like the motion
+of a gas, a block of iron,
+
+70
+00:03:48,720 --> 00:03:51,020
+或者球状星团里恒星的运动，
+or the motion of the stars
+in a globular cluster,
+
+71
+00:03:51,060 --> 00:03:53,974
+不再只是两三颗行星绕着太阳转，
+instead of just two or three
+planets around the sun,
+
+72
+00:03:54,740 --> 00:03:58,240
+这类问题我们都没法直接求解。
+or those kind of problems
+we cannot do directly.
+
+73
+00:03:58,280 --> 00:03:59,971
+所以我们得想点别的办法。
+So we have to do something about it.
+
+74
+00:04:01,048 --> 00:04:03,496
+在无法追踪细节的情况下，
+In the situations in which
+you can't follow details,
+
+75
+00:04:03,933 --> 00:04:05,840
+我们需要知道一些普遍性质，
+we'll need to know some
+general properties,
+
+76
+00:04:05,880 --> 00:04:10,340
+也就是一些普遍定理，
+它们是牛顿定律的推论。
+that is, general theorems, which
+are consequences of Newton's laws.
+
+77
+00:04:10,380 --> 00:04:13,612
+其中之一就是能量守恒，
+我们已经讲过了。
+One of these is the conservation of
+energy, which we've already talked about.
+
+78
+00:04:14,392 --> 00:04:17,863
+另一个就是动量守恒，
+我们今天要讨论它。
+Another is the conservation of momentum,
+which we're going to discuss today.
+
+79
+00:04:20,430 --> 00:04:23,640
+除此之外，我们还会
+进一步研究力学，
+In addition to that, we'll study
+your mechanics further, also,
+
+80
+00:04:23,780 --> 00:04:25,526
+因为有一些特定的运动模式，
+because there are certain
+patterns of motion,
+
+81
+00:04:26,330 --> 00:04:28,400
+会在许多不同的场合中重复出现。
+which are repeated in many
+different circumstances.
+
+82
+00:04:28,440 --> 00:04:32,060
+所以挑一个具体场合来研究它们
+很有好处。
+So it's good to study them in
+one particular circumstance.
+
+83
+00:04:32,100 --> 00:04:36,705
+比如碰撞，
+不同种类的碰撞有很多共同点。
+For example, collisions, or different
+kinds of collisions, have much in common.
+
+84
+00:04:37,286 --> 00:04:39,260
+流体的流动也差不多。
+The flow of fluids doesn't
+make much difference.
+
+85
+00:04:39,300 --> 00:04:42,214
+不管什么流动，
+流动的规律都是相似的。
+What the flow is, the laws
+of the flow are similar.
+
+86
+00:04:42,900 --> 00:04:46,569
+我们还会研究振动和振荡问题，
+Other problems that we'll study
+are vibrations and oscillations,
+
+87
+00:04:46,940 --> 00:04:49,524
+特别是奇特的波现象，
+and particularly the
+peculiar phenomena of waves,
+
+88
+00:04:49,960 --> 00:04:53,113
+机械波、声波、杆的振动等等。
+mechanical waves, sound,
+vibrations, and rods, and so on.
+
+89
+00:04:54,400 --> 00:04:57,711
+好了，现在我们来讨论动量守恒。
+Well, now let's discuss the
+conservation of momentum.
+
+90
+00:04:59,620 --> 00:05:02,820
+我之前试着解释过，
+牛顿定律就像一个纲领。
+As I tried to explain, Newton's
+laws were the kind of program.
+
+91
+00:05:02,860 --> 00:05:04,333
+它说：去关注力。
+It said, pay attention to the forces.
+
+92
+00:05:05,702 --> 00:05:08,200
+关于力，牛顿只告诉了我们两件事。
+And Newton told us two
+things only about the forces.
+
+93
+00:05:08,240 --> 00:05:10,120
+第一，在引力的情况下，
+In the first place, in
+the case of gravitation,
+
+94
+00:05:10,160 --> 00:05:12,560
+他给了我们完整的力的定律。
+he gave us the complete law of the force.
+
+95
+00:05:12,600 --> 00:05:13,600
+那很好。
+That was fine.
+
+96
+00:05:14,268 --> 00:05:17,270
+但对于原子之间非常复杂的力，
+But in the case of the very
+complicated forces between the atoms,
+
+97
+00:05:17,310 --> 00:05:21,080
+他并不清楚原子间力的正确规律。
+and he was not aware of the right
+laws for the forces between the atoms.
+
+98
+00:05:21,120 --> 00:05:22,120
+那真是——相当一团糟。
+It was very-- quite a mess.
+
+99
+00:05:22,840 --> 00:05:28,020
+但不管怎样，他发现了一条规则，
+它们共同拥有的一条普遍性质，
+But anyway, he discovered one rule,
+one general property that they have,
+
+100
+00:05:28,060 --> 00:05:31,527
+也就是——被称为他的第三定律。
+which he-- which is called his third law.
+
+101
+00:05:32,760 --> 00:05:35,380
+这就是牛顿对力的全部认识：
+And that's the total knowledge
+that Newton had about forces,
+
+102
+00:05:35,420 --> 00:05:38,578
+引力定律，以及这条原理，
+再无其他细节。
+the law of gravitation, and this
+principle, but no other details.
+
+103
+00:05:39,560 --> 00:05:41,944
+这条原理就是
+作用力等于反作用力。
+And this principle is
+action equal reaction.
+
+104
+00:05:42,797 --> 00:05:45,240
+它的意思是这样的。
+What is meant is something of this kind.
+
+105
+00:05:45,280 --> 00:05:46,390
+假设你有两个物体。
+Suppose you have two objects.
+
+106
+00:05:47,340 --> 00:05:48,791
+嗯，它们不必非得是方形的。
+Well, they don't have to be squared.
+
+107
+00:05:50,195 --> 00:05:51,987
+比如说，它们是粒子。
+And one is, say, they're particles.
+
+108
+00:05:53,327 --> 00:05:54,371
+把它们看作粒子更好。
+It's better that they're particles.
+
+109
+00:05:54,640 --> 00:05:57,300
+假设这一个对那一个施加了一个力。
+Suppose that this one
+exerts a force on that one.
+
+110
+00:05:57,340 --> 00:05:59,237
+它以一定的力推它。
+It pushes it with a certain force.
+
+111
+00:06:00,485 --> 00:06:04,600
+那么同时，根据牛顿定律，这一个
+Then, simultaneously, this
+one, according to Newton's law,
+
+112
+00:06:04,640 --> 00:06:09,284
+也会以相等的力
+向相反方向推这一个。
+this one will push on this one with an
+equal force in the opposite direction.
+
+113
+00:06:10,360 --> 00:06:16,860
+而且，这些力实际作用所在的直线
+是同一条直线。
+And furthermore, the line where these
+forces effectively act is the same line.
+
+114
+00:06:16,900 --> 00:06:18,820
+如果它们是粒子，那就没问题了。
+If they were particles,
+there'd be no problem.
+
+115
+00:06:18,860 --> 00:06:24,480
+如果粒子像这样，
+那么两者之间的力一定沿这个方向。
+If the particles are like this, then the
+forces must be this way between the two.
+
+116
+00:06:24,520 --> 00:06:27,335
+大小相等、方向相反，
+且在同一直线上。
+Equal and opposite and oppositely
+directed on the same line.
+
+117
+00:06:28,618 --> 00:06:31,780
+这是牛顿提出的一个假说或定律。
+That was an hypothesis or
+a law that Newton proposed.
+
+118
+00:06:31,820 --> 00:06:34,120
+它似乎相当准确，但并非绝对精确。
+And it seems to be quite
+accurate, but not exact.
+
+119
+00:06:34,160 --> 00:06:35,560
+它的误差我们以后再讨论。
+And we'll discuss the errors later.
+
+120
+00:06:36,214 --> 00:06:38,340
+但眼下，我们先把它当成真的。
+But at the moment, we'll
+take it to be true.
+
+121
+00:06:38,380 --> 00:06:39,759
+也就是作用力等于反作用力。
+That action equal reaction.
+
+122
+00:06:42,600 --> 00:06:46,100
+当然，当有好几个物体
+相互作用时，比如三个，
+Of course, when there are several
+objects interacting, say, three,
+
+123
+00:06:46,140 --> 00:06:48,260
+这并不意味着作用在这个物体上的
+it doesn't mean that
+the total force on this
+
+124
+00:06:48,300 --> 00:06:50,200
+总力等于作用在那个上的总力。
+one is equal to the total force on that.
+
+125
+00:06:50,240 --> 00:06:53,540
+因为第三个物体，比如，
+会沿这个方向再推一下，
+Because this one, for instance,
+exerts another push this way.
+
+126
+00:06:53,580 --> 00:06:56,070
+于是总的效果就指向了这边的
+某个其他方向。
+And the total effect is in
+some other direction here.
+
+127
+00:06:56,500 --> 00:06:58,400
+同时对这一个，它又施加了另一个推力，
+While on this one, it
+exerts still another push.
+
+128
+00:06:58,707 --> 00:07:01,450
+于是这一个的总响应
+就指向了某个其他方向，明白吗。
+And the total response of this one
+is in some other direction, you see.
+
+129
+00:07:01,726 --> 00:07:03,856
+所以它们不——
+这两个总力并不大小相等、方向相反。
+So that they're not-- these
+two are not equal and opposite.
+
+130
+00:07:05,025 --> 00:07:06,600
+但真正大小相等、方向相反的是：
+But what is equal and opposite is this,
+
+131
+00:07:06,640 --> 00:07:09,280
+作用在这个物体上的力
+可以分解成几部分。
+that the forces on this
+can be resolved into parts.
+
+132
+00:07:09,320 --> 00:07:11,261
+一部分来自这一个，
+一部分来自那一个。
+A piece due to this, a piece due to that.
+
+133
+00:07:11,993 --> 00:07:15,020
+那么，2 号物体对 1 号物体
+Then the piece of force on object number
+
+134
+00:07:15,060 --> 00:07:19,160
+施加的那部分力，
+one produced by object
+number two is the same,
+
+135
+00:07:19,200 --> 00:07:20,200
+就等于——带一个负号——
+with a minus sign,
+
+136
+00:07:20,873 --> 00:07:24,520
+1 号物体对 2 号物体施加的那部分力。
+as the piece of force on object number
+two produced by object number one.
+
+137
+00:07:24,560 --> 00:07:25,560
+想法就是这样。
+That's the idea.
+
+138
+00:07:26,020 --> 00:07:28,080
+不是总力相等，
+而是彼此施加的那部分力相等。
+Not the total forces, but
+the pieces from each other.
+
+139
+00:07:30,101 --> 00:07:31,101
+那么，这意味着什么呢？
+Now, what does that mean?
+
+140
+00:07:32,009 --> 00:07:34,224
+这会带来什么推论呢？
+What are the one of the
+consequences of this?
+
+141
+00:07:34,904 --> 00:07:36,738
+其中一个有趣的推论是这样的。
+One of the interesting
+consequences is this.
+
+142
+00:07:37,301 --> 00:07:39,220
+假设一开始我只有两个粒子，
+Suppose that I have
+first just two particles,
+
+143
+00:07:39,260 --> 00:07:41,457
+1 号和 2 号，
+这样我更容易理解这种情形。
+so I understand that
+case better, one and two.
+
+144
+00:07:42,157 --> 00:07:43,179
+质量或许不同。
+Different masses, perhaps.
+
+145
+00:07:43,783 --> 00:07:46,660
+由于力大小相等、方向相反，
+这意味着什么？
+Now, because the forces are equal
+and opposite, what does that mean?
+
+146
+00:07:46,700 --> 00:07:50,542
+根据牛顿定律，力等于动量的变化率。
+According to Newton's law, the force
+is the rate of change of the momentum.
+
+147
+00:07:51,180 --> 00:07:55,320
+因此我们得出结论：1 号物体动量
+So we conclude that
+the rate of change with
+
+148
+00:07:55,360 --> 00:08:00,680
+随时间的变化率等于负的——
+time of momentum of number
+one is equal to minus--
+
+149
+00:08:00,720 --> 00:08:02,060
+因为力的方向是反过来的——
+because the force is the other way around.
+
+150
+00:08:02,100 --> 00:08:03,329
+2 号物体动量的
+The rate of change
+
+151
+00:08:04,999 --> 00:08:08,541
+变化率。
+of momentum of number two.
+
+152
+00:08:09,320 --> 00:08:11,610
+如果你想换个说法，
+这完全等价于说——
+But if you want, it's exactly
+the same as to say the
+
+153
+00:08:11,650 --> 00:08:14,938
+算了，这样说已经够好了。
+rate of change of the momentum of
+number-- well, it's good enough.
+
+154
+00:08:17,641 --> 00:08:20,520
+如果变化率总是这样，
+那么就会得到下面的结果：
+Now, if the rate of change is always
+the same, this is the following.
+
+155
+00:08:20,560 --> 00:08:24,010
+也就是 1 号动量的变化量
+与 2 号动量的变化量
+That if-- that the change in
+the momentum of one is equal
+
+156
+00:08:24,050 --> 00:08:26,259
+大小相等、方向相反。
+and opposite to the change
+in the momentum of two.
+
+157
+00:08:26,700 --> 00:08:28,884
+这意味着如果你把 1 号的动量
+That means that if you
+take the momentum of
+
+158
+00:08:30,244 --> 00:08:33,640
+加上 2 号的动量，
+one plus the momentum of two and add them,
+
+159
+00:08:34,115 --> 00:08:37,323
+再问这个和的变化率是多少，
+那当然是零。
+and ask for the rate of change of
+that, you go, of course, get zero.
+
+160
+00:08:38,897 --> 00:08:42,473
+它们之和的变化率
+The rate of change of the sum of these is
+
+161
+00:08:43,675 --> 00:08:47,280
+是零，因为这只来自它们之间的
+相互作用力，即内力。
+zero due to the mutual forces,
+internal forces between them.
+
+162
+00:08:47,320 --> 00:08:48,699
+问题里没有其他的力。
+There's no other forces in the problem.
+
+163
+00:08:50,035 --> 00:08:53,180
+那么，如果变化率始终为零，
+Then, if the rate of
+change is always zero,
+
+164
+00:08:53,220 --> 00:08:56,480
+这只是换种说法表示
+这个量在这里保持不变。
+that's just another way of saying
+that the quantity here doesn't change.
+
+165
+00:08:56,620 --> 00:08:57,906
+这只是一种挺好玩的说法。
+That's just a funny way of saying it.
+
+166
+00:08:58,991 --> 00:09:03,897
+所以这说明，由于两个粒子之间的
+相互作用，
+So what this says is that due to mutual
+interactions between two particles,
+
+167
+00:09:04,369 --> 00:09:07,080
+这两个粒子的总动量保持不变。
+the total momentum of the
+two particles doesn't change.
+
+168
+00:09:07,120 --> 00:09:10,260
+这就是这个具体例子中的动量守恒。
+That's the conservation of momentum
+in that particular example.
+
+169
+00:09:11,757 --> 00:09:17,160
+由此我们得出结论，如果我们计算
+m₁v₁ 加上 m₂v₂——
+So we would conclude that if we
+would calculate M1 V1 plus M2 V2--
+
+170
+00:09:17,200 --> 00:09:19,016
+这就是两个动量之和——
+that's the moment-- sum
+of the two momenta--
+
+171
+00:09:19,846 --> 00:09:21,240
+而它们之间存在某种力，
+and there was some kind of forces,
+
+172
+00:09:21,280 --> 00:09:23,323
+不管这力有多复杂，
+no matter how complicated,
+between these two,
+
+173
+00:09:23,840 --> 00:09:25,654
+如果我们在力作用之前测量它，
+then if we measure this
+before the forces act,
+
+174
+00:09:26,247 --> 00:09:28,709
+然后在力作用完之后再测量一次，
+and then we get all finished
+measured after the forces act,
+
+175
+00:09:29,133 --> 00:09:30,133
+两者的结果应当相等。
+the results should be equal.
+
+176
+00:09:32,376 --> 00:09:33,376
+所以它是个常量。
+So that's a constant.
+
+177
+00:09:34,147 --> 00:09:38,581
+现在，通过对三个物体做类似论证，
+Now, it's possible by
+arguing with three objects,
+
+178
+00:09:40,366 --> 00:09:42,230
+在更复杂的情况下也可以证明，
+in the more complicated circumstances,
+
+179
+00:09:42,892 --> 00:09:45,500
+所有物体的总动量保持不变。
+that the total momentum of all
+the objects stays constant.
+
+180
+00:09:45,540 --> 00:09:51,630
+因为一个物体因另一个而增加的动量，
+Because any increase of one due to
+another is compensated by a decrease of
+
+181
+00:09:51,670 --> 00:09:52,670
+会被另一个因它而减少的动量抵消。
+that other due to the one.
+
+182
+00:09:52,710 --> 00:09:56,611
+因此如果你把所有物体的动量加起来，
+And so if you take the
+total momentum of them all,
+
+183
+00:09:57,091 --> 00:09:59,416
+所有的内力都会相互抵消平衡。
+all the internal forces will balance up.
+
+184
+00:10:01,153 --> 00:10:04,190
+所以如果没有外力，
+So if there are no external forces,
+
+185
+00:10:04,230 --> 00:10:07,970
+没有来自外部的力，
+no forces from the outside,
+
+186
+00:10:08,010 --> 00:10:10,380
+那么在没有外部作用力、
+then when there are no
+forces from the outside,
+
+187
+00:10:10,420 --> 00:10:15,960
+且有很多粒子的情况下，
+总动量就是一个常量。
+and there are a lot of particles,
+the total momentum is a constant.
+
+188
+00:10:16,100 --> 00:10:22,340
+另一方面，值得说明的是
+如果存在某些力，
+On the other hand, it's worth saying
+what happens if there are forces
+
+189
+00:10:22,380 --> 00:10:25,905
+它们不是来自所讨论粒子之间的
+相互作用，那会怎样。
+that do not come from the mutual
+actions of the particles in question.
+
+190
+00:10:26,409 --> 00:10:28,538
+假设我们把所讨论的粒子圈起来。
+Suppose we put a circle around
+the particles in question.
+
+191
+00:10:29,167 --> 00:10:30,600
+如果只有相互作用力，
+If there are only mutual forces,
+
+192
+00:10:30,640 --> 00:10:33,790
+那么所讨论的这些粒子的
+总动量不会改变。
+then the total momentum of those
+particles in question doesn't change.
+
+193
+00:10:34,458 --> 00:10:35,840
+另一方面，
+On the other hand,
+
+194
+00:10:35,880 --> 00:10:39,960
+如果还有来自外部其他粒子的力，
+if there are also forces coming from
+the outside with some other particles,
+
+195
+00:10:40,000 --> 00:10:43,060
+至于什么是外什么是内，
+全看我们自己的兴趣。
+it's just whether it's outside or
+inside, it's our own personal interest.
+
+196
+00:10:43,100 --> 00:10:45,760
+我是说，由我们决定
+如何把问题划分开。
+I mean, we decide, we would
+like to separate the problem.
+
+197
+00:10:45,800 --> 00:10:48,180
+这些我们叫作内部，
+那些我们叫作外部。
+These we'll call the inside,
+these we'll call the outside.
+
+198
+00:10:48,220 --> 00:10:51,887
+外部家伙对内部家伙施加的任何力，
+So any force exerted by
+outside buoys on inside buoys,
+
+199
+00:10:52,148 --> 00:10:53,540
+我们都叫作外力。
+we'll call the external force.
+
+200
+00:10:53,580 --> 00:10:56,260
+所有这些力的总和就是总外力。
+The sum of all those
+is the external force.
+
+201
+00:10:56,300 --> 00:10:58,730
+于是事实上可以证明，
+Then it's possible to
+demonstrate, in fact,
+
+202
+00:10:59,033 --> 00:11:02,300
+外力就等于内部所有粒子
+that the external force
+is the rate of change
+
+203
+00:11:02,939 --> 00:11:05,820
+总动量的变化率。
+of the total momentum of
+all the particles inside.
+
+204
+00:11:08,572 --> 00:11:10,500
+而所有相互的内力，
+That all the mutual internal forces,
+
+205
+00:11:10,540 --> 00:11:14,740
+不管多复杂，
+都不会改变内部的总动量。
+no matter how complicated, don't
+change the total momentum inside.
+
+206
+00:11:14,780 --> 00:11:16,300
+这是一个非常有用的定理。
+And that's a very useful theorem.
+
+207
+00:11:18,116 --> 00:11:20,260
+为了精确起见，
+让你们明白我们在说什么，
+Just to be precise so you
+know what we're talking about,
+
+208
+00:11:20,300 --> 00:11:26,620
+内部总动量就是
+m₁v₁ 加 m₂v₂ 加 m₃v₃ 等等，
+the total momentum inside is m1 v1
+plus m2 v2 plus m3 v3 and so on,
+
+209
+00:11:27,697 --> 00:11:30,140
+其中这就是 1 号、2 号、
+3 号、4 号等等。
+where this is number one,
+two, three, four, and so on.
+
+210
+00:11:31,214 --> 00:11:35,639
+再精确一点，
+我是说力是有方向的。
+To be still more precise, I
+mean the force has directions.
+
+211
+00:11:36,230 --> 00:11:40,340
+意思是力的 x 分量，
+也就是力在 x 方向上的部分，
+I mean that the x component, the
+part of the force in the x direction,
+
+212
+00:11:40,380 --> 00:11:45,460
+等于质量乘以 x 方向速度的变化率，
+x、x、x。
+is the rate of change of the m times the
+velocity in the x direction, x, x, x.
+
+213
+00:11:45,500 --> 00:11:48,199
+对 y 方向和 z 方向也是一样。
+And the same with y and the same with z.
+
+214
+00:11:48,568 --> 00:11:50,868
+这实际上是三个方程，
+This is really three equations,
+
+215
+00:11:51,963 --> 00:11:56,100
+每个方向各一个：x、y 和 z。
+one for each direction, x, y, and the z.
+
+216
+00:11:56,140 --> 00:11:57,140
+我画不好。
+I can't draw.
+
+217
+00:11:58,507 --> 00:12:00,940
+但这是对每个分量都成立的关系。
+But this is a relationship
+for each component.
+
+218
+00:12:04,118 --> 00:12:06,670
+我们今天要用的形式是这样一种情况：
+The form in which we're going
+to use it today is the case
+
+219
+00:12:06,710 --> 00:12:09,940
+没有外力，于是总动量是常量。
+where we have no external forces,
+and the total momentum is constant.
+
+220
+00:12:09,980 --> 00:12:12,460
+我们今天就要把注意力集中在这上面。
+And that was going to concentrate on that.
+
+221
+00:12:14,627 --> 00:12:17,087
+牛顿定律除了动量守恒之外，
+Another interesting
+consequence of Newton's law,
+
+222
+00:12:17,538 --> 00:12:20,100
+还有另一个有趣的推论，就是这个。
+beside the conservation
+of momentum, is this.
+
+223
+00:12:20,140 --> 00:12:23,660
+以后我们会更仔细地证明它，
+现在我先提一下。
+And we'll prove it more carefully
+later, but I'll just mention it now.
+
+224
+00:12:24,721 --> 00:12:27,480
+那就是，如果你坐在一辆
+匀速行驶的车里，
+And that is that the
+world will look the same
+
+225
+00:12:27,520 --> 00:12:31,100
+你眼中的世界看起来会是一样的，
+if you're moving along at
+a uniform speed in a car,
+
+226
+00:12:31,240 --> 00:12:34,020
+比如像个小孩在飞机上拍球，
+say, like a child bouncing
+a ball in an airplane,
+
+227
+00:12:34,060 --> 00:12:38,250
+会觉得和在地面上拍球
+没有任何分别，
+finds no difficulty any different than it
+would be to bounce the ball on the ground,
+
+228
+00:12:38,663 --> 00:12:40,900
+尽管飞机飞得非常快，
+even though the airplane is
+going at a very high speed,
+
+229
+00:12:40,940 --> 00:12:43,168
+除非飞机改变了它的速度。
+unless the airplane changes its speed.
+
+230
+00:12:43,707 --> 00:12:47,098
+但如果它沿着直线匀速飞行，
+But if it's going along at a
+uniform speed in a straight line,
+
+231
+00:12:47,493 --> 00:12:50,270
+那么在小孩看来，物理规律就跟
+then the laws look the same
+to the child as they do
+
+232
+00:12:50,310 --> 00:12:52,860
+飞机静止不动时一模一样。
+when the plane is standing still.
+
+233
+00:12:53,560 --> 00:12:56,540
+我们也会证明这也是牛顿定律的推论。
+This will demonstrate as a
+consequence of Newton's laws also.
+
+234
+00:12:57,490 --> 00:12:58,700
+这叫作相对性原理。
+It's called the relativity.
+
+235
+00:12:59,581 --> 00:13:03,540
+为了与爱因斯坦相对论区分——
+两者原理相同，
+And to distinguish it from Einsteinian
+relativity, which is the same principle,
+
+236
+00:13:03,580 --> 00:13:08,180
+只是推论不同——
+我们称之为伽利略相对性。
+but with the different consequences,
+we call it Galilean relativity.
+
+237
+00:13:08,220 --> 00:13:12,500
+它的意思就是老式相对性，
+或者伽利——对。
+It just means old-fashioned
+relativity or Gala-- yes.
+
+238
+00:13:12,540 --> 00:13:17,860
+那么我这次想做的不是——
+So we suppose that there will-- now what
+I want to do this time here is not--
+
+239
+00:13:17,900 --> 00:13:20,682
+我已经从牛顿定律
+推导出了动量守恒，
+I've derived the conservation
+of momentum from Newton's laws,
+
+240
+00:13:20,980 --> 00:13:21,980
+但只是为了好玩，
+but just for the fun of it,
+
+241
+00:13:22,020 --> 00:13:23,260
+为了向你们展示物理学家
+to show you the kind of
+
+242
+00:13:23,820 --> 00:13:26,880
+在其他情况下可能会用的那种推理，
+reasoning which one can use in
+physics under other circumstances,
+
+243
+00:13:26,920 --> 00:13:29,640
+比如当你还不知道牛顿定律时，
+where, for instance, you
+didn't know Newton's laws,
+
+244
+00:13:29,680 --> 00:13:32,026
+从另一个不同的方向出发。
+say, and you start out
+in a different direction.
+
+245
+00:13:32,410 --> 00:13:34,990
+我想来讨论一下碰撞和冲击的规律，
+I'd like to discuss the laws
+of impacts and collisions,
+
+246
+00:13:35,030 --> 00:13:38,068
+当然，最后还是会得到
+关于总动量的那条规则，
+ending up, of course, with the
+rule about the total momentum,
+
+247
+00:13:38,735 --> 00:13:40,880
+但从一个完全不同的视角出发，
+but from a completely
+different point of view,
+
+248
+00:13:40,920 --> 00:13:43,380
+纯粹为了好玩，换换花样。
+just for the fun of it, just for variety.
+
+249
+00:13:43,420 --> 00:13:45,830
+我唯一要假设的是——嗯，不止一个。
+And what I'm going to assume
+only is-- well, not only.
+
+250
+00:13:45,870 --> 00:13:48,437
+讲下去的过程中会有很多隐含假设。
+There'll be a lot of tacit
+assumptions as we run along.
+
+251
+00:13:48,992 --> 00:13:52,296
+但我要假设的一点是：
+如果我以一定速度跑着去观察，
+But one of the things I'm going to assume
+is that the nature would look the same
+
+252
+00:13:52,548 --> 00:13:54,737
+自然界看起来还是一样的。
+if I'd run along at a
+certain speed and watched it.
+
+253
+00:13:57,314 --> 00:13:59,728
+现在就开始讲我们的碰撞理论吧。
+So let's start now with our
+theory about collisions.
+
+254
+00:14:00,361 --> 00:14:03,060
+首先，我们不仅有碰撞——
+First, not only do we have collisions--
+
+255
+00:14:03,100 --> 00:14:04,730
+我们不光要讨论那种
+we're not going to just
+discuss collisions in
+
+256
+00:14:04,770 --> 00:14:08,368
+两个物体撞到一起粘住
+或者撞完弹开的碰撞。
+which two things come together and
+stick or come together and bounce apart.
+
+257
+00:14:08,781 --> 00:14:11,988
+我们要取的第一个例子是：
+两个物体被某种东西固定在一起，
+But the first one that we're going to
+take is two things are held together with,
+
+258
+00:14:12,826 --> 00:14:14,000
+比如一根弹簧之类的，
+say, a spring or something,
+
+259
+00:14:14,040 --> 00:14:16,682
+然后突然松开，它们被弹开。
+which is suddenly released,
+and they're blown apart.
+
+260
+00:14:17,259 --> 00:14:19,324
+或者一次爆炸把两部分炸开。
+Or an explosion separates the two parts.
+
+261
+00:14:20,339 --> 00:14:22,048
+而且我们只考虑一维方向上的运动。
+And we'll take only
+motion in one direction.
+
+262
+00:14:22,520 --> 00:14:23,520
+首先，我们假设
+Now, first, we'll suppose
+
+263
+00:14:23,560 --> 00:14:28,956
+这两个物体完全相同——
+对称、规整的物体。
+that the two objects are exactly the
+same-- symmetrical, nice objects.
+
+264
+00:14:30,019 --> 00:14:31,220
+然后我们在这里引爆一下。
+And then we have an explosion here.
+
+265
+00:14:31,260 --> 00:14:34,700
+爆炸之后，其中一个物体往这边运动，
+After the explosion, one of the
+objects will be moving this way,
+
+266
+00:14:34,840 --> 00:14:36,040
+比方说，速度为 v。
+let's say, with a velocity v.
+
+267
+00:14:36,080 --> 00:14:37,950
+那么我认为很自然的第一点是，
+Then the first thing I
+think is reasonable is
+
+268
+00:14:37,990 --> 00:14:41,300
+另一个物体会往反方向运动，
+速度也是 v，
+that the other one is moving in the
+other direction with the velocity v,
+
+269
+00:14:41,340 --> 00:14:43,365
+因为如果两个物体一模一样，
+because if the objects are the same,
+
+270
+00:14:44,427 --> 00:14:47,210
+就没有理由偏爱左边或右边。
+there's no reason to pick left
+or right as being preferred.
+
+271
+00:14:47,250 --> 00:14:49,300
+所以它们的运动必然是对称的。
+So they would do something
+that's symmetrical.
+
+272
+00:14:49,340 --> 00:14:54,430
+这种思考方式在许多问题中非常有用。
+That kind of thinking is
+very useful in many problems.
+
+273
+00:14:54,470 --> 00:14:56,500
+这就是为什么我想演示这些推理，
+So that's why I want to
+illustrate these things,
+
+274
+00:14:56,540 --> 00:14:59,970
+而不是直接从公式开始。
+rather than just start from formulas.
+
+275
+00:15:02,108 --> 00:15:05,835
+好，所以我们首先知道了：
+相同的物体会有相同的速率。
+Now, so we know, first, that equal
+objects would have equal speeds.
+
+276
+00:15:07,085 --> 00:15:11,470
+但现在，假设我有两个
+不同种类的物体，
+But now, suppose that I have two
+different objects of different kinds,
+
+277
+00:15:11,510 --> 00:15:15,980
+比如铜和铝，
+我让它们的质量相等。
+copper and aluminum or something,
+and I make the two masses equal.
+
+278
+00:15:17,154 --> 00:15:19,630
+如果我用这两个等质量的物体做实验，
+Then if I do the experiment
+with two equal masses,
+
+279
+00:15:19,670 --> 00:15:23,590
+我会假设如果这两个质量相等——
+I'm going to suppose that
+if the two equal masses--
+
+280
+00:15:23,630 --> 00:15:24,760
+如果两个物体的质量相等，
+if the two masses are equal,
+
+281
+00:15:24,800 --> 00:15:28,140
+即便它们并不完全一样，
+它们的速度依然相等。
+even though the objects aren't identical,
+the velocities are still equal.
+
+282
+00:15:30,940 --> 00:15:31,940
+你可能会说，反过来做不也行吗，
+You say, but you know,
+you could do it backwards.
+
+283
+00:15:31,980 --> 00:15:34,068
+你根本不需要去假设这一点。
+You didn't have to suppose that.
+
+284
+00:15:34,706 --> 00:15:37,600
+你可以直接用它来定义
+什么叫质量相等。
+You could define that to mean
+what you mean by equal masses.
+
+285
+00:15:37,640 --> 00:15:39,700
+因为假设我想知道
+Because suppose that I wanted to find out
+
+286
+00:15:39,740 --> 00:15:42,620
+多少铝的质量才和铜一样。
+how much aluminum was
+the same mass as copper.
+
+287
+00:15:42,660 --> 00:15:46,482
+于是我在这里搞个小爆炸，
+放了一大块铝——
+So I make a little explosion here
+with an awful lot of aluminum--
+
+288
+00:15:46,898 --> 00:15:50,205
+当然它重得多，
+结果铜飞出去了，铝几乎纹丝不动。
+so heavy, of course, that the copper
+flew out and the aluminum hardly budged.
+
+289
+00:15:51,008 --> 00:15:52,008
+那说明铝太多了。
+That's too much aluminum.
+
+290
+00:15:52,623 --> 00:15:55,190
+于是我拿掉很多，
+直到只剩很小一块。
+So I take away a lot until
+it's just a little tiny piece.
+
+291
+00:15:55,230 --> 00:15:56,940
+结果我再引爆时，
+Then when I make the explosion,
+
+292
+00:15:56,980 --> 00:15:59,840
+铝朝这边飞出去了，
+铜却几乎没动。
+the aluminum goes flying this
+way and the copper hardly budged.
+
+293
+00:15:59,880 --> 00:16:01,135
+那说明铝又不够了。
+That's not enough aluminum.
+
+294
+00:16:01,870 --> 00:16:04,260
+显然，在两者之间有个刚刚好的量，
+对吧？
+Evidently, there's some
+amount in between, huh?
+
+295
+00:16:04,300 --> 00:16:08,340
+我就不断调整这个量，
+直到两边飞出去的速度相等。
+And that amount, I keep adjusting
+until these things come out equal.
+
+296
+00:16:08,380 --> 00:16:09,692
+那我们反过来定义。
+So let's turn it around.
+
+297
+00:16:10,182 --> 00:16:13,940
+假设当速度相等时，
+我们就说它们的质量相等。
+Let's say, when the velocities are
+equal, I shall say the masses are equal.
+
+298
+00:16:13,980 --> 00:16:15,878
+这只是个定义而已。
+That's just the definition.
+
+299
+00:16:16,480 --> 00:16:17,770
+能把物理定律变成纯粹的定义，
+Isn't it wonderful how we can get physical
+
+300
+00:16:17,810 --> 00:16:20,660
+也就是所谓的同义反复，
+是不是很奇妙？
+laws to be just definitions,
+what they call tautologies?
+
+301
+00:16:20,700 --> 00:16:21,892
+这只是个定义。
+That's just a definition.
+
+302
+00:16:22,463 --> 00:16:24,100
+但其中还是涉及了物理定律。
+But there is some physical laws involved.
+
+303
+00:16:24,140 --> 00:16:26,596
+如果以此为定义，
+下面这些就是物理定律。
+And the following are the
+laws, if that's the definition.
+
+304
+00:16:27,457 --> 00:16:28,540
+第一条定律如下。
+The first one is the following.
+
+305
+00:16:28,580 --> 00:16:34,129
+如果你发现物质 A 和
+物质 B 的质量相等，
+If you discover that a piece of matter A
+and a piece of matter B have equal masses,
+
+306
+00:16:35,179 --> 00:16:37,830
+然后再拿，比方说 A 是铜，
+and if you compare, let's
+say A was the copper,
+
+307
+00:16:37,870 --> 00:16:39,940
+拿第三样东西，比如金和铜比较，
+a third thing, a piece
+of gold to the copper,
+
+308
+00:16:39,980 --> 00:16:42,872
+用同样的方法确定
+它的质量和铜相等。
+and make sure that its mass is equal
+to the copper in the same manner.
+
+309
+00:16:44,012 --> 00:16:47,850
+现在如果你拿铝和金做实验，
+And now, if you make the experiment
+between the aluminum and the gold,
+
+310
+00:16:47,890 --> 00:16:49,940
+你会发现它们的质量也相等。
+you'll find that those are equal.
+
+311
+00:16:49,980 --> 00:16:50,980
+这就是一个推论。
+That's a consequence.
+
+312
+00:16:53,830 --> 00:16:57,620
+所以当我们说两个质量相等，
+接着又说，
+So when we say two masses are
+equal, and then go on and say,
+
+313
+00:16:57,660 --> 00:17:00,580
+如果两个质量分别与第三个相等，
+它们彼此也相等，诸如此类。
+if two masses are equal to each other,
+they're equal, and so on, so on.
+
+314
+00:17:00,620 --> 00:17:02,522
+这种性质，我忘了怎么说了。
+This way, I forget how you say this.
+
+315
+00:17:03,418 --> 00:17:05,460
+如果两两相等，我记不清了。
+If two things are equal
+in pair, I don't know.
+
+316
+00:17:05,500 --> 00:17:06,500
+总之就是这样。
+Anyway, this.
+
+317
+00:17:07,158 --> 00:17:08,317
+那它们彼此就相等。
+Then they're equal to each other.
+
+318
+00:17:08,623 --> 00:17:09,655
+这本身就已经是一条定律了。
+That's already a law.
+
+319
+00:17:09,923 --> 00:17:13,070
+所以你看，一不小心
+我们就会隐含进别的结论。
+So you see how quickly we start
+to imply things if we're careless.
+
+320
+00:17:13,110 --> 00:17:15,600
+说速度相等时质量就相等，
+It's not just the definition
+to say the masses are equal
+
+321
+00:17:15,640 --> 00:17:16,709
+这不仅仅是个定义，
+when the velocities are equal,
+
+322
+00:17:17,329 --> 00:17:21,200
+因为能说质量相等，
+就隐含了相等的传递律，
+because to be able to say the masses are
+equal is to imply the laws of equality,
+
+323
+00:17:22,036 --> 00:17:24,062
+这就对实验做出了预言。
+which makes a prediction
+about an experiment.
+
+324
+00:17:24,160 --> 00:17:25,160
+所以要非常小心。
+So be very careful.
+
+325
+00:17:25,200 --> 00:17:26,328
+这不只是定义的问题。
+It's not just definitions.
+
+326
+00:17:26,650 --> 00:17:27,968
+第二个命题是这样的。
+The second proposition is this.
+
+327
+00:17:28,807 --> 00:17:31,070
+假设通过某次爆炸实验，
+我们发现 A 和 B 质量相等，
+Suppose that A and B
+are found to be equal by
+
+328
+00:17:31,110 --> 00:17:34,940
+这次爆炸规模一定，
+赋予了它们某个速度。
+doing the experiment with one size
+explosion and giving a certain velocity.
+
+329
+00:17:35,730 --> 00:17:37,620
+如果我们用更剧烈的爆炸，
+If we use the stronger explosion,
+
+330
+00:17:37,660 --> 00:17:41,500
+它们的速度还会相等吗？
+will it be true or will it not be
+true that the velocities are equal?
+
+331
+00:17:41,640 --> 00:17:43,060
+实验表明，确实还是相等的。
+Experimentally, it will be true.
+
+332
+00:17:43,100 --> 00:17:45,980
+换句话说，如果两个物体
+在某个速度下测得质量相等，
+In other words, if two things
+have equal masses as measured
+
+333
+00:17:46,859 --> 00:17:47,990
+（也就是速度相等），
+by equal velocities at one velocity,
+
+334
+00:17:48,030 --> 00:17:50,363
+在另一个速度下质量依然相等。
+they'll have equal masses
+at another velocity.
+
+335
+00:17:51,134 --> 00:17:53,507
+所以你看，这里面
+已经包含了物理定律，
+So you see, there are laws
+of physics involved already,
+
+336
+00:17:53,812 --> 00:17:55,374
+而不仅仅是定义的问题了。
+and it's not just a
+question of definitions.
+
+337
+00:17:57,982 --> 00:18:00,370
+另外——所以我假定这是对的，
+Also going-- so I'm going to
+suppose that this is true,
+
+338
+00:18:00,410 --> 00:18:05,725
+质量相等的物体在爆炸时，
+会有大小相等、方向相反的速度。
+that equal masses have opposite velocities
+equal velocity when an explosion.
+
+339
+00:18:06,472 --> 00:18:09,520
+我还要假定反过来也成立，
+如果这两个——
+I'm also going to suppose that the
+opposite happens, that if the two--
+
+340
+00:18:09,560 --> 00:18:12,950
+首先，两个相等的物体，
+两个完全相同的物体，
+first of all, of two equal
+objects, two identical objects,
+
+341
+00:18:13,599 --> 00:18:17,860
+以大小相等、方向相反的速度
+相向运动，
+were to come together with equal
+velocities in opposite directions
+
+342
+00:18:17,900 --> 00:18:20,055
+然后用某种胶水粘在一起，
+and stick by some kind of glue,
+
+343
+00:18:23,874 --> 00:18:26,562
+那么碰撞之后
+它们会朝哪个方向运动？
+then which way will they be
+moving after the collision?
+
+344
+00:18:27,050 --> 00:18:28,420
+嗯，整个过程是完全对称的。
+Well, it was nice and symmetrical.
+
+345
+00:18:28,460 --> 00:18:29,780
+左右两边没有任何区别。
+You don't prefer right for left.
+
+346
+00:18:29,820 --> 00:18:31,244
+所以我说它们会静止不动。
+So I will say they stand still.
+
+347
+00:18:33,119 --> 00:18:34,660
+所以我还要假定——
+So I'm also going to suppose--
+
+348
+00:18:34,700 --> 00:18:39,140
+而且实验也证明这是对的——
+任何两个物体——
+and it turns out experimentally
+true-- that two objects--
+
+349
+00:18:39,180 --> 00:18:42,800
+任意两个质量相等的物体，
+只要这个和那个质量相同，
+any two objects of equal mass, if
+this mass is the same as that mass,
+
+350
+00:18:42,840 --> 00:18:45,320
+就算它们是用不同材料做的，
+even if the objects are
+made of different materials,
+
+351
+00:18:45,360 --> 00:18:47,940
+如果它们以相同的速率相向飞来——
+and if they're coming at the
+same velocity at each other--
+
+352
+00:18:47,980 --> 00:18:51,759
+意思是方向相反，你懂的，
+that means they're coming
+opposite, you know,
+
+353
+00:18:52,225 --> 00:18:55,100
+在它们碰撞并粘在一起后，
+它们就不会再动了。
+that after they collide and
+stick, they will not be moving.
+
+354
+00:19:00,901 --> 00:19:03,180
+这倒是很值得一看。
+So that's something to see.
+
+355
+00:19:04,995 --> 00:19:07,277
+好，这些我都能用实验来检验。
+Well, that much I can
+check experimentally.
+
+356
+00:19:07,830 --> 00:19:12,420
+第一，拿两个质量相等的物体，
+它们会有相同的速率。
+First, that if I take two objects of equal
+mass, they will have the same velocity.
+
+357
+00:19:12,460 --> 00:19:16,010
+爆炸发生时，会把它们弹开。
+When the explosion
+occurs, it separates them.
+
+358
+00:19:16,050 --> 00:19:20,060
+第二，两个速度大小相同的物体
+相向碰撞后，
+And second, if two objects coming
+together with the same velocity hit,
+
+359
+00:19:20,662 --> 00:19:21,937
+会粘在一起并停下来。
+they'll stick together and stop.
+
+360
+00:19:22,835 --> 00:19:25,460
+我们要在这个了不起的发明上
+来做这个实验，
+And this we'll do on
+this marvelous invention,
+
+361
+00:19:25,500 --> 00:19:28,900
+它消除了摩擦力——
+那正是伽利略一直头疼的问题。
+which gets rid of friction, the thing
+which bothered Galileo all the time.
+
+362
+00:19:28,940 --> 00:19:32,511
+平时没法靠滑动东西做实验，
+因为它们根本滑不远。
+You can do experiments by sliding
+things because they don't slide.
+
+363
+00:19:32,959 --> 00:19:39,046
+但施一点魔法，
+我们就把摩擦力消除了。
+But by adding a magic touch,
+we just get rid of friction.
+
+364
+00:19:40,003 --> 00:19:44,180
+这样物体就能毫无阻力地
+一直滑下去，
+Then the object will slide without
+any difficulty at heart forever,
+
+365
+00:19:44,220 --> 00:19:48,285
+你看，以恒定的速度滑动，
+正如伽利略所宣称的那样。
+you see, at a constant velocity,
+as advertised by Galileo.
+
+366
+00:19:50,304 --> 00:19:53,770
+这东西的工作原理是，
+Now, this thing works by there being
+
+367
+00:19:53,810 --> 00:19:55,740
+从这条气垫导轨里吹出空气，
+air coming out in this trough here,
+
+368
+00:19:55,880 --> 00:19:59,130
+把滑块托起来——
+所以它全程都是浮在空气上的。
+which supports-- so this is
+supported on air all the time.
+
+369
+00:19:59,526 --> 00:20:01,220
+空气的摩擦力非常小。
+Air has got very low friction.
+
+370
+00:20:01,260 --> 00:20:03,900
+所以只有极少量的摩擦。
+So there's only a very
+small amount of friction.
+
+371
+00:20:03,940 --> 00:20:08,426
+不受力时，我们几乎能得到
+真正的匀速运动了。
+And we've got down to practically a
+constant velocity when there's no force.
+
+372
+00:20:08,918 --> 00:20:10,120
+这是内尔先生发明的。
+This was invented by Mr. Nayer.
+
+373
+00:20:10,160 --> 00:20:13,420
+这真是个绝妙的装置，
+因为我们可以检验所有这些定律，
+And it's a wonderful device
+because we can check all these laws
+
+374
+00:20:14,228 --> 00:20:15,350
+因为我们可以忽略摩擦力，
+because we can disregard friction,
+
+375
+00:20:15,390 --> 00:20:16,921
+而这才是最关键的。
+which is the most important thing.
+
+376
+00:20:17,504 --> 00:20:19,880
+现在，我手里还有另一个滑块，
+Now, what I have here is another mass,
+
+377
+00:20:19,920 --> 00:20:23,460
+经过仔细称量，它的重量——
+准确说是质量——和这个一样。
+which has been measured carefully to
+be the same weight-- or mass, rather.
+
+378
+00:20:23,500 --> 00:20:25,050
+其实测的是重量。
+The weight was measured, really.
+
+379
+00:20:25,090 --> 00:20:27,560
+但你知道这意味着质量相同。
+But you know that that's the same mass.
+
+380
+00:20:27,886 --> 00:20:30,170
+我们还有一个火药帽，
+按理说它会爆炸，
+And we have a cap that's
+supposed to explode
+
+381
+00:20:30,210 --> 00:20:32,770
+不过成功率大概只有一半。
+and which explodes about
+50 percent of the time.
+
+382
+00:20:33,490 --> 00:20:36,522
+所以——我们得多试几次。
+Which-- so we'll have to try a few times.
+
+383
+00:20:37,048 --> 00:20:38,516
+我们把另一个滑块放进这里。
+And we put this other one in here.
+
+384
+00:20:38,590 --> 00:20:39,590
+把两个合在一起。
+Combine the two.
+
+385
+00:20:39,630 --> 00:20:41,600
+好，这样就会有一次爆炸。
+So. So there'll be an explosion.
+
+386
+00:20:41,640 --> 00:20:45,280
+我把它们放在正中间，
+导轨上标了刻度。
+I'll start them at the center,
+which this thing is marked.
+
+387
+00:20:46,005 --> 00:20:47,684
+你们可以相信我量准了中心。
+You can believe me that
+I measured the center.
+
+388
+00:20:49,030 --> 00:20:50,030
+让我检查一下。
+Let me check.
+
+389
+00:20:50,070 --> 00:20:51,540
+看，这非常接近了。
+See, that comes pretty close.
+
+390
+00:20:51,580 --> 00:20:55,050
+然后量另一边，也非常接近。
+And then, if you measure on the other
+side, it comes pretty close, too.
+
+391
+00:20:55,090 --> 00:20:56,090
+好。
+So.
+
+392
+00:20:56,557 --> 00:20:58,630
+我们让它们从中心爆炸出发。
+We'll start them at the
+center with an explosion.
+
+393
+00:20:58,670 --> 00:20:59,943
+那么，应该会发生什么？
+Now, what should happen?
+
+394
+00:21:00,398 --> 00:21:03,760
+如果速度相等，
+首先当它们弹开时，
+If the velocities are equal, the first
+thing that happens is when they fly apart,
+
+395
+00:21:03,800 --> 00:21:06,800
+应该会同时到达导轨两端。
+they should come down to
+the ends at the same time.
+
+396
+00:21:07,236 --> 00:21:09,020
+所以如果大家现在保持安静，
+So if you're all very quiet at the moment,
+
+397
+00:21:09,160 --> 00:21:11,750
+就会听到很近的两声“咔哒”。
+you'll hear click-click
+very close together.
+
+398
+00:21:11,790 --> 00:21:13,940
+也许近到你们根本分不出来。
+Maybe so close that you can't tell.
+
+399
+00:21:13,980 --> 00:21:15,180
+这取决于我们运气好不好。
+It depends on how lucky we are.
+
+400
+00:21:15,820 --> 00:21:17,780
+那就说明它们确实同时到达末端。
+Meaning that they do arrive
+at the end at the same time.
+
+401
+00:21:17,820 --> 00:21:19,420
+另一方面，它们还会弹回来。
+On the other hand, they're
+going to bounce back.
+
+402
+00:21:20,443 --> 00:21:23,380
+两端的弹簧我们尽量做得一致，
+And the springs have been made
+almost as equal as we can,
+
+403
+00:21:23,420 --> 00:21:25,610
+好让它们反弹回来，
+so that they bounce back again,
+
+404
+00:21:25,650 --> 00:21:27,140
+按理说，速度大小几乎不变。
+presumably, with practically
+the same velocity.
+
+405
+00:21:27,180 --> 00:21:29,260
+我是说，方向相反的速度。
+I mean, opposite velocities.
+
+406
+00:21:30,174 --> 00:21:31,580
+接着，当它们继续运动时，
+So then, when they keep on going,
+
+407
+00:21:31,620 --> 00:21:34,660
+实验还有第二部分，
+用来检验另一件事。
+there'll be a second part of the
+experiment in which we check this.
+
+408
+00:21:34,700 --> 00:21:35,791
+你看，第一部分，
+You see, the first part,
+
+409
+00:21:36,082 --> 00:21:38,941
+它们分开并在同一时刻发出咔哒声，
+where they go apart and you hear
+the clicks at the same time,
+
+410
+00:21:39,221 --> 00:21:40,470
+这检验了它们的速度相等。
+we'll check that the velocities are equal.
+
+411
+00:21:40,510 --> 00:21:41,820
+然后当它们弹回来时，
+But then, when they're coming back,
+
+412
+00:21:43,173 --> 00:21:46,260
+你会看到速度相等的两个滑块
+会撞在一起并停下来，
+you'll see that the two with equal
+velocities will come together and stop,
+
+413
+00:21:46,300 --> 00:21:48,920
+因为它们本来就应该停下。
+because this thing should stop.
+
+414
+00:21:48,960 --> 00:21:52,580
+你看，在这个装置上要完全停住
+可是个相当精细的活。
+And to stop is a pretty delicate
+business with this device, you see.
+
+415
+00:21:52,620 --> 00:21:53,980
+这是个很好的检验。
+It's a good test.
+
+416
+00:21:54,090 --> 00:21:57,549
+所以当它们相撞时，
+应该会卡在一起粘住并停下来。
+So when they come together, they should
+jam together and get stuck and stop.
+
+417
+00:21:58,050 --> 00:21:59,244
+这就是要观察的第二个现象。
+So that's the second thing to look at.
+
+418
+00:22:00,341 --> 00:22:02,130
+让我们看看效果怎么样。
+So let's see how well that works.
+
+419
+00:22:02,170 --> 00:22:05,780
+当然，首先火药帽得先响才行，
+At first, of course, it must
+be that the cap goes off,
+
+420
+00:22:05,820 --> 00:22:07,260
+这也是最难的一步。
+which is the hardest part of this.
+
+421
+00:22:08,260 --> 00:22:09,260
+好，我来对齐中心。
+Yeah, I'll center it.
+
+422
+00:22:09,300 --> 00:22:11,300
+这样怎么样？
+How's that?
+
+423
+00:22:11,340 --> 00:22:12,440
+这样你们满意了吗？
+Does that satisfy you?
+
+424
+00:22:12,480 --> 00:22:14,750
+还不满意？
+It isn't?
+
+425
+00:22:14,790 --> 00:22:15,790
+好吧。
+Okay.
+
+426
+00:22:17,500 --> 00:22:18,830
+火药帽没响。
+The cap didn't go off.
+
+427
+00:22:18,870 --> 00:22:20,900
+这是一次。
+That's one.
+
+428
+00:22:20,940 --> 00:22:23,420
+按统计学来说，我得试两次。
+I have to try two,
+according to the statistics.
+
+429
+00:22:27,384 --> 00:22:34,384
+好，
+Yeah,
+
+430
+00:22:45,600 --> 00:22:46,600
+火药帽背面
+the cap's got
+
+431
+00:22:46,640 --> 00:22:48,443
+有胶水，所以能粘在上面。
+glue on the back, so it stays on.
+
+432
+00:22:48,898 --> 00:22:49,898
+好了。
+All right.
+
+433
+00:22:49,938 --> 00:22:53,100
+爆炸声不会很大，别担心。
+The explosion will not make a
+loud noise, so don't get worried.
+
+434
+00:22:53,453 --> 00:22:55,126
+准备好了。
+All right.
+
+435
+00:22:58,141 --> 00:22:59,260
+我们再试一次。
+We try it again.
+
+436
+00:23:03,820 --> 00:23:05,090
+运气又不好。
+That's bad luck again.
+
+437
+00:23:05,358 --> 00:23:07,610
+这不讲道理啊。
+That's against the rules.
+
+438
+00:23:07,650 --> 00:23:09,660
+按理说二分之一的概率该响了。
+It should happen only one out of two.
+
+439
+00:23:19,010 --> 00:23:21,220
+我以前没讲过带演示的课，
+I haven't given demonstration
+lectures before,
+
+440
+00:23:21,260 --> 00:23:23,861
+但讲过的人告诉我，
+演示失败也没关系。
+but people who have tell me that
+it's all right if it doesn't work.
+
+441
+00:23:24,339 --> 00:23:27,340
+学生们就爱看这种紧张刺激的场面，
+所以你们可以
+The students are delighted with
+the excitement of it, so you can be
+
+442
+00:23:30,362 --> 00:23:31,630
+尽情享受这份刺激。
+delighted with the excitement.
+
+443
+00:23:31,670 --> 00:23:36,660
+如果这次还不行，
+我就要向观众求助了。
+If this one doesn't work, I'm going to
+ask for assistance from the audience.
+
+444
+00:23:36,700 --> 00:23:42,300
+莱顿教授是唯一知道
+怎么装火药帽才能响的人。
+Professor Layton is the only guy who knows
+how to put the caps on, so they go off.
+
+445
+00:23:43,080 --> 00:23:45,630
+哦，听到咔哒声了吗？
+Oh, hear the clicks?
+
+446
+00:23:45,670 --> 00:23:47,930
+嗯，两声非常接近。
+Well, it came very close.
+
+447
+00:23:47,970 --> 00:23:50,610
+它们本来应该粘在一起的。
+It should have stuck together.
+
+448
+00:23:50,650 --> 00:23:53,890
+太可惜了，
+差一点就在这儿粘住了。
+It's too bad, but it came very
+close to sticking together here.
+
+449
+00:23:53,930 --> 00:23:55,360
+很遗憾没粘住。
+I'm sorry it didn't stick.
+
+450
+00:23:55,400 --> 00:23:56,940
+这次也没成功。
+That didn't work either.
+
+451
+00:24:00,050 --> 00:24:05,980
+我再试一次，
+看看能不能让它们粘住。
+I'll try it once more and
+see if we can make it stick.
+
+452
+00:24:13,380 --> 00:24:14,380
+现在听着，这次安静点。
+Now listen, this time quiet.
+
+453
+00:24:14,420 --> 00:24:15,650
+你看，听到了咔哒声。
+You see, you hear the clicks.
+
+454
+00:24:15,690 --> 00:24:19,940
+啊，不太理想。
+Ah, not so good.
+
+455
+00:24:19,980 --> 00:24:25,682
+好吧，这太费时间了，
+我们就先这样吧。
+Well, it's taking us too much time,
+so we'll leave it in that condition.
+
+456
+00:24:26,131 --> 00:24:27,950
+如果别人来弄对了，
+你们想看吗？
+When, if they do it
+right, you want to see it?
+
+457
+00:24:27,990 --> 00:24:28,990
+好。
+All right.
+
+458
+00:24:31,000 --> 00:24:32,000
+好。
+All right.
+
+459
+00:24:32,040 --> 00:24:33,040
+你来启动。
+You start it.
+
+460
+00:24:33,080 --> 00:24:36,620
+来，你来装火药帽，
+我趁机跟大家讲点别的。
+Here, put the cap on while I
+tell you something else, you see.
+
+461
+00:24:38,380 --> 00:24:42,560
+现在，我们接下来想弄明白的是，
+Now, the next thing that we would
+like to figure out is what happens
+
+462
+00:24:42,600 --> 00:24:45,530
+如果碰撞没那么简单，
+不是两个速度相等、方向相反
+when not such a simple circumstance
+where we have a collision
+
+463
+00:24:45,570 --> 00:24:47,540
+然后撞停的情况，会怎样呢？
+where they're equal and
+opposite, and it stops.
+
+464
+00:24:47,580 --> 00:24:50,580
+假设我们想问这样一个问题。
+Suppose that we would
+like to ask this question.
+
+465
+00:24:51,275 --> 00:24:52,685
+我们有两个质量相等的物体。
+We have two equal masses.
+
+466
+00:24:55,618 --> 00:24:57,540
+一个以速度 v 运动。
+One is moving with velocity v.
+
+467
+00:24:57,580 --> 00:25:03,940
+另一个静止，速度为 0，
+它们发生碰撞并粘在一起。
+The other is standing still with
+velocity 0, and they collide and stick.
+
+468
+00:25:03,980 --> 00:25:06,140
+会发生什么？
+What's going to happen?
+
+469
+00:25:06,180 --> 00:25:09,737
+撞完之后合起来质量是 2m，
+It's going to be a mass 2m
+altogether when we're finished,
+
+470
+00:25:10,176 --> 00:25:12,260
+并且会以某个未知的速度滑行。
+and it's going to be drifting
+with an unknown speed.
+
+471
+00:25:12,300 --> 00:25:13,300
+什么速度？
+What speed?
+
+472
+00:25:13,340 --> 00:25:14,340
+这就是问题所在。
+That is the problem.
+
+473
+00:25:16,305 --> 00:25:20,633
+为了找出答案，我们做如下推理。
+Now, to find the answer to this,
+we make the following argument.
+
+474
+00:25:21,280 --> 00:25:22,500
+这里就要用到那个论证了，
+This is where we use this argument,
+
+475
+00:25:22,540 --> 00:25:25,940
+也就是你在车里跟着看，
+物理规律应该是一样的。
+that if you ride along in a
+car, it should look the same.
+
+476
+00:25:25,980 --> 00:25:26,980
+对。
+Yeah.
+
+477
+00:25:27,140 --> 00:25:28,140
+好的。
+All right.
+
+478
+00:25:28,180 --> 00:25:29,420
+我们现在再试一次。
+We're going to try it again now.
+
+479
+00:25:31,384 --> 00:25:34,530
+谢
+Thank
+
+480
+00:25:34,570 --> 00:25:40,340
+谢。
+you.
+
+481
+00:25:40,380 --> 00:25:44,330
+谢谢。
+Thank you.
+
+482
+00:25:44,370 --> 00:25:46,940
+我想下一个也让你来弄吧。
+I think I'll let you do the next one, too.
+
+483
+00:25:47,230 --> 00:25:50,125
+假设我们想要
+Suppose we want to
+
+484
+00:25:50,951 --> 00:25:55,730
+算出这个速度是多少。
+figure out what this is.
+
+485
+00:25:55,770 --> 00:25:59,460
+我们假定，如果坐在车里跟着走，
+我们会得到同样的——
+We'll make the assumption that if we
+ride along in a car, we'll get the same--
+
+486
+00:25:59,500 --> 00:26:03,460
+物理现象看起来和静止时一样，
+the physics will look the same
+as if we're standing still,
+
+487
+00:26:03,500 --> 00:26:05,900
+这就给了我们求解的方法。
+and that'll give us a way
+of finding the answer here.
+
+488
+00:26:09,272 --> 00:26:10,900
+最好的推理方式是这样的。
+The best way to argue with it is this one.
+
+489
+00:26:10,940 --> 00:26:15,100
+假设我们已经知道，
+两个物体从相对方向、
+Suppose that we started with the knowledge
+that one's coming in equal directions,
+
+490
+00:26:15,599 --> 00:26:19,740
+以大小相等、方向相反的速度 v
+撞在一起时会完全停住。
+in equal and opposite directions, reach
+with a velocity v, will stop dead.
+
+491
+00:26:21,928 --> 00:26:27,340
+现在假设就在这发生的时候，
+我正开着汽车从旁边经过，明白吗？
+Now, suppose that while this happens, I
+am riding by here in an automobile, see?
+
+492
+00:26:28,420 --> 00:26:29,420
+这就是我在旁边看。
+That's me watching.
+
+493
+00:26:29,460 --> 00:26:33,712
+在这整个过程中，
+我正以速度 v 朝这边开过去。
+And I'm going along here at a
+velocity v while all this happens.
+
+494
+00:26:34,438 --> 00:26:35,484
+那看起来会是什么样呢？
+Then what does it look like?
+
+495
+00:26:36,213 --> 00:26:40,060
+因为我正跟着其中一个
+相向运动的滑块一起走，
+Since I'm riding along with one of the
+two weights, which are coming together,
+
+496
+00:26:40,100 --> 00:26:44,940
+我跟着这个走，
+所以在我看来它的速度就是 0。
+and I'm riding along with one, this one
+here looks to me to have velocity zero.
+
+497
+00:26:46,105 --> 00:26:48,820
+另一个在我看来速度就是 2v。
+The other one looks to
+me to have velocity 2v.
+
+498
+00:26:48,860 --> 00:26:55,220
+最后，那个停住的组合体
+看起来就像以速度 v 从我身边掠过。
+And finally, the one that stopped will
+seem to be passing me with velocity v.
+
+499
+00:26:55,260 --> 00:27:00,500
+因此我们得出结论：如果这是 2v，
+撞后速度就会是 v。
+We therefore conclude that if
+this is 2v, this will be v.
+
+500
+00:27:00,540 --> 00:27:01,560
+明白了吗？
+You see?
+
+501
+00:27:01,600 --> 00:27:05,390
+因为如果我们以速度 v 从旁边经过，
+Because if we pass this thing
+moving along here at velocity v,
+
+502
+00:27:05,430 --> 00:27:08,673
+只需给每个速度减去或加上 v。
+we simply subtract v or
+add v to every velocity.
+
+503
+00:27:09,132 --> 00:27:11,640
+给这个负速度加上 v 就得到 0。
+Adding it to this negative one gives zero.
+
+504
+00:27:11,680 --> 00:27:14,010
+给这个加上 v 就得到 2v。
+Adding it to this one gives 2v.
+
+505
+00:27:14,050 --> 00:27:16,170
+给 0 加上 v 就得到 v。
+And adding it to zero gives v.
+
+506
+00:27:16,210 --> 00:27:18,750
+所以你看，一个速度为 2v 的物体
+So you see that an object
+of speed 2v hitting
+
+507
+00:27:18,790 --> 00:27:21,120
+撞上速度为 0 的物体，最终速度是 v。
+one of speed zero will
+end up with speed v.
+
+508
+00:27:21,160 --> 00:27:26,590
+当然，你可以把 2v 换成 v。
+And so, of course, you can use for 2v v.
+
+509
+00:27:26,630 --> 00:27:31,667
+也就是说，在数学上，
+这完全等价于说：
+That is to say, mathematically,
+it's exactly the same as if we say
+
+510
+00:27:32,004 --> 00:27:36,160
+速度为 v 的物体撞上静止的物体，
+that an object of velocity v hitting one
+at speed zero will produce a collision in
+
+511
+00:27:36,200 --> 00:27:39,040
+碰撞后合体将以 v/2 运动。
+which the final object
+will move with v over 2.
+
+512
+00:27:39,766 --> 00:27:42,710
+注意，如果我把碰撞前的
+质量乘以速度相加，
+Notice that if I multiply the
+mass times the velocity beforehand
+
+513
+00:27:42,750 --> 00:27:45,250
+也就是 mv 加 0，
+and add them together, mv plus zero,
+
+514
+00:27:45,290 --> 00:27:46,770
+我得到的结果
+I get the same answers
+
+515
+00:27:46,810 --> 00:27:50,620
+和把碰撞后所有物体的
+质量乘以速度一样，
+if I multiply the mass times the
+velocity of everything afterwards,
+
+516
+00:27:50,760 --> 00:27:52,090
+也就是 2m 乘以 v/2。
+it's 2m times v over 2.
+
+517
+00:27:53,564 --> 00:27:59,240
+这就告诉我们速度为 v 的物体
+撞上静止物体时会发生什么。
+So that tells us what happens when one
+of velocity v hits one standing still.
+
+518
+00:27:59,741 --> 00:28:01,194
+现在，用完全相同的方法，
+Now, in exactly the same manner,
+
+519
+00:28:01,601 --> 00:28:06,980
+你可以算出任意两个速度的物体
+相撞时会发生什么。
+you can figure out what happens when
+any two velocities hit each other.
+
+520
+00:28:07,020 --> 00:28:09,622
+我们来看个稍微复杂点的问题。
+Let's have a little more
+complicated problem.
+
+521
+00:28:09,906 --> 00:28:12,500
+假设一个物体速度为 v1，
+Suppose that I have one of velocity v1
+
+522
+00:28:12,540 --> 00:28:15,848
+另一个速度为 v2，
+比如它们质量相等。
+and another of velocity v2 of
+equal masses, for instance.
+
+523
+00:28:16,808 --> 00:28:21,220
+它们都朝同一个方向运动，当然，
+And they're going both
+this way, but of course,
+
+524
+00:28:21,260 --> 00:28:23,650
+得希望 v1 大于 v2，不然撞不上。
+they hope that v1 is bigger
+than v2 or they won't hit.
+
+525
+00:28:23,690 --> 00:28:26,060
+要是反过来，就把这个放后面。
+But if it's the other way
+around, put this one in the back.
+
+526
+00:28:29,067 --> 00:28:30,580
+那么碰撞之后会发生什么？
+Now, what happens after the collision?
+
+527
+00:28:30,620 --> 00:28:34,620
+碰撞之后，
+它们会变成一个质量为 2m 的物体，
+When after the collision,
+they're going to be a mass 2m,
+
+528
+00:28:35,817 --> 00:28:37,752
+并且会有某个未知的速度。
+and they're going to
+have some unknown speed.
+
+529
+00:28:38,761 --> 00:28:39,880
+怎么算出来呢？
+How do you figure it out?
+
+530
+00:28:39,920 --> 00:28:40,920
+老办法。
+Same game.
+
+531
+00:28:40,960 --> 00:28:43,460
+开着汽车以速度 v2 从旁边经过。
+Ride by in an automobile with velocity v2.
+
+532
+00:28:43,500 --> 00:28:44,690
+哦，反方向。
+Oh, the other way.
+
+533
+00:28:44,730 --> 00:28:46,660
+跟着它一起，以速度 v2 运动。
+Ride along with it, velocity v2.
+
+534
+00:28:46,700 --> 00:28:48,420
+那看起来是什么样？
+Then what does it look like?
+
+535
+00:28:48,460 --> 00:28:50,020
+嗯，看起来这一个是静止的。
+Well, it looks like this one's at rest.
+
+536
+00:28:50,871 --> 00:28:53,380
+这一个的速度看起来是 v1 减 v2。
+It looks like this one has v1 minus v2.
+
+537
+00:28:53,420 --> 00:28:56,447
+于是就回到了我们刚才算过的情况。
+So we get a case that we had before.
+
+538
+00:28:56,947 --> 00:29:01,220
+所以质量 2m 的物体在撞完后，
+速度是 (v1 - v2) / 2。
+So the 2m, when it's all finished,
+will have v1 minus v2 over 2.
+
+539
+00:29:01,260 --> 00:29:03,900
+但那是相对于汽车的速度。
+But that's past the car.
+
+540
+00:29:06,124 --> 00:29:08,747
+地面上的实际速度是多少？
+What is the actual speed on the ground?
+
+541
+00:29:09,173 --> 00:29:15,180
+是 (v1 - v2)/2 加上 v2，
+也就是 (v1 + v2)/2。
+It is v1 minus v2 over 2 plus
+v2, which is v1 plus v2 over 2.
+
+542
+00:29:17,046 --> 00:29:18,211
+这就是那种情况的答案。
+That's the answer to that case.
+
+543
+00:29:19,053 --> 00:29:20,420
+所以你看，利用这个原理，
+So you see, with using this principle,
+
+544
+00:29:20,460 --> 00:29:24,243
+我们可以求解任何两个等质量物体的
+碰撞问题。
+we can do any kind of collision in
+which two of equal mass hit each other.
+
+545
+00:29:24,674 --> 00:29:27,018
+事实上，虽然我只在一维上推导，
+In fact, although I've only
+worked in one dimension,
+
+546
+00:29:27,510 --> 00:29:29,870
+但只要想象一下，
+you can find out an awful lot
+about what happens by imagining
+
+547
+00:29:29,910 --> 00:29:31,221
+在这些事情发生的时候，
+that while this is happening,
+
+548
+00:29:31,524 --> 00:29:34,671
+你正坐车朝某个刁钻的方向驶过，
+you're riding by in a car in
+some obscure direction like that,
+
+549
+00:29:35,081 --> 00:29:36,972
+就能算出复杂得多的碰撞结果。
+and then get much more
+complicated collisions.
+
+550
+00:29:37,408 --> 00:29:38,590
+不过我们就不展开讲了。
+But we won't go into that.
+
+551
+00:29:38,630 --> 00:29:41,820
+原理是一样的，
+只是细节开始变复杂了。
+The principle is the same, but
+the details begin complicated.
+
+552
+00:29:46,488 --> 00:29:48,420
+现在，下一个
+Now, the next problem
+
+553
+00:29:48,460 --> 00:29:53,610
+我想解决的问题是，
+that I want to work out is what happens
+
+554
+00:29:53,650 --> 00:29:56,860
+如果现在有两个不同的质量，
+if I have two different masses now,
+
+555
+00:29:57,754 --> 00:30:03,140
+我拿一个质量 m 和一个质量 2m，
+在这里引爆。
+and I'm going to take a mass m and a
+mass 2m, and I have an explosion here.
+
+556
+00:30:03,180 --> 00:30:05,500
+那会发生什么？
+What will happen then?
+
+557
+00:30:06,811 --> 00:30:10,350
+我们假定爆炸的结果是，
+这个以速度 v 飞出去。
+We'll suppose that as a result of the
+explosion, this goes out at velocity v.
+
+558
+00:30:10,633 --> 00:30:12,635
+那另一个会以什么速度飞出去呢？
+But with what velocity
+does that go out at?
+
+559
+00:30:14,230 --> 00:30:15,230
+我们来看一个特例：
+Let's take a special case
+
+560
+00:30:15,270 --> 00:30:19,900
+假设这个质量为 2m 的物体
+是由两块组成的，
+that this particular object of
+mass 2v was made of two pieces
+
+561
+00:30:19,940 --> 00:30:21,931
+这两块靠得非常近。
+which were very close together.
+
+562
+00:30:22,745 --> 00:30:25,580
+在其中一块刚要动的那一瞬间，
+它们就粘在了一起。
+And the moment that this piece
+start to move, they get stuck.
+
+563
+00:30:27,398 --> 00:30:30,500
+所以在爆炸后的第一瞬间，
+So in the first instant
+after the explosion,
+
+564
+00:30:30,540 --> 00:30:33,700
+这块速度为 0，这块速度为 v。
+this has zero speed and this has speed v.
+
+565
+00:30:33,740 --> 00:30:39,540
+紧接着一瞬间，
+这两块撞在一起并粘住了。
+Then a moment after that, these
+two get together and get stuck.
+
+566
+00:30:39,580 --> 00:30:41,910
+于是这就成了一个质量为 2m 的物体。
+So this thing is a mass 2m.
+
+567
+00:30:41,950 --> 00:30:43,520
+速度是多少？
+What speed?
+
+568
+00:30:43,560 --> 00:30:46,090
+就是这边第 75 种情况，对吧？
+Case 75 over here, huh?
+
+569
+00:30:46,130 --> 00:30:47,820
+我们已经算出来了。
+We've already worked it out.
+
+570
+00:30:47,860 --> 00:30:48,860
+是 v/2。
+It's v over 2.
+
+571
+00:30:49,033 --> 00:30:51,166
+所以它最终的速度是 v/2。
+So this ends up with a velocity v over 2.
+
+572
+00:30:51,573 --> 00:30:55,120
+因此定理是：如果我们有
+质量 m 和质量 2m，
+Theorem, therefore, is that if
+we have a mass m and a mass 2m,
+
+573
+00:30:55,160 --> 00:30:58,060
+那么质量 m 的会以速度 v 飞出，
+then this will go off with a velocity v,
+
+574
+00:30:58,200 --> 00:31:02,980
+而如果那两块粘在一起，
+质量 2m 的会以 v/2 飞出。
+and this will go off with velocity
+v over 2 if they get stuck together.
+
+575
+00:31:03,020 --> 00:31:04,429
+嗯，我们很想演示一下这个。
+Well, we'd like to try that one.
+
+576
+00:31:06,060 --> 00:31:07,424
+为了演示这个，
+In order to try that one,
+
+577
+00:31:07,849 --> 00:31:12,380
+我们有个小技术难题，
+因为在这个爆炸实验中——
+we have a little technical problem
+because we have to in this explosion--
+
+578
+00:31:15,220 --> 00:31:16,220
+哦，抱歉。
+Oh, excuse me.
+
+579
+00:31:16,260 --> 00:31:17,400
+我不打算演示这个。
+I'm not going to try that one.
+
+580
+00:31:17,440 --> 00:31:20,900
+我演示的顺序有点跳太快了。
+I went a little bit ahead
+of myself by demonstrations.
+
+581
+00:31:20,940 --> 00:31:22,375
+我应该先演示这一个。
+I should try this one first.
+
+582
+00:31:25,356 --> 00:31:26,482
+我本来想先演示那个。
+I want to try that one first.
+
+583
+00:31:27,448 --> 00:31:29,200
+也就是一个以速度 v 运动，
+Where one is moving with velocity v,
+
+584
+00:31:29,240 --> 00:31:32,130
+另一个静止，
+然后它们粘在一起。
+and the other is standing still,
+and they get stuck together.
+
+585
+00:31:32,170 --> 00:31:33,384
+这才是我本来想演示的。
+That's what I wanted to try.
+
+586
+00:31:34,061 --> 00:31:35,061
+而且它们质量相等。
+And they're equal in mass.
+
+587
+00:31:36,620 --> 00:31:40,482
+但演示这个有个技术难题。
+But to try this is a technical
+problem in the demonstration.
+
+588
+00:31:40,968 --> 00:31:41,980
+因为想要看出
+Because in order to notice
+
+589
+00:31:42,020 --> 00:31:45,200
+一个速度是另一个的两倍，
+需要一定的——
+that one velocity is twice the
+other requires a certain amount of--
+
+590
+00:31:45,240 --> 00:31:48,362
+你可以去测量或者用别的办法。
+you can measure it or
+do something like that.
+
+591
+00:31:48,702 --> 00:31:51,218
+不过我们具体要做的技术方法如下。
+But the technical way that we're
+going to do it is the following.
+
+592
+00:31:52,117 --> 00:31:55,895
+我们先像这样把两个滑块炸开。
+We're going to first explode to like this.
+
+593
+00:31:56,550 --> 00:32:00,928
+然后在这边放第三个，
+中间留出一段实际的距离。
+And then we're going to put a third one
+over here with a real space between them.
+
+594
+00:32:01,392 --> 00:32:03,300
+接下来，它们的质量都相等。
+Now, after this, these
+are going to all be equal.
+
+595
+00:32:03,340 --> 00:32:06,180
+这个对我们来说没什么意思。
+This one is uninteresting to us.
+
+596
+00:32:06,220 --> 00:32:10,138
+它只是用来测速度，
+或者帮我们记录速度的。
+It's merely a velocity measurer
+or keeper-tracker-over.
+
+597
+00:32:10,699 --> 00:32:14,900
+因为在这次爆炸之后，
+这个滑块就有了一个速度——
+Because after this explosion
+here, this has a velocity--
+
+598
+00:32:14,940 --> 00:32:17,810
+我们已经知道它朝这边有速度 v——
+we already know this has a
+velocity v in this direction--
+
+599
+00:32:17,850 --> 00:32:19,651
+而那个朝那边有速度 -v。
+and this has minus v in that direction.
+
+600
+00:32:19,962 --> 00:32:21,570
+所以我们现在先不管那个了。
+So we forget about this one now.
+
+601
+00:32:21,610 --> 00:32:24,510
+它在那儿只是为了帮我们记录速度，
+It's only there to keep
+track of the velocity for us
+
+602
+00:32:24,550 --> 00:32:27,870
+一边等着发生爆炸——不，等待碰撞。
+while we wait for the
+explosion-- for the collision.
+
+603
+00:32:27,910 --> 00:32:31,573
+而这边这两个，
+才是我们要观察的碰撞。
+Then these two here are the
+collision that we want to look at.
+
+604
+00:32:31,926 --> 00:32:34,402
+我们想搞清楚，究竟——
+And we want to find out
+which, if, whether--
+
+605
+00:32:35,325 --> 00:32:37,900
+到底当它们粘在一起的时候，
+if, which, and whether--
+when they get stuck together,
+
+606
+00:32:39,736 --> 00:32:42,020
+速度是不是会变成 v/2。
+the velocity will be v over 2.
+
+607
+00:32:42,060 --> 00:32:45,930
+所以我们在这里安排的实验如下。
+And so what we've got arranged
+here is the following.
+
+608
+00:32:45,970 --> 00:32:49,343
+首先，这个也交给你来放吧。
+First, I'll let you do this one, too.
+
+609
+00:32:51,507 --> 00:32:53,835
+首先是最初的爆炸，
+First is the original explosion with
+
+610
+00:32:54,567 --> 00:32:57,060
+这个物体只是用来测速度的，
+this object only to measure velocity
+
+611
+00:32:57,100 --> 00:32:58,887
+除此之外没别的作用。
+and not being interesting otherwise.
+
+612
+00:33:00,009 --> 00:33:03,100
+它负责把那个物体原本的速度记下来。
+It makes sure it keeps track of
+the velocity that that one had.
+
+613
+00:33:04,621 --> 00:33:05,760
+于是这个和那个速度大小相同。
+Then this one has the
+same velocity as this.
+
+614
+00:33:05,800 --> 00:33:07,660
+这个滑块过去撞上这一个。
+This one goes over and hits this.
+
+615
+00:33:09,032 --> 00:33:12,130
+然后它们俩的速度——
+希望它们能粘在一起——
+And then the velocity of the pair of
+them-- they'll stick together, hopefully--
+
+616
+00:33:12,560 --> 00:33:16,740
+它们俩会一起以原来一半的速度移动。
+and the pair of them will move along at
+a velocity half as great as this had.
+
+617
+00:33:16,780 --> 00:33:20,620
+因此，也就是左边那个速度的一半。
+And therefore, half as great as this has.
+
+618
+00:33:22,422 --> 00:33:26,463
+所以我们要验证：如果这里炸开，
+而且这两个粘在一起，
+So we would like to verify that if this
+explodes and this gets stuck on here,
+
+619
+00:33:26,938 --> 00:33:31,180
+这边这个就会以另一边
+一半的速度漂过去。
+that this one drifts down here at half
+the speed that this one goes toward there.
+
+620
+00:33:31,992 --> 00:33:34,580
+因此，我们安排了——谢谢你，
+Therefore, we have arranged
+that the-- thank you,
+
+621
+00:33:34,620 --> 00:33:36,900
+先生——我们安排好了距离，
+sir-- that we have
+arranged that the distance
+
+622
+00:33:36,940 --> 00:33:39,645
+让这一个移动去撞末端挡板的距离，
+that this one has to
+move to hit the bumper
+
+623
+00:33:40,493 --> 00:33:44,000
+刚好等于另一边那一个
+at the end is equal to
+one half of the distance
+
+624
+00:33:44,040 --> 00:33:47,220
+移动去撞那边挡板距离的一半。
+that this one has to move to
+meet the bumper down there.
+
+625
+00:33:47,260 --> 00:33:51,140
+所以在撞上挡板的精度范围内，
+So within the accuracy
+that I'm meeting bumpers,
+
+626
+00:33:51,180 --> 00:33:53,222
+距离比应该设成一比二。
+it should be set so it's half to one.
+
+627
+00:33:53,681 --> 00:33:55,540
+如果两边同时撞上挡板，
+So if the two hit the
+bumpers at the same time,
+
+628
+00:33:55,580 --> 00:33:57,390
+你就会同时听到两声咔哒声。
+you'll hear the clicks at the same time.
+
+629
+00:33:57,752 --> 00:34:00,727
+只要我们把这边距离设成那边的一半，
+And that-- because if we set it up
+that this distance is half of that,
+
+630
+00:34:01,073 --> 00:34:04,510
+就能验证这一对的速度
+是那边速度的一半，
+we'll check that the velocity of this
+pair is half of the velocity of that,
+
+631
+00:34:04,550 --> 00:34:06,530
+也就是撞击前这个滑块的速度。
+which is the velocity of this.
+
+632
+00:34:06,570 --> 00:34:07,570
+怎么了？
+Sir?
+
+633
+00:34:07,610 --> 00:34:10,299
+它们不会回到同一点，因为会有阻力。
+They won't come back to the same
+point because there'll be problems.
+
+634
+00:34:11,140 --> 00:34:12,140
+哦，那没关系。
+Well, that's all right.
+
+635
+00:34:12,180 --> 00:34:13,380
+我们不用管它们回不回来。
+We don't worry about coming back.
+
+636
+00:34:13,420 --> 00:34:14,620
+我们只要听咔哒声就行了。
+We just listen to the clicks.
+
+637
+00:34:19,860 --> 00:34:20,860
+相当不错。
+Pretty good.
+
+638
+00:34:20,900 --> 00:34:26,170
+这样就验证了这个结论。
+So that checks this.
+
+639
+00:34:26,210 --> 00:34:29,802
+我刚才把讲课顺序搞反了。
+And now I got my lecture
+in the wrong order.
+
+640
+00:34:30,235 --> 00:34:32,951
+做完这个之后，我本来该讲这个论证，
+After I did this, I was
+supposed to make this argument,
+
+641
+00:34:33,515 --> 00:34:38,454
+现在就更清楚了，
+因为这几乎就是我们刚做的实验。
+which is now even clearer because this is
+practically the experiment that we did.
+
+642
+00:34:39,883 --> 00:34:42,813
+这告诉我们，当 m 和 2m 之间
+发生爆炸时，
+So this tells us that when we have
+an explosion between m and 2m,
+
+643
+00:34:43,240 --> 00:34:45,790
+一个以速度 v 运动，
+另一个以 v/2 运动。
+one goes at v and one goes at v over 2.
+
+644
+00:34:45,830 --> 00:34:49,278
+那么，
+Now,
+
+645
+00:34:53,120 --> 00:34:54,500
+下一个问题可能是这样的。
+the next question might be this.
+
+646
+00:34:54,540 --> 00:34:59,029
+你们的问题是，能不能算出来——
+看看你们有多厉害，对吧？
+You see, your question is, can you figure
+out-- see how good you are, you see?
+
+647
+00:34:59,305 --> 00:35:02,160
+我们能不能算出如果这个——
+好吧，首先，
+Can we figure out if this
+one-- well, first of all,
+
+648
+00:35:02,200 --> 00:35:04,740
+如果这个以速度 v 朝这边运动，
+if this is moving this way with velocity v
+
+649
+00:35:04,780 --> 00:35:08,420
+而那个以速度 v/2 朝这边运动，
+and this is moving this
+way with velocity v over 2,
+
+650
+00:35:08,460 --> 00:35:10,181
+我们假设它们会粘在一起。
+we'll suppose that they'll stick.
+
+651
+00:35:11,210 --> 00:35:13,380
+如果粘在一起，它们就会停下来。
+If they stick, they'll stop.
+
+652
+00:35:13,420 --> 00:35:17,730
+这就说明质量 3m 的合体速度为 0。
+So that tells us this, that a
+mass 3m would be 0 if these two.
+
+653
+00:35:17,770 --> 00:35:19,422
+所以我们又多了一条规律。
+So we have this rule also.
+
+654
+00:35:19,462 --> 00:35:20,462
+明白吗？
+Okay?
+
+655
+00:35:20,502 --> 00:35:24,220
+现在我想看看，你们能不能算出来，
+Now what I would like to
+see, if you can figure out,
+
+656
+00:35:24,260 --> 00:35:28,970
+如果一个质量为 m 的物体以速度 v，
+is what would happen if a mass m
+were to be moving with velocity v,
+
+657
+00:35:29,010 --> 00:35:32,415
+比如说，去撞另一个静止的 2m 物体，
+会发生什么？
+say, and hit another mass 2m at rest.
+
+658
+00:35:33,220 --> 00:35:34,220
+这种问题怎么解呢？
+How do you do those?
+
+659
+00:35:34,260 --> 00:35:36,320
+其实总是非常简单。
+It's always very easy.
+
+660
+00:35:36,360 --> 00:35:38,025
+如果你想让质量 2m 的物体静止，
+If you want mass 2m at rest,
+
+661
+00:35:39,431 --> 00:35:42,785
+你只要坐在一辆车里，
+去观察我们刚算出的这次碰撞，
+then you simply watch this collision
+here, which we've just worked out,
+
+662
+00:35:43,350 --> 00:35:46,020
+这辆车朝这边移动——都有点老套了，
+in a car, moving this
+way-- it's getting boring,
+
+663
+00:35:46,060 --> 00:35:47,820
+爱德华——速度是 v/2。
+Edouard-- with a velocity v over 2.
+
+664
+00:35:49,303 --> 00:35:53,280
+从速度为 v/2 的车里看，
+各物体的速度如下。
+So looked at, in a car with velocity v
+over 2, the velocities are as follows.
+
+665
+00:35:53,320 --> 00:35:57,640
+这一个是 v 加上 v/2，
+也就是 3v/2。
+This one is v plus v over
+2, which is 3v over 2.
+
+666
+00:35:57,680 --> 00:36:00,900
+这一个是 v/2 减去 v/2，
+This one is v over 2 minus v over 2,
+
+667
+00:36:00,940 --> 00:36:04,562
+正好是 0，如我们所愿。
+which is 0, as desired, as desired.
+
+668
+00:36:04,974 --> 00:36:10,010
+而原来速度为 0 的合体，
+现在看起来正以 v/2 经过我们。
+This one, which was 0 before, is now going
+to look like it's passing us at v over 2.
+
+669
+00:36:10,050 --> 00:36:11,820
+这样一来，我们就得到了答案。
+And thus, we have the answer.
+
+670
+00:36:13,060 --> 00:36:14,060
+我是说，速度之比就是 3 比 1。
+I mean, just the ratio is 3 to 1.
+
+671
+00:36:14,100 --> 00:36:17,900
+如果你把 v 改定义为 u 的 2/3，
+If you change the definition
+of v to v is equal to 2/3 of u,
+
+672
+00:36:19,277 --> 00:36:21,790
+那么这个速度就是 u，
+合体速度就是 u/3，
+then this would be u,
+and this would be 1/3 u,
+
+673
+00:36:21,830 --> 00:36:25,540
+也就是说，如果一个质量为 m 的物体
+which means that if an
+object comes with mass m
+
+674
+00:36:25,580 --> 00:36:28,240
+撞上一个静止的质量为 2m 的物体，
+and collides with a
+stationary one of mass 2m,
+
+675
+00:36:28,280 --> 00:36:34,606
+那么它们粘在一起后，
+就会以 1/3 的速度一起飞出去。
+then the whole thing goes off stuck
+together with a velocity 1/3 as much.
+
+676
+00:36:34,950 --> 00:36:39,380
+再看一般规律：如果把质量乘以速度，
+And the general rule, again, is that if
+you multiply the masses by the velocities,
+
+677
+00:36:39,420 --> 00:36:44,180
+m 乘 u 加 0，等于 3m 乘以 u/3。
+m mu plus 0 equals 3m times 1/3 u.
+
+678
+00:36:44,220 --> 00:36:45,578
+所以结果总是严丝合缝。
+So it's always working out.
+
+679
+00:36:46,173 --> 00:36:48,070
+这样我们就看到，我们正在一步步
+And that's how we see
+we're gradually building up
+
+680
+00:36:48,110 --> 00:36:51,300
+把动量守恒定理搭建起来。
+the theorem of the conservation
+of momentum piece by piece.
+
+681
+00:36:51,340 --> 00:36:55,115
+好，这没问题，
+但你目前只解决了 1 对 2、1 对 3。
+Well, that's all right, but you
+still got 1 against 2, 1 against 3.
+
+682
+00:36:55,486 --> 00:36:56,700
+那 2 对 3 怎么办？
+What about 2 against 3?
+
+683
+00:36:59,320 --> 00:37:03,360
+好吧，设想下面这个物体，
+质量 2 由两部分组成，
+Well, consider the following object,
+that the mass 2 is built of 2 parts,
+
+684
+00:37:03,400 --> 00:37:05,470
+每部分质量为 m，稍后会粘在一起。
+each of mass m, which
+will later stick together.
+
+685
+00:37:05,510 --> 00:37:11,780
+质量为 3 的物体由 3 部分组成，
+稍后也会粘在一起。
+That the object of size 3 is built of 3
+parts, which will later stick together.
+
+686
+00:37:11,820 --> 00:37:15,797
+现在，在这些分界线之间
+Now, there's very infinitesimal
+
+687
+00:37:16,082 --> 00:37:19,850
+有极其微小的间隙。
+separations along these lines.
+
+688
+00:37:19,890 --> 00:37:23,840
+爆炸刚发生那一刻，
+中间这两块质量相等。
+Now, a moment after the explosion,
+these two masses were equal.
+
+689
+00:37:23,880 --> 00:37:26,740
+所以这块有速度 v，
+那块也有速度 v，
+So this has velocity v,
+and this has velocity v,
+
+690
+00:37:26,780 --> 00:37:28,608
+这块是 0，这块是 0，这块也是 0。
+this has 0, this has 0, this has 0.
+
+691
+00:37:30,241 --> 00:37:31,241
+现在，看左边这一边。
+Now, look at this piece here.
+
+692
+00:37:32,570 --> 00:37:37,610
+这两块里，一块以速度 v 运动，
+撞上另一块静止的。
+These two, this is moving velocity v,
+hits one of mass, a standing still.
+
+693
+00:37:37,650 --> 00:37:38,650
+这个我们算过了。
+We work that out.
+
+694
+00:37:38,690 --> 00:37:43,085
+它们会粘在一起，
+以速度 v/2 运动。
+The whole thing will stick together,
+and we'll go at velocity v over 2.
+
+695
+00:37:43,923 --> 00:37:44,923
+右边这边呢？
+What about this one?
+
+696
+00:37:45,155 --> 00:37:47,105
+这里是质量 m 撞上质量 2m。
+Here's a mass m hitting mass 2m.
+
+697
+00:37:47,594 --> 00:37:50,480
+这就是我们刚才在那边算过的情况。
+That's a case that we
+worked out over there.
+
+698
+00:37:50,520 --> 00:37:51,520
+明白吗？
+See?
+
+699
+00:37:51,560 --> 00:37:53,580
+所以这一边会以速度 v/3 运动，
+So that this one will
+go at velocity v over 3,
+
+700
+00:37:53,620 --> 00:37:57,220
+质量是 3m，而且速度是负的。
+and the mass will be 3m, and
+the velocity will be minus.
+
+701
+00:37:57,260 --> 00:37:58,360
+因为它是朝反方向运动的。
+It's going in the other direction.
+
+702
+00:37:58,400 --> 00:38:00,360
+好吧，总有一个是负的。
+这次是右边这个为负。
+Well, one's minus. This
+one's minus this time.
+
+703
+00:38:00,400 --> 00:38:04,366
+你会发现 2m 乘以 v/2
+和 3m 乘以 v/3 又对上了。
+So you'll notice that
+2m times v checks again.
+
+704
+00:38:05,175 --> 00:38:07,460
+现在，你可能会说，好吧，
+Now, you could say, well,
+
+705
+00:38:07,500 --> 00:38:12,260
+如果遇到更一般的情况会怎样？
+what would happen if I
+had a more general case?
+
+706
+00:38:12,300 --> 00:38:16,755
+假设我有 2m 以速度 v1 运动，
+Suppose that I have 2m
+moving at velocity v1
+
+707
+00:38:17,629 --> 00:38:20,900
+3m 以速度 v2 运动。
+and 3m moving at velocity v2.
+
+708
+00:38:20,940 --> 00:38:26,790
+它们粘在一起，总共变成 5m。
+They get stuck together
+and make 5m all together.
+
+709
+00:38:26,830 --> 00:38:27,830
+速度是多少呢？
+And at what speed?
+
+710
+00:38:29,060 --> 00:38:30,060
+未知。
+Unknown.
+
+711
+00:38:30,100 --> 00:38:31,100
+设未知速度为 U。
+U is unknown.
+
+712
+00:38:32,514 --> 00:38:37,320
+我们已经知道，如果它们刚好
+以 -v/3 和 +v/2 相向而来，
+Well, we already know that if they
+happen to be coming at minus v over 3
+
+713
+00:38:37,360 --> 00:38:40,209
+撞完速度就会变成 0。
+and plus v over 2, they
+would go to 0 speed.
+
+714
+00:38:41,432 --> 00:38:45,513
+所以如果我们在一辆
+以速度 u 运动的车里看，
+So if we'll watch this in
+a car moving at speed u,
+
+715
+00:38:47,634 --> 00:38:49,700
+那这边的速度就该是那边的 1/3。
+then this should be 1/3 the speed of that.
+
+716
+00:38:49,740 --> 00:38:56,260
+在以未知速度 u 运动的车里，
+这边的速度是 v2 减 u。
+But in a car at speed u, the unknown,
+the speed of that is v2 minus u.
+
+717
+00:38:56,300 --> 00:39:00,300
+那边的速度是 v1 减 u。
+The speed of that is v1 minus u.
+
+718
+00:39:04,040 --> 00:39:09,620
+那么，这两个速度之比应该是 2 比 3，
+Well, the ratio of these
+ought to be as 2 is to 3,
+
+719
+00:39:09,660 --> 00:39:13,740
+这样才能让这次碰撞刚好停下来，
+according to make the collision to
+be the one that stops as it should,
+
+720
+00:39:13,780 --> 00:39:15,440
+因为合体在车里是静止的。
+for this is standing still.
+
+721
+00:39:15,480 --> 00:39:16,990
+于是你就能解出 u。
+And so you can solve for u.
+
+722
+00:39:17,030 --> 00:39:22,100
+结果是 u 等于 2v1 加 3v2，我想对吧。
+And the result is that u
+is 2v1 plus 3v2, I hope.
+
+723
+00:39:22,140 --> 00:39:23,870
+对。
+Yeah.
+
+724
+00:39:23,910 --> 00:39:24,910
+再除以 5。
+Over 5.
+
+725
+00:39:24,950 --> 00:39:26,060
+这就是 u。
+That's u.
+
+726
+00:39:26,100 --> 00:39:30,840
+因此答案是：速度为 v1 的 2m 物体
+And therefore, the answer is if the
+two objects of velocity v1 of mass 2m,
+
+727
+00:39:30,880 --> 00:39:35,048
+和速度为 v2 的 3m 物体
+合成 5m 物体后，就是这个速度。
+v2 of mass 3m makes an object of
+velocity 5, it'll have this speed.
+
+728
+00:39:35,519 --> 00:39:37,002
+你看，这又一次验证了：
+And again, you see it'll check out
+
+729
+00:39:37,333 --> 00:39:40,180
+第一个物体的质量乘以它的速度，
+加上第二个物体的
+that the mass of the first
+times the velocity plus the mass
+
+730
+00:39:40,220 --> 00:39:43,030
+质量乘以它的速度，就等于
+of the second times its
+velocity will be equal to
+
+731
+00:39:43,070 --> 00:39:46,970
+最后整个物体的总质量乘以它的速度，
+the total mass of the final
+object times its velocity,
+
+732
+00:39:47,010 --> 00:39:50,570
+也就是整体的最终速度，
+the final velocity altogether
+of the whole thing,
+
+733
+00:39:50,610 --> 00:39:54,042
+这就是动量守恒的一个例子。
+which is an example then of
+the conservation of momentum.
+
+734
+00:39:55,745 --> 00:39:57,700
+现在，我们算是证明了这个定律。
+Now, we've sort of demonstrated the law.
+
+735
+00:39:57,740 --> 00:40:00,588
+当然，对于任何有理数之比
+我们都能这么做。
+Of course, you can do it-- we've
+done it for any rational ratio.
+
+736
+00:40:01,086 --> 00:40:05,380
+而任何一个实际比值
+都极度接近某个有理数之比。
+And every reasonable ratio is
+exceedingly close to a rational ratio.
+
+737
+00:40:05,420 --> 00:40:06,675
+所以它对任何比值都成立。
+So it's every ratio.
+
+738
+00:40:07,568 --> 00:40:13,520
+现在，我们还有几个——我们刚才讨论的爆炸——
+Now, we have a couple of--
+we have these explosions--
+
+739
+00:40:13,560 --> 00:40:16,098
+我们刚才讨论的这些例子都非常简单。
+these cases that we've been
+doing here are very simple.
+
+740
+00:40:16,771 --> 00:40:19,118
+它们要么是撞在一起粘住，
+They're either cases where
+it hits together and sticks
+
+741
+00:40:19,496 --> 00:40:21,646
+要么是原本合在一起然后炸开。
+or cases where it's stuck
+together and explodes.
+
+742
+00:40:22,796 --> 00:40:25,220
+但也有碰撞后不粘在一起的情况。
+There are situations in
+which it doesn't stick.
+
+743
+00:40:25,260 --> 00:40:28,300
+刚才你们在演示里
+就意外见到过一次。
+And you saw one there accidentally.
+
+744
+00:40:29,288 --> 00:40:31,490
+在那种情况下，我们可能有，
+And in the circumstance
+like that, we might have,
+
+745
+00:40:31,530 --> 00:40:34,935
+比方说，两个相等的质量
+以相等的速度相向撞来。
+for instance, two equal masses coming
+together with equal velocities.
+
+746
+00:40:35,495 --> 00:40:37,060
+如果它们不粘在一起，会发生什么？
+Then what will happen if it doesn't stick?
+
+747
+00:40:37,100 --> 00:40:40,100
+嗯，它们撞到一块儿。
+Well, it comes together.
+
+748
+00:40:40,140 --> 00:40:44,740
+在它们贴在一起的那一瞬间，
+看起来有点像这样。
+And at a moment when they're stuck
+together, it looks something like this.
+
+749
+00:40:44,780 --> 00:40:47,020
+这画得
+That's
+
+750
+00:40:50,900 --> 00:40:51,900
+有点夸张，
+exaggerated,
+
+751
+00:40:51,940 --> 00:40:52,940
+但确实如此。
+but that's true.
+
+752
+00:40:52,980 --> 00:40:56,665
+在碰撞的瞬间，只有前端被压扁了，
+At the moment of collision, only the
+front parts have gotten squashed up,
+
+753
+00:40:57,067 --> 00:40:58,980
+这里面储存了大量的能量。
+and there's a lot of energy
+stored in this thing.
+
+754
+00:40:59,020 --> 00:41:00,350
+能量储存起来了？
+Energy stored?
+
+755
+00:41:00,390 --> 00:41:01,390
+没错。
+Yeah.
+
+756
+00:41:01,430 --> 00:41:03,224
+一开始两边都有动能，
+You know, there's a kinetic
+energy here and here beginning,
+
+757
+00:41:03,521 --> 00:41:06,113
+但在它们贴在一起、速度为零的那一刻，
+but the moment that they're stuck
+together where the velocity is zero,
+
+758
+00:41:06,582 --> 00:41:08,200
+能量是零，动能为零。
+the energy is zero, the kinetic energy.
+
+759
+00:41:08,240 --> 00:41:09,815
+所以动能不见了。
+So there's energy lost.
+
+760
+00:41:10,270 --> 00:41:11,270
+接下来发生的是，
+Now what happens is
+
+761
+00:41:11,310 --> 00:41:14,133
+这种被挤压的状态就像是
+that this confined condition is like
+
+762
+00:41:14,540 --> 00:41:16,980
+另一个能量来源，就像一次爆炸。
+another source of energy,
+like an explosion.
+
+763
+00:41:17,020 --> 00:41:20,726
+因此紧接着，可能会发生一种爆炸，
+So immediately thereafter, there
+could be a kind of explosion in
+
+764
+00:41:21,145 --> 00:41:22,692
+让它们再次弹开。
+which they fly apart again.
+
+765
+00:41:23,072 --> 00:41:26,484
+但这种情况我们已经知道了，
+它们会以相等的速度弹开，
+But we already know that case, they
+fly apart again with an equal velocity,
+
+766
+00:41:26,748 --> 00:41:28,520
+只是不一定和碰撞前一样大，
+not the same as they were before,
+
+767
+00:41:28,560 --> 00:41:32,510
+因为一般来说，
+并非所有能量都能用来弹开。
+because all the energy in general
+is not available for the explosion.
+
+768
+00:41:32,550 --> 00:41:33,950
+这取决于具体情况。
+Depends on the circumstance.
+
+769
+00:41:33,990 --> 00:41:35,422
+如果是油灰，一点能量都弹不回来。
+If it's putty, none of it is.
+
+770
+00:41:36,162 --> 00:41:39,364
+但如果是某种橡胶块，
+通常能弹回一部分。
+But if it's a piece of
+gunk, usually some of it is.
+
+771
+00:41:39,772 --> 00:41:40,930
+至于剩下的能量去哪儿了，
+What happens to the rest of it is
+
+772
+00:41:40,970 --> 00:41:43,210
+是留在这个物体内部继续晃动。
+that this thing is still
+shaking in here inside.
+
+773
+00:41:43,250 --> 00:41:48,220
+我是说，物体在振动、摇晃，
+而且会发热，又热又振动。
+I mean, the thing is vibrating and
+shaking, and it's hot, hot and vibrating.
+
+774
+00:41:51,060 --> 00:41:52,060
+另一个物体也是这样。
+And so is the other.
+
+775
+00:41:52,100 --> 00:41:54,380
+能量就在那里，在发热和振动里。
+And that's where the energy
+is, in the hot and vibrating.
+
+776
+00:41:56,450 --> 00:42:01,370
+现在，我们也可以精心设计，
+用钢材制造它们，
+Now, it's possible to design things
+and to make them nicely out of steel
+
+777
+00:42:01,410 --> 00:42:04,180
+装上非常精细的缓冲器和弹簧等等，
+and extra careful bumpers
+and springs and so forth,
+
+778
+00:42:04,220 --> 00:42:05,780
+让作用力——
+so that the forces--
+
+779
+00:42:05,820 --> 00:42:07,989
+让整个碰撞过程极其柔和，
+that the collision is so delicate
+
+780
+00:42:08,458 --> 00:42:10,550
+只产生极少的热量和振动。
+that very little heat and
+vibration is generated.
+
+781
+00:42:10,590 --> 00:42:11,890
+在这种情况下，
+Under those circumstances,
+
+782
+00:42:11,930 --> 00:42:16,020
+这两个弹开的速度
+几乎就会等于原来的速度 v。
+these two velocities will be
+practically equal to the velocities V.
+
+783
+00:42:16,060 --> 00:42:18,620
+这种碰撞就叫作弹性碰撞。
+Such a collision is called elastic.
+
+784
+00:42:20,958 --> 00:42:23,470
+不过这跟动量守恒无关。
+But that's not the question of
+the conservation of momentum.
+
+785
+00:42:23,510 --> 00:42:26,154
+这是动能守恒的问题。
+That's a question of the
+conservation of kinetic energy.
+
+786
+00:42:28,093 --> 00:42:30,652
+当然，两边速度大小相等
+体现的才是动量守恒。
+That the speeds are equal, of course,
+is the conservation of momentum.
+
+787
+00:42:31,016 --> 00:42:33,997
+所以碰撞可以是先合在一起再分开。
+So you can have collisions that
+come together and come apart.
+
+788
+00:42:34,284 --> 00:42:35,600
+你可以把所有情况都重新算一遍，
+And you can work the whole thing out
+
+789
+00:42:35,640 --> 00:42:38,174
+用各种不同的质量组合，
+all over again with various
+combinations of masses and
+
+790
+00:42:38,582 --> 00:42:40,950
+去算那些损失了一部分能量的碰撞。
+so on with these cases of collisions in
+
+791
+00:42:40,990 --> 00:42:42,920
+（损失了一部分能量）
+which a certain amount
+of the energy is lost.
+
+792
+00:42:42,960 --> 00:42:44,566
+不过我就不细讲这些细节了。
+But I won't go into the details.
+
+793
+00:42:46,085 --> 00:42:48,649
+然而，弹性碰撞特别有意思，
+The elastic collisions are
+especially interesting, however,
+
+794
+00:42:49,017 --> 00:42:52,790
+尤其是对于内部没有齿轮、
+轮子或零件的系统。
+for systems which have no
+internal gears, wheels, or parts.
+
+795
+00:42:52,830 --> 00:42:56,580
+那样一来，发生碰撞时，
+能量就没地方可藏，
+Then when there's a collision, there's
+nowhere for the energy to get stuck
+
+796
+00:42:56,620 --> 00:42:59,660
+因为分开后的物体
+和撞进来时一模一样。
+because the objects that come apart
+are the same as they were that came in.
+
+797
+00:43:00,513 --> 00:43:02,260
+所以在非常基本的粒子之间，
+So that between very elementary objects,
+
+798
+00:43:02,300 --> 00:43:05,092
+碰撞总是弹性的，
+或者非常接近弹性碰撞。
+the collisions are always
+elastic or very nearly elastic.
+
+799
+00:43:05,685 --> 00:43:07,800
+比方说，气体中原子之间的碰撞，
+For instance, between
+atoms colliding in a gas,
+
+800
+00:43:08,208 --> 00:43:10,980
+通常就被称为完全弹性碰撞。
+the collisions are said
+to be perfectly elastic.
+
+801
+00:43:11,020 --> 00:43:12,668
+这是一个极好的近似。
+This is an excellent approximation.
+
+802
+00:43:12,941 --> 00:43:14,252
+它们其实不是绝对的弹性碰撞。
+They aren't perfectly elastic.
+
+803
+00:43:15,183 --> 00:43:17,140
+否则，你就无法理解气体
+怎么会发出光或热辐射。
+Otherwise, you couldn't
+understand how light could
+
+804
+00:43:17,180 --> 00:43:19,340
+（发出光或热射线）
+come out of a gas or heat rays.
+
+805
+00:43:20,120 --> 00:43:22,370
+每隔很长时间发生一次碰撞时，
+Every once in a while
+when there's a collision,
+
+806
+00:43:22,410 --> 00:43:24,630
+会辐射出一点点红外线。
+a little bit of an
+infrared ray is emitted.
+
+807
+00:43:24,670 --> 00:43:26,638
+但这非常罕见，量也微乎其微。
+But it's a very rare
+and a very small amount.
+
+808
+00:43:27,892 --> 00:43:28,892
+所以在绝大多数情况下，
+But for most purposes,
+
+809
+00:43:28,932 --> 00:43:35,420
+比如气体原子，
+它们发生的就是完全弹性碰撞。
+they are perfectly elastic collisions
+in gas atoms, for instance.
+
+810
+00:43:42,440 --> 00:43:47,610
+好了，首先，我想演示一下
+这种特殊的碰撞。
+Well, for one, I would like to make a
+demonstration of this particular one.
+
+811
+00:43:47,650 --> 00:43:51,320
+我们来看两个质量相等物体
+之间的弹性碰撞。
+Let's take an elastic collision
+between two objects of equal mass.
+
+812
+00:43:51,360 --> 00:43:55,146
+如果它们以相同的速度相向而来，
+就会以相同的速度分开。
+If they were coming at the same velocity,
+they'd come apart at the same velocity.
+
+813
+00:43:55,514 --> 00:43:57,315
+但我们换另一种情况来看看。
+But let's look at this
+in another circumstance.
+
+814
+00:43:57,718 --> 00:43:59,635
+这一次还是弹性碰撞，
+An elastic collision this time,
+
+815
+00:44:00,254 --> 00:44:03,860
+只不过一个以速度 v 运动，
+另一个静止不动。
+only with one of them moving with
+velocity v, the other one at rest.
+
+816
+00:44:03,900 --> 00:44:04,900
+会发生什么呢？
+What happens?
+
+817
+00:44:05,694 --> 00:44:06,850
+嗯，我们之前已经推导过了。
+Well, we've been through this before.
+
+818
+00:44:06,890 --> 00:44:07,900
+要得到答案，你只需
+You can get the answer to
+
+819
+00:44:08,040 --> 00:44:10,844
+在一辆朝这边运动的小车里
+观察这次碰撞。
+that by watching this
+collision from here to here
+
+820
+00:44:11,831 --> 00:44:13,990
+在朝这个方向运动的小车里，
+in a car moving at this in this direction.
+
+821
+00:44:14,030 --> 00:44:16,460
+一开始，在车里看来，
+In a car moving in this
+direction, initially,
+
+822
+00:44:16,500 --> 00:44:18,660
+这个速度是 0，那个速度是 2v。
+this one has zero speed and this has 2v.
+
+823
+00:44:18,700 --> 00:44:23,020
+碰撞结束之后，
+在朝这个方向运动的小车里看，
+After the ball is over in a
+car moving in this direction,
+
+824
+00:44:23,872 --> 00:44:26,440
+这一个速度是 0，那一个速度是 2v。
+this one has zero speed
+and this one has 2v.
+
+825
+00:44:26,480 --> 00:44:29,068
+因此，碰撞结束之后，
+Therefore, after the ball is over,
+
+826
+00:44:29,390 --> 00:44:34,020
+这一个速度为 0，
+那一个速度为 1v（我重定义了 v）。
+this one will have zero speed and this one
+will have 1v because I redefined the v.
+
+827
+00:44:34,060 --> 00:44:36,950
+所以这个结论非常了不起。
+So what it says is very remarkable.
+
+828
+00:44:36,990 --> 00:44:38,090
+这只是个巧合。
+It's only an accident.
+
+829
+00:44:38,130 --> 00:44:40,117
+只有两个质量完全相等时
+才会这样。
+If the two masses are
+exactly equal, it happens.
+
+830
+00:44:40,675 --> 00:44:42,030
+如果两个质量完全相等，
+If the two masses are exactly equal,
+
+831
+00:44:42,070 --> 00:44:45,632
+一个静止，你用另一个
+去和它发生弹性碰撞，
+that if one is standing still and you
+hit it with the other elastically,
+
+832
+00:44:45,972 --> 00:44:49,113
+那么被撞的那个就会以撞来时的
+同样速度滑走。
+why then, the other will drift off at
+the same speed as the one that comes in.
+
+833
+00:44:49,991 --> 00:44:50,991
+现在我们来演示一下，
+Now, we're going to show that
+
+834
+00:44:52,776 --> 00:44:53,830
+这次我不需要火帽什么的了。
+that I don't need a caps or anything.
+
+835
+00:44:53,870 --> 00:44:56,720
+我想我自己就能搞定这个演示。
+I think I can do this one by myself.
+
+836
+00:44:56,760 --> 00:45:00,980
+我们要用的滑块有两种，
+The objects that we're going to use
+have the kind of-- there's two kinds.
+
+837
+00:45:01,020 --> 00:45:05,100
+一种带缓冲器，虽然并不完美。
+One's with bumpers, which is not perfect.
+
+838
+00:45:05,140 --> 00:45:06,140
+缓冲器不是完美的。
+The bumpers aren't.
+
+839
+00:45:06,180 --> 00:45:07,970
+没有什么是完美的，你们懂的。
+Nothing's perfect. You know how it is.
+
+840
+00:45:08,010 --> 00:45:09,010
+但这已经非常接近了。
+But this darn close.
+
+841
+00:45:09,050 --> 00:45:10,791
+这一个静止，用另一个去撞它，
+This one's at rest and
+is hit with the other,
+
+842
+00:45:11,144 --> 00:45:12,505
+撞人的那个就停在原地了。
+and the other one stays where it was.
+
+843
+00:45:12,944 --> 00:45:14,060
+反过来也一样。
+Likewise, vice versa.
+
+844
+00:45:14,100 --> 00:45:15,785
+看到了吗？
+You see?
+
+845
+00:45:16,052 --> 00:45:18,670
+它们只是交换了速度，
+然后稳稳停在原地，
+They just exchange their
+velocity and stay dead still,
+
+846
+00:45:18,710 --> 00:45:21,940
+正如所说的，
+因为它们的缓冲器很好。
+as advertised, because
+they're good bumpers.
+
+847
+00:45:21,980 --> 00:45:27,700
+现在，另一个例子是磁铁。
+Now, another example is magnets.
+
+848
+00:45:27,740 --> 00:45:30,800
+这只是换一种不同的力，
+纯粹图个好玩。
+That's just a different example
+of force, just for the fun of it.
+
+849
+00:45:30,840 --> 00:45:34,444
+这里有一对磁铁，
+放成互相排斥的方向。
+And here we have a pair of magnets,
+which are set so they repel each other.
+
+850
+00:45:35,322 --> 00:45:37,450
+所以当这个悄悄飘向另一个时，
+So when this one drifts
+quietly up to the other,
+
+851
+00:45:37,490 --> 00:45:41,127
+它会把另一个推开，
+自己纹丝不动地停在那儿等着。
+it pushes it away and stands
+perfectly still, waiting.
+
+852
+00:45:42,125 --> 00:45:46,100
+然后那个滑过去，
+毫无摩擦，绝对无摩擦。
+Then that goes down there,
+frictionless, absolutely frictionless.
+
+853
+00:45:46,140 --> 00:45:48,314
+接下来应该会再发生一次。
+And it should happen again.
+
+854
+00:45:48,354 --> 00:45:49,354
+看到了吗？
+See?
+
+855
+00:45:49,394 --> 00:45:53,990
+然后，当然，突然之间它们撞上了。
+And then, of course,
+suddenly, they collapse.
+
+856
+00:45:54,030 --> 00:45:56,650
+它们停下来了。
+They stop.
+
+857
+00:45:56,690 --> 00:46:02,580
+当然，动量守恒有很多应用，
+The conservation of momentum has
+a lot of applications, of course,
+
+858
+00:46:02,620 --> 00:46:06,520
+因为你不需要知道细节，
+就能解决大量的问题。
+because you can work out an awful lot
+of problems without knowing the details.
+
+859
+00:46:06,560 --> 00:46:11,140
+我们不需要知道火帽爆炸时
+所有气体运动的细节，
+We didn't have to know the details of
+all the gas motions of the cap explosion.
+
+860
+00:46:11,180 --> 00:46:12,950
+就能算出滑块分开时的速度，
+And yet, we could figure out the speeds at
+
+861
+00:46:13,276 --> 00:46:15,414
+举个例子来说。
+which the particles
+came apart, for example.
+
+862
+00:46:16,021 --> 00:46:18,390
+另一个很有意思的例子，
+Another example of the
+thing of interest is,
+
+863
+00:46:18,430 --> 00:46:21,330
+当然就是火箭，
+也就是所谓的火箭推进。
+of course, in the rocket,
+so-called the rocket propulsion.
+
+864
+00:46:21,370 --> 00:46:24,332
+在火箭推进中，
+你有一个大质量，也就是火箭。
+In the rocket propulsion, you
+have a big mass, the rocket.
+
+865
+00:46:25,284 --> 00:46:26,370
+然后你向后抛出一小块质量。
+And you throw out a little mass.
+
+866
+00:46:26,410 --> 00:46:28,730
+假设火箭原本是静止的。
+And I suppose this was standing still.
+
+867
+00:46:28,770 --> 00:46:32,290
+如果你以相对于火箭的极大速度 v，
+抛出一小块质量 m，
+If you throw out a little piece of
+mass, m, with a terrific velocity, v,
+
+868
+00:46:32,330 --> 00:46:35,618
+那么在抛出去之后，
+relative to the rocket, then
+after the thing is thrown out,
+
+869
+00:46:36,013 --> 00:46:37,820
+质量为大写 M 的火箭，
+then the rocket of mass capital M,
+
+870
+00:46:37,860 --> 00:46:42,343
+如果原本是静止的，
+就会获得一个微小的速度，
+if it were originally standing still,
+will be moving with a little velocity,
+
+871
+00:46:42,670 --> 00:46:47,830
+因为动量守恒，
+速度等于 v 乘以小 m 除以大 M。
+which is v times little m over capital M,
+because of the conservation of momentum.
+
+872
+00:46:47,870 --> 00:46:51,550
+只要你不断往后喷东西，
+火箭就会不断加速。
+So if you keep spitting junk out the back,
+you keep picking up speed with a rocket.
+
+873
+00:46:51,590 --> 00:46:54,140
+你根本不需要空气来借力推，等等。
+And you don't need any air
+to push against and so on.
+
+874
+00:46:54,557 --> 00:46:56,950
+因为你不是靠推空气前进，
+But you're not really carrying
+the air that you push against.
+
+875
+00:46:56,990 --> 00:46:59,114
+你是靠把物质往后扔。
+You're throwing the stuff out.
+
+876
+00:46:59,422 --> 00:47:03,040
+这会把你反推回去，
+就像开枪时的后坐力一样。
+And that throws you back like the
+recoil of a gun and so and so.
+
+877
+00:47:03,080 --> 00:47:04,346
+这个道理你们都懂。
+You know about that.
+
+878
+00:47:06,916 --> 00:47:11,540
+最后几分钟，我想谈谈在现代物理中，
+I'd like to remark in the last few minutes
+about the limitations and modifications
+
+879
+00:47:11,580 --> 00:47:15,212
+动量守恒定律的局限性和修正。
+and so on of the law of conservation
+of momentum in modern times.
+
+880
+00:47:16,249 --> 00:47:19,408
+首先是相对论带来的修正。
+First of all, the
+modifications of relativity.
+
+881
+00:47:20,500 --> 00:47:21,500
+事实证明，首先，
+It turns out, first,
+
+882
+00:47:21,540 --> 00:47:22,540
+让我先直截了当地说，
+let me say right away
+
+883
+00:47:22,580 --> 00:47:25,460
+动量守恒在今天依然成立。
+that the conservation of
+momentum is still true today.
+
+884
+00:47:25,500 --> 00:47:29,011
+不过，在具体概念的定义上
+需要做一点修改。
+However, it has to be modified a
+little bit in the definitions of thing.
+
+885
+00:47:29,754 --> 00:47:32,152
+首先，在相对论中，
+In the first place, in
+the theory of relativity,
+
+886
+00:47:32,634 --> 00:47:34,961
+结果发现，首先我们确实有
+it turns out that we do have, at first,
+
+887
+00:47:35,663 --> 00:47:40,690
+一个动量守恒定律，
+其中粒子具有质量，好吧，
+a conservation of momentum in which
+the particles have a mass, all right,
+
+888
+00:47:40,730 --> 00:47:44,640
+而且动量依然等于
+质量乘以速度。
+and the momentum is still given
+by the mass times the velocity.
+
+889
+00:47:44,680 --> 00:47:48,510
+但质量会随速度变化，
+它等于一个常数，
+But the mass changes with the
+velocity by being a constant.
+
+890
+00:47:48,550 --> 00:47:49,772
+也就是静止时测得的质量，
+The mass should measure at rest,
+
+891
+00:47:50,200 --> 00:47:53,220
+除以 1 减去
+速度平方与光速平方之比。
+divided by 1 minus the velocity
+squared over the speed of light.
+
+892
+00:47:53,260 --> 00:47:56,040
+所以如果你把这个量加起来，
+So if you add this kind of a quantity for
+
+893
+00:47:56,080 --> 00:47:58,900
+对碰撞中所有进来的和
+出去的粒子都这么算，
+all the particles in a collision
+going in and going out,
+
+894
+00:47:58,940 --> 00:48:03,320
+这里是 x、y 或 z 分量。
+this is the x, the y,
+or the z component here.
+
+895
+00:48:03,360 --> 00:48:06,395
+而这个是总速度的平方，
+也就是速率的平方。
+While this is the total
+square, the speed squared.
+
+896
+00:48:07,222 --> 00:48:08,380
+而这个是光速。
+And this is the speed of light.
+
+897
+00:48:13,967 --> 00:48:15,470
+这个量就是单个粒子的动量，
+And this quantity is the momentum of a
+
+898
+00:48:15,510 --> 00:48:18,140
+只是这里还没有开根号。
+single particle rather than
+without the square root.
+
+899
+00:48:18,799 --> 00:48:21,210
+当然，如果速度很慢，
+这一项就非常小。
+Of course, if you're going
+slowly, this is very small.
+
+900
+00:48:21,250 --> 00:48:22,250
+所以就退回到了旧公式。
+So it's the old formula.
+
+901
+00:48:23,054 --> 00:48:25,010
+这是单个粒子在 x 方向的动量。
+This is the momentum in the
+x direction of one particle.
+
+902
+00:48:25,050 --> 00:48:28,020
+把碰撞前后所有粒子的
+这个量加在一起，
+You add that together for all the
+particles before and after collision,
+
+903
+00:48:28,383 --> 00:48:29,620
+算出来两边是相等的。
+and it'll check out to be equal.
+
+904
+00:48:29,660 --> 00:48:34,020
+这么看来，我们面对的是
+一个相当简单的情况。
+So that looks like we have
+a rather simple situation.
+
+905
+00:48:34,060 --> 00:48:37,770
+你可能会问：
+那它和能量守恒一样吗？
+You say, what about like
+the conservation of energy?
+
+906
+00:48:37,810 --> 00:48:39,630
+能量会以不同形式出现。
+Energy appears in different forms.
+
+907
+00:48:39,670 --> 00:48:42,357
+我们有电能、热能等等。
+We have electrical energy,
+heat energy, and so on.
+
+908
+00:48:42,677 --> 00:48:43,820
+那我们有“热动量”吗？
+Do we have heat momentum?
+
+909
+00:48:43,860 --> 00:48:45,831
+也就是说，动量的隐藏形式。
+For instance, hidden forms of momentum.
+
+910
+00:48:46,312 --> 00:48:49,140
+答案是，对于动量而言，
+它很难被隐藏起来。
+The answer is, in the case of momentum,
+it's very hard to hide the momentum.
+
+911
+00:48:49,180 --> 00:48:53,900
+因为如果你有一个物体，
+你在它内部制造随机运动，
+Because if you have an object, and
+you make random motions inside,
+
+912
+00:48:55,083 --> 00:48:57,740
+那么速度的平方就会加起来，
+你就有了热量。
+then the squares of the velocities
+will add up, and you have heat.
+
+913
+00:48:57,780 --> 00:49:00,430
+所以能量守恒没那么显而易见。
+So the conservation of
+energy is not so obvious.
+
+914
+00:49:00,470 --> 00:49:01,470
+它变成了热。
+It's heat.
+
+915
+00:49:01,510 --> 00:49:04,260
+但如果你有一个平均速度，
+But if you have an average velocity,
+
+916
+00:49:04,300 --> 00:49:06,750
+如果你把所有 x 方向的
+速度都加起来，
+if you added all the
+velocities in the x direction,
+
+917
+00:49:06,790 --> 00:49:07,875
+而且得到了一个净结果，
+and there's a net result,
+
+918
+00:49:08,294 --> 00:49:11,540
+那就意味着往这边跑的东西
+比往那边跑的更多。
+that means more junk is moving
+this way than is moving that way.
+
+919
+00:49:11,580 --> 00:49:13,140
+整个物体都在发生漂移。
+And the whole object is drifting.
+
+920
+00:49:13,180 --> 00:49:15,750
+所以你只要看一眼，
+就能看出它有动量。
+So you can see that it has
+momentum by just looking at it.
+
+921
+00:49:15,790 --> 00:49:18,270
+内部随机运动不会损失动量，
+There's no random internal lost momentum,
+
+922
+00:49:18,310 --> 00:49:20,000
+因为你只取了其中一个分量，
+because you're just taking one component
+
+923
+00:49:20,040 --> 00:49:22,380
+只有当它整体移动时
+才会有这个动量。
+that only has momentum
+when it moves as a whole.
+
+924
+00:49:22,420 --> 00:49:26,060
+所以你能看见动量，
+它更难被隐藏起来。
+So you can see the momentum, and
+it's harder to hide the momentum.
+
+925
+00:49:26,959 --> 00:49:28,660
+话虽如此，动量还是可以隐藏。
+Nevertheless, momentum can be hidden.
+
+926
+00:49:28,700 --> 00:49:33,407
+比如，动量可以隐藏在电磁场中。
+Momentum can be hidden in the
+electromagnetic field, for example.
+
+927
+00:49:33,865 --> 00:49:37,220
+你看，其中一个性质——
+这又涉及相对论了。
+You see, one of the proper-- this is
+in the theory of relativity again.
+
+928
+00:49:37,260 --> 00:49:39,265
+如果你愿意这么说，
+这是一种相对论效应。
+It's an effect of relativity, if you wish.
+
+929
+00:49:39,731 --> 00:49:41,350
+牛顿的假设之一就是，
+One of the propositions of Newton was
+
+930
+00:49:41,390 --> 00:49:44,682
+超距相互作用是瞬时发生的。
+that the interactions at a
+distance were instantaneous.
+
+931
+00:49:45,116 --> 00:49:46,520
+结果发现事实并非如此。
+It turns out that's not the case.
+
+932
+00:49:46,560 --> 00:49:48,340
+比如在电力中，
+That in electrical forces, for instance,
+
+933
+00:49:48,380 --> 00:49:52,280
+如果你在这里突然移动一个电荷，
+它对另一个电荷的影响
+if you make a sudden motion of a charge
+here, the effects are on another charge.
+
+934
+00:49:52,320 --> 00:49:55,020
+并不会瞬时出现，
+而是会有一点延迟。
+Don't appear instantaneously,
+but there's a little delay.
+
+935
+00:49:57,180 --> 00:49:59,620
+在这种情况下，
+即使两个力是相等的，
+Under those circumstances,
+even if the forces were equal,
+
+936
+00:49:59,660 --> 00:50:02,260
+动量原本能对得上。
+the momentum would check out.
+
+937
+00:50:02,300 --> 00:50:03,930
+即便如此，如果真是那样，
+Even then, if that were the case,
+
+938
+00:50:03,970 --> 00:50:06,260
+在这段时间里还是会出问题。
+there would be a time during
+which there would be trouble.
+
+939
+00:50:06,698 --> 00:50:09,210
+因为过了一会儿，
+这边会受到一定的反作用力，
+Because for a while, this would
+have a certain reaction force,
+
+940
+00:50:09,250 --> 00:50:10,994
+比方说，它会获得一些动量。
+say, and it would pick up some momentum.
+
+941
+00:50:11,309 --> 00:50:13,140
+但另一边还没改变动量呢。
+But this hasn't changed its momentum yet.
+
+942
+00:50:13,180 --> 00:50:14,430
+这边还什么都没发生。
+Nothing's happened yet.
+
+943
+00:50:14,470 --> 00:50:17,340
+这种影响穿过这段距离
+是需要时间的，
+It takes time for the influence
+to go across this distance of it,
+
+944
+00:50:17,480 --> 00:50:19,780
+它以每秒 18.6 万英里的
+速度传播。
+which it does at 186,000 miles a second.
+
+945
+00:50:19,820 --> 00:50:25,677
+所以在这极短的时间内，
+粒子的动量是不守恒的。
+So in that tiny time, the momentum
+isn't concerned of the particles.
+
+946
+00:50:26,267 --> 00:50:28,490
+当然，等它获得了该获得的动量，
+Of course, after this picks up
+whatever it's supposed to pick up
+
+947
+00:50:28,530 --> 00:50:29,580
+一切都平静下来之后，
+and all is quieted down,
+
+948
+00:50:29,620 --> 00:50:30,620
+账就又平了。
+it will check out all right.
+
+949
+00:50:30,660 --> 00:50:32,847
+但在这个时间间隔内，
+它是不守恒的。
+But during the interval,
+it isn't concerned.
+
+950
+00:50:33,192 --> 00:50:36,580
+因此，我们的表述方式是说：
+在这个间隔内，
+And in that way, the way we represent
+that is to say that during this interval,
+
+951
+00:50:36,620 --> 00:50:38,620
+动量被隐藏起来了，
+如果你想这么说的话。
+momentum is hidden, if you want.
+
+952
+00:50:38,760 --> 00:50:40,848
+不过，我们最好换个清楚的说法。
+Well, we'd better say a
+different way, clearly.
+
+953
+00:50:41,172 --> 00:50:44,020
+除了粒子的动量 mv 之外，
+还有另一种动量。
+There is another kind of
+momentum beside particle, mv.
+
+954
+00:50:44,060 --> 00:50:46,980
+那就是电磁场中的动量，
+And that is momentum in
+the electromagnetic field,
+
+955
+00:50:47,020 --> 00:50:51,664
+电磁场本身就是动量的载体。
+which is the source of the
+electromagnetic field, momentum.
+
+956
+00:50:52,788 --> 00:50:54,160
+所以我们知道一定有这种东西。
+So we know there must be such a thing.
+
+957
+00:50:54,200 --> 00:50:56,687
+如果我们把它加到
+粒子的动量上去，
+If we add that to the
+momentum of the particles,
+
+958
+00:50:57,082 --> 00:51:00,017
+那么这个总和在任何时刻
+都是永远守恒的。
+then that thing is conserved
+at any moment all the time.
+
+959
+00:51:01,131 --> 00:51:04,830
+电磁场能拥有像动量和能量
+这样的东西，
+The fact that the electromagnetic
+field can have things like momentum
+
+960
+00:51:04,870 --> 00:51:07,137
+这一事实让场变得非常真实。
+and energy makes that field very real.
+
+961
+00:51:07,649 --> 00:51:08,980
+所以最初认为
+And so the original idea
+
+962
+00:51:09,020 --> 00:51:11,790
+粒子之间只有力的想法，
+that there's just the
+forces between particles has
+
+963
+00:51:11,830 --> 00:51:14,580
+为了更好理解，必须转变成这样：
+to be converted to understand
+it better into this,
+
+964
+00:51:14,620 --> 00:51:18,065
+一个粒子产生一个场，
+然后这个场作用在另一个粒子上。
+that a particle makes a field and
+the field acts on another particle.
+
+965
+00:51:18,472 --> 00:51:21,860
+而且场本身拥有许多
+很好的性质，比如能量、
+And the field itself has lots of
+good properties like energy content,
+
+966
+00:51:21,900 --> 00:51:24,540
+动量等等，就像粒子一样。
+momentum, and so on, just
+like particles can have.
+
+967
+00:51:25,866 --> 00:51:29,010
+再举个例子，电磁场中有波。
+To take another example, an
+electromagnetic field has waves.
+
+968
+00:51:29,050 --> 00:51:30,650
+那些波就是光。
+And those waves are light.
+
+969
+00:51:30,690 --> 00:51:35,506
+这意味着，事实证明
+光也携带着动量。
+And this means it also turns out
+that light carries momentum with it.
+
+970
+00:51:36,204 --> 00:51:38,005
+所以当光照射到物体上时，
+So when light impinges on an object,
+
+971
+00:51:38,472 --> 00:51:41,381
+它每秒钟都会传递
+一定量的动量。
+it carries in momentum a
+certain amount per second.
+
+972
+00:51:41,639 --> 00:51:42,761
+这就相当于一个力。
+That's equivalent to a force.
+
+973
+00:51:43,247 --> 00:51:44,960
+因为如果这个物体每秒钟都在
+Because if this object
+is picking up a certain
+
+974
+00:51:45,000 --> 00:51:47,540
+获得一定量的动量，
+那效果完全一样。
+amount of momentum per
+second, it's exactly the same.
+
+975
+00:51:47,580 --> 00:51:49,926
+它的动量在变化，
+就好像有个力作用在它上面。
+Its momentum is changing as
+if there's a force on it.
+
+976
+00:51:50,508 --> 00:51:53,100
+因此，光可以通过轰击物体
+来施加压力。
+And so light can exert a
+pressure by bombarding an object.
+
+977
+00:51:53,140 --> 00:51:56,130
+楼下大厅里就有这个演示实验。
+And there's a demonstration of
+that in the hall downstairs.
+
+978
+00:51:56,446 --> 00:51:59,575
+同样是由实验天才内尔制作的。
+Again, made by the
+experimental genius Neyer.
+
+979
+00:52:01,016 --> 00:52:04,200
+想让这些精密的装置
+给你们展示出来可不容易。
+It's hard to make these delicate
+things work for guys like you.
+
+980
+00:52:04,240 --> 00:52:06,188
+但他们在楼下做出来了。
+But they have made it in the down step.
+
+981
+00:52:06,839 --> 00:52:08,854
+因为光的压力实在太微弱了。
+Because the pressure is very
+small in the case of light.
+
+982
+00:52:11,757 --> 00:52:18,240
+现在，结果发现在量子力学中，
+动量又是一回事了。
+Now, it turns out in quantum mechanics
+that the momentum is a different thing.
+
+983
+00:52:18,280 --> 00:52:19,420
+它不再是 mv 了。
+It's no longer mv.
+
+984
+00:52:20,764 --> 00:52:22,040
+甚至很难确切定义
+There's no-- it's hard
+to define exactly what
+
+985
+00:52:22,080 --> 00:52:24,556
+你所说的粒子的速度
+到底是什么意思。
+you mean by the velocity of a particle.
+
+986
+00:52:25,544 --> 00:52:26,740
+它是另一回事。
+It's a different thing.
+
+987
+00:52:26,780 --> 00:52:28,010
+但动量依然存在。
+But there still is a momentum.
+
+988
+00:52:28,615 --> 00:52:30,668
+而且那个动量依然守恒。
+And there still is
+conservation of that momentum.
+
+989
+00:52:31,227 --> 00:52:33,410
+顺便满足一下你们的好奇心，
+这件不同的事是这样的。
+Just for your interest, the
+different thing that it is, is this.
+
+990
+00:52:33,450 --> 00:52:34,730
+如果粒子——
+That if the particles are--
+
+991
+00:52:35,078 --> 00:52:37,794
+当粒子被表示为粒子时，
+动量还是 mv。
+when the particles are represented
+as particles, it's still mv.
+
+992
+00:52:38,701 --> 00:52:40,620
+但当粒子被表示为波时，
+But when the particles
+are represented as waves,
+
+993
+00:52:41,495 --> 00:52:44,820
+动量是用每厘米包含的
+波数来衡量的。
+the momentum is measured by the
+number of waves per centimeter.
+
+994
+00:52:44,860 --> 00:52:47,451
+波越密集，动量就越大。
+The tighter the waves,
+the higher the momentum.
+
+995
+00:52:48,060 --> 00:52:49,170
+但在量子力学中，
+But there's still the theorem of the
+
+996
+00:52:49,210 --> 00:52:51,943
+动量守恒定理依然成立。
+conservation of momentum in
+the quantum mechanics too.
+
+997
+00:52:52,427 --> 00:52:53,790
+尽管 F = ma 已经不成立了。
+Even though f equal ma is false.
+
+998
+00:52:53,830 --> 00:52:56,090
+而且牛顿在量子力学中
+关于动量守恒的所有推导
+And all the derivations
+of Newton were wrong
+
+999
+00:52:56,130 --> 00:52:58,770
+也全都错了。
+for the conservation of
+momentum in quantum mechanics.
+
+1000
+00:52:58,810 --> 00:53:01,980
+但即便如此，
+这条定律最终还是保留了下来。
+Nevertheless, at the end, that
+particular law maintains itself.
+
+1001
+00:53:04,092 --> 00:53:08,640
+现在最后，我想再提几个
+其他的定理。
+I would like, at the end now,
+to mention a few other theorems.
+
+1002
+00:53:08,680 --> 00:53:10,990
+好让你们大概了解
+So you get some idea of how many theorems
+
+1003
+00:53:11,030 --> 00:53:14,426
+关于牛顿方程还有多少
+有趣的重要定理。
+there are about Newton's
+equations, which are of interest.
+
+1004
+00:53:15,027 --> 00:53:16,900
+所以这事我们还要讲多久呢？
+So how long are we going
+to go on with this thing?
+
+1005
+00:53:16,940 --> 00:53:18,340
+我试着想了几个。
+I tried to think of a few.
+
+1006
+00:53:18,380 --> 00:53:20,246
+下面就是我想到的。
+And these are the ones I thought of.
+
+1007
+00:53:20,665 --> 00:53:23,645
+第一，就是我们刚才
+一直在讲的动量守恒。
+First, the conservation of momentum
+that we've just been talking about.
+
+1008
+00:53:24,560 --> 00:53:29,659
+第二，叫做角动量，
+也就是旋转动量守恒。
+Second, a thing called angular momentum,
+the conservation of rotary momentum.
+
+1009
+00:53:31,331 --> 00:53:33,140
+然后，当然还有能量守恒。
+Then, of course, there's
+the conservation of energy.
+
+1010
+00:53:33,180 --> 00:53:38,740
+接下来还有个有趣的定理，
+关于质心的运动，
+And then there's an interesting theorem
+about the motion of the center of mass,
+
+1011
+00:53:38,780 --> 00:53:41,760
+这个概念我们以后再定义，
+a thing which we'll have to define later,
+
+1012
+00:53:41,800 --> 00:53:46,475
+它说明整个物体如何
+在外力的作用下运动。
+which tells how a whole object moves as
+a result of the external forces on it.
+
+1013
+00:53:48,351 --> 00:53:53,870
+然后还有关于在行驶的车中
+保持不变性的定理，
+Then there's this theorem about this
+invariance under movement in a car,
+
+1014
+00:53:53,910 --> 00:53:57,380
+我想就是伽利略相对性原理，
+这个很容易演示。
+which I assume, the Galilean relativity,
+which was easy to demonstrate.
+
+1015
+00:53:57,420 --> 00:53:58,440
+但它也是一个定理。
+But it's also a theorem.
+
+1016
+00:53:59,200 --> 00:54:00,550
+最后，还有另一个定理，
+And finally, there's another theorem,
+
+1017
+00:54:00,590 --> 00:54:03,774
+和角动量守恒关系非常密切，
+very closely related to the
+conservation of angular momentum,
+
+1018
+00:54:04,200 --> 00:54:09,034
+它说明在有外力时
+角动量如何不守恒，
+which tells how angular momentum is not
+conserved when you have external forces,
+
+1019
+00:54:09,634 --> 00:54:12,450
+扭转会产生多少角动量的增加。
+how much twists produce
+increase of angular momentum.
+
+1020
+00:54:12,490 --> 00:54:15,352
+换句话说，就是力矩和转动
+之间的关系。
+In other words, a relation
+between torques and rotations.
+
+1021
+00:54:16,108 --> 00:54:19,323
+这些就是我们接下来要讨论的
+主要定理。
+And those are the main theorems that
+we will have to discuss as we go along.
+
+1022
+00:54:29,180 --> 00:54:36,180
+好。
+So
+
+1023
+00:54:41,140 --> 00:54:42,140
+我打开
+I put
+
+1024
+00:54:42,180 --> 00:54:44,020
+气泵，这样它们就能玩起来了。
+on some air so they can play.
+
+1025
+00:54:44,060 --> 00:54:46,060
+我打开气泵，让它们动起来。
+I put on some air so they can play.
+
+1026
+00:54:46,350 --> 00:54:48,930
+它们互相
+They hit
+
+1027
+00:54:48,970 --> 00:54:54,120
+碰撞了。
+each other.
+
+1028
+00:54:54,160 --> 00:54:58,070
+你们干脆
+You might as
+
+1029
+00:54:58,110 --> 00:55:04,380
+用这些好了。
+well use these.
+
+1030
+00:55:08,620 --> 00:55:11,070
+这可
+Isn't
+
+1031
+00:55:11,110 --> 00:55:13,210
+真是
+that
+
+1032
+00:55:13,250 --> 00:55:18,140
+了不起，对吧？
+something?
+
+1033
+00:55:20,820 --> 00:55:21,820
+是的。
+Yeah.
+
+1034
+00:55:21,860 --> 00:55:24,260
+我想知道什么时候能和您聊聊，
+I was wondering if there was
+some time I could talk to
+
+1035
+00:55:24,300 --> 00:55:28,900
+给《加州理工报》写一篇
+关于大一物理课的文章。
+you to get an article about Christian
+physics for the California tech.
+
+1036
+00:55:28,940 --> 00:55:30,060
+写一篇关于什么的文章？
+Did you get an article on what?
+
+1037
+00:55:30,100 --> 00:55:33,340
+关于我们物理课的文章，
+登在《加州理工报》上。
+About our physics course
+for the California tech.
+
+1038
+00:55:33,620 --> 00:55:34,620
+哦。
+Oh.
+
+1039
+00:55:34,660 --> 00:55:37,260
+你干嘛不去烦这位老兄呢？
+Why don't you bother this fella here?
+
+1040
+00:55:37,700 --> 00:55:38,700
+好吧。
+Okay.
+
+1041
+00:55:38,740 --> 00:55:40,180
+鲍勃·莱顿。
+Bob Layton.
+
+1042
+00:55:40,220 --> 00:55:41,440
+他对这门课更了解。
+He knows more about the course.
+
+1043
+00:55:41,480 --> 00:55:42,700
+我只管讲课这一块。
+All I know is about the lecture.
+
+1044
+00:55:44,060 --> 00:55:45,060
+什么事？
+What's the problem?
+
+1045
+00:55:45,520 --> 00:55:47,140
+他想写一篇关于这门课的文章，
+He would like an article on the course,
+
+1046
+00:55:47,180 --> 00:55:49,740
+关于新的物理课，
+登在《加州理工报》上。
+on the new physics course
+for the California tech.
+
+1047
+00:55:54,380 --> 00:55:55,780
+你不想要点宣传吗？
+Don't you want any propaganda?
+
+1048
+00:55:55,820 --> 00:55:56,820
+你不想要吗？
+Don't you want any?
+
+1049
+00:55:57,740 --> 00:55:58,900
+对，刚才有人问了我一件事。
+Yes, somebody asked me something.
+
+1050
+00:55:58,940 --> 00:56:02,940
+你看完了那个关于
+迪安驱动器的材料了吗？
+Did you finish reading that
+thing on the Dean Drive?
+
+1051
+00:56:02,980 --> 00:56:03,980
+嗯。
+Yeah.
+
+1052
+00:56:04,020 --> 00:56:05,890
+嗯，看完了。哦，对了，是的。
+Yeah, I did. Oh, and I was, yes.
+
+1053
+00:56:05,930 --> 00:56:07,100
+我已经找到答案了。
+I have the answer to it.
+
+1054
+00:56:09,180 --> 00:56:10,740
+你现在可以来我办公室听我说，
+You can tell if you come to my office now
+
+1055
+00:56:10,780 --> 00:56:12,780
+或者我给你家里写封信，都行。
+or I'll write a letter to
+the house, whatever you want.
+
+1056
+00:56:13,829 --> 00:56:14,990
+当面跟你解释比较容易。
+It's easier to explain it to you.
+
+1057
+00:56:15,030 --> 00:56:16,300
+你再去解释给下一个人听，好吗？
+You can explain to the next guy, okay?
+
+1058
+00:56:20,940 --> 00:56:22,140
+哦，你待会儿还有地方要去。
+Oh, you've got to go somewhere.
+
+1059
+00:56:23,260 --> 00:56:24,590
+是啊，不过我已经想明白了。
+Yeah, I figured it out though.
+
+1060
+00:56:24,630 --> 00:56:26,700
+那东西其实挺蠢的。
+It was really quite silly.
+
+1061
+00:56:33,020 --> 00:56:36,300
+它外面有个框架，
+里面的东西在振动。
+There's an outside frame in which
+this inside thing is vibrating.
+
+1062
+00:56:37,260 --> 00:56:40,740
+然后就像《科学美国人》里
+画的那样，
+And then there's a little, as it
+pictured in the Scientific American,
+
+1063
+00:56:40,780 --> 00:56:42,600
+里面有个小螺线管，
+每次到了位置就要把它拉回来，
+there's a little solenoid
+it's supposed to pull
+
+1064
+00:56:42,640 --> 00:56:44,210
+因为负载上有力。
+the thing back every time when it gets,
+
+1065
+00:56:44,250 --> 00:56:46,180
+但实际上，
+because of the force on the load.
+
+1066
+00:56:46,220 --> 00:56:49,820
+螺线管把那东西拉回来时，
+也会把这个外框往下拉。
+But of course, the solenoid, when it pulls
+the thing back, pulls this frame down.
+
+1067
+00:56:51,020 --> 00:56:52,500
+但这一点他根本没提。
+But this is not mentioned at all.
+
+1068
+00:56:52,540 --> 00:56:54,580
+所以他在专利里说，
+So he talks about in the patents,
+
+1069
+00:56:54,620 --> 00:56:57,850
+权利要求是一个外力
+把它拉回来，
+the claim is an external
+force to drive the thing back,
+
+1070
+00:56:57,890 --> 00:57:00,220
+这倒是没错，
+因为你是从外面推的。
+which is all right, because
+you're pushing from the outside.
+
+1071
+00:57:01,080 --> 00:57:06,500
+然后在另一项权利要求里，
+他说有个固定的外框来承受力。
+Then in another claim, it says an outer
+frame fixed against which the force.
+
+1072
+00:57:06,540 --> 00:57:07,940
+但如果它是固定的，
+说明你抓着它呢。
+But if it's fixed, you're holding it.
+
+1073
+00:57:07,980 --> 00:57:13,770
+所以没有哪一项权利要求
+真说它能自己把自己抬起来。
+And so none of the claims, is there any
+really a claim that it lifts itself up.
+
+1074
+00:57:13,810 --> 00:57:16,370
+你必须把那个盒子固定住。
+But you have to hold the box fixed.
+
+1075
+00:57:16,410 --> 00:57:17,610
+而当你把盒子固定住时，
+And when you hold the box fixed,
+
+1076
+00:57:17,650 --> 00:57:19,860
+你当然就施加了所需的力。
+of course, you're applying
+the necessary forces.
+
+1077
+00:57:19,900 --> 00:57:22,910
+如果你不固定盒子，
+整个东西就会开始漂走。
+And if you don't hold the box fixed, the
+whole thing will start to drift away.
+
+1078
+00:57:22,950 --> 00:57:25,090
+因为每次螺线管一拉，
+Because each time the solenoid pulls,
+
+1079
+00:57:25,130 --> 00:57:28,260
+它在把内部零件往上拉的同时，
+也把盒子往下拉。
+it pulls the box down as well
+as pulling the inside guts up.
+
+1080
+00:57:28,300 --> 00:57:29,890
+而且尽管你可以翻来覆去地找，
+And although you can
+look and look and look,
+
+1081
+00:57:29,930 --> 00:57:31,730
+你永远找不到对此的明确说明。
+you never find a clear statement of that.
+
+1082
+00:57:31,770 --> 00:57:35,620
+搞不清他到底认为
+它能不能平衡。
+It's not clear whether he
+thinks it'll balance or not.
+
+1083
+00:57:35,660 --> 00:57:36,710
+但他从来没明说过。
+But he never said it.
+
+1084
+00:57:36,750 --> 00:57:38,740
+他也从来没说出什么
+真正错误的话。
+And he never says anything really wrong.
+
+1085
+00:57:38,780 --> 00:57:42,550
+而且当他谈到那个
+And when he talks about the freely
+
+1086
+00:57:42,590 --> 00:57:45,600
+装着转子的自由悬挂框架时，
+那倒也没错。
+suspended frame carrying the
+rotors, that's all right.
+
+1087
+00:57:45,640 --> 00:57:46,980
+那是在他的盒子里面的。
+That's inside his box.
+
+1088
+00:57:47,020 --> 00:57:49,380
+但整个装置并不是自由悬挂的。
+But the whole apparatus
+is not freely suspended.
+
+1089
+00:57:49,420 --> 00:57:55,530
+他提到了需要一个外力
+来把它拉回原位，
+He talks about an external force
+needed to bring it back into position
+
+1090
+00:57:55,570 --> 00:57:57,330
+或者是一个固定的框架，
+or a frame which is fixed,
+
+1091
+00:57:57,370 --> 00:57:59,620
+需要用它来拉回原位。
+which is needed to bring it back.
+
+1092
+00:57:59,660 --> 00:58:04,220
+而动量正是从这两处来的。
+And both of those are where
+the momentum comes from.
+
+1093
+00:58:04,260 --> 00:58:05,260
+我有个问题。
+I have a problem.
+
+1094
+00:58:05,300 --> 00:58:06,300
+谢谢。
+Thank you.
+
+1095
+00:58:12,780 --> 00:58:14,980
+天哪，t 等于 4，
+他们真是给你留了一大堆活。
+Jesus t equal four, they
+should give you a lot of work.
+
+1096
+00:58:15,020 --> 00:58:16,020
+是啊。
+Yeah.
+
+1097
+00:58:16,060 --> 00:58:20,110
+刚才你用质量相等的
+铝块和铜块时，
+When you had the aluminum and
+copper blocks of equal mass,
+
+1098
+00:58:20,150 --> 00:58:23,140
+我们自然知道它们的密度不同，
+naturally we know they
+have different densities,
+
+1099
+00:58:23,180 --> 00:58:24,330
+所以它们的大小肯定不一样。
+so they're going to be different sizes.
+
+1100
+00:58:24,370 --> 00:58:25,370
+没错。
+Right.
+
+1101
+00:58:25,410 --> 00:58:28,160
+那这是不是假设了
+And, uh, is this assuming that the faces
+
+1102
+00:58:28,200 --> 00:58:32,150
+它们在爆开时
+相邻的两个面面积相等？
+that are being next to each other
+when they're exploded or equal?
+
+1103
+00:58:32,190 --> 00:58:33,190
+不是。
+No.
+
+1104
+00:58:33,230 --> 00:58:34,510
+不是。
+No.
+
+1105
+00:58:34,550 --> 00:58:36,260
+这只取决于它们的质量相等。
+It just depends on the masses being equal.
+
+1106
+00:58:36,300 --> 00:58:38,640
+那难道不会产生不同的力吗？
+Isn't that going to be a
+different force in certain order?
+
+1107
+00:58:38,680 --> 00:58:39,680
+不会。
+No.
+
+1108
+00:58:39,720 --> 00:58:41,760
+不会。
+No.
+
+1109
+00:58:41,800 --> 00:58:45,180
+比方说，这个面很大，
+而另一个面很小。
+Suppose, for instance, that this face
+is very big and this one's very small.
+
+1110
+00:58:45,900 --> 00:58:48,290
+假设力是作用在其中一个上的压强。
+And suppose that the force
+is sort of a pressure on one.
+
+1111
+00:58:48,330 --> 00:58:50,390
+那它也只会作用在
+这么大的面积上。
+Well, it'll only apply on this area.
+
+1112
+00:58:50,430 --> 00:58:54,070
+而在另一个上面，多出来的面积
+没有受到力，因为没有接触。
+But on the other one, there's no force on
+this area because nothing's touching it.
+
+1113
+00:58:54,110 --> 00:58:55,110
+力只作用在这块接触面上。
+It's only on this area.
+
+1114
+00:58:55,300 --> 00:58:56,300
+完全一样。
+Just the same.
+
+1115
+00:58:56,340 --> 00:58:59,280
+总是完全相等的。
+It's always the same.
+
+1116
+00:58:59,320 --> 00:59:02,160
+绝对保证。
+Guaranteed.
+
+1117
+00:59:02,200 --> 00:59:04,340
+因为开头给出的证明，
+Because the proof was in
+the beginning better than
+
+1118
+00:59:04,380 --> 00:59:07,290
+比我后来关于实际反作用的
+论证还要严密。
+the arguments I made later
+about the actual reaction.
+
+1119
+00:59:07,330 --> 00:59:08,730
+但它们总是相等的。
+But that's always equal.
+
+1120
+00:59:08,770 --> 00:59:09,770
+绝对保证。
+Guaranteed.
+
+1121
+00:59:17,880 --> 00:59:19,660
+哎，我不知道写得对不对。
+Say, uh, I didn't know right.
+
+1122
+00:59:19,700 --> 00:59:22,590
+看来你没注意到我担心的地方。
+Apparently you didn't notice
+what I was worried about.
+
+1123
+00:59:22,630 --> 00:59:24,110
+在这道题里，
+In this problem here,
+
+1124
+00:59:24,150 --> 00:59:27,560
+因为你的速度值
+只在半点处有定义，
+because your velocities are only
+available at the half points,
+
+1125
+00:59:27,600 --> 00:59:28,950
+你就遇到了一点麻烦。
+you've got a certain difficulty.
+
+1126
+00:59:28,990 --> 00:59:30,140
+哦，我明白你的意思了。
+Oh, I see what you mean.
+
+1127
+00:59:30,180 --> 00:59:32,340
+我还以为你已经意识到，
+只要把 y 也取在半点处，
+But I thought you realized
+that you would straighten
+
+1128
+00:59:32,380 --> 00:59:34,930
+就能把这个困难理顺了。
+that difficulty out by giving
+the y's at the half points.
+
+1129
+00:59:34,970 --> 00:59:39,000
+你看，如果 x 取在整点，
+y 取在半点，
+You see, if the x's are given at the
+points and the y's are at the half points,
+
+1130
+00:59:39,040 --> 00:59:41,650
+那么 vx 就在半点，
+而 vy 就在整点。
+the vx's are at the half point
+and the vy's are at the points.
+
+1131
+00:59:41,690 --> 00:59:42,690
+这样一来就完全没问题了。
+And then it's all right.
+
+1132
+00:59:42,730 --> 00:59:43,730
+好吧。
+Okay.
+
+1133
+00:59:43,770 --> 00:59:44,960
+那为了正确求解，
+Well, so in order to solve it correctly,
+
+1134
+00:59:45,000 --> 00:59:48,020
+你的意思是 y 必须往下错半格。
+you mean the y must be
+taken half a notch down.
+
+1135
+00:59:48,060 --> 00:59:49,620
+这样最快也最精确。
+Most quick, most accurately.
+
+1136
+00:59:49,660 --> 00:59:51,290
+否则结果就会相当差。
+Otherwise, it'll be fairly poor.
+
+1137
+00:59:51,330 --> 00:59:52,570
+对，没错。
+Yeah, that's right.
+
+1138
+00:59:52,610 --> 00:59:53,610
+没错。
+That's right.
+
+1139
+00:59:53,650 --> 00:59:54,850
+我、我没……
+I, I, I didn't, I didn't.
+
+1140
+00:59:54,890 --> 00:59:57,020
+对，我想我刚才提到的就是这个。
+Yeah, I thought that's
+what I was mentioning.
+
+1141
+00:59:57,060 --> 00:59:59,750
+这不太好凑，
+但后来我发现你一配平就好了。
+It's hard to provide, but then I realized
+your equate and they're all right.
+
+1142
+00:59:59,790 --> 01:00:00,830
+我还以为你注意到了呢。
+And I thought you noticed that.
+
+1143
+01:00:00,870 --> 01:00:01,900
+我忘了专门说明一下。
+I forgot to say it specifically.
+
+1144
+01:00:01,940 --> 01:00:03,420
+不，我没注意到。
+No, I didn't. I didn't notice.
+
+1145
+01:00:03,460 --> 01:00:04,460
+嗯。
+Yeah.
+
+1146
+01:00:04,500 --> 01:00:05,890
+否则你就得用更精确的方法。
+Otherwise, you have to go
+by the much more accurate.
+
+1147
+01:00:05,930 --> 01:00:06,930
+我本来也是这么想的。
+So I would have.
+
+1148
+01:00:06,970 --> 01:00:09,110
+哦，你必须先做这些检查，
+才能确保
+Oh, well, you must do these
+things first in order to make sure
+
+1149
+01:00:09,150 --> 01:00:10,350
+它们……它们能行得通。
+that the, that they work.
+
+1150
+01:00:10,390 --> 01:00:11,490
+关于算术部分。对，我们没时间了。
+About the arithmetic. Yeah.
+No, we didn't have time.
+
+1151
+01:00:11,530 --> 01:00:13,020
+行，好吧。
+Yeah. All right.
+
+1152
+01:00:13,060 --> 01:00:15,740
+天哪，这动量守恒可真有趣。
+Gee, the conservation, you
+know, that's really fun.
+
+1153
+01:00:22,940 --> 01:00:24,900
+是啊，那可真是漂亮的一手。
+Yeah, that is a neat piece of that one.
+
+1154
+01:00:24,940 --> 01:00:25,940
+真可惜。
+That's too bad.
+
+1155
+01:00:31,880 --> 01:00:36,040
+这些东西的问题在于
+The trouble with these
+
+1156
+01:00:36,080 --> 01:00:42,430
+有点太刻意了，
+is there's a little artificial,
+
+1157
+01:00:42,470 --> 01:00:47,210
+这个，除非你知道，
+this, unless you know,
+
+1158
+01:00:47,250 --> 01:00:50,340
+你看，以前是这样的，
+it was a way, you see,
+
+1159
+01:00:50,380 --> 01:00:54,560
+我们当时想搞出一个二维的情况，
+what we were trying to do was to
+get a situation with two dimensions,
+
+1160
+01:00:54,600 --> 01:00:57,780
+二分之三，对、对、对、对。
+three halves, right, right, right, right.
+
+1161
+01:00:57,820 --> 01:00:59,540
+而且还能算得通。
+And which would still work out.
+
+1162
+01:00:59,580 --> 01:01:01,860
+现在哪个聪明孩子能看出
+Now a white boy is going to see
+
+1163
+01:01:01,900 --> 01:01:05,020
+这和受到指向中心的
+吸引力作用是一样的。
+that this thing is the same as being
+attracted to the center with a force.
+
+1164
+01:01:05,060 --> 01:01:06,060
+没人看得出来的。
+Nobody's going to see that.
+
+1165
+01:01:06,100 --> 01:01:07,660
+啊？没人看得出。
+Huh? Nobody's going to see.
+
+1166
+01:01:07,700 --> 01:01:08,700
+我、我知道，但我是说，
+I, I know, but I mean,
+
+1167
+01:01:08,740 --> 01:01:11,740
+要是有学生去问高年级学长，
+也许就能搞明白。
+some guy who goes to an upperclassman
+might, uh, might find that out.
+
+1168
+01:01:11,780 --> 01:01:12,780
+是啊。
+Yeah.
+
+1169
+01:01:12,820 --> 01:01:14,000
+不过，除此之外呢。
+But, uh, otherwise.
+
+1170
+01:01:14,040 --> 01:01:15,180
+好吧，那也不错。
+Okay, that's not bad.
+
+1171
+01:01:15,220 --> 01:01:16,220
+嗯。
+Yeah.
+
+1172
+01:01:21,480 --> 01:01:22,670
+你想要这些
+You want these.
+
+1173
+01:01:22,710 --> 01:01:23,820
+拿回去吧。
+Back.
+
+1174
+01:01:23,860 --> 01:01:25,780
+嘿。
+Hey.
+
+1175
+01:01:25,820 --> 01:01:28,410
+动量。
+Momentum.
+
+1176
+01:01:28,450 --> 01:01:29,450
+好吧。
+All right.
+
+1177
+01:01:29,490 --> 01:01:34,700
+动量这一讲就到这里。
+We've done momentum.
+
+1178
+01:01:36,780 --> 01:01:38,845
+X24
+X24
+
+1179
+01:01:40,140 --> 01:01:46,380
+收到。
+Roger.
+

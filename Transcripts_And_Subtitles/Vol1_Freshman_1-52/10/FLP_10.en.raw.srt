@@ -1,0 +1,2680 @@
+1
+00:00:00,000 --> 00:00:07,760
+ October 27, 1961, lecture 10.
+
+2
+00:00:07,760 --> 00:00:13,720
+ October 27, 1961, lecture 10.
+
+3
+00:00:13,720 --> 00:00:18,920
+ October 27, 1961, lecture 10, conservation of momentum.
+
+4
+00:00:18,920 --> 00:00:24,760
+ October 27, 1961, lecture 10, conservation of momentum.
+
+5
+00:00:24,760 --> 00:00:32,580
+ Clearly, there won't be any lecture Tuesday.
+
+6
+00:00:32,580 --> 00:00:40,480
+ Hey, what are the notes?
+
+7
+00:00:40,480 --> 00:00:43,060
+ The notes-- oh.
+
+8
+00:00:43,060 --> 00:00:54,740
+ Today's lecture is on the conservation
+
+9
+00:00:54,740 --> 00:00:57,260
+ of momentum.
+
+10
+00:00:57,260 --> 00:00:58,980
+ If you're given the laws of Newton,
+
+11
+00:00:58,980 --> 00:01:02,080
+ which relate the force to the acceleration,
+
+12
+00:01:02,080 --> 00:01:06,860
+ then any problem in mechanics can be solved in principle.
+
+13
+00:01:06,860 --> 00:01:08,620
+ For instance, for a few particles,
+
+14
+00:01:08,620 --> 00:01:12,080
+ you can use the numerical methods.
+
+15
+00:01:12,080 --> 00:01:15,080
+ And the computers will help.
+
+16
+00:01:15,080 --> 00:01:16,640
+ But we're going to go on in this course
+
+17
+00:01:16,640 --> 00:01:17,960
+ and study Newton's laws further.
+
+18
+00:01:17,960 --> 00:01:19,000
+ Why?
+
+19
+00:01:19,000 --> 00:01:20,860
+ Because there are a large number of problems--
+
+20
+00:01:20,860 --> 00:01:22,440
+ there are a large number of points to be made.
+
+21
+00:01:22,440 --> 00:01:23,140
+ Several reasons.
+
+22
+00:01:23,140 --> 00:01:27,340
+ First, there are exceedingly simple cases of motion in which
+
+23
+00:01:27,340 --> 00:01:29,820
+ can be analyzed not by numerical methods-- well,
+
+24
+00:01:29,820 --> 00:01:31,780
+ in addition to the numerical methods--
+
+25
+00:01:31,780 --> 00:01:33,960
+ also by direct mathematical analysis.
+
+26
+00:01:33,960 --> 00:01:35,660
+ For example, you know that a falling body
+
+27
+00:01:35,660 --> 00:01:38,920
+ falls 16 times t square feet.
+
+28
+00:01:38,920 --> 00:01:41,820
+ Although the acceleration is 32 feet per second per second,
+
+29
+00:01:41,820 --> 00:01:44,940
+ and you could figure out the motion by numerical method,
+
+30
+00:01:44,940 --> 00:01:47,980
+ it's much easier to analyze it and find the answer in general.
+
+31
+00:01:47,980 --> 00:01:52,680
+ In the same way, although we can work out the solution of a harmonic
+
+32
+00:01:52,680 --> 00:01:57,120
+ oscillator by numerical methods, it's also possible to show analytically
+
+33
+00:01:57,120 --> 00:01:58,800
+ that the answer is cosine t.
+
+34
+00:01:58,800 --> 00:02:01,600
+ And so it's rather useless to go to all that arithmetical trouble
+
+35
+00:02:01,600 --> 00:02:03,820
+ when there's another way of getting at the answer.
+
+36
+00:02:03,820 --> 00:02:07,200
+ In the same manner, the motion of one body around the sun
+
+37
+00:02:07,200 --> 00:02:10,840
+ and gravitation is a perfect ellipse.
+
+38
+00:02:10,840 --> 00:02:13,380
+ Although it's possible numerically to get point by point
+
+39
+00:02:13,380 --> 00:02:15,300
+ and see the general shape of the curve,
+
+40
+00:02:15,300 --> 00:02:18,540
+ it's nice to be able to get the exact formula too.
+
+41
+00:02:18,540 --> 00:02:21,120
+ However, there are very few problems really
+
+42
+00:02:21,120 --> 00:02:25,280
+ which can be solved exactly by analysis.
+
+43
+00:02:25,280 --> 00:02:29,180
+ And soon as, for example, the spring has a force not proportional
+
+44
+00:02:29,180 --> 00:02:31,520
+ to the displacement but more complicated,
+
+45
+00:02:31,520 --> 00:02:33,660
+ then you must go back to the numerical method.
+
+46
+00:02:33,660 --> 00:02:37,460
+ Or if there's more than one body going around the sun
+
+47
+00:02:37,460 --> 00:02:39,900
+ so that the total number of bodies is three,
+
+48
+00:02:39,900 --> 00:02:43,220
+ then analysis can't produce a simple formula for the result,
+
+49
+00:02:43,220 --> 00:02:45,200
+ and it must be done numerically.
+
+50
+00:02:45,200 --> 00:02:47,080
+ That's the famous three-body problem.
+
+51
+00:02:47,080 --> 00:02:49,500
+ Historically very interesting how long
+
+52
+00:02:49,500 --> 00:02:51,660
+ it took people to appreciate the fact
+
+53
+00:02:51,660 --> 00:02:54,420
+ that maybe the powers of mathematical analysis
+
+54
+00:02:54,420 --> 00:02:57,320
+ were limited and that you'd have to do numerical methods.
+
+55
+00:02:57,320 --> 00:02:59,420
+ Today, we do an enormous number of problems
+
+56
+00:02:59,420 --> 00:03:02,520
+ that can't be done analytically by numerical methods.
+
+57
+00:03:02,520 --> 00:03:04,120
+ And the old three-body problem which
+
+58
+00:03:04,120 --> 00:03:07,920
+ is supposed to be so difficult is passed by without even mention
+
+59
+00:03:07,920 --> 00:03:11,100
+ in exactly the manner that we indicated here in the last lecture,
+
+60
+00:03:11,100 --> 00:03:15,120
+ namely by doing enough arithmetic.
+
+61
+00:03:15,120 --> 00:03:19,700
+ But there are also other situations where we cannot--
+
+62
+00:03:19,700 --> 00:03:21,080
+ you see, either the simple problems
+
+63
+00:03:21,080 --> 00:03:23,820
+ we can do by analysis, the medium problems
+
+64
+00:03:23,820 --> 00:03:27,240
+ by numerical arithmetic methods.
+
+65
+00:03:27,240 --> 00:03:29,260
+ The very complicated problems, however,
+
+66
+00:03:29,260 --> 00:03:30,320
+ we can't do by either of the methods.
+
+67
+00:03:30,320 --> 00:03:32,020
+ A complicated problem is, for instance,
+
+68
+00:03:32,020 --> 00:03:36,340
+ the collision of two automobiles, or even the motion of a gas,
+
+69
+00:03:36,340 --> 00:03:37,960
+ because there's millions of particles,
+
+70
+00:03:37,960 --> 00:03:40,340
+ and it would be ridiculous to carry that many variables
+
+71
+00:03:40,340 --> 00:03:41,380
+ in the calculations.
+
+72
+00:03:41,380 --> 00:03:45,660
+ You can't carry that many variables as 10 to the 23rd variables.
+
+73
+00:03:45,660 --> 00:03:48,720
+ So anything like the motion of a gas, a block of iron,
+
+74
+00:03:48,720 --> 00:03:51,060
+ or the motion of the stars in a globular cluster,
+
+75
+00:03:51,060 --> 00:03:54,600
+ instead of just two or three planets around the sun,
+
+76
+00:03:54,600 --> 00:03:58,280
+ or those kind of problems we cannot do directly.
+
+77
+00:03:58,280 --> 00:04:00,620
+ So we have to do something about it.
+
+78
+00:04:00,620 --> 00:04:03,920
+ In the situations in which you can't follow details,
+
+79
+00:04:03,920 --> 00:04:06,180
+ we'll need to know some general properties, that is,
+
+80
+00:04:06,180 --> 00:04:10,380
+ general theorems, which are consequences of Newton's laws.
+
+81
+00:04:10,380 --> 00:04:12,320
+ One of these is the conservation of energy,
+
+82
+00:04:12,320 --> 00:04:14,380
+ which we've already talked about.
+
+83
+00:04:14,380 --> 00:04:16,400
+ Another is the conservation of momentum,
+
+84
+00:04:16,400 --> 00:04:20,400
+ which we're going to discuss today.
+
+85
+00:04:20,400 --> 00:04:23,640
+ In addition to that, we'll study your mechanics further, also,
+
+86
+00:04:23,640 --> 00:04:26,300
+ because there are certain patterns of motion,
+
+87
+00:04:26,300 --> 00:04:28,440
+ which are repeated in many different circumstances.
+
+88
+00:04:28,440 --> 00:04:32,100
+ So it's good to study them in one particular circumstance.
+
+89
+00:04:32,100 --> 00:04:35,880
+ For example, collisions, or different kinds of collisions,
+
+90
+00:04:35,880 --> 00:04:37,260
+ have much in common.
+
+91
+00:04:37,260 --> 00:04:39,300
+ The flow of fluids doesn't make much difference.
+
+92
+00:04:39,300 --> 00:04:42,900
+ What the flow is, the laws of the flow are similar.
+
+93
+00:04:42,900 --> 00:04:46,940
+ Other problems that we'll study are vibrations and oscillations,
+
+94
+00:04:46,940 --> 00:04:49,920
+ and particularly the peculiar phenomena of waves,
+
+95
+00:04:49,920 --> 00:04:53,200
+ mechanical waves, sound, vibrations, and rods, and so on.
+
+96
+00:04:53,640 --> 00:04:59,620
+ Well, now let's discuss the conservation of momentum.
+
+97
+00:04:59,620 --> 00:05:01,640
+ As I tried to explain, Newton's laws
+
+98
+00:05:01,640 --> 00:05:02,860
+ were the kind of program.
+
+99
+00:05:02,860 --> 00:05:05,700
+ It said, pay attention to the forces.
+
+100
+00:05:05,700 --> 00:05:08,240
+ And Newton told us two things only about the forces.
+
+101
+00:05:08,240 --> 00:05:10,160
+ In the first place, in the case of gravitation,
+
+102
+00:05:10,160 --> 00:05:12,600
+ he gave us the complete law of the force.
+
+103
+00:05:12,600 --> 00:05:14,200
+ That was fine.
+
+104
+00:05:14,200 --> 00:05:16,400
+ But in the case of the very complicated forces
+
+105
+00:05:16,400 --> 00:05:17,960
+ between the atoms, and he was not
+
+106
+00:05:17,960 --> 00:05:21,120
+ aware of the right laws for the forces between the atoms.
+
+107
+00:05:21,120 --> 00:05:22,700
+ It was very-- quite a mess.
+
+108
+00:05:22,700 --> 00:05:24,920
+ But anyway, he discovered one rule,
+
+109
+00:05:24,920 --> 00:05:30,080
+ one general property that they have, which he--
+
+110
+00:05:30,080 --> 00:05:32,760
+ which is called his third law.
+
+111
+00:05:32,760 --> 00:05:35,420
+ And that's the total knowledge that Newton had about forces,
+
+112
+00:05:35,420 --> 00:05:37,680
+ the law of gravitation, and this principle,
+
+113
+00:05:37,680 --> 00:05:39,560
+ but no other details.
+
+114
+00:05:39,560 --> 00:05:42,760
+ And this principle is action equal reaction.
+
+115
+00:05:42,760 --> 00:05:45,280
+ What is meant is something of this kind.
+
+116
+00:05:45,280 --> 00:05:47,200
+ Suppose you have two objects.
+
+117
+00:05:47,200 --> 00:05:49,420
+ Well, they don't have to be squared.
+
+118
+00:05:49,420 --> 00:05:52,640
+ And one is, say, they're particles.
+
+119
+00:05:52,640 --> 00:05:54,640
+ It's better that they're particles.
+
+120
+00:05:54,640 --> 00:05:57,340
+ Suppose that this one exerts a force on that one.
+
+121
+00:05:57,340 --> 00:06:00,480
+ It pushes it with a certain force.
+
+122
+00:06:00,480 --> 00:06:04,640
+ Then, simultaneously, this one, according to Newton's law,
+
+123
+00:06:04,640 --> 00:06:08,060
+ this one will push on this one with an equal force
+
+124
+00:06:08,060 --> 00:06:10,220
+ in the opposite direction.
+
+125
+00:06:10,220 --> 00:06:14,700
+ And furthermore, the line where these forces effectively act
+
+126
+00:06:14,700 --> 00:06:16,900
+ is the same line.
+
+127
+00:06:16,900 --> 00:06:18,860
+ If they were particles, there'd be no problem.
+
+128
+00:06:18,860 --> 00:06:20,840
+ If the particles are like this, then the forces
+
+129
+00:06:20,840 --> 00:06:24,520
+ must be this way between the two.
+
+130
+00:06:24,520 --> 00:06:26,480
+ Equal and opposite and oppositely directed
+
+131
+00:06:26,480 --> 00:06:28,600
+ on the same line.
+
+132
+00:06:28,600 --> 00:06:31,820
+ That was an hypothesis or a law that Newton proposed.
+
+133
+00:06:31,820 --> 00:06:34,160
+ And it seems to be quite accurate, but not exact.
+
+134
+00:06:34,160 --> 00:06:36,200
+ And we'll discuss the errors later.
+
+135
+00:06:36,200 --> 00:06:38,380
+ But at the moment, we'll take it to be true.
+
+136
+00:06:38,380 --> 00:06:39,840
+ That action equal reaction.
+
+137
+00:06:42,600 --> 00:06:46,140
+ Of course, when there are several objects interacting, say, three,
+
+138
+00:06:46,140 --> 00:06:48,560
+ it doesn't mean that the total force on this one
+
+139
+00:06:48,560 --> 00:06:50,240
+ is equal to the total force on that.
+
+140
+00:06:50,240 --> 00:06:53,580
+ Because this one, for instance, exerts another push this way.
+
+141
+00:06:53,580 --> 00:06:56,360
+ And the total effect is in some other direction here.
+
+142
+00:06:56,360 --> 00:06:58,700
+ While on this one, it exerts still another push.
+
+143
+00:06:58,700 --> 00:07:00,160
+ And the total response of this one
+
+144
+00:07:00,160 --> 00:07:01,700
+ is in some other direction, you see.
+
+145
+00:07:01,700 --> 00:07:04,980
+ So that they're not-- these two are not equal and opposite.
+
+146
+00:07:04,980 --> 00:07:06,640
+ But what is equal and opposite is this,
+
+147
+00:07:06,640 --> 00:07:09,320
+ that the forces on this can be resolved into parts.
+
+148
+00:07:09,320 --> 00:07:11,960
+ A piece due to this, a piece due to that.
+
+149
+00:07:11,960 --> 00:07:15,860
+ Then the piece of force on object number one
+
+150
+00:07:15,860 --> 00:07:20,860
+ produced by object number two is the same, with a minus sign,
+
+151
+00:07:20,860 --> 00:07:23,060
+ as the piece of force on object number two
+
+152
+00:07:23,060 --> 00:07:24,560
+ produced by object number one.
+
+153
+00:07:24,560 --> 00:07:25,880
+ That's the idea.
+
+154
+00:07:25,880 --> 00:07:29,680
+ Not the total forces, but the pieces from each other.
+
+155
+00:07:29,680 --> 00:07:31,220
+ Now, what does that mean?
+
+156
+00:07:31,220 --> 00:07:34,880
+ What are the one of the consequences of this?
+
+157
+00:07:34,880 --> 00:07:37,260
+ One of the interesting consequences is this.
+
+158
+00:07:37,260 --> 00:07:39,260
+ Suppose that I have first just two particles,
+
+159
+00:07:39,260 --> 00:07:42,120
+ so I understand that case better, one and two.
+
+160
+00:07:42,120 --> 00:07:43,220
+ Different masses, perhaps.
+
+161
+00:07:43,220 --> 00:07:45,800
+ Now, because the forces are equal and opposite,
+
+162
+00:07:45,800 --> 00:07:46,700
+ what does that mean?
+
+163
+00:07:46,700 --> 00:07:48,840
+ According to Newton's law, the force
+
+164
+00:07:48,840 --> 00:07:51,140
+ is the rate of change of the momentum.
+
+165
+00:07:51,140 --> 00:07:59,720
+ So we conclude that the rate of change with time of momentum of number one
+
+166
+00:07:59,720 --> 00:08:02,100
+ is equal to minus-- because the force is the other way around.
+
+167
+00:08:02,100 --> 00:08:09,180
+ The rate of change of momentum of number two.
+
+168
+00:08:09,180 --> 00:08:13,560
+ But if you want, it's exactly the same as to say the rate of change of the momentum of number--
+
+169
+00:08:13,560 --> 00:08:17,520
+ well, it's good enough.
+
+170
+00:08:17,520 --> 00:08:20,560
+ Now, if the rate of change is always the same, this is the following.
+
+171
+00:08:20,560 --> 00:08:26,560
+ That if-- that the change in the momentum of one is equal and opposite to the change in the momentum of two.
+
+172
+00:08:26,560 --> 00:08:34,020
+ That means that if you take the momentum of one plus the momentum of two and add them,
+
+173
+00:08:34,020 --> 00:08:38,800
+ and ask for the rate of change of that, you go, of course, get zero.
+
+174
+00:08:38,800 --> 00:08:47,320
+ The rate of change of the sum of these is zero due to the mutual forces, internal forces between them.
+
+175
+00:08:47,320 --> 00:08:49,940
+ There's no other forces in the problem.
+
+176
+00:08:49,940 --> 00:08:56,480
+ Then, if the rate of change is always zero, that's just another way of saying that the quantity here doesn't change.
+
+177
+00:08:56,480 --> 00:08:58,900
+ That's just a funny way of saying it.
+
+178
+00:08:58,900 --> 00:09:04,320
+ So what this says is that due to mutual interactions between two particles,
+
+179
+00:09:04,320 --> 00:09:07,120
+ the total momentum of the two particles doesn't change.
+
+180
+00:09:07,120 --> 00:09:11,660
+ That's the conservation of momentum in that particular example.
+
+181
+00:09:11,660 --> 00:09:17,200
+ So we would conclude that if we would calculate M1 V1 plus M2 V2--
+
+182
+00:09:17,200 --> 00:09:19,840
+ that's the moment-- sum of the two momenta--
+
+183
+00:09:19,840 --> 00:09:23,700
+ and there was some kind of forces, no matter how complicated, between these two,
+
+184
+00:09:23,700 --> 00:09:26,120
+ then if we measure this before the forces act,
+
+185
+00:09:26,120 --> 00:09:29,120
+ and then we get all finished measured after the forces act,
+
+186
+00:09:29,120 --> 00:09:32,340
+ the results should be equal.
+
+187
+00:09:32,340 --> 00:09:34,120
+ So that's a constant.
+
+188
+00:09:34,120 --> 00:09:40,120
+ Now, it's possible by arguing with three objects,
+
+189
+00:09:40,120 --> 00:09:45,540
+ in the more complicated circumstances, that the total momentum of all the objects stays constant.
+
+190
+00:09:45,540 --> 00:09:52,540
+ Because any increase of one due to another is compensated by a decrease of that other due to the one.
+
+191
+00:09:52,540 --> 00:09:59,540
+ And so if you take the total momentum of them all, all the internal forces will balance up.
+
+192
+00:09:59,540 --> 00:10:10,420
+ So if there are no external forces, no forces from the outside, then when there are no forces from the outside,
+
+193
+00:10:10,420 --> 00:10:15,960
+ and there are a lot of particles, the total momentum is a constant.
+
+194
+00:10:15,960 --> 00:10:25,940
+ On the other hand, it's worth saying what happens if there are forces that do not come from the mutual actions of the particles in question.
+
+195
+00:10:25,940 --> 00:10:28,760
+ Suppose we put a circle around the particles in question.
+
+196
+00:10:28,760 --> 00:10:33,880
+ If there are only mutual forces, then the total momentum of those particles in question doesn't change.
+
+197
+00:10:33,880 --> 00:10:40,000
+ On the other hand, if there are also forces coming from the outside with some other particles,
+
+198
+00:10:40,000 --> 00:10:43,100
+ it's just whether it's outside or inside, it's our own personal interest.
+
+199
+00:10:43,100 --> 00:10:45,800
+ I mean, we decide, we would like to separate the problem.
+
+200
+00:10:45,800 --> 00:10:48,220
+ These we'll call the inside, these we'll call the outside.
+
+201
+00:10:48,220 --> 00:10:53,580
+ So any force exerted by outside buoys on inside buoys, we'll call the external force.
+
+202
+00:10:53,580 --> 00:10:56,300
+ The sum of all those is the external force.
+
+203
+00:10:56,300 --> 00:11:02,300
+ Then it's possible to demonstrate, in fact, that the external force is the rate of change
+
+204
+00:11:02,300 --> 00:11:05,820
+ of the total momentum of all the particles inside.
+
+205
+00:11:08,380 --> 00:11:11,660
+ That all the mutual internal forces, no matter how complicated,
+
+206
+00:11:12,540 --> 00:11:14,780
+ don't change the total momentum inside.
+
+207
+00:11:14,780 --> 00:11:16,300
+ And that's a very useful theorem.
+
+208
+00:11:17,900 --> 00:11:20,300
+ Just to be precise so you know what we're talking about,
+
+209
+00:11:20,300 --> 00:11:26,620
+ the total momentum inside is m1 v1 plus m2 v2 plus m3 v3 and so on,
+
+210
+00:11:27,500 --> 00:11:30,140
+ where this is number one, two, three, four, and so on.
+
+211
+00:11:31,020 --> 00:11:35,900
+ To be still more precise, I mean the force has directions.
+
+212
+00:11:35,900 --> 00:11:40,380
+ I mean that the x component, the part of the force in the x direction,
+
+213
+00:11:40,380 --> 00:11:45,500
+ is the rate of change of the m times the velocity in the x direction, x, x, x.
+
+214
+00:11:45,500 --> 00:11:48,220
+ And the same with y and the same with z.
+
+215
+00:11:48,220 --> 00:11:56,140
+ This is really three equations, one for each direction, x, y, and the z.
+
+216
+00:11:56,140 --> 00:11:56,860
+ I can't draw.
+
+217
+00:11:58,380 --> 00:12:00,940
+ But this is a relationship for each component.
+
+218
+00:12:03,980 --> 00:12:08,220
+ The form in which we're going to use it today is the case where we have no external forces,
+
+219
+00:12:08,220 --> 00:12:09,980
+ and the total momentum is constant.
+
+220
+00:12:09,980 --> 00:12:12,460
+ And that was going to concentrate on that.
+
+221
+00:12:14,460 --> 00:12:19,020
+ Another interesting consequence of Newton's law, beside the conservation of momentum,
+
+222
+00:12:19,580 --> 00:12:20,140
+ is this.
+
+223
+00:12:20,140 --> 00:12:23,660
+ And we'll prove it more carefully later, but I'll just mention it now.
+
+224
+00:12:24,540 --> 00:12:31,100
+ And that is that the world will look the same if you're moving along at a uniform speed in a car,
+
+225
+00:12:31,100 --> 00:12:36,700
+ say, like a child bouncing a ball in an airplane, finds no difficulty any different than it would
+
+226
+00:12:36,700 --> 00:12:40,940
+ be to bounce the ball on the ground, even though the airplane is going at a very high speed,
+
+227
+00:12:40,940 --> 00:12:43,500
+ unless the airplane changes its speed.
+
+228
+00:12:43,500 --> 00:12:48,940
+ But if it's going along at a uniform speed in a straight line, then the laws look the same to the
+
+229
+00:12:48,940 --> 00:12:52,860
+ child as they do when the plane is standing still.
+
+230
+00:12:53,420 --> 00:12:56,540
+ This will demonstrate as a consequence of Newton's laws also.
+
+231
+00:12:57,340 --> 00:12:58,700
+ It's called the relativity.
+
+232
+00:12:59,500 --> 00:13:03,580
+ And to distinguish it from Einsteinian relativity, which is the same principle,
+
+233
+00:13:03,580 --> 00:13:08,220
+ but with the different consequences, we call it Galilean relativity.
+
+234
+00:13:08,220 --> 00:13:12,540
+ It just means old-fashioned relativity or Gala-- yes.
+
+235
+00:13:12,540 --> 00:13:18,620
+ So we suppose that there will-- now what I want to do this time here is not-- I've derived the
+
+236
+00:13:18,620 --> 00:13:23,260
+ conservation of momentum from Newton's laws, but just for the fun of it, to show you the kind of
+
+237
+00:13:23,820 --> 00:13:28,140
+ reasoning which one can use in physics under other circumstances, where, for instance,
+
+238
+00:13:28,140 --> 00:13:32,300
+ you didn't know Newton's laws, say, and you start out in a different direction.
+
+239
+00:13:32,300 --> 00:13:37,580
+ I'd like to discuss the laws of impacts and collisions, ending up, of course, with the rule about the total
+
+240
+00:13:37,580 --> 00:13:43,420
+ momentum, but from a completely different point of view, just for the fun of it, just for variety.
+
+241
+00:13:43,420 --> 00:13:48,060
+ And what I'm going to assume only is-- well, not only. There'll be a lot of tacit assumptions as we run
+
+242
+00:13:48,060 --> 00:13:52,940
+ along. But one of the things I'm going to assume is that the nature would look the same if I'd run
+
+243
+00:13:52,940 --> 00:14:00,220
+ along at a certain speed and watched it. So let's start now with our theory about collisions.
+
+244
+00:14:00,220 --> 00:14:05,180
+ First, not only do we have collisions-- we're not going to just discuss collisions in which two
+
+245
+00:14:05,180 --> 00:14:09,820
+ things come together and stick or come together and bounce apart. But the first one that we're going
+
+246
+00:14:09,820 --> 00:14:15,260
+ to take is two things are held together with, say, a spring or something, which is suddenly released,
+
+247
+00:14:15,260 --> 00:14:21,500
+ and they're blown apart. Or an explosion separates the two parts. And we'll take only motion in one
+
+248
+00:14:21,500 --> 00:14:29,100
+ direction. Now, first, we'll suppose that the two objects are exactly the same-- symmetrical, nice objects.
+
+249
+00:14:29,100 --> 00:14:34,700
+ And then we have an explosion here. After the explosion, one of the objects will be moving this way,
+
+250
+00:14:34,700 --> 00:14:39,180
+ let's say, with a velocity v. Then the first thing I think is reasonable is that the other one is moving
+
+251
+00:14:39,180 --> 00:14:45,820
+ in the other direction with the velocity v, because if the objects are the same, there's no reason to pick
+
+252
+00:14:45,820 --> 00:14:53,100
+ left or right as being preferred. So they would do something that's symmetrical. That kind of thinking is
+
+253
+00:14:53,100 --> 00:15:00,060
+ very useful in many problems. So that's why I want to illustrate these things, rather than just start from formulas.
+
+254
+00:15:00,060 --> 00:15:08,780
+ Now, so we know, first, that equal objects would have equal speeds. But now, suppose that I have two
+
+255
+00:15:08,780 --> 00:15:15,980
+ different objects of different kinds, copper and aluminum or something, and I make the two masses equal.
+
+256
+00:15:16,940 --> 00:15:23,660
+ Then if I do the experiment with two equal masses, I'm going to suppose that if the two equal masses-- if
+
+257
+00:15:23,660 --> 00:15:28,140
+ the two masses are equal, even though the objects aren't identical, the velocities are still equal.
+
+258
+00:15:30,940 --> 00:15:34,540
+ You say, but you know, you could do it backwards. You didn't have to suppose that.
+
+259
+00:15:34,540 --> 00:15:39,740
+ You could define that to mean what you mean by equal masses. Because suppose that I wanted to find out
+
+260
+00:15:39,740 --> 00:15:45,900
+ how much aluminum was the same mass as copper. So I make a little explosion here with an awful lot of
+
+261
+00:15:45,900 --> 00:15:51,500
+ aluminum-- so heavy, of course, that the copper flew out and the aluminum hardly budged. That's too much
+
+262
+00:15:51,500 --> 00:15:57,820
+ aluminum. So I take away a lot until it's just a little tiny piece. Then when I make the explosion, the aluminum
+
+263
+00:15:57,820 --> 00:16:02,860
+ goes flying this way and the copper hardly budged. That's not enough aluminum. Evidently, there's some
+
+264
+00:16:02,860 --> 00:16:09,020
+ amount in between, huh? And that amount, I keep adjusting until these things come out equal. So let's turn
+
+265
+00:16:09,020 --> 00:16:15,260
+ it around. Let's say, when the velocities are equal, I shall say the masses are equal. That's just the
+
+266
+00:16:15,260 --> 00:16:19,900
+ definition. Isn't it wonderful how we can get physical laws to be just definitions, what they call
+
+267
+00:16:19,900 --> 00:16:25,260
+ tautologies? That's just a definition. But there is some physical laws involved. And the following are the
+
+268
+00:16:25,260 --> 00:16:31,740
+ laws, if that's the definition. The first one is the following. If you discover that a piece of matter
+
+269
+00:16:31,740 --> 00:16:38,380
+ A and a piece of matter B have equal masses, and if you compare, let's say A was the copper, a third
+
+270
+00:16:38,380 --> 00:16:42,540
+ thing, a piece of gold to the copper, and make sure that its mass is equal to the copper in the same
+
+271
+00:16:42,540 --> 00:16:49,660
+ manner. And now, if you make the experiment between the aluminum and the gold, you'll find that those are
+
+272
+00:16:49,660 --> 00:16:57,660
+ equal. That's a consequence. So when we say two masses are equal, and then go on and say,
+
+273
+00:16:57,660 --> 00:17:02,380
+ if two masses are equal to each other, they're equal, and so on, so on. This way, I forget how you say
+
+274
+00:17:02,380 --> 00:17:08,460
+ this. If two things are equal in pair, I don't know. Anyway, this. Then they're equal to each other.
+
+275
+00:17:08,460 --> 00:17:13,900
+ That's already a law. So you see how quickly we start to imply things if we're careless. It's not just the
+
+276
+00:17:13,900 --> 00:17:18,300
+ definition to say the masses are equal when the velocities are equal, because to be able to say
+
+277
+00:17:18,300 --> 00:17:24,220
+ the masses are equal is to imply the laws of equality, which makes a prediction about an experiment.
+
+278
+00:17:24,220 --> 00:17:29,740
+ So be very careful. It's not just definitions. The second proposition is this. Suppose that A and B
+
+279
+00:17:29,740 --> 00:17:34,940
+ are found to be equal by doing the experiment with one size explosion and giving a certain velocity.
+
+280
+00:17:35,660 --> 00:17:41,500
+ If we use the stronger explosion, will it be true or will it not be true that the velocities are equal?
+
+281
+00:17:41,500 --> 00:17:45,980
+ Experimentally, it will be true. In other words, if two things have equal masses as measured
+
+282
+00:17:46,620 --> 00:17:50,380
+ by equal velocities at one velocity, they'll have equal masses at another velocity.
+
+283
+00:17:50,940 --> 00:17:55,500
+ So you see, there are laws of physics involved already, and it's not just a question of definitions.
+
+284
+00:17:57,980 --> 00:18:02,940
+ Also going-- so I'm going to suppose that this is true, that equal masses have opposite velocities equal
+
+285
+00:18:02,940 --> 00:18:09,980
+ velocity when an explosion. I'm also going to suppose that the opposite happens, that if the two-- first of all,
+
+286
+00:18:09,980 --> 00:18:17,900
+ of two equal objects, two identical objects, were to come together with equal velocities in opposite directions
+
+287
+00:18:17,900 --> 00:18:26,860
+ and stick by some kind of glue, then which way will they be moving after the collision?
+
+288
+00:18:26,860 --> 00:18:31,260
+ Well, it was nice and symmetrical. You don't prefer right for left. So I will say they stand still.
+
+289
+00:18:32,940 --> 00:18:39,660
+ So I'm also going to suppose-- and it turns out experimentally true-- that two objects-- any two
+
+290
+00:18:39,660 --> 00:18:44,780
+ objects of equal mass, if this mass is the same as that mass, even if the objects are made of different
+
+291
+00:18:44,780 --> 00:18:51,420
+ materials, and if they're coming at the same velocity at each other-- that means they're coming opposite,
+
+292
+00:18:51,420 --> 00:18:55,100
+ you know, that after they collide and stick, they will not be moving.
+
+293
+00:19:00,700 --> 00:19:03,180
+ So that's something to see.
+
+294
+00:19:04,780 --> 00:19:09,980
+ Well, that much I can check experimentally. First, that if I take two objects of equal mass,
+
+295
+00:19:11,020 --> 00:19:17,740
+ they will have the same velocity. When the explosion occurs, it separates them. And second, if two objects
+
+296
+00:19:17,740 --> 00:19:24,460
+ coming together with the same velocity hit, they'll stick together and stop. And this we'll do on this
+
+297
+00:19:24,460 --> 00:19:29,340
+ marvelous invention, which gets rid of friction, the thing which bothered Galileo all the time. You can do
+
+298
+00:19:29,340 --> 00:19:39,260
+ experiments by sliding things because they don't slide. But by adding a magic touch, we just get rid of friction.
+
+299
+00:19:39,820 --> 00:19:46,700
+ Then the object will slide without any difficulty at heart forever, you see, at a constant velocity,
+
+300
+00:19:46,700 --> 00:19:55,740
+ as advertised by Galileo. Now, this thing works by there being air coming out in this trough here,
+
+301
+00:19:55,740 --> 00:20:01,820
+ which supports-- so this is supported on air all the time. Air has got very low friction. So there's only
+
+302
+00:20:01,820 --> 00:20:07,980
+ a very small amount of friction. And we've got down to practically a constant velocity when there's no
+
+303
+00:20:07,980 --> 00:20:13,420
+ force. This was invented by Mr. Nayer. And it's a wonderful device because we can check all these laws
+
+304
+00:20:13,980 --> 00:20:19,580
+ because we can disregard friction, which is the most important thing. Now, what I have here is another
+
+305
+00:20:19,580 --> 00:20:24,460
+ mass, which has been measured carefully to be the same weight-- or mass, rather. The weight was measured,
+
+306
+00:20:24,460 --> 00:20:30,620
+ really. But you know that that's the same mass. And we have a cap that's supposed to explode and which
+
+307
+00:20:30,620 --> 00:20:37,740
+ explodes about 50 percent of the time. Which-- so we'll have to try a few times. And we put this other
+
+308
+00:20:37,740 --> 00:20:43,900
+ one in here. Combine the two. So. So there'll be an explosion. I'll start them at the center, which this
+
+309
+00:20:43,900 --> 00:20:51,740
+ thing is marked. You can believe me that I measured the center. Let me check. See, that comes pretty close. And then,
+
+310
+00:20:51,740 --> 00:20:57,900
+ if you measure on the other side, it comes pretty close, too. So. We'll start them at the center with an
+
+311
+00:20:57,900 --> 00:21:03,100
+ explosion. Now, what should happen? If the velocities are equal, the first thing that happens is when they
+
+312
+00:21:03,100 --> 00:21:09,020
+ fly apart, they should come down to the ends at the same time. So if you're all very quiet at the moment,
+
+313
+00:21:09,020 --> 00:21:15,180
+ you'll hear click-click very close together. Maybe so close that you can't tell. It depends on how lucky we are.
+
+314
+00:21:15,660 --> 00:21:19,420
+ Meaning that they do arrive at the end at the same time. On the other hand, they're going to bounce back.
+
+315
+00:21:20,300 --> 00:21:26,060
+ And the springs have been made almost as equal as we can, so that they bounce back again, presumably,
+
+316
+00:21:26,060 --> 00:21:29,260
+ with practically the same velocity. I mean, opposite velocities.
+
+317
+00:21:29,980 --> 00:21:34,700
+ So then, when they keep on going, there'll be a second part of the experiment in which we check this.
+
+318
+00:21:34,700 --> 00:21:39,020
+ You see, the first part, where they go apart and you hear the clicks at the same time,
+
+319
+00:21:39,020 --> 00:21:41,820
+ we'll check that the velocities are equal. But then, when they're coming back,
+
+320
+00:21:43,020 --> 00:21:48,140
+ you'll see that the two with equal velocities will come together and stop, because this thing
+
+321
+00:21:48,140 --> 00:21:53,980
+ should stop. And to stop is a pretty delicate business with this device, you see. It's a good test.
+
+322
+00:21:53,980 --> 00:21:58,700
+ So when they come together, they should jam together and get stuck and stop. So that's the second thing
+
+323
+00:21:58,700 --> 00:22:05,820
+ to look at. So let's see how well that works. At first, of course, it must be that the cap goes off,
+
+324
+00:22:05,820 --> 00:22:15,340
+ which is the hardest part of this. Yeah, I'll center it. How's that? Does that satisfy you? It isn't? Okay.
+
+325
+00:22:17,500 --> 00:22:23,420
+ The cap didn't go off. That's one. I have to try two, according to the statistics.
+
+326
+00:22:23,980 --> 00:22:51,660
+ Yeah, the cap's got glue on the back, so it stays on. All right. The explosion will not make a loud
+
+327
+00:22:51,660 --> 00:22:59,260
+ noise, so don't get worried. All right. We try it again.
+
+328
+00:23:03,820 --> 00:23:09,660
+ That's bad luck again. That's against the rules. It should happen only one out of two.
+
+329
+00:23:18,860 --> 00:23:23,260
+ I haven't given demonstration lectures before, but people who have tell me that it's all right if it
+
+330
+00:23:23,260 --> 00:23:27,340
+ doesn't work. The students are delighted with the excitement of it, so you can be
+
+331
+00:23:30,300 --> 00:23:35,660
+ delighted with the excitement. If this one doesn't work, I'm going to ask for assistance from the
+
+332
+00:23:35,660 --> 00:23:42,300
+ audience. Professor Layton is the only guy who knows how to put the caps on, so they go off.
+
+333
+00:23:42,940 --> 00:23:51,820
+ Oh, hear the clicks? Well, it came very close. It should have stuck together. It's too bad, but it came
+
+334
+00:23:51,820 --> 00:23:56,940
+ very close to sticking together here. I'm sorry it didn't stick. That didn't work either.
+
+335
+00:23:59,980 --> 00:24:05,980
+ I'll try it once more and see if we can make it stick.
+
+336
+00:24:13,260 --> 00:24:23,740
+ Now listen, this time quiet. You see, you hear the clicks. Ah, not so good. Well, it's taking us too
+
+337
+00:24:23,740 --> 00:24:28,300
+ much time, so we'll leave it in that condition. When, if they do it right, you want to see it? All right.
+
+338
+00:24:31,580 --> 00:24:36,620
+ All right. You start it. Here, put the cap on while I tell you something else, you see.
+
+339
+00:24:38,380 --> 00:24:44,620
+ Now, the next thing that we would like to figure out is what happens when not such a simple circumstance
+
+340
+00:24:44,620 --> 00:24:49,340
+ where we have a collision where they're equal and opposite, and it stops. Suppose that we would like
+
+341
+00:24:49,340 --> 00:24:59,740
+ to ask this question. We have two equal masses. One is moving with velocity v. The other is standing still
+
+342
+00:24:59,740 --> 00:25:08,940
+ with velocity 0, and they collide and stick. What's going to happen? It's going to be a mass 2m altogether
+
+343
+00:25:08,940 --> 00:25:14,300
+ when we're finished, and it's going to be drifting with an unknown speed. What speed? That is the problem.
+
+344
+00:25:16,140 --> 00:25:22,540
+ Now, to find the answer to this, we make the following argument. This is where we use this argument,
+
+345
+00:25:22,540 --> 00:25:29,420
+ that if you ride along in a car, it should look the same. Yeah. All right. We're going to try it again now.
+
+346
+00:25:29,740 --> 00:25:46,940
+ Thank you. Thank you. I think I'll let you do the next one, too.
+
+347
+00:25:46,940 --> 00:25:58,140
+ Suppose we want to figure out what this is. We'll make the assumption that if we ride along in a car,
+
+348
+00:25:58,700 --> 00:26:03,500
+ we'll get the same-- the physics will look the same as if we're standing still,
+
+349
+00:26:03,500 --> 00:26:05,900
+ and that'll give us a way of finding the answer here.
+
+350
+00:26:09,100 --> 00:26:13,900
+ The best way to argue with it is this one. Suppose that we started with the knowledge that one's coming in
+
+351
+00:26:13,900 --> 00:26:19,740
+ equal directions, in equal and opposite directions, reach with a velocity v, will stop dead.
+
+352
+00:26:21,820 --> 00:26:27,340
+ Now, suppose that while this happens, I am riding by here in an automobile, see?
+
+353
+00:26:28,380 --> 00:26:33,740
+ That's me watching. And I'm going along here at a velocity v while all this happens.
+
+354
+00:26:34,300 --> 00:26:38,460
+ Then what does it look like? Since I'm riding along with one of the two weights,
+
+355
+00:26:39,100 --> 00:26:44,940
+ which are coming together, and I'm riding along with one, this one here looks to me to have velocity zero.
+
+356
+00:26:45,980 --> 00:26:53,820
+ The other one looks to me to have velocity 2v. And finally, the one that stopped will seem to be passing
+
+357
+00:26:53,820 --> 00:27:02,700
+ me with velocity v. We therefore conclude that if this is 2v, this will be v. You see? Because if we pass this
+
+358
+00:27:02,700 --> 00:27:09,820
+ thing moving along here at velocity v, we simply subtract v or add v to every velocity. Adding it to this
+
+359
+00:27:09,820 --> 00:27:16,940
+ negative one gives zero. Adding it to this one gives 2v. And adding it to zero gives v. So you see
+
+360
+00:27:16,940 --> 00:27:25,260
+ that an object of speed 2v hitting one of speed zero will end up with speed v. And so, of course, you can
+
+361
+00:27:25,260 --> 00:27:32,460
+ use for 2v v. That is to say, mathematically, it's exactly the same as if we say that an object of
+
+362
+00:27:32,460 --> 00:27:38,060
+ velocity v hitting one at speed zero will produce a collision in which the final object will move
+
+363
+00:27:38,060 --> 00:27:44,380
+ with v over 2. Notice that if I multiply the mass times the velocity beforehand and add them together,
+
+364
+00:27:44,380 --> 00:27:50,620
+ mv plus zero, I get the same answers if I multiply the mass times the velocity of everything afterwards,
+
+365
+00:27:50,620 --> 00:27:59,580
+ it's 2m times v over 2. So that tells us what happens when one of velocity v hits one standing still.
+
+366
+00:27:59,580 --> 00:28:07,020
+ Now, in exactly the same manner, you can figure out what happens when any two velocities hit each other.
+
+367
+00:28:07,020 --> 00:28:13,180
+ Let's have a little more complicated problem. Suppose that I have one of velocity v1 and another of
+
+368
+00:28:13,180 --> 00:28:21,260
+ velocity v2 of equal masses, for instance. And they're going both this way, but of course,
+
+369
+00:28:21,260 --> 00:28:26,060
+ they hope that v1 is bigger than v2 or they won't hit. But if it's the other way around, put this one in the back.
+
+370
+00:28:28,940 --> 00:28:34,620
+ Now, what happens after the collision? When after the collision, they're going to be a mass 2m,
+
+371
+00:28:35,660 --> 00:28:42,300
+ and they're going to have some unknown speed. How do you figure it out? Same game. Ride by in an automobile
+
+372
+00:28:42,300 --> 00:28:48,620
+ with velocity v2. Oh, the other way. Ride along with it, velocity v2. Then what does it look like? Well,
+
+373
+00:28:48,620 --> 00:28:55,820
+ it looks like this one's at rest. It looks like this one has v1 minus v2. So we get a case that we had
+
+374
+00:28:55,820 --> 00:29:03,900
+ before. So the 2m, when it's all finished, will have v1 minus v2 over 2. But that's past the car.
+
+375
+00:29:06,060 --> 00:29:15,180
+ What is the actual speed on the ground? It is v1 minus v2 over 2 plus v2, which is v1 plus v2 over 2.
+
+376
+00:29:16,860 --> 00:29:22,140
+ That's the answer to that case. So you see, with using this principle, we can do any kind of collision
+
+377
+00:29:22,140 --> 00:29:27,340
+ in which two of equal mass hit each other. In fact, although I've only worked in one dimension,
+
+378
+00:29:27,340 --> 00:29:31,340
+ you can find out an awful lot about what happens by imagining that while this is happening,
+
+379
+00:29:31,340 --> 00:29:36,460
+ you're riding by in a car in some obscure direction like that, and then get much more complicated
+
+380
+00:29:36,460 --> 00:29:41,820
+ collisions. But we won't go into that. The principle is the same, but the details begin complicated.
+
+381
+00:29:46,300 --> 00:29:56,860
+ Now, the next problem that I want to work out is what happens if I have two different masses now,
+
+382
+00:29:57,580 --> 00:30:05,500
+ and I'm going to take a mass m and a mass 2m, and I have an explosion here. What will happen then?
+
+383
+00:30:06,620 --> 00:30:11,500
+ We'll suppose that as a result of the explosion, this goes out at velocity v. But with what velocity
+
+384
+00:30:11,500 --> 00:30:19,500
+ does that go out at? Let's take a special case that this particular object of mass 2v was made of two
+
+385
+00:30:19,500 --> 00:30:25,580
+ pieces which were very close together. And the moment that this piece start to move, they get stuck.
+
+386
+00:30:27,260 --> 00:30:35,820
+ So in the first instant after the explosion, this has zero speed and this has speed v. Then a moment
+
+387
+00:30:35,820 --> 00:30:45,340
+ after that, these two get together and get stuck. So this thing is a mass 2m. What speed? Case 75 over
+
+388
+00:30:45,340 --> 00:30:51,820
+ here, huh? We've already worked it out. It's v over 2. So this ends up with a velocity v over 2. Theorem,
+
+389
+00:30:51,820 --> 00:30:58,060
+ therefore, is that if we have a mass m and a mass 2m, then this will go off with a velocity v,
+
+390
+00:30:58,060 --> 00:31:04,460
+ and this will go off with velocity v over 2 if they get stuck together. Well, we'd like to try that one.
+
+391
+00:31:06,060 --> 00:31:12,380
+ In order to try that one, we have a little technical problem because we have to in this explosion--
+
+392
+00:31:15,340 --> 00:31:18,860
+ Oh, excuse me. I'm not going to try that one. I went a little bit ahead of myself
+
+393
+00:31:19,820 --> 00:31:22,460
+ by demonstrations. I should try this one first.
+
+394
+00:31:25,180 --> 00:31:31,020
+ I want to try that one first. Where one is moving with velocity v, and the other is standing still,
+
+395
+00:31:31,020 --> 00:31:34,940
+ and they get stuck together. That's what I wanted to try. And they're equal in mass.
+
+396
+00:31:36,620 --> 00:31:42,140
+ But to try this is a technical problem in the demonstration. Because in order to notice that
+
+397
+00:31:42,140 --> 00:31:48,140
+ one velocity is twice the other requires a certain amount of-- you can measure it or do something like
+
+398
+00:31:48,140 --> 00:31:53,900
+ that. But the technical way that we're going to do it is the following. We're going to first explode to
+
+399
+00:31:55,180 --> 00:32:01,500
+ like this. And then we're going to put a third one over here with a real space between them. Now,
+
+400
+00:32:01,500 --> 00:32:07,660
+ after this, these are going to all be equal. This one is uninteresting to us. It's merely a velocity
+
+401
+00:32:07,660 --> 00:32:15,420
+ measurer or keeper-tracker-over. Because after this explosion here, this has a velocity-- we already
+
+402
+00:32:15,420 --> 00:32:20,700
+ know this has a velocity v in this direction-- and this has minus v in that direction. So we forget about
+
+403
+00:32:20,700 --> 00:32:26,540
+ this one now. It's only there to keep track of the velocity for us while we wait for the explosion--
+
+404
+00:32:26,540 --> 00:32:32,540
+ for the collision. Then these two here are the collision that we want to look at. And we want to
+
+405
+00:32:32,540 --> 00:32:37,900
+ find out which, if, whether-- if, which, and whether-- when they get stuck together,
+
+406
+00:32:39,580 --> 00:32:46,940
+ the velocity will be v over 2. And so what we've got arranged here is the following. First,
+
+407
+00:32:47,980 --> 00:32:57,100
+ I'll let you do this one, too. First is the original explosion with this object only to measure velocity
+
+408
+00:32:57,100 --> 00:33:03,100
+ and not being interesting otherwise. It makes sure it keeps track of the velocity that that one had.
+
+409
+00:33:04,380 --> 00:33:07,660
+ Then this one has the same velocity as this. This one goes over and hits this.
+
+410
+00:33:08,860 --> 00:33:13,260
+ And then the velocity of the pair of them-- they'll stick together, hopefully-- and the pair of them will
+
+411
+00:33:13,260 --> 00:33:20,620
+ move along at a velocity half as great as this had. And therefore, half as great as this has.
+
+412
+00:33:22,300 --> 00:33:26,780
+ So we would like to verify that if this explodes and this gets stuck on here,
+
+413
+00:33:26,780 --> 00:33:31,180
+ that this one drifts down here at half the speed that this one goes toward there.
+
+414
+00:33:31,820 --> 00:33:37,660
+ Therefore, we have arranged that the-- thank you, sir-- that we have arranged that the distance that this one has
+
+415
+00:33:37,660 --> 00:33:45,180
+ to move to hit the bumper at the end is equal to one half of the distance that this one has to move
+
+416
+00:33:45,740 --> 00:33:51,180
+ to meet the bumper down there. So within the accuracy that I'm meeting bumpers,
+
+417
+00:33:51,180 --> 00:33:55,580
+ it should be set so it's half to one. So if the two hit the bumpers at the same time,
+
+418
+00:33:55,580 --> 00:34:00,860
+ you'll hear the clicks at the same time. And that-- because if we set it up that this distance is half of that,
+
+419
+00:34:00,860 --> 00:34:06,700
+ we'll check that the velocity of this pair is half of the velocity of that, which is the velocity of this. Sir?
+
+420
+00:34:06,700 --> 00:34:10,300
+ They won't come back to the same point because there'll be problems.
+
+421
+00:34:10,300 --> 00:34:14,620
+ Well, that's all right. We don't worry about coming back. We just listen to the clicks.
+
+422
+00:34:20,300 --> 00:34:31,260
+ Pretty good. So that checks this. And now I got my lecture in the wrong order. After I did this,
+
+423
+00:34:31,260 --> 00:34:37,100
+ I was supposed to make this argument, which is now even clearer because this is practically
+
+424
+00:34:37,100 --> 00:34:43,100
+ the experiment that we did. So this tells us that when we have an explosion between m and 2m,
+
+425
+00:34:43,100 --> 00:34:54,860
+ one goes at v and one goes at v over 2. Now, the next question might be this. You see,
+
+426
+00:34:54,860 --> 00:35:00,860
+ your question is, can you figure out-- see how good you are, you see? Can we figure out if this one--
+
+427
+00:35:01,900 --> 00:35:06,940
+ well, first of all, if this is moving this way with velocity v and this is moving this way with
+
+428
+00:35:06,940 --> 00:35:15,340
+ velocity v over 2, we'll suppose that they'll stick. If they stick, they'll stop. So that tells us this,
+
+429
+00:35:15,340 --> 00:35:22,620
+ that a mass 3m would be 0 if these two. So we have this rule also. Okay? Now what I would like to see,
+
+430
+00:35:22,620 --> 00:35:29,740
+ if you can figure out, is what would happen if a mass m were to be moving with velocity v, say,
+
+431
+00:35:29,740 --> 00:35:36,780
+ and hit another mass 2m at rest. How do you do those? It's always very easy. If you want
+
+432
+00:35:36,780 --> 00:35:43,180
+ mass 2m at rest, then you simply watch this collision here, which we've just worked out,
+
+433
+00:35:43,180 --> 00:35:47,820
+ in a car, moving this way-- it's getting boring, Edouard-- with a velocity v over 2.
+
+434
+00:35:49,100 --> 00:35:54,780
+ So looked at, in a car with velocity v over 2, the velocities are as follows. This one is v plus v
+
+435
+00:35:54,780 --> 00:36:05,500
+ over 2, which is 3v over 2. This one is v over 2 minus v over 2, which is 0, as desired, as desired. This one,
+
+436
+00:36:05,500 --> 00:36:11,820
+ which was 0 before, is now going to look like it's passing us at v over 2. And thus, we have the answer.
+
+437
+00:36:12,860 --> 00:36:17,900
+ I mean, just the ratio is 3 to 1. If you change the definition of v to v is equal to 2/3 of u,
+
+438
+00:36:19,100 --> 00:36:25,740
+ then this would be u, and this would be 1/3 u, which means that if an object comes with mass m and
+
+439
+00:36:25,740 --> 00:36:32,220
+ collides with a stationary one of mass 2m, then the whole thing goes off stuck together with a velocity
+
+440
+00:36:32,220 --> 00:36:39,420
+ 1/3 as much. And the general rule, again, is that if you multiply the masses by the velocities,
+
+441
+00:36:39,420 --> 00:36:47,500
+ m mu plus 0 equals 3m times 1/3 u. So it's always working out. And that's how we see we're gradually
+
+442
+00:36:47,500 --> 00:36:52,620
+ building up the theorem of the conservation of momentum piece by piece. Well, that's all right,
+
+443
+00:36:52,620 --> 00:36:56,700
+ but you still got 1 against 2, 1 against 3. What about 2 against 3?
+
+444
+00:36:59,180 --> 00:37:04,140
+ Well, consider the following object, that the mass 2 is built of 2 parts, each of mass m,
+
+445
+00:37:04,140 --> 00:37:11,420
+ which will later stick together. That the object of size 3 is built of 3 parts, which will later stick
+
+446
+00:37:11,420 --> 00:37:22,060
+ together. Now, there's very infinitesimal separations along these lines. Now, a moment after the explosion,
+
+447
+00:37:22,060 --> 00:37:27,980
+ these two masses were equal. So this has velocity v, and this has velocity v, this has 0, this has 0,
+
+448
+00:37:27,980 --> 00:37:36,620
+ this has 0. Now, look at this piece here. These two, this is moving velocity v, hits one of mass,
+
+449
+00:37:36,620 --> 00:37:42,780
+ a standing still. We work that out. The whole thing will stick together, and we'll go at velocity v over
+
+450
+00:37:42,780 --> 00:37:51,100
+ 2. What about this one? Here's a mass m hitting mass 2m. That's a case that we worked out over there. See?
+
+451
+00:37:51,100 --> 00:37:57,260
+ So that this one will go at velocity v over 3, and the mass will be 3m, and the velocity will be minus.
+
+452
+00:37:57,260 --> 00:38:02,540
+ It's going in the other direction. Well, one's minus. This one's minus this time. So you'll notice that
+
+453
+00:38:02,540 --> 00:38:12,620
+ 2m times v checks again. Now, you could say, well, what would happen if I had a more general case? Suppose
+
+454
+00:38:12,620 --> 00:38:25,180
+ that I have 2m moving at velocity v1 and 3m moving at velocity v2. They get stuck together and make 5m
+
+455
+00:38:25,180 --> 00:38:35,980
+ all together. And at what speed? Unknown. U is unknown. Well, we already know that if they happen to be
+
+456
+00:38:35,980 --> 00:38:43,020
+ coming at minus v over 3 and plus v over 2, they would go to 0 speed. So if we'll watch this in a car
+
+457
+00:38:44,060 --> 00:38:53,660
+ moving at speed u, then this should be 1/3 the speed of that. But in a car at speed u, the unknown,
+
+458
+00:38:54,300 --> 00:39:00,300
+ the speed of that is v2 minus u. The speed of that is v1 minus u.
+
+459
+00:39:03,900 --> 00:39:12,620
+ Well, the ratio of these ought to be as 2 is to 3, according to make the collision to be the one that
+
+460
+00:39:12,620 --> 00:39:18,780
+ stops as it should, for this is standing still. And so you can solve for u. And the result is that u is
+
+461
+00:39:18,780 --> 00:39:29,260
+ 2v1 plus 3v2, I hope. Yeah. Over 5. That's u. And therefore, the answer is if the two objects of
+
+462
+00:39:29,260 --> 00:39:35,820
+ velocity v1 of mass 2m, v2 of mass 3m makes an object of velocity 5, it'll have this speed. And again,
+
+463
+00:39:35,820 --> 00:39:41,100
+ you see it'll check out that the mass of the first times the velocity plus the mass of the second times
+
+464
+00:39:41,100 --> 00:39:48,780
+ its velocity will be equal to the total mass of the final object times its velocity, the final velocity
+
+465
+00:39:48,780 --> 00:39:54,140
+ altogether of the whole thing, which is an example then of the conservation of momentum.
+
+466
+00:39:55,580 --> 00:39:59,180
+ Now, we've sort of demonstrated the law. Of course, you can do it-- we've done it for
+
+467
+00:39:59,180 --> 00:40:05,820
+ any rational ratio. And every reasonable ratio is exceedingly close to a rational ratio. So it's
+
+468
+00:40:05,820 --> 00:40:14,860
+ every ratio. Now, we have a couple of-- we have these explosions-- these cases that we've been doing
+
+469
+00:40:14,860 --> 00:40:20,460
+ here are very simple. They're either cases where it hits together and sticks or cases where it's stuck
+
+470
+00:40:20,460 --> 00:40:28,300
+ together and explodes. There are situations in which it doesn't stick. And you saw one there accidentally.
+
+471
+00:40:29,100 --> 00:40:34,300
+ And in the circumstance like that, we might have, for instance, two equal masses coming together with equal
+
+472
+00:40:34,300 --> 00:40:41,260
+ velocities. Then what will happen if it doesn't stick? Well, it comes together. And at a moment when
+
+473
+00:40:41,260 --> 00:40:53,740
+ they're stuck together, it looks something like this. That's exaggerated, but that's true. At the moment of
+
+474
+00:40:53,740 --> 00:40:59,020
+ collision, only the front parts have gotten squashed up, and there's a lot of energy stored in this thing.
+
+475
+00:40:59,020 --> 00:41:03,980
+ Energy stored? Yeah. You know, there's a kinetic energy here and here beginning, but the moment that
+
+476
+00:41:03,980 --> 00:41:08,540
+ they're stuck together where the velocity is zero, the energy is zero, the kinetic energy. So there's
+
+477
+00:41:08,540 --> 00:41:16,380
+ energy lost. Now what happens is that this confined condition is like another source of energy, like an
+
+478
+00:41:16,380 --> 00:41:23,660
+ explosion. So immediately thereafter, there could be a kind of explosion in which they fly apart again. But we already know
+
+479
+00:41:23,660 --> 00:41:30,060
+ that case, they fly apart again with an equal velocity, not the same as they were before, because all the
+
+480
+00:41:30,060 --> 00:41:35,900
+ energy in general is not available for the explosion. Depends on the circumstance. If it's putty, none of it is.
+
+481
+00:41:35,900 --> 00:41:41,820
+ But if it's a piece of gunk, usually some of it is. What happens to the rest of it is that this thing is still
+
+482
+00:41:41,820 --> 00:41:48,220
+ shaking in here inside. I mean, the thing is vibrating and shaking, and it's hot, hot and vibrating.
+
+483
+00:41:51,260 --> 00:41:54,380
+ And so is the other. And that's where the energy is, in the hot and vibrating.
+
+484
+00:41:56,380 --> 00:42:03,340
+ Now, it's possible to design things and to make them nicely out of steel and extra careful bumpers and
+
+485
+00:42:03,340 --> 00:42:09,500
+ springs and so forth, so that the forces-- that the collision is so delicate that very little heat and
+
+486
+00:42:09,500 --> 00:42:14,460
+ vibration is generated. Under those circumstances, these two velocities will be practically equal
+
+487
+00:42:15,020 --> 00:42:18,620
+ to the velocities V. Such a collision is called elastic.
+
+488
+00:42:20,780 --> 00:42:25,180
+ But that's not the question of the conservation of momentum. That's a question of the conservation of
+
+489
+00:42:25,180 --> 00:42:31,420
+ kinetic energy. That the speeds are equal, of course, is the conservation of momentum. So you can have
+
+490
+00:42:31,420 --> 00:42:36,300
+ collisions that come together and come apart. And you can work the whole thing out all over again with
+
+491
+00:42:36,300 --> 00:42:42,140
+ various combinations of masses and so on with these cases of collisions in which a certain amount of the
+
+492
+00:42:42,140 --> 00:42:48,140
+ energy is lost. But I won't go into the details. The elastic collisions are especially interesting,
+
+493
+00:42:48,140 --> 00:42:54,700
+ however, for systems which have no internal gears, wheels, or parts. Then when there's a collision,
+
+494
+00:42:54,700 --> 00:42:59,660
+ there's nowhere for the energy to get stuck because the objects that come apart are the same as they were that came in.
+
+495
+00:43:00,300 --> 00:43:05,900
+ So that between very elementary objects, the collisions are always elastic or very nearly elastic. For instance,
+
+496
+00:43:05,900 --> 00:43:11,820
+ between atoms colliding in a gas, the collisions are said to be perfectly elastic. This is an excellent
+
+497
+00:43:11,820 --> 00:43:19,340
+ approximation. They aren't perfectly elastic. Otherwise, you couldn't understand how light could come out of a gas or heat rays.
+
+498
+00:43:19,980 --> 00:43:26,700
+ Every once in a while when there's a collision, a little bit of an infrared ray is emitted. But it's a very rare and a very small amount.
+
+499
+00:43:28,220 --> 00:43:35,420
+ But for most purposes, they are perfectly elastic collisions in gas atoms, for instance.
+
+500
+00:43:42,300 --> 00:43:49,500
+ Well, for one, I would like to make a demonstration of this particular one. Let's take an elastic collision
+
+501
+00:43:49,500 --> 00:43:54,540
+ between two objects of equal mass. If they were coming at the same velocity, they'd come apart at the same
+
+502
+00:43:54,540 --> 00:44:01,820
+ velocity. But let's look at this in another circumstance. An elastic collision this time, only with one of them
+
+503
+00:44:01,820 --> 00:44:07,900
+ moving with velocity v, the other one at rest. What happens? Well, we've been through this before. You can get the answer to
+
+504
+00:44:07,900 --> 00:44:14,460
+ that by watching this collision from here to here in a car moving at this in this direction. In a car
+
+505
+00:44:14,460 --> 00:44:21,500
+ moving in this direction, initially, this one has zero speed and this has 2v. After the ball is over in a car
+
+506
+00:44:21,500 --> 00:44:29,260
+ moving in this direction, this one has zero speed and this one has 2v. Therefore, after the ball is over,
+
+507
+00:44:29,260 --> 00:44:36,300
+ this one will have zero speed and this one will have 1v because I redefined the v. So what it says is very
+
+508
+00:44:36,300 --> 00:44:41,420
+ remarkable. It's only an accident. If the two masses are exactly equal, it happens. If the two masses are
+
+509
+00:44:41,420 --> 00:44:46,300
+ exactly equal, that if one is standing still and you hit it with the other elastically, why then,
+
+510
+00:44:46,300 --> 00:44:50,940
+ the other will drift off at the same speed as the one that comes in. Now, we're going to show that
+
+511
+00:44:52,540 --> 00:44:57,820
+ that I don't need a caps or anything. I think I can do this one by myself. The objects that we're going
+
+512
+00:44:57,820 --> 00:45:06,140
+ to use have the kind of-- there's two kinds. One's with bumpers, which is not perfect. The bumpers aren't.
+
+513
+00:45:06,140 --> 00:45:10,940
+ Nothing's perfect. You know how it is. But this darn close. This one's at rest and is hit with the other,
+
+514
+00:45:10,940 --> 00:45:17,580
+ and the other one stays where it was. Likewise, vice versa. You see? They just exchange their velocity and
+
+515
+00:45:17,580 --> 00:45:27,980
+ stay dead still, as advertised, because they're good bumpers. Now, another example is magnets. That's
+
+516
+00:45:27,980 --> 00:45:32,940
+ just a different example of force, just for the fun of it. And here we have a pair of magnets, which are
+
+517
+00:45:32,940 --> 00:45:39,420
+ set so they repel each other. So when this one drifts quietly up to the other, it pushes it away and
+
+518
+00:45:39,420 --> 00:45:47,660
+ stands perfectly still, waiting. Then that goes down there, frictionless, absolutely frictionless. And it should
+
+519
+00:45:47,660 --> 00:46:00,460
+ happen again. See? And then, of course, suddenly, they collapse. They stop. The conservation of momentum
+
+520
+00:46:00,460 --> 00:46:05,740
+ has a lot of applications, of course, because you can work out an awful lot of problems without knowing
+
+521
+00:46:05,740 --> 00:46:11,500
+ the details. We didn't have to know the details of all the gas motions of the cap explosion. And yet,
+
+522
+00:46:11,500 --> 00:46:17,660
+ we could figure out the speeds at which the particles came apart, for example. Another example of the thing
+
+523
+00:46:17,660 --> 00:46:23,020
+ of interest is, of course, in the rocket, so-called the rocket propulsion. In the rocket propulsion, you have
+
+524
+00:46:23,020 --> 00:46:29,900
+ a big mass, the rocket. And you throw out a little mass. And I suppose this was standing still. If you throw out a little piece
+
+525
+00:46:29,900 --> 00:46:35,660
+ of mass, m, with a terrific velocity, v, relative to the rocket, then after the thing is thrown out,
+
+526
+00:46:35,660 --> 00:46:41,740
+ then the rocket of mass capital M, if it were originally standing still, will be moving with a little
+
+527
+00:46:41,740 --> 00:46:48,300
+ velocity, which is v times little m over capital M, because of the conservation of momentum. So if you keep
+
+528
+00:46:48,300 --> 00:46:53,260
+ spitting junk out the back, you keep picking up speed with a rocket. And you don't need any air to push
+
+529
+00:46:53,260 --> 00:46:58,860
+ against and so on. But you're not really carrying the air that you push against. You're throwing the stuff
+
+530
+00:46:58,860 --> 00:47:04,380
+ out. And that throws you back like the recoil of a gun and so and so. You know about that.
+
+531
+00:47:06,700 --> 00:47:12,220
+ I'd like to remark in the last few minutes about the limitations and modifications and so on of the
+
+532
+00:47:12,220 --> 00:47:21,100
+ law of conservation of momentum in modern times. First of all, the modifications of relativity. It turns out,
+
+533
+00:47:21,100 --> 00:47:26,460
+ first, let me say right away that the conservation of momentum is still true today. However, it has to
+
+534
+00:47:26,460 --> 00:47:32,460
+ be modified a little bit in the definitions of thing. In the first place, in the theory of relativity,
+
+535
+00:47:32,460 --> 00:47:39,260
+ it turns out that we do have, at first, a conservation of momentum in which the particles
+
+536
+00:47:40,460 --> 00:47:45,180
+ have a mass, all right, and the momentum is still given by the mass times the velocity. But the mass
+
+537
+00:47:45,820 --> 00:47:50,060
+ changes with the velocity by being a constant. The mass should measure at rest,
+
+538
+00:47:50,060 --> 00:47:55,420
+ divided by 1 minus the velocity squared over the speed of light. So if you add this kind of a
+
+539
+00:47:55,420 --> 00:48:01,980
+ quantity for all the particles in a collision going in and going out, this is the x, the y,
+
+540
+00:48:01,980 --> 00:48:08,380
+ or the z component here. While this is the total square, the speed squared. And this is the speed of light.
+
+541
+00:48:13,820 --> 00:48:19,180
+ And this quantity is the momentum of a single particle rather than without the square root. Of course, if
+
+542
+00:48:19,180 --> 00:48:24,220
+ you're going slowly, this is very small. So it's the old formula. This is the momentum in the x direction
+
+543
+00:48:24,220 --> 00:48:29,180
+ of one particle. You add that together for all the particles before and after collision, and it'll check out to
+
+544
+00:48:29,180 --> 00:48:37,180
+ be equal. So that looks like we have a rather simple situation. You say, what about like the conservation
+
+545
+00:48:37,180 --> 00:48:42,780
+ of energy? Energy appears in different forms. We have electrical energy, heat energy, and so on. Do we
+
+546
+00:48:42,780 --> 00:48:47,660
+ have heat momentum? For instance, hidden forms of momentum. The answer is, in the case of momentum,
+
+547
+00:48:47,660 --> 00:48:53,900
+ it's very hard to hide the momentum. Because if you have an object, and you make random motions inside,
+
+548
+00:48:54,860 --> 00:48:59,180
+ then the squares of the velocities will add up, and you have heat. So the conservation of energy
+
+549
+00:48:59,820 --> 00:49:05,820
+ is not so obvious. It's heat. But if you have an average velocity, if you added all the velocities in
+
+550
+00:49:05,820 --> 00:49:11,260
+ the x direction, and there's a net result, that means more junk is moving this way than is moving that
+
+551
+00:49:11,260 --> 00:49:16,940
+ way. And the whole object is drifting. So you can see that it has momentum by just looking at it. There's no
+
+552
+00:49:16,940 --> 00:49:21,740
+ random internal lost momentum, because you're just taking one component that only has momentum when it moves
+
+553
+00:49:21,740 --> 00:49:26,060
+ as a whole. So you can see the momentum, and it's harder to hide the momentum.
+
+554
+00:49:26,780 --> 00:49:33,660
+ Nevertheless, momentum can be hidden. Momentum can be hidden in the electromagnetic field, for example.
+
+555
+00:49:33,660 --> 00:49:38,540
+ You see, one of the proper-- this is in the theory of relativity again. It's an effect of relativity,
+
+556
+00:49:38,540 --> 00:49:44,940
+ if you wish. One of the propositions of Newton was that the interactions at a distance were instantaneous.
+
+557
+00:49:44,940 --> 00:49:49,740
+ It turns out that's not the case. That in electrical forces, for instance, if you make a sudden motion of a
+
+558
+00:49:49,740 --> 00:49:55,020
+ charge here, the effects are on another charge. Don't appear instantaneously, but there's a little delay.
+
+559
+00:49:57,180 --> 00:50:03,020
+ Under those circumstances, even if the forces were equal, the momentum would check out. Even then,
+
+560
+00:50:03,020 --> 00:50:07,500
+ if that were the case, there would be a time during which there would be trouble. Because for a while,
+
+561
+00:50:07,500 --> 00:50:12,220
+ this would have a certain reaction force, say, and it would pick up some momentum. But this hasn't changed
+
+562
+00:50:12,220 --> 00:50:17,340
+ its momentum yet. Nothing's happened yet. It takes time for the influence to go across this distance of it,
+
+563
+00:50:17,340 --> 00:50:23,900
+ which it does at 186,000 miles a second. So in that tiny time, the momentum isn't concerned
+
+564
+00:50:24,780 --> 00:50:29,580
+ of the particles. Of course, after this picks up whatever it's supposed to pick up and all is quieted down,
+
+565
+00:50:29,580 --> 00:50:33,820
+ it will check out all right. But during the interval, it isn't concerned. And in that way,
+
+566
+00:50:33,820 --> 00:50:38,620
+ the way we represent that is to say that during this interval, momentum is hidden, if you want.
+
+567
+00:50:38,620 --> 00:50:43,740
+ Well, we'd better say a different way, clearly. There is another kind of momentum beside particle,
+
+568
+00:50:43,740 --> 00:50:50,700
+ mv. And that is momentum in the electromagnetic field, which is the source of the electromagnetic
+
+569
+00:50:50,700 --> 00:50:56,220
+ field, momentum. So we know there must be such a thing. If we add that to the momentum of the
+
+570
+00:50:56,220 --> 00:51:03,020
+ particles, then that thing is conserved at any moment all the time. The fact that the electromagnetic
+
+571
+00:51:03,020 --> 00:51:09,100
+ field can have things like momentum and energy makes that field very real. And so the original idea that
+
+572
+00:51:09,100 --> 00:51:14,620
+ there's just the forces between particles has to be converted to understand it better into this,
+
+573
+00:51:14,620 --> 00:51:19,740
+ that a particle makes a field and the field acts on another particle. And the field itself has lots of
+
+574
+00:51:19,740 --> 00:51:26,860
+ good properties like energy content, momentum, and so on, just like particles can have. To take another example,
+
+575
+00:51:26,860 --> 00:51:34,380
+ an electromagnetic field has waves. And those waves are light. And this means it also turns out that light
+
+576
+00:51:34,380 --> 00:51:40,780
+ carries momentum with it. So when light impinges on an object, it carries in momentum a certain amount
+
+577
+00:51:40,780 --> 00:51:45,660
+ per second. That's equivalent to a force. Because if this object is picking up a certain amount of momentum
+
+578
+00:51:45,660 --> 00:51:50,940
+ per second, it's exactly the same. Its momentum is changing as if there's a force on it. And so light
+
+579
+00:51:50,940 --> 00:51:56,300
+ can exert a pressure by bombarding an object. And there's a demonstration of that in the hall downstairs.
+
+580
+00:51:56,300 --> 00:52:03,900
+ Again, made by the experimental genius Neyer. It's hard to make these delicate things work for guys like
+
+581
+00:52:03,900 --> 00:52:08,860
+ you. But they have made it in the down step. Because the pressure is very small in the case of light.
+
+582
+00:52:11,660 --> 00:52:19,420
+ Now, it turns out in quantum mechanics that the momentum is a different thing. It's no longer mv.
+
+583
+00:52:20,540 --> 00:52:25,740
+ There's no-- it's hard to define exactly what you mean by the velocity of a particle. It's a
+
+584
+00:52:25,740 --> 00:52:31,020
+ different thing. But there still is a momentum. And there still is conservation of that momentum.
+
+585
+00:52:31,020 --> 00:52:35,100
+ Just for your interest, the different thing that it is, is this. That if the particles are-- when
+
+586
+00:52:35,100 --> 00:52:40,620
+ the particles are represented as particles, it's still mv. But when the particles are represented as waves,
+
+587
+00:52:41,260 --> 00:52:46,300
+ the momentum is measured by the number of waves per centimeter. The tighter the waves,
+
+588
+00:52:46,300 --> 00:52:51,100
+ the higher the momentum. But there's still the theorem of the conservation of momentum in the quantum
+
+589
+00:52:51,100 --> 00:52:56,380
+ mechanics too. Even though f equal ma is false. And all the derivations of Newton were wrong for the
+
+590
+00:52:56,380 --> 00:53:00,940
+ conservation of momentum in quantum mechanics. Nevertheless, at the end, that particular law
+
+591
+00:53:00,940 --> 00:53:09,660
+ maintains itself. I would like, at the end now, to mention a few other theorems. So you get some idea
+
+592
+00:53:09,660 --> 00:53:16,380
+ of how many theorems there are about Newton's equations, which are of interest. So how long are we going to go
+
+593
+00:53:16,380 --> 00:53:21,660
+ on with this thing? I tried to think of a few. And these are the ones I thought of. First, the conservation of
+
+594
+00:53:21,660 --> 00:53:28,380
+ momentum that we've just been talking about. Second, a thing called angular momentum, the conservation of
+
+595
+00:53:28,380 --> 00:53:36,140
+ rotary momentum. Then, of course, there's the conservation of energy. And then there's an interesting theorem
+
+596
+00:53:37,580 --> 00:53:43,740
+ about the motion of the center of mass, a thing which we'll have to define later, which tells how a whole
+
+597
+00:53:43,740 --> 00:53:52,540
+ object moves as a result of the external forces on it. Then there's this theorem about this invariance
+
+598
+00:53:52,540 --> 00:53:57,740
+ under movement in a car, which I assume, the Galilean relativity, which was easy to demonstrate. But it's
+
+599
+00:53:57,740 --> 00:54:03,260
+ also a theorem. And finally, there's another theorem, very closely related to the conservation of angular
+
+600
+00:54:03,260 --> 00:54:10,060
+ momentum, which tells how angular momentum is not conserved when you have external forces, how much
+
+601
+00:54:10,060 --> 00:54:15,900
+ twists produce increase of angular momentum. In other words, a relation between torques and rotations.
+
+602
+00:54:15,900 --> 00:54:19,340
+ And those are the main theorems that we will have to discuss as we go along.
+
+603
+00:54:27,740 --> 00:54:46,060
+ So I put on some air so they can play. I put on some air so they can play.
+
+604
+00:54:46,060 --> 00:55:04,380
+ They hit each other. You might as well use these.
+
+605
+00:55:08,380 --> 00:55:18,140
+ Isn't that something?
+
+606
+00:55:21,580 --> 00:55:21,820
+ Yeah.
+
+607
+00:55:21,820 --> 00:55:26,620
+ I was wondering if there was some time I could talk to you to get an article about
+
+608
+00:55:26,620 --> 00:55:28,940
+ Christian physics for the California tech.
+
+609
+00:55:28,940 --> 00:55:30,060
+ Did you get an article on what?
+
+610
+00:55:30,060 --> 00:55:33,340
+ About our physics course for the California tech.
+
+611
+00:55:34,300 --> 00:55:37,260
+ Oh. Why don't you bother this fella here?
+
+612
+00:55:38,380 --> 00:55:42,700
+ Okay. Bob Layton. He knows more about the course. All I know is about the lecture.
+
+613
+00:55:44,060 --> 00:55:44,700
+ What's the problem?
+
+614
+00:55:45,420 --> 00:55:49,740
+ He would like an article on the course, on the new physics course for the California tech.
+
+615
+00:55:54,380 --> 00:55:56,540
+ Don't you want any propaganda? Don't you want any?
+
+616
+00:55:57,740 --> 00:55:58,940
+ Yes, somebody asked me something.
+
+617
+00:55:58,940 --> 00:56:03,580
+ Did you finish reading that thing on the Dean Drive?
+
+618
+00:56:03,580 --> 00:56:07,100
+ Yeah. Yeah, I did. Oh, and I was, yes. I have the answer to it.
+
+619
+00:56:09,180 --> 00:56:12,780
+ You can tell if you come to my office now or I'll write a letter to the house, whatever you want.
+
+620
+00:56:13,660 --> 00:56:16,300
+ It's easier to explain it to you. You can explain to the next guy, okay?
+
+621
+00:56:20,940 --> 00:56:22,140
+ Oh, you've got to go somewhere.
+
+622
+00:56:23,260 --> 00:56:26,700
+ Yeah, I figured it out though. It was really quite silly.
+
+623
+00:56:33,020 --> 00:56:36,300
+ There's an outside frame in which this inside thing is vibrating.
+
+624
+00:56:37,260 --> 00:56:41,820
+ And then there's a little, as it pictured in the Scientific American, there's a little solenoid
+
+625
+00:56:41,820 --> 00:56:46,220
+ it's supposed to pull the thing back every time when it gets, because of the force on the load.
+
+626
+00:56:46,220 --> 00:56:49,820
+ But of course, the solenoid, when it pulls the thing back, pulls this frame down.
+
+627
+00:56:51,020 --> 00:56:57,020
+ But this is not mentioned at all. So he talks about in the patents, the claim is an external force
+
+628
+00:56:57,020 --> 00:57:00,220
+ to drive the thing back, which is all right, because you're pushing from the outside.
+
+629
+00:57:00,940 --> 00:57:07,420
+ Then in another claim, it says an outer frame fixed against which the force. But if it's fixed, you're
+
+630
+00:57:07,420 --> 00:57:15,580
+ holding it. And so none of the claims, is there any really a claim that it lifts itself up. But you have to
+
+631
+00:57:15,580 --> 00:57:20,220
+ hold the box fixed. And when you hold the box fixed, of course, you're applying the necessary forces. And if you
+
+632
+00:57:20,220 --> 00:57:24,700
+ don't hold the box fixed, the whole thing will start to drift away. Because each time the solenoid
+
+633
+00:57:24,700 --> 00:57:29,340
+ pulls, it pulls the box down as well as pulling the inside guts up. And although you can look and
+
+634
+00:57:29,340 --> 00:57:35,260
+ look and look, you never find a clear statement of that. It's not clear whether he thinks it'll balance
+
+635
+00:57:35,260 --> 00:57:42,220
+ or not. But he never said it. And he never says anything really wrong. And when he talks about the
+
+636
+00:57:42,220 --> 00:57:47,660
+ freely suspended frame carrying the rotors, that's all right. That's inside his box. But the whole
+
+637
+00:57:47,660 --> 00:57:54,940
+ apparatus is not freely suspended. He talks about an external force needed to bring it back into
+
+638
+00:57:54,940 --> 00:58:01,420
+ position or a frame which is fixed, which is needed to bring it back. And both of those are where the
+
+639
+00:58:01,420 --> 00:58:05,660
+ momentum comes from. I have a problem. Thank you.
+
+640
+00:58:12,780 --> 00:58:18,780
+ Jesus t equal four, they should give you a lot of work. Yeah. When you had the aluminum and copper
+
+641
+00:58:18,780 --> 00:58:23,980
+ blocks of equal mass, naturally we know they have different densities, so they're going to be different
+
+642
+00:58:23,980 --> 00:58:31,820
+ sizes. Right. And, uh, is this assuming that the faces that are being next to each other when they're
+
+643
+00:58:31,820 --> 00:58:37,580
+ exploded or equal? No. No. It just depends on the masses being equal. Isn't that going to be a different
+
+644
+00:58:37,580 --> 00:58:45,180
+ force in certain order? No. No. Suppose, for instance, that this face is very big and this one's very small.
+
+645
+00:58:45,900 --> 00:58:51,420
+ And suppose that the force is sort of a pressure on one. Well, it'll only apply on this area. But on the
+
+646
+00:58:51,420 --> 00:58:55,020
+ other one, there's no force on this area because nothing's touching it. It's only on this area.
+
+647
+00:58:55,580 --> 00:59:04,380
+ Just the same. It's always the same. Guaranteed. Because the proof was in the beginning better than
+
+648
+00:59:04,380 --> 00:59:09,660
+ the arguments I made later about the actual reaction. But that's always equal. Guaranteed.
+
+649
+00:59:17,740 --> 00:59:23,340
+ Say, uh, I didn't know right. Apparently you didn't notice what I was worried about. In this
+
+650
+00:59:23,340 --> 00:59:27,980
+ problem here, because your velocities are only available at the half points, you've got a
+
+651
+00:59:27,980 --> 00:59:32,380
+ certain difficulty. Oh, I see what you mean. But I thought you realized that you would straighten
+
+652
+00:59:32,380 --> 00:59:37,580
+ that difficulty out by giving the y's at the half points. You see, if the x's are given at the points
+
+653
+00:59:37,580 --> 00:59:41,900
+ and the y's are at the half points, the vx's are at the half point and the vy's are at the points. And then
+
+654
+00:59:41,900 --> 00:59:47,500
+ it's all right. Okay. Well, so in order to solve it correctly, you mean the y must be taken half a
+
+655
+00:59:47,500 --> 00:59:53,180
+ notch down. Most quick, most accurately. Otherwise, it'll be fairly poor. Yeah, that's right. That's
+
+656
+00:59:53,180 --> 00:59:58,060
+ right. I, I, I didn't, I didn't. Yeah, I thought that's what I was mentioning. It's hard to provide,
+
+657
+00:59:58,060 --> 01:00:01,340
+ but then I realized your equate and they're all right. And I thought you noticed that. I forgot to
+
+658
+01:00:01,340 --> 01:00:05,420
+ say it specifically. No, I didn't. I didn't notice. Yeah. Otherwise, you have to go by the much more
+
+659
+01:00:05,420 --> 01:00:09,980
+ accurate. So I would have. Oh, well, you must do these things first in order to make sure that the,
+
+660
+01:00:09,980 --> 01:00:13,020
+ that they work. About the arithmetic. Yeah. No, we didn't have time. Yeah. All right.
+
+661
+01:00:13,020 --> 01:00:15,740
+ Gee, the conservation, you know, that's really fun.
+
+662
+01:00:22,940 --> 01:00:25,740
+ Yeah, that is a neat piece of that one. That's too bad.
+
+663
+01:00:31,740 --> 01:00:50,380
+ The trouble with these is there's a little artificial, this, unless you know, it was a way, you see,
+
+664
+01:00:50,380 --> 01:00:57,100
+ what we were trying to do was to get a situation with two dimensions, three halves, right, right, right,
+
+665
+01:00:57,100 --> 01:01:02,940
+ right. And which would still work out. Now a white boy is going to see that this thing is the same as
+
+666
+01:01:02,940 --> 01:01:07,980
+ being attracted to the center with a force. Nobody's going to see that. Huh? Nobody's going to see. I, I know,
+
+667
+01:01:07,980 --> 01:01:13,340
+ but I mean, some guy who goes to an upperclassman might, uh, might find that out. Yeah. But, uh,
+
+668
+01:01:13,340 --> 01:01:15,420
+ otherwise. Okay, that's not bad. Yeah.
+
+669
+01:01:21,340 --> 01:01:34,700
+ You want these. Back. Hey. Momentum. All right. We've done momentum.
+
+670
+01:01:36,780 --> 01:01:46,380
+ X24 Roger.
+

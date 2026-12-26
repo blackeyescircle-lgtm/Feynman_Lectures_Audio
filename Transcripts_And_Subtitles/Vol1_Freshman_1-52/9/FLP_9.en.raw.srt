@@ -1,0 +1,3012 @@
+1
+00:00:00,000 --> 00:00:10,680
+ October 24th, Lecture 9, OK?
+
+2
+00:00:10,680 --> 00:00:15,400
+ October 24th, Lecture 9, Newton's Laws of Dynamics.
+
+3
+00:00:15,400 --> 00:00:21,160
+ October 24th, Lecture 9, Newton's Laws of Dynamics.
+
+4
+00:00:21,160 --> 00:00:26,360
+ October 24th, Lecture 9, Newton's Laws of Dynamics.
+
+5
+00:00:26,360 --> 00:00:41,600
+ October 24th, Lecture 9, Newton's Laws of Dynamics.
+
+6
+00:00:41,600 --> 00:00:45,300
+ I don't know anything about the rules here.
+
+7
+00:00:45,300 --> 00:00:48,440
+ I don't know whether there are rules about smoking or not.
+
+8
+00:00:48,440 --> 00:00:50,160
+ I don't care.
+
+9
+00:00:50,160 --> 00:00:51,960
+ I don't know anything about-- it's
+
+10
+00:00:51,960 --> 00:00:54,120
+ got to do with the fire rules, as far as I'm concerned.
+
+11
+00:00:54,120 --> 00:00:56,500
+ Otherwise-- and whether it bothers the other guys.
+
+12
+00:00:56,500 --> 00:00:59,760
+ I don't know the rules around here.
+
+13
+00:00:59,760 --> 00:01:01,720
+ I don't smoke myself, so I don't know the rules.
+
+14
+00:01:24,120 --> 00:01:38,500
+ You'll find a summary of last, uh, lecture on here that's just-- I wanted to find some words.
+
+15
+00:01:38,500 --> 00:01:44,140
+ The description of motion in the sense of this lecture here, which is just a description or a mathematical way of describing it, is called kinematics.
+
+16
+00:01:44,140 --> 00:01:49,780
+ But the description of motion in a more complete physical way, in other words, what forces change the motion and how they change the motion is called dynamics.
+
+17
+00:01:49,780 --> 00:01:59,420
+ So, having taken care of kinematics, this lecture today, this lecture today is on the laws of dynamics, which were degenerated first by new and new and new and new.
+
+18
+00:01:59,420 --> 00:02:05,060
+ And then we'll take the approximation of Newton, and we'll take the approximation of Newton.
+
+19
+00:02:05,060 --> 00:02:07,800
+ Later, we'll study Einstein's laws of dynamics.
+
+20
+00:02:07,800 --> 00:02:22,180
+ The discovery of the laws of dynamics or the laws of motion was a dramatic moment in the history of science, of course, because before Newton's time, the laws of motion was a dramatic moment in the history of science, of course.
+
+21
+00:02:22,180 --> 00:02:39,200
+ Because before Newton's time, the motion of things like the planets were a mystery, even with Kepler's laws, laws, there was some mystery because they weren't exact, of course, there were the forces of Jupiter and Saturn on Uranus and so on, which alters the motion of all of them, along with all of them.
+
+22
+00:02:39,200 --> 00:02:40,200
+ Later, we'll study Einstein's laws of dynamics.
+
+23
+00:02:40,200 --> 00:02:41,200
+ The discovery of the laws of dynamics or the laws of motion was a dramatic moment in the history of science, of course, because before Newton's time, the motion of things like the planets were a mystery.
+
+24
+00:02:41,200 --> 00:02:52,120
+ Even with Kepler's laws, there was some mystery because they weren't exact, of course, there are the forces of Jupiter and Saturn on Uranus and so on, which alters the motion of all of them, along with them.
+
+25
+00:02:52,120 --> 00:02:54,060
+ A little bit from the ellipsis.
+
+26
+00:02:54,060 --> 00:03:05,760
+ But after Newton, there was a complete understanding, even the slight variations away from Kepler's laws, the perturbations of one planet on another, were computable.
+
+27
+00:03:05,760 --> 00:03:15,100
+ The motions of pendulons, oscillators, the springs and weights on them and so on, could all be analyzed completely after Newton's laws.
+
+28
+00:03:15,100 --> 00:03:17,220
+ So before that, they couldn't figure it out.
+
+29
+00:03:17,220 --> 00:03:18,480
+ After that, they could.
+
+30
+00:03:18,480 --> 00:03:20,440
+ And so it's going to be with this lecture.
+
+31
+00:03:20,440 --> 00:03:23,940
+ Before you came in here, you couldn't calculate how that would move.
+
+32
+00:03:23,940 --> 00:03:29,500
+ You couldn't calculate the perturbations on the planet Uranus due to Jupiter and Saturn.
+
+33
+00:03:29,500 --> 00:03:37,380
+ After you go out of this lecture, you will be able to compute not only the motion of that oscillating spring, but the perturbations on the planet Uranus produced by Jupiter and Saturn.
+
+34
+00:03:37,380 --> 00:03:54,320
+ Now Galileo got a long way in the understanding of motion when he discovered the principle of inertia, which is that if an object is left alone, it's not disturbed, it will continue to move at a constant velocity in a straight line, if it was originally moving, or it will stand still if it was just standing still originally.
+
+35
+00:03:54,320 --> 00:04:11,880
+ So that's the first principle, of course, it doesn't ever appear to be the case in nature.
+
+36
+00:04:11,880 --> 00:04:15,420
+ If you slide a block across the table, it stops.
+
+37
+00:04:15,420 --> 00:04:19,940
+ But, of course, it's not left to itself because it's rubbing against the table.
+
+38
+00:04:19,940 --> 00:04:26,560
+ So it requires a certain imagination, and that imagination is supplied by Galileo.
+
+39
+00:04:26,560 --> 00:04:32,780
+ The next thing that-- in fact, the next thing that has to be made to complete that, that's a negative statement.
+
+40
+00:04:32,780 --> 00:04:35,600
+ If nothing is bothering the object, it doesn't change its speed.
+
+41
+00:04:35,600 --> 00:04:42,020
+ Now we have to figure out the other remark, what-- how does it change its speed if something is affecting it?
+
+42
+00:04:42,020 --> 00:04:44,240
+ And that is the contribution of Newton.
+
+43
+00:04:44,240 --> 00:04:45,920
+ Newton wrote down three laws.
+
+44
+00:04:45,920 --> 00:04:50,960
+ The first law was a mere statement of the Galilean principle of inertia, which I just mentioned.
+
+45
+00:04:50,960 --> 00:04:59,540
+ The second law gave a specific way of determining how the velocity will change under different influences called forces.
+
+46
+00:04:59,540 --> 00:05:04,040
+ The third law describes the forces to some extent, and we'll discuss that at another time.
+
+47
+00:05:04,980 --> 00:05:07,940
+ But we'll discuss only the second law, which is the following.
+
+48
+00:05:08,980 --> 00:05:14,700
+ That the motion is changed by the force-- by forces in this following precise way.
+
+49
+00:05:15,440 --> 00:05:21,800
+ That if you take a quantity called momentum, its changes are produced by the force.
+
+50
+00:05:22,300 --> 00:05:25,780
+ I'll get this mathematically down in a minute, but I would like to explain the idea.
+
+51
+00:05:28,400 --> 00:05:30,660
+ Momentum is not the same as the velocity.
+
+52
+00:05:30,660 --> 00:05:36,740
+ There are a lot of words in physics, and they all have precise meanings in physics, although they don't have precise meanings in everyday language.
+
+53
+00:05:37,240 --> 00:05:39,500
+ And we'll take up one example after the other as we go along.
+
+54
+00:05:39,500 --> 00:05:41,660
+ And momentum is such an-- is an example of that.
+
+55
+00:05:42,360 --> 00:05:43,860
+ There's a precise definition of it.
+
+56
+00:05:43,860 --> 00:05:45,300
+ It's not the same as velocity.
+
+57
+00:05:45,800 --> 00:05:50,340
+ If you apply a certain push with your arm on an object that's light, it moves easily.
+
+58
+00:05:50,340 --> 00:05:57,180
+ If you push the same-- another object that's very much heavier in the usual sense, then it goes much less rapidly.
+
+59
+00:05:57,180 --> 00:06:06,440
+ Actually, we should change the word from light and heavy to less massive and more massive, because there's a difference to be understood between a weight of an object and its inertia.
+
+60
+00:06:06,440 --> 00:06:11,700
+ In other words, how hard it is to get it going is one thing, and how much it weighs is something else.
+
+61
+00:06:11,700 --> 00:06:16,200
+ They're proportional on the Earth's surface, which causes a certain confusion to the student.
+
+62
+00:06:16,200 --> 00:06:20,700
+ But supposing that we were somewhere else, the weights would all change if we were on Mars.
+
+63
+00:06:20,700 --> 00:06:24,500
+ But the amount of force needed to get the thing going is the same.
+
+64
+00:06:28,460 --> 00:06:35,740
+ So measuring mass, for example, by swinging something in a circle at a certain speed and measuring how much force you need to keep it in the circle.
+
+65
+00:06:36,360 --> 00:06:38,740
+ We have a quantity of mass for every object.
+
+66
+00:06:39,660 --> 00:06:42,460
+ And the idea-- the law is the following.
+
+67
+00:06:43,140 --> 00:06:46,800
+ The heavier the things are, the less they change when you give-- apply a certain force.
+
+68
+00:06:46,800 --> 00:07:00,140
+ Or in general, the force is the rate of change with time, time rate of change, of momentum.
+
+69
+00:07:00,140 --> 00:07:08,900
+ And that doesn't tell us much until we know that the momentum is a product of two parts.
+
+70
+00:07:08,900 --> 00:07:11,960
+ One is the mass, and the other is the velocity.
+
+71
+00:07:16,800 --> 00:07:23,440
+ Now, there are several points.
+
+72
+00:07:23,440 --> 00:07:27,140
+ Of course, in writing any single law down like this, it makes no sense at all.
+
+73
+00:07:27,900 --> 00:07:33,800
+ It has a whole lot of additional intuitive ideas plus implications which are on top of it.
+
+74
+00:07:34,100 --> 00:07:36,300
+ And which, at first, we'll make approximately.
+
+75
+00:07:36,300 --> 00:07:40,260
+ Later sometime, we may come back and study with great detail exactly what it means.
+
+76
+00:07:40,640 --> 00:07:45,140
+ But otherwise, we'll get confused at the beginning unless we take it for granted what it means and what Newton meant.
+
+77
+00:07:45,140 --> 00:07:48,100
+ First, that the mass of an object, we'll suppose, is constant.
+
+78
+00:07:48,100 --> 00:07:49,280
+ It isn't really.
+
+79
+00:07:49,280 --> 00:07:55,640
+ But we'll start out with the Newtonian approximation, that the mass of an object is constant and the same all the time.
+
+80
+00:07:55,640 --> 00:07:59,200
+ And that further, when you put two objects together, their masses add.
+
+81
+00:07:59,200 --> 00:08:04,140
+ All these are implied by Newton when he writes his equations, otherwise it's meaningless, for example.
+
+82
+00:08:04,140 --> 00:08:07,000
+ Suppose the mass varied inversely as the velocity.
+
+83
+00:08:07,000 --> 00:08:09,780
+ The momentum would never change on any circumstances and so on.
+
+84
+00:08:09,780 --> 00:08:12,880
+ So the law doesn't mean anything unless you know how the mass changes with velocity.
+
+85
+00:08:12,880 --> 00:08:15,840
+ So we say first, it doesn't change.
+
+86
+00:08:15,840 --> 00:08:18,520
+ But then there are some other implications of force.
+
+87
+00:08:18,520 --> 00:08:22,780
+ But for a rough approximation, you can say it's a kind of push and pull that you make with the muscles.
+
+88
+00:08:22,780 --> 00:08:25,840
+ But we can measure it more accurately now that we have this law of motion.
+
+89
+00:08:25,840 --> 00:08:40,800
+ The most important thing to realize, however, is that this relationship involves changes.
+
+90
+00:08:40,800 --> 00:08:49,300
+ Not only changes in the momentum or in the velocity can occur not only in the direction of the velocity, but also at right angles.
+
+91
+00:08:49,300 --> 00:08:59,260
+ For example, well, first, if we wrote this more this way, we would write d/dt of mv is a force.
+
+92
+00:08:59,260 --> 00:09:11,940
+ And then, of course, if the mass is constant, this can also be written as m times dv/dt, which is the same as the mass times the acceleration, which is the change in the velocity.
+
+93
+00:09:11,940 --> 00:09:19,500
+ So it's very simple, it says the changes in velocity for given forces vary inversely as the masses.
+
+94
+00:09:19,500 --> 00:09:21,500
+ But it says more.
+
+95
+00:09:21,500 --> 00:09:24,000
+ It's not says here, but the Newton's laws say more.
+
+96
+00:09:24,000 --> 00:09:28,900
+ It says that the direction of the change in the velocity and the direction of the force are the same.
+
+97
+00:09:28,900 --> 00:09:36,460
+ And we have to understand what is meant by changes in velocity or acceleration in a wider sense than common language.
+
+98
+00:09:36,460 --> 00:09:42,340
+ If an object is moving along in a straight line, then the velocity can change by its speeding up and slowing down.
+
+99
+00:09:42,340 --> 00:09:48,240
+ So if I apply forces in the direction of motion, then it's true the speed increases or decreases.
+
+100
+00:09:48,240 --> 00:09:51,760
+ If the force is negative, it slows down.
+
+101
+00:09:51,760 --> 00:09:55,400
+ We say it accelerates with a negative acceleration.
+
+102
+00:09:55,400 --> 00:10:00,220
+ That's an example of the extrapolation of ordinary language into weird conditions.
+
+103
+00:10:00,220 --> 00:10:07,340
+ When an object is slowing down, the physicist says it accelerates with a negative acceleration.
+
+104
+00:10:07,340 --> 00:10:10,240
+ Also, we have a technical word.
+
+105
+00:10:10,240 --> 00:10:15,520
+ Well, the next point is what happens if the force is this way when the object is moving this way?
+
+106
+00:10:15,520 --> 00:10:19,940
+ Then it neither speeds up nor slows down, but it changes the direction of motion.
+
+107
+00:10:19,940 --> 00:10:24,680
+ So if a force suddenly applied here, it would start off moving in that direction.
+
+108
+00:10:24,680 --> 00:10:26,740
+ In other words, it changes the direction of motion.
+
+109
+00:10:26,740 --> 00:10:32,800
+ And that's also considered an acceleration to extrapolate our ideas.
+
+110
+00:10:32,800 --> 00:10:35,920
+ So accelerations can also be at right angles to the velocity.
+
+111
+00:10:35,920 --> 00:10:41,120
+ We've discussed already the fact that when a thing is moving in a circle with a certain velocity,
+
+112
+00:10:41,120 --> 00:10:48,560
+ say, along the circle, a speed along the circle v, then it doesn't go in a straight line,
+
+113
+00:10:48,560 --> 00:10:54,680
+ but falls away from that straight line by a distance here which is approximately calculable as follows.
+
+114
+00:10:54,680 --> 00:11:01,620
+ For a short time, this distance from here to here is vt, and that's perceptibly the same from here to here, roughly.
+
+115
+00:11:01,620 --> 00:11:09,740
+ And if the radius of the circle is r, you can figure out from geometry that this is the square of this distance
+
+116
+00:11:09,740 --> 00:11:19,800
+ over twice the radius or the diameter, which is therefore that the height that the distance fallen is one-half vt square.
+
+117
+00:11:19,800 --> 00:11:27,800
+ But you know from falling bodies or otherwise that a thing that has a constant acceleration falls by an amount one-half t square times the acceleration.
+
+118
+00:11:27,800 --> 00:11:36,860
+ And so we see that when the-- an object moves in a curve, the acceleration is equal to v square over r.
+
+119
+00:11:36,860 --> 00:11:40,860
+ And that's a formula for the acceleration at right angles to the motion.
+
+120
+00:11:40,860 --> 00:11:47,860
+ So if a force is at right angles to the velocity, it'll make it go in a curve with this radius.
+
+121
+00:11:47,860 --> 00:11:52,740
+ Divide the force by the mass first to get the acceleration.
+
+122
+00:11:52,740 --> 00:11:57,740
+ Physicists call all these things accelerations, even though they're in various directions.
+
+123
+00:11:57,740 --> 00:12:00,800
+ And I'd like to make one other definition of words.
+
+124
+00:12:00,800 --> 00:12:03,800
+ Ordinarily, you would think speed and velocity are the same.
+
+125
+00:12:03,800 --> 00:12:07,800
+ And for ordinary languages, they are the same, but we would like to define two different things.
+
+126
+00:12:07,800 --> 00:12:14,800
+ In a problem like this, a certain amount of confusion sets in because here the velocity is different than here.
+
+127
+00:12:14,800 --> 00:12:21,800
+ Because if I said that the velocity was not different, I wouldn't understand the changes in it, in the laws of acceleration.
+
+128
+00:12:21,800 --> 00:12:27,860
+ So we have to distinguish velocity, which has a direction.
+
+129
+00:12:27,860 --> 00:12:31,860
+ So the velocity here is different than this because the direction is different.
+
+130
+00:12:31,860 --> 00:12:36,860
+ And another thing, which is how fast it's going along the line, which we'll call the speed.
+
+131
+00:12:36,860 --> 00:12:43,920
+ So the speed is the magnitude of the velocity along the direction, magnitude that it goes.
+
+132
+00:12:43,920 --> 00:12:47,920
+ But the velocity has a direction.
+
+133
+00:12:47,920 --> 00:13:02,980
+ So to complete the understanding of this law, we must say that these changes which are contemplated here in the velocity are not just changes in the speed, but also changes in the direction.
+
+134
+00:13:02,980 --> 00:13:09,580
+ How can we formulate that more precisely?
+
+135
+00:13:09,580 --> 00:13:11,040
+ Well, we have already.
+
+136
+00:13:11,040 --> 00:13:18,040
+ We've given the acceleration and directions perpendicular, and the accelerations in the direction of motion is just the change in the speed with time.
+
+137
+00:13:18,040 --> 00:13:28,040
+ But we also have in the study of kinematics laws for the acceleration as far as the motion, the x, the y, and the z directions are concerned.
+
+138
+00:13:28,040 --> 00:13:33,040
+ So suppose, for example, that an object is moving in this direction.
+
+139
+00:13:33,040 --> 00:13:41,140
+ What that means is that in a given interval of time, it will accomplish this much distance in the x direction, let's say, and this much in the y direction.
+
+140
+00:13:41,140 --> 00:13:44,600
+ Let us take a set of axes at right angles to each other.
+
+141
+00:13:44,600 --> 00:13:48,140
+ There will be three in space, but we'll just draw two of them, x and y.
+
+142
+00:13:48,140 --> 00:14:07,140
+ Now, if this represents the direction and the velocity, then in a time t, a delta t, or a time epsilon, yes, delta t, this will move a distance v delta t, and the displacement from here to here, we'll call the x component of the velocity times delta t, and this will be the y component times delta t.
+
+143
+00:14:07,140 --> 00:14:15,240
+ That's the way we resolve the velocity into two components by telling how fast it's moving x, y's, and how fast it's moving in the y direction.
+
+144
+00:14:15,240 --> 00:14:26,140
+ Now, if we started with something moving this way, and then because of the action of a force, the velocity would change the smooth motion in some other direction to something like this,
+
+145
+00:14:26,140 --> 00:14:29,300
+ then this velocity can be considered to change in two ways.
+
+146
+00:14:29,300 --> 00:14:35,200
+ It changed its direction by a change this way, and it changed its size by a change this way.
+
+147
+00:14:35,200 --> 00:14:41,360
+ We can analyze this, however, by noticing that we can consider that this is the velocity.
+
+148
+00:14:41,360 --> 00:14:49,240
+ This is the distance that would move in a given time before, and this is the distance that will move in a given time after.
+
+149
+00:14:49,240 --> 00:14:55,780
+ So this is the change in the component of the velocity in this direction, the x direction.
+
+150
+00:14:55,780 --> 00:14:57,800
+ And likewise, my drawing isn't very good.
+
+151
+00:14:57,800 --> 00:15:03,820
+ This very small amount is the change of the velocity in the y direction.
+
+152
+00:15:03,820 --> 00:15:09,300
+ In fact, if you know something about this, you can represent the change in the velocity by this arrow.
+
+153
+00:15:09,300 --> 00:15:17,300
+ In other words, this change in the velocity is represented here as in this direction of the acceleration,
+
+154
+00:15:17,300 --> 00:15:19,260
+ and is the direction of the force.
+
+155
+00:15:19,260 --> 00:15:25,640
+ But it can be analyzed by having two components, one in the y direction and one in the x direction.
+
+156
+00:15:25,640 --> 00:15:30,980
+ And so what Newton's law really-- what Newton wants to imply by this law and say that the force is in the same direction
+
+157
+00:15:30,980 --> 00:15:38,840
+ as the acceleration is really three laws in the sense that he would like that the force in the x direction
+
+158
+00:15:38,840 --> 00:15:44,300
+ is equal to the mass times the rate of change of the velocity in the x direction.
+
+159
+00:15:44,300 --> 00:15:51,320
+ Or if you want mass times the second derivative of the position in the time, the x position.
+
+160
+00:15:51,320 --> 00:15:55,800
+ Which is also, if you want, the mass times the acceleration in the x direction.
+
+161
+00:15:55,800 --> 00:16:01,560
+ And that the force in the y direction is equal to mass times the velocity in the y direction
+
+162
+00:16:01,560 --> 00:16:02,940
+ with respect to time.
+
+163
+00:16:02,940 --> 00:16:07,680
+ And that the force in the z direction is the mass times the velocity in the z direction
+
+164
+00:16:07,680 --> 00:16:10,480
+ with respect to time.
+
+165
+00:16:10,480 --> 00:16:15,720
+ And just as this acceleration can be resolved by taking these components,
+
+166
+00:16:15,720 --> 00:16:21,800
+ so in the same way, if a force is in this direction, if this represents a force,
+
+167
+00:16:21,800 --> 00:16:26,600
+ then what is meant by this force in the x direction in the same manner
+
+168
+00:16:26,600 --> 00:16:29,840
+ as that is just this proportion of the force.
+
+169
+00:16:29,840 --> 00:16:33,860
+ This force is represented by a certain amount in the x direction
+
+170
+00:16:33,860 --> 00:16:35,920
+ and a certain amount in the y direction.
+
+171
+00:16:35,920 --> 00:16:39,000
+ So this would be force in the y direction, force in the x direction.
+
+172
+00:16:39,000 --> 00:16:43,880
+ And if the force is in space, of course, there's a z component also.
+
+173
+00:16:43,880 --> 00:16:48,040
+ Now we've finished formulating the laws of Newton in a complete form.
+
+174
+00:16:48,040 --> 00:16:51,020
+ They say, if you know the forces, then you resolve them
+
+175
+00:16:51,020 --> 00:16:53,660
+ into x, y, and z components.
+
+176
+00:16:53,660 --> 00:16:56,860
+ And you'll find the motion of an object from these equations,
+
+177
+00:16:56,860 --> 00:16:59,780
+ and its velocity in the x direction changing with time
+
+178
+00:16:59,780 --> 00:17:02,940
+ by an amount equal to the force in the x direction over m.
+
+179
+00:17:02,940 --> 00:17:06,020
+ It's velocity in the y direction likewise, et cetera.
+
+180
+00:17:06,020 --> 00:17:10,320
+ And this, therefore, is the complete statement of Newton's laws
+
+181
+00:17:10,320 --> 00:17:12,900
+ in a form which is complete enough that we can start
+
+182
+00:17:12,900 --> 00:17:14,340
+ to calculate with them right away.
+
+183
+00:17:17,740 --> 00:17:20,240
+ Note something, for example, just to take a quick example.
+
+184
+00:17:20,240 --> 00:17:22,880
+ Suppose that there's no forces in the y and z--
+
+185
+00:17:22,880 --> 00:17:25,520
+ In the x and z direction, there's only-- well,
+
+186
+00:17:25,520 --> 00:17:27,920
+ say in the y and z direction, there's only force in the x
+
+187
+00:17:27,920 --> 00:17:29,020
+ direction, say vertically.
+
+188
+00:17:29,020 --> 00:17:31,640
+ Let's say for a moment x were vertical.
+
+189
+00:17:31,640 --> 00:17:34,400
+ Then it would mean that there would be changes in the velocity
+
+190
+00:17:34,400 --> 00:17:37,400
+ in the vertical direction, but no changes in the horizontal
+
+191
+00:17:37,400 --> 00:17:38,020
+ velocity.
+
+192
+00:17:38,020 --> 00:17:39,520
+ That's something that we demonstrated
+
+193
+00:17:39,520 --> 00:17:40,480
+ with those balls.
+
+194
+00:17:40,480 --> 00:17:43,660
+ That a falling body moves horizontally without any change
+
+195
+00:17:43,660 --> 00:17:46,420
+ in motion while it moves vertically the same way
+
+196
+00:17:46,420 --> 00:17:50,240
+ as it would move even if these speeds down here were zero.
+
+197
+00:17:50,240 --> 00:17:53,120
+ In other words, motions in the x, y, and z directions
+
+198
+00:17:53,120 --> 00:17:57,160
+ are independent, provided that the forces are not connected.
+
+199
+00:17:57,160 --> 00:17:59,800
+ So that there's no force in the y and z, only in the x.
+
+200
+00:17:59,800 --> 00:18:02,800
+ And the motion in the x can be worked out once and for all.
+
+201
+00:18:02,800 --> 00:18:05,440
+ And the motion in the y and z is simply adrift
+
+202
+00:18:05,440 --> 00:18:07,640
+ at a uniform speed, and so forth.
+
+203
+00:18:10,780 --> 00:18:14,380
+ Let me take next to see if we can understand exactly what
+
+204
+00:18:14,380 --> 00:18:16,180
+ these laws mean.
+
+205
+00:18:16,180 --> 00:18:18,180
+ An example.
+
+206
+00:18:18,180 --> 00:18:20,280
+ In order to use them, you have to have
+
+207
+00:18:20,280 --> 00:18:22,440
+ some formula for the force.
+
+208
+00:18:22,440 --> 00:18:24,860
+ And the rest of the physics consists of a program.
+
+209
+00:18:24,860 --> 00:18:26,020
+ It's really a program.
+
+210
+00:18:26,020 --> 00:18:28,920
+ This is a program, this laws of Newton.
+
+211
+00:18:28,920 --> 00:18:30,240
+ People don't know what they are.
+
+212
+00:18:30,240 --> 00:18:31,540
+ You'll see even in your textbook,
+
+213
+00:18:31,540 --> 00:18:33,600
+ the guy is worrying what they are.
+
+214
+00:18:33,600 --> 00:18:35,160
+ Is it a definition or what?
+
+215
+00:18:35,160 --> 00:18:36,000
+ But it's a program.
+
+216
+00:18:36,000 --> 00:18:38,780
+ It says, pay attention to the forces.
+
+217
+00:18:38,780 --> 00:18:41,240
+ If the thing is accelerating, something is doing something.
+
+218
+00:18:41,240 --> 00:18:42,000
+ Look around.
+
+219
+00:18:42,000 --> 00:18:42,820
+ That's what it says.
+
+220
+00:18:42,820 --> 00:18:45,280
+ And it says also that the program for the future of physics
+
+221
+00:18:45,280 --> 00:18:47,680
+ is to find the laws for the force.
+
+222
+00:18:47,680 --> 00:18:49,000
+ And it goes on to give some--
+
+223
+00:18:49,000 --> 00:18:50,660
+ Newton went on to give some examples.
+
+224
+00:18:50,660 --> 00:18:52,740
+ In the case of gravity, he gave a specific formula
+
+225
+00:18:52,740 --> 00:18:53,780
+ for the force.
+
+226
+00:18:53,780 --> 00:18:57,120
+ In the case of other objects, he gave
+
+227
+00:18:57,120 --> 00:18:59,700
+ some part of the information on the force,
+
+228
+00:18:59,700 --> 00:19:01,740
+ the third law having to do with action and reaction,
+
+229
+00:19:01,740 --> 00:19:04,460
+ which we'll study next.
+
+230
+00:19:04,460 --> 00:19:06,120
+ But I can't go on with these equations
+
+231
+00:19:06,120 --> 00:19:07,660
+ without knowing something about the force.
+
+232
+00:19:07,660 --> 00:19:09,400
+ And I could use the law of gravitation
+
+233
+00:19:09,400 --> 00:19:10,680
+ as the first example.
+
+234
+00:19:10,680 --> 00:19:12,080
+ Well, let's do that.
+
+235
+00:19:12,080 --> 00:19:14,680
+ There, the force is all in the x direction,
+
+236
+00:19:14,680 --> 00:19:16,620
+ none in the y and z direction.
+
+237
+00:19:16,620 --> 00:19:19,600
+ And according on the Earth's surface, the force, let's say--
+
+238
+00:19:19,600 --> 00:19:22,600
+ or say the y direction, because y is vertical, let's say.
+
+239
+00:19:22,600 --> 00:19:27,940
+ So x and z is 0 for gravity on the Earth's surface.
+
+240
+00:19:27,940 --> 00:19:32,800
+ And the force in the y direction is proportional to the mass.
+
+241
+00:19:32,800 --> 00:19:35,900
+ That's the law of gravity, that the weight is proportional to the mass.
+
+242
+00:19:35,900 --> 00:19:37,540
+ The weight is the force.
+
+243
+00:19:37,540 --> 00:19:41,520
+ So we'll suppose that the force in the y direction is the mass times g.
+
+244
+00:19:41,520 --> 00:19:44,580
+ Then we'll find that the motion in the x and the z directions
+
+245
+00:19:44,580 --> 00:19:47,920
+ are constant velocity, because their derivatives are 0.
+
+246
+00:19:47,920 --> 00:19:50,660
+ But the interesting motion is in the y direction.
+
+247
+00:19:50,660 --> 00:19:55,520
+ And it says that g times m is equal to m dv sub y dt.
+
+248
+00:19:55,520 --> 00:19:56,520
+.
+
+249
+00:19:56,520 --> 00:19:59,500
+ Or canceling the m's, it says that the acceleration in the y direction
+
+250
+00:19:59,500 --> 00:20:01,500
+ is constant equal to g.
+
+251
+00:20:01,500 --> 00:20:03,500
+ But we're going in circles, because we knew that very well.
+
+252
+00:20:03,500 --> 00:20:07,500
+ In fact, that's how you know that this is the right formula for the force.
+
+253
+00:20:07,500 --> 00:20:09,500
+ But let me take another example.
+
+254
+00:20:09,500 --> 00:20:13,500
+ I suppose-- let us suppose that it's known that we have been able
+
+255
+00:20:13,500 --> 00:20:18,500
+ to build a gadget so that the force is proportional to the distance
+
+256
+00:20:18,500 --> 00:20:20,500
+ and directed opposite.
+
+257
+00:20:20,500 --> 00:20:21,500
+ That's a spring.
+
+258
+00:20:21,500 --> 00:20:23,500
+ If we forget about the gravity here,
+
+259
+00:20:23,500 --> 00:20:25,500
+ that's all balanced out by the stretch of the spring.
+
+260
+00:20:25,500 --> 00:20:27,500
+ And talk about excess forces.
+
+261
+00:20:27,500 --> 00:20:29,500
+ Then if we pull this down, it pulls up.
+
+262
+00:20:29,500 --> 00:20:30,500
+ See, it pulls up.
+
+263
+00:20:30,500 --> 00:20:33,500
+ Or if I push it up, it pulls down.
+
+264
+00:20:33,500 --> 00:20:40,500
+ And this machine has been designed carefully so that the force is greater
+
+265
+00:20:40,500 --> 00:20:43,500
+ the more I pull it out in proportion to the displacement.
+
+266
+00:20:43,500 --> 00:20:47,500
+ And the force coming back is proportional also to how far away I pull it out.
+
+267
+00:20:47,500 --> 00:20:50,500
+ So if you say it's designed that way, yes, it has been.
+
+268
+00:20:50,500 --> 00:20:53,500
+ Because if I made the spring very badly, it wouldn't be true.
+
+269
+00:20:53,500 --> 00:20:56,500
+ So it's been carefully built so it's true.
+
+270
+00:20:56,500 --> 00:21:00,500
+ And we have a situation in which the force is proportional to the displacement
+
+271
+00:21:00,500 --> 00:21:02,500
+ and oppositely directed.
+
+272
+00:21:02,500 --> 00:21:05,500
+ Although I usually use y for the vertical axis,
+
+273
+00:21:05,500 --> 00:21:07,500
+ let's just call it up and down motion x.
+
+274
+00:21:07,500 --> 00:21:09,500
+ There's only one dimension, so it's easy.
+
+275
+00:21:09,500 --> 00:21:13,500
+ So let's imagine that the whole thing was put on a side.
+
+276
+00:21:13,500 --> 00:21:16,500
+ Well, all right, x is a vertical direction.
+
+277
+00:21:16,500 --> 00:21:19,500
+ So we start out and we'll measure x this way, for instance.
+
+278
+00:21:19,500 --> 00:21:22,500
+ It doesn't really make any difference, any direction.
+
+279
+00:21:22,500 --> 00:21:26,500
+ Now it says that the force is equal to--
+
+280
+00:21:26,500 --> 00:21:29,500
+ the force is in the direction opposite to the displacement.
+
+281
+00:21:29,500 --> 00:21:31,500
+ If I pull it down, the force is up.
+
+282
+00:21:31,500 --> 00:21:35,500
+ And it's proportional to it by some constant.
+
+283
+00:21:35,500 --> 00:21:40,500
+ If I watch the dynamics of this thing, I see a rather beautiful motion.
+
+284
+00:21:40,500 --> 00:21:44,500
+ The question is, will these equations produce an analysis of this motion?
+
+285
+00:21:44,500 --> 00:21:48,500
+ So let me see if we can figure out how it moves exactly.
+
+286
+00:21:48,500 --> 00:21:53,500
+ This periodic oscillation by just knowing this law.
+
+287
+00:21:53,500 --> 00:21:57,500
+ Well, let's see if we can do it.
+
+288
+00:21:57,500 --> 00:21:59,500
+ According to this, that's the law of force.
+
+289
+00:21:59,500 --> 00:22:09,500
+ Now, according to the law of motions, the dynamics says that this force must equal the mass and the rate of change of the velocity in the x direction with respect to time.
+
+290
+00:22:09,500 --> 00:22:17,500
+ In other words, we have to analyze a situation where the velocity in the x direction is changing in amount proportional to x.
+
+291
+00:22:17,500 --> 00:22:20,500
+ Nothing will be gained by keeping a lot of constants.
+
+292
+00:22:20,500 --> 00:22:26,500
+ So I'll imagine either that the scale of time has changed or that it's an accident in the units that you happen to have.
+
+293
+00:22:26,500 --> 00:22:31,500
+ K over m is 1, just to save ourselves a lot of fiddling around with numbers and letters.
+
+294
+00:22:31,500 --> 00:22:34,500
+ So we'll take the case that we're trying to solve this equation.
+
+295
+00:22:34,500 --> 00:22:37,500
+ dv sub x dt is equal to minus x.
+
+296
+00:22:37,500 --> 00:22:43,500
+ That means that the velocity changes in every little interval of time by an amount negatively proportional to x.
+
+297
+00:22:43,500 --> 00:22:45,500
+ Incidentally, it's incomplete.
+
+298
+00:22:45,500 --> 00:22:46,500
+ You have to know what v is.
+
+299
+00:22:46,500 --> 00:22:52,500
+ But, of course, you know that the velocity is the changes in the position.
+
+300
+00:22:52,500 --> 00:22:56,500
+ You see, this is the acceleration.
+
+301
+00:22:56,500 --> 00:23:00,500
+ Now, let's try to analyze just what that means.
+
+302
+00:23:00,500 --> 00:23:06,500
+ Suppose that at a given moment the object had a certain velocity.
+
+303
+00:23:06,500 --> 00:23:08,500
+ v is its velocity.
+
+304
+00:23:08,500 --> 00:23:11,500
+ I'm going to leave out the x's all the time because it's only one dimension.
+
+305
+00:23:11,500 --> 00:23:17,500
+ Let's suppose at a certain time t, v was the velocity at that time t.
+
+306
+00:23:17,500 --> 00:23:22,500
+ What is-- and that x is the position at the time t.
+
+307
+00:23:22,500 --> 00:23:29,500
+ What's the velocity and what's the position an epsilon of time later?
+
+308
+00:23:29,500 --> 00:23:30,500
+ That's the problem.
+
+309
+00:23:30,500 --> 00:23:32,500
+ Because if we can figure that out, we've got it.
+
+310
+00:23:32,500 --> 00:23:34,500
+ We start with a given condition.
+
+311
+00:23:34,500 --> 00:23:37,500
+ And then we figure it the next instant, the next instant, the next instant.
+
+312
+00:23:37,500 --> 00:23:39,500
+ And so we gradually evolve the motion.
+
+313
+00:23:39,500 --> 00:23:45,500
+ So the problem is, suppose that someone would have given you x and v at a given time.
+
+314
+00:23:45,500 --> 00:23:55,500
+ For instance, let's say at the time t equals 0, when I let go of this, x was at a certain distance, which we'll call 1.
+
+315
+00:23:55,500 --> 00:24:00,500
+ And that the velocity, when I let go, was 0.
+
+316
+00:24:00,500 --> 00:24:02,500
+ That's the way it starts.
+
+317
+00:24:02,500 --> 00:24:07,500
+ So it means x at the time 0 and v at the time 0.
+
+318
+00:24:07,500 --> 00:24:10,500
+ Why does it move at all?
+
+319
+00:24:10,500 --> 00:24:15,500
+ Because there's a force on it when it's down here, which is quite strong because it's at a big displacement of 1.
+
+320
+00:24:15,500 --> 00:24:17,500
+ And that force is this way.
+
+321
+00:24:17,500 --> 00:24:20,500
+ Therefore, the velocity, which is 0, starts to change.
+
+322
+00:24:20,500 --> 00:24:24,500
+ That's the law of motion, that the changes in velocity is due to the force.
+
+323
+00:24:24,500 --> 00:24:27,500
+ It starts to change and begins to build up speed.
+
+324
+00:24:27,500 --> 00:24:31,500
+ And once it starts to increase its velocity, then it starts to move up and so on.
+
+325
+00:24:31,500 --> 00:24:32,500
+ So we have to follow this out.
+
+326
+00:24:32,500 --> 00:24:38,500
+ So in order to follow it out, suppose that at a given moment I knew the speed at a given time--
+
+327
+00:24:38,500 --> 00:24:40,500
+ both the speed and the position.
+
+328
+00:24:40,500 --> 00:24:46,500
+ What will the position be at the next interval of time, an infinitesimal epsilon of time?
+
+329
+00:24:46,500 --> 00:24:50,500
+ Well, that's what you mean by the velocity.
+
+330
+00:24:50,500 --> 00:24:54,500
+ That's the way we discuss with great effort what was meant by the velocity.
+
+331
+00:24:54,500 --> 00:24:58,500
+ And that means this-- that it's the same as the position was before.
+
+332
+00:24:58,500 --> 00:25:02,500
+ Plus, during the small interval of time, you were going at the velocity v.
+
+333
+00:25:02,500 --> 00:25:07,500
+ And therefore, at the time t plus epsilon, you are at the whole position plus epsilon v of t.
+
+334
+00:25:07,500 --> 00:25:09,500
+ Incidentally, small epsilon.
+
+335
+00:25:09,500 --> 00:25:13,500
+ It's only good-- it's more and more accurate the smaller my epsilon.
+
+336
+00:25:13,500 --> 00:25:15,500
+ But never mind.
+
+337
+00:25:15,500 --> 00:25:18,500
+ It's very close.
+
+338
+00:25:18,500 --> 00:25:19,500
+ Now, what about the velocity?
+
+339
+00:25:19,500 --> 00:25:21,500
+ I got the position later.
+
+340
+00:25:21,500 --> 00:25:23,500
+ I need the velocity later.
+
+341
+00:25:23,500 --> 00:25:25,500
+ Well, I want to get the velocity later.
+
+342
+00:25:25,500 --> 00:25:31,500
+ I could do it by knowing that the velocity at the time t plus anything that tells me how the velocity changes.
+
+343
+00:25:31,500 --> 00:25:34,500
+ And those changes are called the acceleration.
+
+344
+00:25:34,500 --> 00:25:35,500
+ So that's fine.
+
+345
+00:25:35,500 --> 00:25:37,500
+ But how am I going to get the acceleration?
+
+346
+00:25:37,500 --> 00:25:41,500
+ Ah, that's where the law of dynamics comes in.
+
+347
+00:25:41,500 --> 00:25:44,500
+ The law of dynamics tells you what the acceleration is.
+
+348
+00:25:44,500 --> 00:25:47,500
+ It says that the acceleration is minus x.
+
+349
+00:25:47,500 --> 00:25:49,500
+ So in this particular-- this is general.
+
+350
+00:25:49,500 --> 00:25:50,500
+ I haven't said anything.
+
+351
+00:25:50,500 --> 00:25:52,500
+ This is kinematics, lecture eight.
+
+352
+00:25:52,500 --> 00:25:54,500
+ Now comes lecture nine.
+
+353
+00:25:54,500 --> 00:26:00,500
+ And that says that in this particular term for this particular problem, you can replace this by minus x of t.
+
+354
+00:26:00,500 --> 00:26:07,500
+ Therefore, if you know both x and v at a given time, you know the acceleration, which tells you the new velocity.
+
+355
+00:26:07,500 --> 00:26:10,500
+ And you know the new position.
+
+356
+00:26:10,500 --> 00:26:12,500
+ And you see how the machinery works.
+
+357
+00:26:12,500 --> 00:26:16,500
+ That if you had a certain speed, it increases a little bit by the force.
+
+358
+00:26:16,500 --> 00:26:19,500
+ And the position changes a little bit because of the speed.
+
+359
+00:26:19,500 --> 00:26:24,500
+ And so you can continue to calculate or evolve, work this thing out.
+
+360
+00:26:24,500 --> 00:26:26,500
+ Let's see if we really can do it.
+
+361
+00:26:30,500 --> 00:26:36,500
+ Let's see if we just sort of start out and play.
+
+362
+00:26:36,500 --> 00:26:40,500
+ Suppose that we take for epsilon one-tenth of a second in this scale.
+
+363
+00:26:40,500 --> 00:26:43,500
+ Just suppose it's not-- maybe it's not small enough.
+
+364
+00:26:43,500 --> 00:26:47,500
+ After we do all the work, we'll go over again and do it for a hundredth of a second.
+
+365
+00:26:47,500 --> 00:26:49,500
+ Let's see what we start with.
+
+366
+00:26:49,500 --> 00:26:53,500
+ Suppose that we start at x equals 0 is equal to 1.
+
+367
+00:26:53,500 --> 00:26:57,500
+ I'll just put two figures to save myself time.
+
+368
+00:26:57,500 --> 00:27:00,500
+ The velocity is 0, 0.
+
+369
+00:27:00,500 --> 00:27:01,500
+ OK.
+
+370
+00:27:01,500 --> 00:27:04,500
+ What is x at the first interval, epsilon?
+
+371
+00:27:04,500 --> 00:27:08,500
+ Or if you want, at the point 0, 1.
+
+372
+00:27:08,500 --> 00:27:22,500
+ It's the old position plus the velocity, which is 0, times one-tenth of a second, which is still 1 because it didn't start to move yet.
+
+373
+00:27:22,500 --> 00:27:36,500
+ But the new velocity at a tenth of a second will be the old velocity plus epsilon times the accelerate-- oh, epsilon is a tenth of a second-- times the acceleration will go in here.
+
+374
+00:27:36,500 --> 00:27:39,500
+ Now the acceleration is minus 1.
+
+375
+00:27:39,500 --> 00:27:40,500
+ That's this law up here.
+
+376
+00:27:40,500 --> 00:27:41,500
+ Where is it?
+
+377
+00:27:41,500 --> 00:27:42,500
+ Written up here somewhere.
+
+378
+00:27:42,500 --> 00:27:43,500
+ Here.
+
+379
+00:27:43,500 --> 00:27:44,500
+ The acceleration is minus x.
+
+380
+00:27:44,500 --> 00:27:46,500
+ That's the motion.
+
+381
+00:27:46,500 --> 00:27:48,500
+ So that's minus 1.
+
+382
+00:27:48,500 --> 00:27:53,500
+ So this tells us that the velocity now is minus 1, 0.
+
+383
+00:27:53,500 --> 00:27:56,500
+ Minus 1, 0.
+
+384
+00:27:56,500 --> 00:27:57,500
+ OK.
+
+385
+00:27:57,500 --> 00:27:58,500
+ That's finished.
+
+386
+00:27:58,500 --> 00:27:59,500
+ That tells us at a tenth of a second.
+
+387
+00:27:59,500 --> 00:28:02,500
+ Now let's take it at 2/10 of a second.
+
+388
+00:28:02,500 --> 00:28:08,500
+ Well, at 2/10 of a second, it's the same at x at 1/10, which is still at 1 appreciably.
+
+389
+00:28:08,500 --> 00:28:10,500
+ That's the old one.
+
+390
+00:28:10,500 --> 00:28:12,500
+ This is-- you know where it comes from.
+
+391
+00:28:12,500 --> 00:28:13,500
+ This is x at 1/10.
+
+392
+00:28:13,500 --> 00:28:20,500
+ Plus epsilon times the-- which is a-- this is epsilon.
+
+393
+00:28:20,500 --> 00:28:23,500
+ And this is the velocity at 1/10.
+
+394
+00:28:23,500 --> 00:28:27,500
+ And the velocity at 1/10 is minus 0.0, 0.100.
+
+395
+00:28:27,500 --> 00:28:35,500
+ So this being 0.1 and this being 0.1, this makes 0.99.
+
+396
+00:28:35,500 --> 00:28:55,500
+ And the velocity at 0.2 is by the same method, 1/10, which is the velocity at 0.1 plus epsilon times the acceleration, which will be the acceleration at the time 0.1.
+
+397
+00:28:55,500 --> 00:29:02,500
+ That is to say is the same as minus the position at 0.1, which is minus 0.100.
+
+398
+00:29:02,500 --> 00:29:05,500
+ And so we get minus 0.20.
+
+399
+00:29:05,500 --> 00:29:10,500
+ And so we've gone to 2/10 of a second and so on and on and on.
+
+400
+00:29:10,500 --> 00:29:12,500
+ And you can calculate the rest of the motion.
+
+401
+00:29:12,500 --> 00:29:15,500
+ And that's what we're going to do.
+
+402
+00:29:15,500 --> 00:29:20,500
+ However, for practical purposes, a couple little gimmicks by which you can increase the accuracy.
+
+403
+00:29:20,500 --> 00:29:26,500
+ You see, if you did this calculation, you'd get the motion, but rather crudely because 1/10 of a second is rather crude.
+
+404
+00:29:26,500 --> 00:29:30,500
+ And you'd have to go to a very small interval, let's say a hundredth of a second.
+
+405
+00:29:30,500 --> 00:29:35,500
+ And then to go through a reasonable amount of time will take a whole lot of cycles.
+
+406
+00:29:35,500 --> 00:29:45,500
+ So I'm going to show you how to organize the work in a way which will increase the speed at which you can make a calculation using the same interval.
+
+407
+00:29:45,500 --> 00:29:49,500
+ It's just a subtle improvement in the technique of this analysis.
+
+408
+00:29:49,500 --> 00:29:50,500
+ That's all it is.
+
+409
+00:29:50,500 --> 00:29:51,500
+ It's the same idea.
+
+410
+00:29:51,500 --> 00:29:54,500
+ Just a subtle improvement so that it's a little more accurate.
+
+411
+00:29:54,500 --> 00:29:56,500
+ And the improvement consists of this.
+
+412
+00:29:56,500 --> 00:30:06,500
+ It's to notice that to say that the new position is the old position plus the time interval times the velocity is all right.
+
+413
+00:30:06,500 --> 00:30:08,500
+ But the velocity when?
+
+414
+00:30:08,500 --> 00:30:17,500
+ If the velocity is changing, the velocity at the beginning of the time interval is one velocity and the velocity at the end of the time interval is another velocity.
+
+415
+00:30:17,500 --> 00:30:27,500
+ And perhaps a better one would be, say, the velocity, the average velocity, say, between the beginning and the end of the time interval would be better than the one at the beginning.
+
+416
+00:30:27,500 --> 00:30:34,500
+ Actually, it turns out that what trick I want to use is to use the velocity halfway in between.
+
+417
+00:30:34,500 --> 00:30:45,500
+ You see, if I know the speed now but the speed is changing, then in a given interval of time, I'm not going to get the right answer by keeping going at the same speed as now.
+
+418
+00:30:45,500 --> 00:30:51,500
+ I should use some speed between the now speed and the speed at the end of the interval.
+
+419
+00:30:51,500 --> 00:31:01,500
+ And what I'm going to use is the speed halfway along so that the equations that we're going to use here are going to be--
+
+420
+00:31:01,500 --> 00:31:04,500
+ well, I use this board here.
+
+421
+00:31:04,500 --> 00:31:05,500
+ They're going to be changed a little bit.
+
+422
+00:31:05,500 --> 00:31:07,500
+ And they're going to run something like this.
+
+423
+00:31:07,500 --> 00:31:10,500
+ That the position later--
+
+424
+00:31:10,500 --> 00:31:12,500
+ this is only for practical calculations.
+
+425
+00:31:12,500 --> 00:31:14,500
+ it improves the speed of the analysis.
+
+426
+00:31:14,500 --> 00:31:25,500
+ It is equal to the position before plus epsilon times the velocity at the time in the middle of the interval.
+
+427
+00:31:25,500 --> 00:31:41,500
+ Now, the velocity at halfway point is the velocity that it was an interval epsilon before, which is halfway earlier, plus epsilon times the acceleration at the time t.
+
+428
+00:31:41,500 --> 00:31:46,500
+ See, this is the same idea again but now computed in the middle of the interval.
+
+429
+00:31:46,500 --> 00:31:52,500
+ And this is just very much more accurate than the other so that with a reasonable interval like a tenth of a second,
+
+430
+00:31:52,500 --> 00:31:57,500
+ you can get a very accurate analysis, while if you did this, it would be rather poor when you're all finished.
+
+431
+00:31:57,500 --> 00:31:58,500
+ You have to use a hundredth of a second.
+
+432
+00:31:58,500 --> 00:32:00,500
+ But here you can get away with a tenth of a second.
+
+433
+00:32:00,500 --> 00:32:06,500
+ And in this particular problem, this thing is minus x of t.
+
+434
+00:32:06,500 --> 00:32:13,500
+ Now let me show you how to organize such a calculation to see if we can really figure this thing out.
+
+435
+00:32:13,500 --> 00:32:14,500
+ And here's what we'll do.
+
+436
+00:32:14,500 --> 00:32:17,500
+ We'll put a t here.
+
+437
+00:32:17,500 --> 00:32:20,500
+ Then we'll put x at this column for each t.
+
+438
+00:32:20,500 --> 00:32:23,500
+ Then we'll put the velocity here.
+
+439
+00:32:23,500 --> 00:32:26,500
+ And the acceleration here.
+
+440
+00:32:26,500 --> 00:32:30,500
+ Now, I imagine that the paper had lines on it.
+
+441
+00:32:30,500 --> 00:32:33,500
+ Those are the lines.
+
+442
+00:32:33,500 --> 00:32:40,500
+ For this particular example, I'm going to take the epsilon to very large.
+
+443
+00:32:40,500 --> 00:32:45,500
+ You'd be surprised that you can even get a reasonable accuracy with two tenths here.
+
+444
+00:32:45,500 --> 00:32:46,500
+ But you can.
+
+445
+00:32:46,500 --> 00:32:49,500
+ So we'll take the first value of time as 0.
+
+446
+00:32:49,500 --> 00:32:51,500
+ The next one is 0.2.
+
+447
+00:32:51,500 --> 00:32:55,500
+ The next one is 0.4, 0.6, and so on.
+
+448
+00:32:55,500 --> 00:32:58,500
+ Now we begin the analysis.
+
+449
+00:32:58,500 --> 00:33:01,500
+ The initial position is the same as the other.
+
+450
+00:33:01,500 --> 00:33:02,500
+ It's the same problem.
+
+451
+00:33:02,500 --> 00:33:04,500
+ 1, 0, 0, 0.
+
+452
+00:33:04,500 --> 00:33:11,500
+ I think I counted four figures even for some-- no, I must have only carried three.
+
+453
+00:33:11,500 --> 00:33:15,500
+ But no, I carried four.
+
+454
+00:33:15,500 --> 00:33:21,500
+ It took me five minutes to make the calculation because I know what I'm doing, of course.
+
+455
+00:33:21,500 --> 00:33:25,500
+ Now the velocity initially is zero here.
+
+456
+00:33:25,500 --> 00:33:33,500
+ And the acceleration is minus one.
+
+457
+00:33:33,500 --> 00:33:36,500
+ Now starting takes a little trouble.
+
+458
+00:33:36,500 --> 00:33:41,500
+ What we want is the velocity at this point in the middle.
+
+459
+00:33:41,500 --> 00:33:42,500
+ We don't have it.
+
+460
+00:33:42,500 --> 00:33:44,500
+ We have the velocity at the beginning.
+
+461
+00:33:44,500 --> 00:33:46,500
+ But we have here the rate of change of the velocity.
+
+462
+00:33:46,500 --> 00:33:48,500
+ And we want them to get started.
+
+463
+00:33:48,500 --> 00:33:53,500
+ We need to have the velocity at the point 0.1, which is right here.
+
+464
+00:33:53,500 --> 00:33:57,500
+ If this is the acceleration, it measures the change in the velocity.
+
+465
+00:33:57,500 --> 00:34:03,500
+ Therefore, in a tenth of a second, starting from nothing with this acceleration,
+
+466
+00:34:03,500 --> 00:34:08,500
+ the velocity is acquired to value 0.100, you know?
+
+467
+00:34:08,500 --> 00:34:18,500
+ One tenth of a second at this rate of change gives minus 0.100 for the velocity.
+
+468
+00:34:21,500 --> 00:34:23,500
+ I put four figures there.
+
+469
+00:34:23,500 --> 00:34:26,500
+ Now, with this velocity at this interval using this law,
+
+470
+00:34:26,500 --> 00:34:31,500
+ this tells me the rate of change from this to the next moment.
+
+471
+00:34:31,500 --> 00:34:36,500
+ And since the velocity is 0.1 and the time interval is 2/10 of a second,
+
+472
+00:34:36,500 --> 00:34:39,500
+ how much does it move?
+
+473
+00:34:39,500 --> 00:34:44,500
+ Well, if the velocity is 0.1 and the time is 2/10,
+
+474
+00:34:44,500 --> 00:34:49,500
+ then the distance moved is equal to 0.02.
+
+475
+00:34:49,500 --> 00:34:51,500
+ Actually, minus 0.02.
+
+476
+00:34:51,500 --> 00:34:55,500
+ So I take 0.02 away from here in my head or otherwise and get--
+
+477
+00:34:55,500 --> 00:34:58,500
+ with an anti-machine, say, and get 9,800 here.
+
+478
+00:35:00,500 --> 00:35:01,500
+ Now, that's the one cycle.
+
+479
+00:35:01,500 --> 00:35:03,500
+ Now, we're down to here.
+
+480
+00:35:03,500 --> 00:35:04,500
+ All right?
+
+481
+00:35:04,500 --> 00:35:06,500
+ What is the acceleration?
+
+482
+00:35:06,500 --> 00:35:09,500
+ Well, the acceleration is always minus x.
+
+483
+00:35:09,500 --> 00:35:11,500
+ You see, that's the law that we're working on.
+
+484
+00:35:11,500 --> 00:35:12,500
+ This is equal minus x.
+
+485
+00:35:12,500 --> 00:35:15,500
+ And there's the equation that fixes me the acceleration.
+
+486
+00:35:15,500 --> 00:35:17,500
+ So that's the acceleration.
+
+487
+00:35:17,500 --> 00:35:21,500
+ Now, if this was the velocity at this time and this is the rate of change,
+
+488
+00:35:21,500 --> 00:35:23,500
+ what's the velocity there?
+
+489
+00:35:23,500 --> 00:35:25,500
+ Well, again, same idea.
+
+490
+00:35:25,500 --> 00:35:31,500
+ The acceleration is minus 98.
+
+491
+00:35:31,500 --> 00:35:33,500
+ The time interval is 0.02.
+
+492
+00:35:33,500 --> 00:35:35,500
+ You don't have to write this every time, you know?
+
+493
+00:35:35,500 --> 00:35:37,500
+ You get so you understand what you're doing after a while.
+
+494
+00:35:37,500 --> 00:35:39,500
+ But I'm explaining it, so I write it all out.
+
+495
+00:35:39,500 --> 00:35:43,500
+ The change in the speed, then, is minus 196.
+
+496
+00:35:43,500 --> 00:35:49,500
+ That's the change since this is the rate of change.
+
+497
+00:35:49,500 --> 00:35:51,500
+ And it was originally minus 1.
+
+498
+00:35:51,500 --> 00:35:54,500
+ And it changes by another minus 196.
+
+499
+00:35:54,500 --> 00:35:57,500
+ So the velocity is now minus 296.
+
+500
+00:36:01,500 --> 00:36:03,500
+ Now, what's the new position?
+
+501
+00:36:03,500 --> 00:36:08,500
+ Well, using the same argument, we say that in the time interval 2/10,
+
+502
+00:36:08,500 --> 00:36:16,500
+ running at this speed, it would go 0.053.
+
+503
+00:36:16,500 --> 00:36:19,500
+ And therefore, I must subtract 05--
+
+504
+00:36:19,500 --> 00:36:21,500
+ well, wait, I get more figures.
+
+505
+00:36:21,500 --> 00:36:23,500
+ 572.
+
+506
+00:36:23,500 --> 00:36:25,500
+ Subtract 572 from that.
+
+507
+00:36:25,500 --> 00:36:27,500
+ 0572.
+
+508
+00:36:27,500 --> 00:36:29,500
+ And I get 8.
+
+509
+00:36:29,500 --> 00:36:31,500
+ And 8 from there is 2.
+
+510
+00:36:33,500 --> 00:36:34,500
+ 592.
+
+511
+00:36:34,500 --> 00:36:35,500
+ Thank you.
+
+512
+00:36:35,500 --> 00:36:42,860
+ then that's an Ought to 9208. Now what's the next accelerator? You say this is getting boring. In fact,
+
+513
+00:36:42,860 --> 00:36:47,180
+ it is. Now you understand it. You can go around and around and you keep getting the new velocity,
+
+514
+00:36:47,180 --> 00:36:53,100
+ new, and so on. And then you can see the beginnings of this motion. It starts out from rest.
+
+515
+00:36:53,980 --> 00:37:00,620
+ It first picks up a little speed going up and it loses some of its distance, a little bit. So the
+
+516
+00:37:00,620 --> 00:37:05,500
+ acceleration is a little bit less. So it's gaining speed but more-- it's still gaining speed. But as it
+
+517
+00:37:05,500 --> 00:37:10,220
+ goes on, it gains speed more and more slowly until if you have fun and work this out, it'll take about
+
+518
+00:37:10,220 --> 00:37:16,220
+ five minutes to come to the place where it passes this line at about the seven point-- one and a half
+
+519
+00:37:16,220 --> 00:37:22,300
+ seconds. And then it'll keep going. But now it'll be on the other side. You see, the x's which have
+
+520
+00:37:22,300 --> 00:37:28,140
+ been reduced will become negative. The accelerations are positive. The velocity then decreases and it
+
+521
+00:37:28,140 --> 00:37:34,220
+ stops up at the top and keeps on going. So you can have fun analyzing this motion and see how it comes
+
+522
+00:37:34,220 --> 00:37:41,500
+ out. When you're all finished, if you want to amuse yourself, you can compare these numbers to the
+
+523
+00:37:41,500 --> 00:37:49,820
+ following function-- cosine t-- and t is in radians-- and see if this-- how it agrees. Or if you prefer,
+
+524
+00:37:49,820 --> 00:37:56,140
+ which is what I did originally, I computed it with a tenth of a second interval. It's nearly twice as much
+
+525
+00:37:56,140 --> 00:38:00,700
+ work because you get to go twice as far. You don't even have to bother to multiply by two, however,
+
+526
+00:38:00,700 --> 00:38:06,220
+ you just multiply by 0.1. So that's quicker. And it's much more accurate. It's about four or five
+
+527
+00:38:06,220 --> 00:38:15,020
+ times more accurate. But whichever way you want to do it. Well, that's very nice for the motion of an
+
+528
+00:38:15,020 --> 00:38:21,820
+ oscillating spring. But let's get interesting. Let's try to analyze the motion of the earth around the sun.
+
+529
+00:38:21,820 --> 00:38:25,340
+ Because sooner or later, we're going to have to do Jupiter and Saturn and Uranus. So I better at least do
+
+530
+00:38:25,340 --> 00:38:31,420
+ one thing. I take the earth around the sun. And I'm going to suppose that the sun is infinitely heavy
+
+531
+00:38:31,420 --> 00:38:38,140
+ in the sense, at least, that I don't worry about its moving. And I measure-- I put the sun here. And I
+
+532
+00:38:38,140 --> 00:38:42,540
+ suppose that the earth starts. It's not going to be really the earth. I'm going to change the dimensions
+
+533
+00:38:42,540 --> 00:38:47,340
+ of the orbit. But we have a planet going around the sun because the earth is too much like a circle to be
+
+534
+00:38:47,340 --> 00:38:52,460
+ interesting. We have a planet. We'll suppose it starts at a certain place and is headed this way.
+
+535
+00:38:52,460 --> 00:38:57,980
+ So it goes around the curve. And we're going to try to analyze by Newton's laws of motion and the law of
+
+536
+00:38:57,980 --> 00:39:07,340
+ gravitation what the curve is. Okay, how? Let's suppose that at a given moment, it's at this position in space.
+
+537
+00:39:08,300 --> 00:39:17,180
+ Then, if the radial distance to the point at which it is is called r, then we know that there's a force
+
+538
+00:39:17,180 --> 00:39:25,420
+ directed inwards here, which, according to the law of gravity, is equal to a constant times the product
+
+539
+00:39:25,420 --> 00:39:32,380
+ of the sun's mass and the earth's mass divided by the square of the distance and is directed inward.
+
+540
+00:39:34,540 --> 00:39:39,260
+ Now, in order to analyze this further, I have to find out what the accelerations that will be produced
+
+541
+00:39:39,260 --> 00:39:44,540
+ by this force. And I need the components of the acceleration in this direction and in the vertical
+
+542
+00:39:44,540 --> 00:39:51,820
+ direction. If I locate this point at a given moment by giving x and y, we'll suppose that the z stays zero
+
+543
+00:39:51,820 --> 00:39:56,780
+ because, well, there's no force in the z direction. And we suppose initially there was no velocity in
+
+544
+00:39:56,780 --> 00:40:04,060
+ the z direction. So the z is always zero. So we just have x and y. Now, in order to analyze this,
+
+545
+00:40:04,060 --> 00:40:08,940
+ this formula for the force is not quite enough for me. I have to know the piece of force that goes this
+
+546
+00:40:08,940 --> 00:40:13,660
+ way and the piece of force that goes this way. But the law of gravity says not only that this is the force
+
+547
+00:40:13,660 --> 00:40:19,740
+ that tells us the direction, it says it's right along this line. And therefore, it says this piece of
+
+548
+00:40:19,740 --> 00:40:27,820
+ the force here, the horizontal piece of the force, bears a ratio to the complete force in the same
+
+549
+00:40:27,820 --> 00:40:34,380
+ manner as this horizontal distance x bears to the complete hypotenuse r because the two triangles are
+
+550
+00:40:34,380 --> 00:40:40,940
+ similar, the big triangle and the little triangle. Therefore, this is to that as this is to that.
+
+551
+00:40:41,900 --> 00:40:48,140
+ Therefore, the force in the x direction is the total force in magnitude times x over r. That's that ratio in
+
+552
+00:40:48,140 --> 00:40:58,540
+ question. And there's therefore g m sun m earth times x over r cube. That two times one with a minus sign.
+
+553
+00:40:58,540 --> 00:41:07,020
+ And there we are. Now we use the dynamic law. This is the law of force. Now we use the law of the dynamics
+
+554
+00:41:07,020 --> 00:41:12,700
+ to tell us that this is also the mass of the earth times the rate of change of the speed in the x direction
+
+555
+00:41:15,180 --> 00:41:20,860
+ or the acceleration in the x direction or the second derivative. There's so many ways of writing it with
+
+556
+00:41:20,860 --> 00:41:26,860
+ respect of x. So anyhow, we find the following laws that the second derivative of x with respect to t
+
+557
+00:41:27,820 --> 00:41:38,380
+ is equal to minus g ms times x over r cube. And the second derivative of y with respect to t
+
+558
+00:41:39,100 --> 00:41:43,100
+ is equal to minus g ms times y over r cube.
+
+559
+00:41:47,500 --> 00:41:52,300
+ Well, that's all complete except for one little thing. We have to know what r is and r is the square
+
+560
+00:41:52,300 --> 00:41:57,500
+ root of x square plus y square. And that completes the set of equations that we're going to have to solve.
+
+561
+00:41:58,460 --> 00:42:01,980
+ Again, in order to simplify all the work, I suppose that the unit of time
+
+562
+00:42:02,860 --> 00:42:08,620
+ has been so adjusted or something has been adjusted or luck is with you that g ms is equal to one,
+
+563
+00:42:08,620 --> 00:42:16,140
+ please, to make it easy. Then I have the following problem. And I'll take a specific example to solve
+
+564
+00:42:17,500 --> 00:42:24,140
+ and show you how to solve it. We would like the motion of an object around the sun
+
+565
+00:42:25,580 --> 00:42:28,300
+ with the following initial conditions.
+
+566
+00:42:31,660 --> 00:42:38,140
+ Well, I made-- I did this four different times. Some of them are more work and more-- but more accurate,
+
+567
+00:42:38,140 --> 00:42:43,500
+ and others are less work and less accurate. I'll give you the initial conditions. That's less work and less
+
+568
+00:42:43,500 --> 00:42:53,180
+ accurate. This is the following. We suppose that the initial position where it starts is equal to 0.36.
+
+569
+00:42:54,140 --> 00:42:57,420
+ If you want the other one and you want to do a better one that gives you much more accuracy,
+
+570
+00:42:57,420 --> 00:43:05,100
+ you can use another problem, which is 0500. This is another problem. And we'll suppose that the velocity
+
+571
+00:43:05,100 --> 00:43:14,540
+ in the y direction at the beginning is 1.93. That is to say, it starts here at a distance from here to here,
+
+572
+00:43:14,540 --> 00:43:21,580
+ which is 36-0. And it starts moving upwards with an initial velocity in the y direction of $1.93.
+
+573
+00:43:22,540 --> 00:43:25,660
+ In the other problem, the initial velocity is $1.63.
+
+574
+00:43:29,740 --> 00:43:35,420
+ And this one is further away and moving slower. So the time interval of 1/10 of a second, which is what
+
+575
+00:43:35,420 --> 00:43:42,140
+ we're going to use, is going to be more-- it's going to make a smoother curve than the other one.
+
+576
+00:43:42,860 --> 00:43:47,820
+ It's going to be more accurate. See, it's not perfect because of the fact that we use a finite time interval.
+
+577
+00:43:47,820 --> 00:43:49,340
+ Now, how do we make the calculation?
+
+578
+00:43:51,740 --> 00:43:56,380
+ Well, let me show you how we make the calculation. We put down columns. Again, time.
+
+579
+00:43:56,380 --> 00:44:02,540
+ Now, we have the position. The velocity in the x direction that determines the changes in the
+
+580
+00:44:02,540 --> 00:44:05,980
+ horizontal position and the acceleration in the x direction.
+
+581
+00:44:08,860 --> 00:44:13,580
+ That takes care of the x direction. Just to keep track, we'll put a double line here.
+
+582
+00:44:13,580 --> 00:44:15,260
+ Then we have three things for y.
+
+583
+00:44:18,700 --> 00:44:23,580
+ Acceleration in the y direction. I haven't got enough room. I'll squeeze the numbers a little bit.
+
+584
+00:44:23,580 --> 00:44:29,660
+ I'm sorry. Now, we calculate. In order to get the accelerations, we're going to need these two laws,
+
+585
+00:44:30,460 --> 00:44:37,740
+ which is that the acceleration in the x direction is minus x over r cubed. And the acceleration in the
+
+586
+00:44:37,740 --> 00:44:44,540
+ y direction is minus y over r cubed. And finally, that r is the square root of x squared plus y squared.
+
+587
+00:44:45,500 --> 00:44:51,340
+ Now, you see, if you have x and y, you do a little calculating on the side. And you calculate r by
+
+588
+00:44:51,340 --> 00:44:57,020
+ taking the square root of the sum of the square. And then to get ready to calculate the two accelerations,
+
+589
+00:44:57,020 --> 00:45:02,380
+ it's useful to take 1 over r cubed. This work can be done, if you haven't got an editing machine,
+
+590
+00:45:03,740 --> 00:45:08,060
+ by looking at having a table of squares. It's easier than to take the sum of the squares. And if you're
+
+591
+00:45:08,060 --> 00:45:13,180
+ lucky and have a table of cubes and a table of reciprocals, then you can do everything except
+
+592
+00:45:13,180 --> 00:45:20,540
+ multiply x times 1 over r cubed, which you do on the slide rule. So you can do this on a desert island.
+
+593
+00:45:21,740 --> 00:45:29,020
+ Now, with a slide rule and a table of squares. Now, we're going to start out to make the analysis.
+
+594
+00:45:29,020 --> 00:45:35,340
+ We start out with the time 0. The next time is 1. The next time is 2. The next time is 3. And so on.
+
+595
+00:45:35,340 --> 00:45:44,940
+ And here are the separation lines for the time. And we start out with the initial position, 500.
+
+596
+00:45:45,820 --> 00:45:56,540
+ The velocity at the beginning, 360. All right, 360. Now, the velocity in the x direction, I forgot to say,
+
+597
+00:45:56,540 --> 00:46:01,500
+ part of the conditions is it's moving vertically. So that I forgot to complete the initial position
+
+598
+00:46:01,500 --> 00:46:06,700
+ by telling you that in the beginning, y is 0. And the velocity in the beginning in the x direction
+
+599
+00:46:06,700 --> 00:46:11,740
+ is also 0. These conditions are at t equals 0. So the velocity here is nothing.
+
+600
+00:46:16,060 --> 00:46:23,180
+ The position in the y position is 0, 0, 0. Because it hasn't got going yet.
+
+601
+00:46:23,180 --> 00:46:26,460
+ So the velocity in the y direction is 1.630.
+
+602
+00:46:31,500 --> 00:46:34,300
+ Yeah, I'm looking at the wrong paper. That's what's causing my, my trouble.
+
+603
+00:46:36,060 --> 00:46:42,140
+ Good. 1, 9, 3, 0. All right. Now, let's calculate the radial distance. That means the sum of the squares
+
+604
+00:46:42,140 --> 00:46:47,180
+ of x and y. Well, that isn't very hard, the square root of the sum of the square. Obviously,
+
+605
+00:46:47,180 --> 00:46:53,580
+ the distance from the center of the sun is still 0.360. And the reciprocal of the cube comes out to be
+
+606
+00:46:53,580 --> 00:46:59,660
+ 2,143. Too many decimal places I carried there. You'd only need three figures. But what the heck?
+
+607
+00:46:59,660 --> 00:47:08,140
+ All right. Now, to get a y, you multiply y times this and change the sign. So you get minus 2,143 times
+
+608
+00:47:08,140 --> 00:47:17,740
+ 0,0. So the acceleration is 0. Here, you multiply x times r cubed. So it's 3,600 times 21. And I got
+
+609
+00:47:17,740 --> 00:47:29,740
+ point minus 771 for that. That's, you see, multiplying this by this. That gives us the acceleration.
+
+610
+00:47:30,380 --> 00:47:34,060
+ Now, you remember that the difficulty-- in order to use this technique that we're going to use,
+
+611
+00:47:34,060 --> 00:47:41,980
+ we've got to get the velocities here. These are no good. But if the acceleration is 771,
+
+612
+00:47:43,100 --> 00:47:48,540
+ and it runs for 1/2, you see, to get-- watch out. The first beginning is a little dirty,
+
+613
+00:47:48,540 --> 00:47:54,060
+ but everything else is clean after that. It runs only for 1/2 a tenth, see here. Only 1/2 a tenth.
+
+614
+00:47:54,060 --> 00:48:00,460
+ So the velocity here is 1/20 of this, or 1/10 times 1/2. In other words, what? 3,6--
+
+615
+00:48:01,420 --> 00:48:11,980
+ 3,8,3 or something. What's this? 3,8,5. 3,8,6. 0.386 minus. Now we're ready to begin. Oh, no. We need
+
+616
+00:48:11,980 --> 00:48:17,020
+ the velocity here. Here, the acceleration is 0. So that means the velocity isn't changing at first.
+
+617
+00:48:17,020 --> 00:48:23,180
+ And this is still 1,9,3,0. So we're all set now. We have our velocities and we have our positions. Now,
+
+618
+00:48:23,180 --> 00:48:28,780
+ what happens? 1/10 of a second is even easier than 2/10. You see, for 1/10 of a second, you just take 1/10 of
+
+619
+00:48:28,780 --> 00:48:37,100
+ this, add it on here. You can almost see it in your 39, you see. Take away 39 gives 1. I'm taking away 39.
+
+620
+00:48:37,100 --> 00:48:46,620
+ It was 1,4,2,321. And then here, the velocity was plus. And a tenth of that is 0.193. So there we are,
+
+621
+00:48:46,620 --> 00:48:53,100
+ 193 added to nothing. It's 193. Now you've got the 2 plus the x and the y in the next instant of time.
+
+622
+00:48:53,820 --> 00:48:59,180
+ So you take the sum of the squares of these and you get this, you see, from squaring this and squaring
+
+623
+00:48:59,180 --> 00:49:03,820
+ that. I'll go one more cycle for you. So when you do it, you'll see if you come out or you'll either
+
+624
+00:49:03,820 --> 00:49:09,900
+ find out I made a mistake or you'll get it right. Then I took the reciprocal of the square of the cube
+
+625
+00:49:09,900 --> 00:49:17,420
+ of that and I got 1,900. Let me put some numbers in here that you can tell. This is the first number
+
+626
+00:49:17,420 --> 00:49:21,660
+ that I found. This is the second number that I found. This is the third number that I found.
+
+627
+00:49:23,340 --> 00:49:29,900
+ So you can figure out what happened later. Now you multiply this x by 1900 to get the acceleration
+
+628
+00:49:29,900 --> 00:49:38,780
+ here and it comes out minus 610. So this is the third number, a fourth number. And I also multiply this
+
+629
+00:49:39,340 --> 00:49:47,740
+ by that to get the acceleration here. And the acceleration here is plus minus 3.67. And that's
+
+630
+00:49:47,740 --> 00:49:56,140
+ obtained also as a fourth cycle. Now this acceleration tells me how the velocity changes. So I take a tenth of
+
+631
+00:49:56,140 --> 00:50:04,700
+ this and add it on to there. That's 610, you see. That makes it 996. And that's the fifth number.
+
+632
+00:50:06,300 --> 00:50:17,500
+ Likewise, 367 taken away from here gives 365. I know it's quite a complicated calculation to do in a
+
+633
+00:50:17,500 --> 00:50:24,460
+ lecture. But the point is to show precisely how you can calculate all these these matters. Now you have 996
+
+634
+00:50:24,460 --> 00:50:30,620
+ times a tenth to subtract from here. That's about 100. Very close. So that makes this 221.
+
+635
+00:50:32,700 --> 00:50:37,340
+ And that was the sixth thing I calculated. And then taking 156 on here,
+
+636
+00:50:39,180 --> 00:50:46,940
+ because that's the acceleration, I get 943. And that's the sixth item. Now let's see.
+
+637
+00:50:46,940 --> 00:50:53,820
+ Did I check out? 221 and 349. Right. Now we're in the bottom of the next line. And I won't go on any further.
+
+638
+00:50:53,820 --> 00:50:58,540
+ You go through the cycle again and again. And thus you can chase that planet around the sun.
+
+639
+00:51:02,540 --> 00:51:09,340
+ The result of this for the other problem for these case here, which took 22 cycles. This will only take
+
+640
+00:51:09,340 --> 00:51:15,900
+ 13 cycles to go halfway around the sun is given on this slide. I plotted the x and y coordinates after
+
+641
+00:51:15,900 --> 00:51:22,460
+ I made the calculation. And you see it started here. It moved down little x decreased a little by y went
+
+642
+00:51:22,460 --> 00:51:27,420
+ up and it kept on going and coming all the way around here. And the dots represent the positions
+
+643
+00:51:27,420 --> 00:51:32,860
+ at the succession of times a tenth of a second apart. And you see that at the beginning it moves fast.
+
+644
+00:51:32,860 --> 00:51:37,580
+ And at the end it moves slower. And that the shape of the curve is determined. And thus you see that we
+
+645
+00:51:37,580 --> 00:51:43,100
+ really do know how to figure out the motion of the planets now. If I could have the lights,
+
+646
+00:51:43,100 --> 00:51:47,580
+ I'll show you how to figure out now the motion of Neptune, of Jupiter, Neptune and Uranus and
+
+647
+00:51:47,580 --> 00:51:52,700
+ everything else. Suppose that we have a whole lot of planets. Can we do the same thing?
+
+648
+00:51:55,020 --> 00:51:57,980
+ Instead of, and let the sun move too while we're at it. What the heck?
+
+649
+00:52:01,580 --> 00:52:02,620
+ Then how can we do it?
+
+650
+00:52:05,180 --> 00:52:09,420
+ Not having much time left. Let me have an extra minute so I can show you how to do this.
+
+651
+00:52:12,220 --> 00:52:17,900
+ We calculate the force on a particular planet. Let's say planet number i. The i represents the planet.
+
+652
+00:52:17,900 --> 00:52:24,940
+ Its position is xi, yi, zi. In other words, i goes 1, 2, 3 or Jupiter, Saturn, Uranus, Sun and Sun.
+
+653
+00:52:26,300 --> 00:52:33,980
+ So I have to get all these positions. Now the force acting on this is due to all the other planets,
+
+654
+00:52:33,980 --> 00:52:40,860
+ which are located, let's say, at positions x, j, yj and zj. And the force on here is the sum of all of
+
+655
+00:52:40,860 --> 00:52:47,180
+ those forces. And therefore, the equations are that the mass of the ith planet times its acceleration
+
+656
+00:52:47,180 --> 00:52:55,740
+ in the ith direction due to the action of the other planet is g times the mass of the ith times the mass
+
+657
+00:52:55,740 --> 00:53:08,540
+ of the jth divided by rij, which I'll define in a minute, cube multiplied by xi minus xj with a minus sign.
+
+658
+00:53:08,540 --> 00:53:14,860
+ Now let me go a little further and define this. Rij is the distance between the two planets
+
+659
+00:53:15,420 --> 00:53:22,940
+ and is given by the square root of the difference of their positions horizontally,
+
+660
+00:53:23,660 --> 00:53:32,780
+ which is xi minus xj squared. The difference of their positions vertically and the difference of their
+
+661
+00:53:32,780 --> 00:53:40,220
+ positions in a direction at right angles to both. So that's the formula for R. Everything is all right
+
+662
+00:53:40,220 --> 00:53:47,100
+ with one remark that we must add the forces for all the other planets j. In other words, if I is Jupiter,
+
+663
+00:53:47,100 --> 00:53:53,100
+ then j is the sun, a term for the sun, a term for Saturn, a term for Neptune, the sun. Now how can we work this
+
+664
+00:53:53,100 --> 00:54:03,260
+ out this way? What we have to do is make more columns. That's a lot more column. We have a column for x of Jupiter,
+
+665
+00:54:03,260 --> 00:54:08,700
+ a column for y of Jupiter, a column for z of Jupiter, and the two associated columns, the velocity in the x
+
+666
+00:54:08,700 --> 00:54:14,620
+ direction of Jupiter and its acceleration in the x direction. Likewise for the y direction and the z
+
+667
+00:54:14,620 --> 00:54:22,460
+ direction. So we have nine, see three, three, and three, nine columns for the motions of Jupiter, nine
+
+668
+00:54:22,460 --> 00:54:28,780
+ columns for the motions of Saturn, and so on. Then when we have all these positions and got the velocity
+
+669
+00:54:28,780 --> 00:54:33,980
+ started, we can calculate all the accelerations by calculating these distances and adding this all
+
+670
+00:54:33,980 --> 00:54:39,420
+ together. So you see, we can compute all the accelerations and thus compute all the velocities,
+
+671
+00:54:39,420 --> 00:54:47,420
+ etc. Now how long will it take to do? If you do it at home, it'll take a very long time. But in modern
+
+672
+00:54:47,420 --> 00:54:53,340
+ times, we have machines which do arithmetic very rapidly, computing machines. And they take a, well,
+
+673
+00:54:53,340 --> 00:54:59,500
+ a very good computing machine may take one microsecond. That's a millionth of a second to do an addition.
+
+674
+00:55:00,380 --> 00:55:06,540
+ To do a multiplication takes longer, say 10 microseconds. It may be that in one cycle here,
+
+675
+00:55:06,540 --> 00:55:11,820
+ depending on the problem, we may have 30 multiplications or something like that, let's suppose, roughly.
+
+676
+00:55:12,380 --> 00:55:21,740
+ So one cycle will take 300 microseconds for a cycle. And then that means that we can do 3,000 cycles
+
+677
+00:55:22,940 --> 00:55:31,180
+ of this stuff per second. Now I went around the sun halfway in 22 cycles. So this is a hundred times
+
+678
+00:55:31,180 --> 00:55:35,580
+ finer if it went halfway around. But in order to get an accuracy of one part in a billion in the
+
+679
+00:55:35,580 --> 00:55:41,020
+ position of all these things, it turns out that the accuracy of this stuff goes up as the square or q,
+
+680
+00:55:41,020 --> 00:55:45,980
+ a square at least, of the interval. If you make the interval a million times, a thousand times smaller,
+
+681
+00:55:45,980 --> 00:55:50,300
+ it's a million times more accurate. So if we make the interval a thousand times smaller,
+
+682
+00:55:50,860 --> 00:55:55,500
+ or say 10,000 times smaller, so as to be one part in a billion, we'd need this many cycles
+
+683
+00:55:56,300 --> 00:56:02,540
+ to correspond to 10 to the fourth, it should be, to correspond to one rotation of the planet around
+
+684
+00:56:02,540 --> 00:56:07,180
+ the sun. And that corresponds to a hundred seconds. In other words, every two minutes,
+
+685
+00:56:08,300 --> 00:56:13,980
+ it takes two minutes to follow Jupiter around the sun with all the perturbations of all the planets,
+
+686
+00:56:15,180 --> 00:56:22,060
+ correct, to one part in a billion in the locations by this method. And we can go then, if corresponding,
+
+687
+00:56:22,060 --> 00:56:38,620
+ you can go many years around and around and get that position pretty high if you do it this way.
+
+688
+00:56:38,620 --> 00:56:55,340
+ So it's all there. Yeah, because you see, when Jupiter pulls on Saturn, it moves the position of Saturn,
+
+689
+00:56:56,620 --> 00:57:02,460
+ and that changes the forces, which is all correctly contained. The thing that's not contained, and I
+
+690
+00:57:02,460 --> 00:57:08,780
+ didn't have time to explain it, was the fact that the things are not spheres and that the forces are
+
+691
+00:57:08,780 --> 00:57:14,060
+ slightly different because they're not perfect balls. Like, for instance, the Moon has perturbations
+
+692
+00:57:14,060 --> 00:57:18,620
+ from the Earth due to the fact the Earth is not a sphere. That's not in here, but everything else is.
+
+693
+00:57:18,620 --> 00:57:24,460
+ And for the Jupiter, Saturn, Uranus, Neptune problem, that's certainly accurate enough without any
+
+694
+00:57:24,460 --> 00:57:30,140
+ additional turn. And it contains all of the interactions and all the complications. And that's how it's done.
+
+695
+00:57:32,540 --> 00:57:35,820
+ So you see how you had everybody laughing when I said you too will compute the
+
+696
+00:57:36,380 --> 00:57:39,420
+ the motions by the end of the lecture. But you see, we did it.
+
+697
+00:57:47,340 --> 00:57:55,420
+ Oh, what what did you want to do? You know, figure out how that worked out, why that worked out as an ellipse.
+
+698
+00:57:55,420 --> 00:58:00,700
+ Oh, we don't see why it works out as an ellipse. We just get these laws and we calculate the curve.
+
+699
+00:58:01,260 --> 00:58:02,940
+ And then you see the picture that comes out.
+
+700
+00:58:02,940 --> 00:58:05,420
+ The curve, the picture, what do you want to figure out?
+
+701
+00:58:05,420 --> 00:58:09,100
+ Well, it came out that way. It's very difficult to. Now, that's another problem.
+
+702
+00:58:09,100 --> 00:58:11,100
+ You see, then we have to do it analytically, not numerically.
+
+703
+00:58:11,660 --> 00:58:16,140
+ For instance, in this problem here, by looking at it, you don't see that this is the cosine
+
+704
+00:58:16,860 --> 00:58:19,420
+ of t, although you can compute the motion.
+
+705
+00:58:20,380 --> 00:58:24,140
+ But it happens to be the cosine of t. So if you're good in mathematics, you can do it another way.
+
+706
+00:58:25,100 --> 00:58:28,700
+ And so if you're good in mathematics, you can do this another way, different than numerical.
+
+707
+00:58:29,180 --> 00:58:32,940
+ And it turns out to be an ellipse. But no matter how good you are in mathematics,
+
+708
+00:58:33,900 --> 00:58:36,540
+ you can't do this one another way. It's too complicated.
+
+709
+00:58:37,420 --> 00:58:41,260
+ And so this one must be done numerically. So while I'm explaining how it's done,
+
+710
+00:58:41,260 --> 00:58:45,180
+ I have, I thought I'd just explained the method that works on every problem.
+
+711
+00:58:46,780 --> 00:58:50,620
+ You could be, yeah, a three-body problem. What is the way? Is this a solution to one part in a billion?
+
+712
+00:58:51,820 --> 00:58:56,460
+ This is, uh, it's true that by a mathematical analysis for this simple case here,
+
+713
+00:58:56,460 --> 00:59:00,540
+ you can get that this is cosine. But supposing that the spring weren't perfect,
+
+714
+00:59:00,540 --> 00:59:04,460
+ and it weren't exactly proportional to x, but that it was a different law,
+
+715
+00:59:04,460 --> 00:59:09,500
+ x plus something, x square something, see? And suppose that we wanted to include the resistance
+
+716
+00:59:09,500 --> 00:59:13,900
+ due to the air. So we would say, well, as a term, in addition, there's another force due to air
+
+717
+00:59:13,900 --> 00:59:18,380
+ resistance that goes to the cube of the velocity, and so on. Then this method would still work.
+
+718
+00:59:19,020 --> 00:59:24,060
+ But then that analytic method would collapse. You see, the analytic method only works on a very few problems.
+
+719
+00:59:27,420 --> 00:59:32,380
+ As soon as it gets a little complicated, you can't do it anymore. But for this problem here,
+
+720
+00:59:33,500 --> 00:59:38,220
+ it's true. It's simple enough yet, with a single particle that it's an ellipse, and that you can deduce.
+
+721
+00:59:38,220 --> 00:59:42,860
+ This one you could have done mathematically instead of numerically. And you'll have a rather amusing time
+
+722
+00:59:42,860 --> 00:59:47,980
+ when you're all finished doing this, which should take more than 10 minutes, and compare it to the cosine t,
+
+723
+00:59:47,980 --> 00:59:52,140
+ and see how it's pretty good. Of course, it isn't perfect, because we didn't take a small enough
+
+724
+00:59:52,140 --> 00:59:56,860
+ interval. And if you take a smaller one, you'll get it even better. In fact, this is a way to
+
+725
+00:59:56,860 --> 01:00:02,140
+ calculate a cosine table to four decimal places in a few minutes, or more. It depends on how small
+
+726
+01:00:02,140 --> 01:00:13,100
+ an interval you're willing to work, how carefully you want to work. You get the cosine table right on.
+
+727
+01:00:13,100 --> 01:00:20,060
+ Yeah. Wait, we assume that the force is minus K. Yes.
+
+728
+01:00:20,060 --> 01:00:22,060
+ Is that an approximation? Yes.
+
+729
+01:00:22,060 --> 01:00:30,060
+ Well, we have a lot of things that we've approximated. We made that the spring a kind
+
+730
+01:00:30,060 --> 01:00:35,740
+ of perfect elastic material, which it isn't. We disregarded all this kind of stuff in the spring,
+
+731
+01:00:35,740 --> 01:00:41,100
+ which you see, it's not doing this well. And then we have the air resistance as it moves up and down,
+
+732
+01:00:41,900 --> 01:00:47,580
+ in addition to losses in the spring, and so on. So it's only approximation. And therefore,
+
+733
+01:00:47,580 --> 01:00:50,940
+ the motion is only approximate. If we knew more about these disturbances,
+
+734
+01:00:50,940 --> 01:00:55,100
+ we could put a more accurate law of force here, the technique would be the same. It would be a little
+
+735
+01:00:55,100 --> 01:01:05,420
+ more realistic. But if you work out the problem, and you consider the weight, the force won't come
+
+736
+01:01:05,420 --> 01:01:12,540
+ to Mars to be exactly proportional to a distance. No. We'll have some distance in the denominator,
+
+737
+01:01:12,540 --> 01:01:18,860
+ for example. Yes. Something like that. Yes. But if you knew what the force was,
+
+738
+01:01:20,620 --> 01:01:25,100
+ well, if the force is proportional to the distance, then it goes exactly as cosine t.
+
+739
+01:01:25,100 --> 01:01:28,940
+ If the force isn't exactly proportional to the distance, then you must put in here,
+
+740
+01:01:28,940 --> 01:01:34,380
+ for the acceleration, a more complicated thing. Then when you make this analysis, it'll be more
+
+741
+01:01:34,380 --> 01:01:38,940
+ complicated. Then you'll get the correct motion, including all that you know about the force.
+
+742
+01:01:38,940 --> 01:01:42,700
+ If you don't know the complicated thing, if you don't know how much it is, of course,
+
+743
+01:01:42,700 --> 01:01:46,300
+ you can't put it in. Then you can't calculate the motion exactly.
+
+744
+01:01:48,940 --> 01:01:52,060
+ But you can calculate any problem, no matter how complicated by this.
+
+745
+01:01:53,420 --> 01:01:56,940
+ So you're there, not as long as you have a formula for the forces.
+
+746
+01:01:59,260 --> 01:02:03,980
+ So there's nothing impossible now. Every problem can be solved if you have a formula for the forces.
+
+747
+01:02:03,980 --> 01:02:06,460
+ Can we see that summary of a jury?
+
+748
+01:02:06,460 --> 01:02:08,460
+ Yes, sir.
+
+749
+01:02:08,460 --> 01:02:10,460
+ All right.
+
+750
+01:02:10,460 --> 01:02:12,460
+ All right.
+
+751
+01:02:12,460 --> 01:02:20,940
+ All right.
+
+752
+01:02:20,940 --> 01:02:28,940
+ All right.
+
+753
+01:02:28,940 --> 01:02:39,980
+ All right.
+

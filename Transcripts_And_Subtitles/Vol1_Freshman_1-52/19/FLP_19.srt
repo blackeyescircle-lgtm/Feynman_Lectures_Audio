@@ -1,0 +1,6850 @@
+﻿1
+00:00:02,530 --> 00:00:06,017
+1962年1月9日，第19讲。
+January 9th, 1962, lecture 19.
+
+2
+00:00:06,490 --> 00:00:09,660
+1962年1月9日，第19讲。
+January 9th, 1962, lecture 19.
+
+3
+00:00:10,595 --> 00:00:13,600
+1962年1月9日，第19讲。
+January 9th, 1962, lecture 19.
+
+4
+00:00:13,640 --> 00:00:16,771
+1962年1月9日，
+January 9th,
+
+5
+00:00:17,830 --> 00:00:21,900
+1962年，
+1962,
+
+6
+00:00:22,875 --> 00:00:26,320
+第19讲，
+lecture 19,
+
+7
+00:00:26,360 --> 00:00:28,432
+质心与转动惯量。
+Center of Mass, Moment of Inertia.
+
+8
+00:00:29,278 --> 00:00:32,249
+1962年1月9日，第19讲。
+January 9th, 1962, lecture 19.
+
+9
+00:00:32,776 --> 00:00:34,490
+质心与转动惯量。
+Center of Mass, Moment of Inertia.
+
+10
+00:00:35,292 --> 00:00:38,199
+1962年1月9日，第19讲。
+January 9th, 1962, lecture 19.
+
+11
+00:00:38,690 --> 00:00:40,292
+质心与转动惯量。
+Center of Mass, Moment of Inertia.
+
+12
+00:00:58,520 --> 00:01:01,030
+好。
+Okay.
+
+13
+00:01:01,070 --> 00:01:06,700
+关于上一讲，我
+There are three points I
+
+14
+00:01:06,740 --> 00:01:09,710
+想说明
+want to make
+
+15
+00:01:11,461 --> 00:01:14,650
+三件事。
+about last lecture.
+
+16
+00:01:14,690 --> 00:01:15,690
+首先，我们为上一讲
+准备了一份提要或复习单，
+First of all, there is a kind
+of summary or review sheet
+
+17
+00:01:15,730 --> 00:01:15,840
+如果大家想要的话，
+都可以领一份，
+which has been prepared
+for the last lecture which,
+
+18
+00:01:15,880 --> 00:01:16,880
+下课出门时
+可以从讲桌上拿。
+if you want, will be available. You can
+take it off the desk on the way out.
+
+19
+00:01:16,920 --> 00:01:19,700
+第二，有人建议我
+使用字母 tau（τ），
+Second, I have-- it's been
+suggested that I use the letter tau,
+
+20
+00:01:19,740 --> 00:01:22,240
+也就是希腊字母 tau，
+来代替 T 表示力矩。
+the Greek letter tau,
+instead of T for torque.
+
+21
+00:01:22,280 --> 00:01:24,770
+因为 T 通常用来——嗯，
+Because T is supposed to be used-- well,
+
+22
+00:01:24,810 --> 00:01:28,280
+在力学中常用来表示
+绳子的张力或动能。
+is often used for tension in a rope
+or kinetic energy in mechanics.
+
+23
+00:01:28,320 --> 00:01:29,320
+因此这很容易混淆。
+And that's confusing, therefore.
+
+24
+00:01:29,360 --> 00:01:34,320
+所以从现在起，如果我记得住，
+就用花写 T 或 tau 表示力矩。
+So we will use this curled T or tau from
+now on, if I can remember, for torque.
+
+25
+00:01:34,360 --> 00:01:38,330
+第三，有人告诉我
+为什么这叫做——
+Third, someone told me
+why this is called--
+
+26
+00:01:38,370 --> 00:01:41,520
+为什么力矩叫做“力的矩”，
+the torque is called the moment of force
+
+27
+00:01:41,560 --> 00:01:42,560
+而角动量叫做
+“动量的矩”。
+and the angular momentum is
+called the moment of momentum.
+
+28
+00:01:42,600 --> 00:01:46,176
+这里的“矩”（moment）
+大概就是“重要性”的意思。
+The word moment in that
+probably means importance.
+
+29
+00:01:46,503 --> 00:01:50,285
+就像“重大之事”
+指的就是非常重要的事。
+Like a thing of great moment
+is a thing of great importance.
+
+30
+00:01:50,896 --> 00:01:51,896
+所以它衡量的是——说“矩”时，
+它衡量的是力的矩，
+So it measures-- when you say the
+moment, it measures the moment of force,
+
+31
+00:01:52,440 --> 00:01:53,440
+而角动量叫做
+“动量的矩”。
+and the angular momentum is
+called the moment of momentum.
+
+32
+00:01:53,480 --> 00:01:54,614
+这里的“矩”（moment）
+大概就是“重要性”的意思。
+The word moment in that
+probably means importance.
+
+33
+00:01:55,463 --> 00:01:58,830
+就像“重大之事”
+指的就是非常重要的事。
+Like a thing of great moment
+is a thing of great importance.
+
+34
+00:01:58,870 --> 00:01:59,870
+所以它衡量的是——
+说到“力的矩”，
+So it measures-- when you
+say the moment of force,
+
+35
+00:01:59,910 --> 00:02:00,910
+它衡量的就是力的矩，
+力的矩，
+it measures the moment of
+force, the moment of force,
+
+36
+00:02:00,950 --> 00:02:04,190
+力的
+the moment
+
+37
+00:02:04,230 --> 00:02:08,400
+矩。
+of force.
+
+38
+00:02:08,440 --> 00:02:12,440
+可以说是对于转动而言。
+So to speak for twisting.
+
+39
+00:02:12,480 --> 00:02:15,500
+一个力离轴越远就越“重要”，
+And a force is more important,
+
+40
+00:02:15,540 --> 00:02:19,530
+它的“矩”就越大。
+as big a moment, when it's further out.
+
+41
+00:02:19,570 --> 00:02:24,660
+大概这就是为什么它们
+被称为“动量的矩”
+And so that's why it's got
+the name moment of momentum
+
+42
+00:02:24,700 --> 00:02:27,737
+和“力的矩”吧。
+and moment of force, presumably.
+
+43
+00:02:28,480 --> 00:02:29,480
+另外，在上一讲的最后，
+Also at the end of the last lecture,
+
+44
+00:02:31,360 --> 00:02:36,440
+我给你们演示了自推进机器，
+并答应这次给你们解释原理。
+I showed you the self-propelling machine
+and promised you to explain it this time.
+
+45
+00:02:36,480 --> 00:02:37,480
+但我重新调整了讲稿。
+But I've reorganized it.
+
+46
+00:02:37,520 --> 00:02:39,440
+但我稍微调整了
+这次讲课的安排。
+But I've reorganized the
+lecture a little bit.
+
+47
+00:02:39,480 --> 00:02:41,440
+它的原理解释留到下一次。
+And the explanation will come next time.
+
+48
+00:02:41,480 --> 00:02:45,430
+因为，嗯，我之前讲得太快了。
+Instead, well, I've got to go too fast.
+
+49
+00:02:45,470 --> 00:02:48,440
+你们会抱怨我一下子
+塞给你们太多东西。
+And you'll complain and I
+tell you too much at once.
+
+50
+00:02:48,480 --> 00:02:49,501
+所以我稍微放慢了一点节奏。
+So I've slowed down a little bit.
+
+51
+00:02:50,422 --> 00:02:51,480
+我们下一次再解释它。
+And we'll explain it next time.
+
+52
+00:02:51,520 --> 00:02:54,459
+眼下，我们先稍微
+放慢一点脚步。
+In the meantime, we'll
+slow down a little bit.
+
+53
+00:02:56,226 --> 00:02:57,440
+所以这一讲我们回到
+之前没讲透的
+So this lecture now returns
+to some of the things
+
+54
+00:02:57,480 --> 00:03:00,440
+一些内容——
+that I didn't speak
+about in enough detail--
+
+55
+00:03:00,480 --> 00:03:05,440
+再补充一点关于质心
+和转动惯量的知识。
+and adds a few things-- about the center
+of mass and the moment of inertia.
+
+56
+00:03:05,480 --> 00:03:07,440
+顺便一提，我有个坏习惯，
+总把
+Incidentally, I have
+a bad habit of calling
+
+57
+00:03:07,480 --> 00:03:09,440
+质心叫做重心。
+the center of mass the center of gravity.
+
+58
+00:03:09,480 --> 00:03:13,430
+不过我这么说时，
+通常指的还是质心。
+But when I say that, usually
+I mean the center of mass.
+
+59
+00:03:13,470 --> 00:03:14,480
+有时候才真的是指重心。
+Sometimes I mean the center of gravity.
+
+60
+00:03:14,520 --> 00:03:16,069
+好了，
+Now,
+
+61
+00:03:16,414 --> 00:03:20,067
+我们上次提到，
+we mentioned last time that
+
+62
+00:03:21,880 --> 00:03:27,600
+如果有很多力作用在
+一大堆复杂的粒子上，
+if a lot of forces are acting on
+a complicated mass of particles,
+
+63
+00:03:27,640 --> 00:03:32,974
+不管是刚体、非刚体，
+还是一团恒星什么的——
+a rigid body or an unrigid body
+or a cloud of stars or anything--
+
+64
+00:03:33,921 --> 00:03:35,990
+如果你把所有的力加起来，
+那当然
+And if you take the total
+of all the forces, that's,
+
+65
+00:03:36,030 --> 00:03:40,239
+就只剩下外力了，
+因为内力都相互抵消了。
+of course, only the external force
+because the internal forces balance out.
+
+66
+00:03:40,500 --> 00:03:44,440
+非常奇妙的是，
+如果你把这个物体看作
+And the very remarkable thing is that
+if you look at the body, so to speak,
+
+67
+00:03:44,480 --> 00:03:49,231
+一个整体——假设它有总质量——
+那么在它内部或周围
+as a whole-- say it's got a total mass--
+then there's a certain point inside,
+
+68
+00:03:50,221 --> 00:03:54,193
+有一个特定的点，
+叫做质心，
+which is somewhere around the
+body, called the center of mass,
+
+69
+00:03:55,002 --> 00:03:57,440
+它的位置在 x 或 3——
+which is located at x or 3--
+
+70
+00:03:57,480 --> 00:03:59,990
+这是一个矢量，由下面
+这个公式给出，
+it's a vector given by this formula in
+
+71
+00:04:00,030 --> 00:04:03,086
+用各个小质量 m_i
+以及它们的位置来表示。
+terms of the little masses,
+mi, and their positions.
+
+72
+00:04:04,250 --> 00:04:07,460
+有趣的是，总的外力，
+也就是净外力，
+And the funny thing is that the total
+force, a net resulting external force,
+
+73
+00:04:07,500 --> 00:04:11,650
+会让这个中心产生加速度，
+就好像
+produces an acceleration
+of the center just as
+
+74
+00:04:11,690 --> 00:04:14,828
+整个物体的质量
+都集中在这一点上一样。
+if the whole thing were
+concentrated at the center.
+
+75
+00:04:15,480 --> 00:04:19,510
+首先，我们来稍微
+First, let's talk about the position
+
+76
+00:04:19,991 --> 00:04:22,440
+谈谈这个中心的位置，
+of the center a little bit,
+
+77
+00:04:22,480 --> 00:04:26,440
+弄清楚它是什么意思，
+这些方程是什么意思。
+figure out what it means,
+what these equations mean.
+
+78
+00:04:26,480 --> 00:04:30,233
+这当然是一个矢量方程，
+或者说三个方向的三个方程。
+This is, of course, a vector equation
+or three equations for three directions.
+
+79
+00:04:30,621 --> 00:04:33,940
+我们先只看第一个方向，
+因为只要我讲清楚这一个，
+Let's just take the first direction
+because if I can explain that,
+
+80
+00:04:33,980 --> 00:04:34,980
+另外两个你们自己就能懂。
+you can explain the other two.
+
+81
+00:04:35,687 --> 00:04:38,961
+那么，这是什么意思呢？
+Now, what does this mean?
+
+82
+00:04:39,753 --> 00:04:43,204
+顺便说，总质量就是
+所有小质量之和。
+Incidentally, the total mass
+is the sum of all the masses.
+
+83
+00:04:43,613 --> 00:04:47,440
+假设有那么一会儿，我们把
+一个物体分成许多小块，
+Suppose for a moment that an object
+is divided into little pieces,
+
+84
+00:04:47,480 --> 00:04:49,864
+每一小块的质量都相同。
+all of which have the same mass.
+
+85
+00:04:52,045 --> 00:04:54,227
+那么总质量就只是
+小块的数目。
+Then the total mass is
+simply the number of pieces.
+
+86
+00:04:55,641 --> 00:04:58,752
+每一块的质量比如是
+一克或任意一个单位。
+And the same mass will
+say one grand or any unit.
+
+87
+00:05:00,107 --> 00:05:02,284
+那么这个式子就是说，
+把所有的 x 都加起来。
+Then this simply says you
+add together all the x's.
+
+88
+00:05:03,365 --> 00:05:06,440
+然后为了得到大写的 X，
+你必须除以所加项的数目。
+And then to get capital X, you must divide
+by the number of things that you've added.
+
+89
+00:05:06,480 --> 00:05:08,440
+换句话说，它就是
+所有 x 的平均值。
+In other words, it's the
+average of all the x's.
+
+90
+00:05:08,480 --> 00:05:09,480
+仅此而已。
+That's all.
+
+91
+00:05:09,520 --> 00:05:13,430
+所以如果我们有一堆
+各自独立的小质量，
+So if we have a lot of individual masses
+
+92
+00:05:13,470 --> 00:05:18,440
+测量它们到一堵墙的距离 x，
+and measure their distance from a wall, x,
+
+93
+00:05:18,480 --> 00:05:21,440
+那么如果你把所有距离
+直接相加求平均，
+then if you average all those distances
+by merely adding them together
+
+94
+00:05:21,480 --> 00:05:24,440
+再除以你相加的
+物体个数，
+and dividing by the number of
+things you've added together,
+
+95
+00:05:24,480 --> 00:05:26,440
+得到的就是位置 X。
+that's the position x.
+
+96
+00:05:26,480 --> 00:05:29,380
+所以如果所有质量相等，
+大写的 X 就是
+So capital X is the average
+position of all the masses
+
+97
+00:05:29,420 --> 00:05:31,440
+所有质量的平均位置。
+if the masses were equal in mass.
+
+98
+00:05:31,480 --> 00:05:34,440
+但假设其中有一个
+比另一个重两倍，
+But suppose one of them were
+twice as heavy as another,
+
+99
+00:05:34,480 --> 00:05:37,440
+也就是说这个是两个单位，
+其余的都是一个单位。
+so that this is two units
+and the rest are all one.
+
+100
+00:05:37,480 --> 00:05:41,440
+那么在这个求和里，
+那一个就会被算两次。
+Then in this sum, that
+one would come in twice.
+
+101
+00:05:41,480 --> 00:05:44,440
+嗯，从另一个角度
+就很容易理解了。
+Well, that's easy to understand
+from another point of view.
+
+102
+00:05:44,480 --> 00:05:47,440
+我可以把它想象成拆成
+两个相等的小块，和别的块一样。
+I could think of this thing as split
+into two equal, one just like the others.
+
+103
+00:05:47,480 --> 00:05:50,440
+然后求平均的时候，
+我就得把那一块算两次。
+And then taking the average,
+I had to count that one twice.
+
+104
+00:05:50,480 --> 00:05:52,440
+于是我把它加了两次。
+And I added it in twice.
+
+105
+00:05:52,480 --> 00:05:53,480
+那个“2”就是这么来的。
+That's where the two comes from.
+
+106
+00:05:53,520 --> 00:05:59,134
+所以这个量，就是所有质量
+在 x 方向上的平均位置。
+So what this is, is the average position
+in the x direction of all the masses.
+
+107
+00:06:00,240 --> 00:06:03,440
+每个质量被计入的次数
+正比于它的质量，
+Every mass being counted a number
+of times proportional to the mass,
+
+108
+00:06:03,480 --> 00:06:06,440
+就好像它被分成了一克一克
+的小份一样。
+as though it were divided into
+little grams or something.
+
+109
+00:06:06,480 --> 00:06:07,480
+所以它就是平均位置。
+So it's the average position.
+
+110
+00:06:07,520 --> 00:06:09,770
+因此，无论从哪个角度看，
+都很容易证明
+And for that reason, it's
+easy to prove in one way
+
+111
+00:06:09,810 --> 00:06:13,212
+它必定位于最大值
+和最小值之间的某个地方。
+or the other that it must be somewhere
+between the largest and the smallest.
+
+112
+00:06:13,608 --> 00:06:17,623
+因此，它位于包络内部，
+And therefore, it lies
+inside the envelope,
+
+113
+00:06:18,932 --> 00:06:20,440
+也就是包含整个物体的范围。
+including the entire body.
+
+114
+00:06:20,480 --> 00:06:22,440
+我的意思是，它不一定非得
+落在物体实体里面。
+I mean, it doesn't have to be in the body.
+
+115
+00:06:22,480 --> 00:06:24,440
+物体可以是一个圆环，
+就像一个铁环。
+The body could be a circle
+for a ring, like a hoop.
+
+116
+00:06:24,480 --> 00:06:28,440
+而铁环的重心在环的中心，
+并不在铁环本身里面。
+And the center of gravity is in the center
+of the hoop that's not in the hoop itself.
+
+117
+00:06:28,480 --> 00:06:31,164
+我是说，不在铁环的
+材料里面。
+I mean, in the stuff of
+the hoop, so to speak.
+
+118
+00:06:31,495 --> 00:06:34,128
+所以它和在不在
+材料里面毫无关系。
+So it has nothing to do with
+whether it's in the stuff.
+
+119
+00:06:34,480 --> 00:06:39,017
+但它一定被包在一个袋子里，
+一个能把物体装起来的袋子。
+But it's somewhere enclosed in a bag,
+which you could put around the object.
+
+120
+00:06:40,475 --> 00:06:45,970
+好吧，你可以给铁环套一个
+甜甜圈形状的袋子
+Well, it's possible to put a
+donut-shaped bag around the hoop
+
+121
+00:06:46,010 --> 00:06:48,197
+来糊弄我，但那不算。
+and fool me, but no.
+
+122
+00:06:48,480 --> 00:06:49,480
+我还想指出另一件事。
+I'd like to point out something else.
+
+123
+00:06:49,520 --> 00:06:53,998
+当然，如果一个物体以某种
+方式对称，比如一个矩形，
+Of course, if an object is symmetrical
+in some way, for instance, a rectangle,
+
+124
+00:06:54,674 --> 00:06:56,174
+它有一个对称面，
+so that it has a plane of symmetry,
+
+125
+00:06:57,022 --> 00:06:58,440
+那么重心就位于
+这个对称面上的某处。
+the center of gravity lies
+somewhere on a plane of symmetry.
+
+126
+00:06:58,480 --> 00:07:02,192
+对于矩形来说，有两个对称面，
+这就确定了它的位置。
+In the case of a rectangle, there
+are two planes, and that locates it.
+
+127
+00:07:02,996 --> 00:07:04,607
+但如果是任意对称物体，
+But if it's just any symmetric object,
+
+128
+00:07:06,220 --> 00:07:08,930
+那么重心就位于
+对称轴上的某处，
+then the center of gravity lies
+somewhere on the axis of symmetry,
+
+129
+00:07:08,970 --> 00:07:13,440
+因为在那种情况下，正的 x
+和负的 x 一样多。
+because there's as many positive x's as
+negative x's under those circumstances.
+
+130
+00:07:13,480 --> 00:07:16,427
+所以，嗯，你们自己就能算出来。
+And so, well, you figure it out.
+
+131
+00:07:19,354 --> 00:07:21,440
+因此利用对称性，
+能帮我们求出很多物体的重心。
+So that helps to figure a lot of
+centers of gravity, because of symmetry.
+
+132
+00:07:21,480 --> 00:07:24,440
+另一个很有趣的命题
+是下面这个非常奇妙的结论。
+Another interesting proposition
+is the following very curious one.
+
+133
+00:07:24,480 --> 00:07:26,440
+假设有两块——
+Suppose that there are two lump--
+
+134
+00:07:26,480 --> 00:07:30,004
+假设我可以把我的物体
+想象成由两部分组成。
+that I can imagine my object
+to be made of two pieces.
+
+135
+00:07:30,460 --> 00:07:31,460
+我想向你们展示，
+I'd like to show you
+
+136
+00:07:31,500 --> 00:07:35,440
+整个物体的重心
+可以这样来计算。
+that the center of gravity of the whole
+thing can be calculated as follows.
+
+137
+00:07:35,480 --> 00:07:40,303
+首先，找出第一部分的重心，
+我们称之为 A。
+First, find the center of gravity of
+the first piece, which we could call A.
+
+138
+00:07:40,772 --> 00:07:44,145
+其次，找出第二部分的重心，
+我们称之为 B。
+And second, find the center of gravity
+of the second piece, which we call B.
+
+139
+00:07:44,745 --> 00:07:47,440
+同时，取第一部分的
+总质量 M_A，
+Also, take the total mass
+of the first piece, M A,
+
+140
+00:07:47,480 --> 00:07:50,106
+以及第二部分的
+总质量 M_B。
+and the total mass of
+the second piece, M B.
+
+141
+00:07:50,636 --> 00:07:53,191
+然后考虑一个新问题：
+你有一个质量 M_A，
+And then take a new problem,
+in which you have a mass,
+
+142
+00:07:54,172 --> 00:07:56,440
+放在物体 A 的重心处，
+M A, at the center of gravity of object A,
+
+143
+00:07:56,480 --> 00:07:59,443
+另一个质量 M_B，
+放在物体 B 的重心处，
+and another mass, M B, at the
+center of gravity of object B,
+
+144
+00:08:00,416 --> 00:08:03,004
+然后求这两个质量的
+共同重心。
+and find the center of
+gravity of these two masses.
+
+145
+00:08:03,864 --> 00:08:05,440
+算出来的就是
+整个物体的重心。
+That, then, is the center of
+gravity of the whole works.
+
+146
+00:08:05,480 --> 00:08:08,440
+换句话说，如果你已经
+求出了某些部分的重心，
+In other words, if you've got parts
+of the center of gravity worked out,
+
+147
+00:08:08,480 --> 00:08:11,008
+当它成为更复杂物体的一部分时，
+你不必从头算起。
+you don't have to start all over again if
+it's part of a more complicated object.
+
+148
+00:08:11,512 --> 00:08:13,440
+你只需要把各部分拼起来就行。
+You just have to put the pieces together.
+
+149
+00:08:13,480 --> 00:08:15,598
+让我来给你演示为什么会这样。
+Let me show you why that is.
+
+150
+00:08:17,504 --> 00:08:21,440
+假设我想计算整个
+物体的重心，
+Suppose that I wanted to calculate the
+center of gravity of the complete object,
+
+151
+00:08:21,480 --> 00:08:26,440
+也就是对所有的 i 求和，
+算出 m_i x_i 等等。
+which is the sum over all of
+the i's of M, x, i, and so on.
+
+152
+00:08:26,480 --> 00:08:30,440
+其中一部分粒子被看作
+属于物体 A，
+Some of these particles are
+considered to be members of object A,
+
+153
+00:08:30,480 --> 00:08:33,038
+另一部分属于物体 B。
+object A, and sum of members of object B.
+
+154
+00:08:33,540 --> 00:08:38,440
+所以在这个总和里，
+我可以把它分成两块。
+So in this total sum, I can
+split the thing into two pieces.
+
+155
+00:08:38,480 --> 00:08:44,440
+一块只对物体 A 求和，
+也就是 A 里面的粒子，
+The sum only for the A object,
+to those that are inside of A,
+
+156
+00:08:44,480 --> 00:08:48,610
+另一块对 B 里面的
+粒子求和。
+and then the sum of those
+that are inside of B.
+
+157
+00:08:49,922 --> 00:08:53,753
+现在，如果我只是单独计算
+物体 A 的质心，
+Now, if I were to be computing the
+center of mass of object A alone,
+
+158
+00:08:55,072 --> 00:08:59,208
+我自然就会只对 A 的粒子
+做完全一样的求和。
+then I would be doing exactly this sum
+with just the particles A, naturally.
+
+159
+00:08:59,929 --> 00:09:03,260
+因此，我知道这一项本身
+就等于 A 中所有粒子的
+And therefore, I know that this
+thing by itself is the total mass of
+
+160
+00:09:03,300 --> 00:09:07,134
+总质量乘以
+物体 A 重心的位置，
+all the particles in A times the
+position of the center of gravity of A,
+
+161
+00:09:08,556 --> 00:09:12,120
+因为这就是重心定理，
+只不过只看物体 A 而已。
+because that's the theorem of the center
+of gravity but looking at only object A.
+
+162
+00:09:13,451 --> 00:09:17,440
+同理，只看物体 B 这一项
+就是 M_B X_B。
+In the same manner, this looking
+at only object B is f, x, b.
+
+163
+00:09:17,480 --> 00:09:21,457
+当然，把这两项加起来，
+我们就得到了大写的 MX。
+And of course, adding those two
+together, we get capital MX.
+
+164
+00:09:22,137 --> 00:09:25,440
+现在，既然大写的 M 显然
+等于 M_A 加上 M_B，
+Now, since capital M is
+evidently the sum of MA and MB,
+
+165
+00:09:25,480 --> 00:09:27,796
+这里写出的公式
+就成了这个通用公式
+this formula written here is a special
+
+166
+00:09:28,530 --> 00:09:31,449
+在两个物体情况下的特例。
+example of this general
+formula for two objects.
+
+167
+00:09:32,369 --> 00:09:34,440
+一个质量为 M_A，位于 x_A，
+One whose mass is MA and located at xa,
+
+168
+00:09:34,480 --> 00:09:37,671
+另一个为 M_B，位于 x_B，证毕。
+the other at MB, located xb, q, e, d.
+
+169
+00:09:39,277 --> 00:09:40,530
+所以这就是求重心的方法，
+So that's how you can
+find centers of gravity,
+
+170
+00:09:40,570 --> 00:09:43,480
+先求出各部分的重心，
+再把它们合成到一起。
+by finding the center of gravity of
+the pieces and adding them together.
+
+171
+00:09:48,246 --> 00:09:50,440
+这个重心定理一直
+让我很感兴趣。
+This theorem of the center of
+gravity has always interested me.
+
+172
+00:09:50,480 --> 00:09:54,440
+我觉得它非常奇妙，
+原因如下。
+I thought it's quite curious
+because of the following.
+
+173
+00:09:54,480 --> 00:09:57,000
+假设我们假定牛顿定律
+对于物体内部
+Suppose we assume that
+Newton's law is right for the
+
+174
+00:09:57,040 --> 00:10:00,440
+某一尺寸的局部
+是成立的。
+parts of a certain size of
+an object, inside an object.
+
+175
+00:10:00,480 --> 00:10:03,440
+那么这就表明，
+如果你不去看物体的细节，
+Then this shows that
+Newton's law is correct
+
+176
+00:10:03,480 --> 00:10:06,440
+牛顿定律也是正确的，
+if you didn't look at the
+details of the object,
+
+177
+00:10:06,480 --> 00:10:09,440
+只要你只看作用在它上面的
+总力和它的总质量。
+but just looked at the total
+force acting on it and its mass.
+
+178
+00:10:09,480 --> 00:10:12,440
+换句话说，牛顿定律
+有一个很有趣的性质，
+In other words, Newton's
+law has a funny property,
+
+179
+00:10:12,480 --> 00:10:15,297
+那就是如果它在某个
+小尺度上成立，
+that if it's right on
+a certain small scale,
+
+180
+00:10:16,164 --> 00:10:17,440
+那么它在更大的尺度上也成立。
+then it'll be right on a larger scale.
+
+181
+00:10:17,480 --> 00:10:20,520
+即使我不知道棒球
+是由粒子构成的，
+And if I don't realize that a
+baseball is made out of particles,
+
+182
+00:10:20,560 --> 00:10:21,560
+不管它是不是，
+or whether it is or it isn't,
+
+183
+00:10:21,600 --> 00:10:24,440
+只要我用棒球受的总力
+来研究它的运动，
+then I study the motion of a
+baseball with the total forces on it
+
+184
+00:10:24,480 --> 00:10:27,530
+观察棒球中心——
+更准确地说，
+and look at the way the
+center of the baseball goes,
+
+185
+00:10:27,570 --> 00:10:29,440
+质心——的运动方式，
+or more accurately, the
+center of mass goes,
+
+186
+00:10:29,480 --> 00:10:33,839
+我就会发现 F 等于 MA，
+其中 F 是棒球受的力，
+I'll find F equals MA, where
+F is a force on the baseball,
+
+187
+00:10:34,549 --> 00:10:36,440
+而 A 是棒球中心的加速度，
+and A is the acceleration of
+the center of the baseball,
+
+188
+00:10:36,480 --> 00:10:38,214
+也就是棒球质心的加速度。
+the center of the mass of the baseball.
+
+189
+00:10:39,307 --> 00:10:43,480
+所以 F=MA 是一个
+会在更大尺度上重现自身的定律。
+So that F equals MA is a law which
+reproduces itself on a larger scale.
+
+190
+00:10:45,480 --> 00:10:46,480
+我不知道该怎么称呼这种现象。
+I don't know what to call that.
+
+191
+00:10:46,520 --> 00:10:49,440
+肯定能从希腊语什么的里面
+造出一个好词来，
+There must be a good word to invent,
+you know, out of the Greek or something,
+
+192
+00:10:49,480 --> 00:10:54,440
+用来形容一个在更大尺度上
+重现自身规律的定律。
+to say a law which reproduces
+the same law at a larger scale.
+
+193
+00:10:54,480 --> 00:10:58,440
+但在我看来，这是必然的。
+But it seems to me that that is necessary.
+
+194
+00:10:58,480 --> 00:10:59,696
+也许——我只是猜测——
+Maybe, I'm just guessing,
+
+195
+00:11:01,139 --> 00:11:04,440
+人类最早发现的定律，
+that the first laws that would
+be discovered by human beings,
+
+196
+00:11:04,480 --> 00:11:05,480
+至少是那些精确的定律，
+at least accurate ones,
+
+197
+00:11:05,520 --> 00:11:09,104
+必定是那些会在更大尺度上
+重现自身的定律。
+would be those which would reproduce
+themselves to a larger scale.
+
+198
+00:11:09,750 --> 00:11:10,750
+为什么呢？
+Why?
+
+199
+00:11:11,186 --> 00:11:13,020
+因为宇宙中那些基本齿轮
+和轮子的真实尺度，
+Because the actual scale
+of the fundamental gears
+
+200
+00:11:13,060 --> 00:11:16,480
+也就是我们的原子尺度，
+and wheels of the universe,
+our atomic dimensions,
+
+201
+00:11:17,007 --> 00:11:18,440
+比我们的日常观测
+要精细得多，
+which are so much finer
+than our observations,
+
+202
+00:11:18,480 --> 00:11:22,440
+我们在日常观测中
+远达不到那个尺度。
+that we're nowhere near that scale
+in our ordinary observations.
+
+203
+00:11:22,480 --> 00:11:23,580
+所以，我们最早发现的
+那些规律，
+So that the first things
+
+204
+00:11:23,620 --> 00:11:29,440
+一定表现在相对于原子尺度
+任意大小的物体上。
+that we will discover must be on objects
+of any old size relative to that scale.
+
+205
+00:11:29,480 --> 00:11:35,430
+也就是说，如果微观物体——
+小粒子——的定律
+That is, if the law of the detailed
+objects, the little particles,
+
+206
+00:11:35,470 --> 00:11:37,440
+没有在更大尺度上重现，
+didn't reproduce themselves
+on a larger scale,
+
+207
+00:11:37,480 --> 00:11:41,440
+我们就不会一下子注意到它们。
+we wouldn't notice those laws right away.
+
+208
+00:11:41,480 --> 00:11:43,400
+因为我们唯一能注意到的，
+是那些在大尺度上
+Because the only thing we're
+going to notice is the laws
+
+209
+00:11:43,440 --> 00:11:45,380
+依然成立的定律。
+that are true on a larger scale.
+
+210
+00:11:47,207 --> 00:11:50,440
+换句话说，不仅如此，
+它们不仅在大尺度上成立，
+In other words, and furthermore, not
+only must they be true on a larger scale,
+
+211
+00:11:50,480 --> 00:11:52,440
+而且还会在其他尺度上
+不断重现自己，
+but they'll reproduce
+themselves to some other scale
+
+212
+00:11:52,480 --> 00:11:54,440
+因为我们并不处于
+某个特定的尺度。
+because we're in no particular scale.
+
+213
+00:11:54,480 --> 00:11:56,915
+我是说，我不知道
+这算不算讲得很清楚，
+That is, I don't know
+if this is very clear,
+
+214
+00:11:57,454 --> 00:12:01,660
+但如果极小尺度上的
+物理定律，
+but if the laws of the
+physics on a very small scale,
+
+215
+00:12:01,700 --> 00:12:07,398
+假设——嗯，我已经说过了，
+我只能用同样的话再说一遍。
+suppose that-- well, I said it, I
+can only say it again the same way.
+
+216
+00:12:13,480 --> 00:12:15,763
+我们最先发现的定律，
+很可能是
+The law which we would
+discover first, probably,
+
+217
+00:12:16,108 --> 00:12:19,867
+不依赖于尺度的定律，
+在这个定律下，
+would be one which doesn't
+depend upon the scale, in which,
+
+218
+00:12:20,223 --> 00:12:22,451
+对于一个由其他部分
+组成的物体，
+considering an object made of other parts,
+
+219
+00:12:22,957 --> 00:12:27,461
+整体的定律看起来
+和部分的定律完全一样。
+the law would appear to be the same for
+the whole thing as appears for the parts.
+
+220
+00:12:29,100 --> 00:12:33,490
+但在自然界中，原子层面的
+真实规律未必就非得
+But it isn't necessarily so in nature
+that really, at an atomic level,
+
+221
+00:12:33,530 --> 00:12:36,368
+和大尺度的规律一模一样。
+the laws have to be the
+same as at a large scale.
+
+222
+00:12:37,181 --> 00:12:40,870
+假设原子运动的真实
+内在规律
+Suppose that the true inside
+dears of the motion of
+
+223
+00:12:40,910 --> 00:12:45,698
+是由某个我们未知的
+方程给出的。
+atoms was given by an equation
+which looks like this, unknown.
+
+224
+00:12:46,480 --> 00:12:47,480
+但它有一个有趣的——
+But it has an interesting--
+
+225
+00:12:47,520 --> 00:12:50,430
+它本身并没有那种
+当你放大到更大尺度时
+it hasn't got the property that
+when you go to a larger scale,
+
+226
+00:12:50,470 --> 00:12:52,440
+就重现相同定律的性质。
+you reproduce the same law.
+
+227
+00:12:52,480 --> 00:12:55,440
+但它有这样一种性质：
+当你放大到更大尺度时，
+But it has the property that
+if you go to a larger scale,
+
+228
+00:12:55,480 --> 00:12:58,073
+它可以被某种规律所近似。
+it approximated by a certain something.
+
+229
+00:12:59,235 --> 00:13:00,440
+而如果你把这个近似规律
+继续往更大尺度推广，
+That if you carry that
+certain something up,
+
+230
+00:13:00,480 --> 00:13:03,440
+它就会在越来越大的尺度上
+不断重现自身。
+then it keeps reproducing itself
+on a larger and larger scale.
+
+231
+00:13:03,480 --> 00:13:04,480
+这是完全可能的。
+That's possible.
+
+232
+00:13:04,520 --> 00:13:06,440
+事实上，自然界正是这样运作的。
+And in fact, that's the way it works.
+
+233
+00:13:06,480 --> 00:13:10,440
+牛顿定律就是这种
+外推到尽头的产物。
+Newton's laws are the tail
+end of this extrapolation.
+
+234
+00:13:10,480 --> 00:13:16,440
+精细尺度上粒子的真实
+运动定律古怪得要命。
+The actual laws of motion of particles
+on a fine scale are peculiar as heck.
+
+235
+00:13:16,480 --> 00:13:20,440
+但如果你把大量粒子
+组合在一起，
+And that if you take large
+numbers of them and compound them,
+
+236
+00:13:20,480 --> 00:13:24,440
+它们就会近似——仅仅是近似——
+满足牛顿定律。
+then they approximate-- only
+approximate-- Newton's laws.
+
+237
+00:13:24,480 --> 00:13:27,440
+而牛顿定律随后允许你
+继续走向越来越大的尺度。
+But Newton's laws permit you then to
+go on to a higher and higher scale.
+
+238
+00:13:27,480 --> 00:13:29,440
+它看起来始终是同一个定律。
+And it still seems to be the same law.
+
+239
+00:13:29,480 --> 00:13:32,440
+而且随着物体越来越大，
+它还会变得越来越精确。
+And that gets more and more accurate
+as you get bigger and bigger.
+
+240
+00:13:32,480 --> 00:13:36,230
+所以牛顿定律的这种
+自我重现特性，
+So that this self-reproducing
+feature of Newton's laws
+
+241
+00:13:36,270 --> 00:13:39,501
+其实并不是自然界的
+基本特性，
+is really not a fundamental
+feature of nature,
+
+242
+00:13:39,877 --> 00:13:42,440
+而只是一个历史性的特征。
+but is only a historical feature.
+
+243
+00:13:42,480 --> 00:13:45,040
+我们绝不可能在最初的
+观测中就发现
+We would never discover
+the fundamental laws
+
+244
+00:13:45,798 --> 00:13:48,308
+内部粒子的基本定律，
+of the inner particle
+at first observations,
+
+245
+00:13:48,773 --> 00:13:51,396
+因为最初的观测太粗糙了，
+根本发现不了这些。
+because the first observations
+are too crude to discover this.
+
+246
+00:13:52,356 --> 00:13:54,460
+而且事实也证明，
+量子力学所给出的基本定律
+And it also turns out
+that the fundamental laws
+
+247
+00:13:54,500 --> 00:13:58,838
+和牛顿定律截然不同。
+which are given by quantum mechanics
+are very different than Newton's laws.
+
+248
+00:13:59,583 --> 00:14:01,390
+而且非常难以理解，
+And very difficult to understand,
+
+249
+00:14:01,430 --> 00:14:04,480
+因为我们所有的经验
+都来自大尺度物体。
+because all our experience
+is on large scale things.
+
+250
+00:14:04,992 --> 00:14:08,440
+而小尺度物体的行为
+跟大尺度上的任何东西都不像。
+And the small scale things behave
+like nothing on a large scale.
+
+251
+00:14:08,480 --> 00:14:09,620
+所以你不能说，嗯，
+So you can't say, well,
+
+252
+00:14:09,660 --> 00:14:12,630
+原子就像一个绕着转的小球
+或者别的什么，
+an atom is just like a ball going
+around or something or other,
+
+253
+00:14:12,670 --> 00:14:16,440
+或者像风中飘动的雾，
+或者水里的波浪。
+or fog shifting in the wind, or
+anything, or waves in the water.
+
+254
+00:14:16,480 --> 00:14:20,016
+它什么都不像，因为
+根本没有像它的东西。
+It's like nothing, because
+there's nothing like it.
+
+255
+00:14:20,480 --> 00:14:22,893
+但是当你把尺度越做越大时，
+But as you make a larger and larger scale,
+
+256
+00:14:23,651 --> 00:14:26,440
+它就近似于所有原子
+合在一起的行为。
+then it approximates the behavior
+of all the atoms together.
+
+257
+00:14:26,480 --> 00:14:28,999
+它们本身不重现自己，
+而是产生了一个新定律，
+Do not reproduce themselves,
+but produce a new law,
+
+258
+00:14:29,664 --> 00:14:33,440
+那就是牛顿定律，然后牛顿定律
+继续自我重现，从大约
+which is Newton's laws, which then
+continues to reproduce itself from, say,
+
+259
+00:14:33,480 --> 00:14:38,850
+十分之一克或一毫克大小——
+也就是几百亿个原子——
+a tenth of a gram or a milligram size,
+which is billions and billions of atoms,
+
+260
+00:14:38,890 --> 00:14:40,823
+一直到地球这么大的尺度，
+等等。
+on up until the size
+of the earth and so on.
+
+261
+00:14:45,529 --> 00:14:48,440
+我之所以总是把质心
+The reason I get the center of mass mixed
+
+262
+00:14:48,480 --> 00:14:51,440
+和重心搞混，
+原因如下。
+up with the center of
+gravity is the following.
+
+263
+00:14:51,480 --> 00:14:53,440
+通常情况下，重力是均匀的。
+Ordinarily, gravity is uniform.
+
+264
+00:14:53,480 --> 00:14:55,440
+假设我们的物体尺寸足够小，
+Let's suppose that we have
+small enough dimensions
+
+265
+00:14:55,480 --> 00:14:59,430
+使得重力正比于质量，
+that the gravitational force
+is proportional to the mass
+
+266
+00:14:59,470 --> 00:15:01,440
+并且处处相互平行。
+and parallel to itself everywhere.
+
+267
+00:15:01,480 --> 00:15:05,440
+这意味着物体没有
+地球那么大之类。
+That means it's not as big as the
+earth or anything, the object.
+
+268
+00:15:05,480 --> 00:15:06,480
+现在我有一个物体，
+So I have an object in
+
+269
+00:15:06,719 --> 00:15:09,396
+其中每个质量上都受有
+重力的作用。
+which there's gravitational
+forces on each of the masses.
+
+270
+00:15:10,810 --> 00:15:13,186
+也就是说，如果 m_i 是
+某个部分的质量，
+That is, if mi is the mass of some object,
+
+271
+00:15:13,860 --> 00:15:17,070
+那么作用在它上面的
+then the gravitational force on
+
+272
+00:15:17,110 --> 00:15:20,388
+重力就是 m_i 乘以 g。
+this object is mi times g.
+
+273
+00:15:21,210 --> 00:15:22,210
+现在的问题是，
+Now, the question is,
+
+274
+00:15:22,250 --> 00:15:27,540
+把一个力加在哪里，才能平衡
+重力，使得整个物体——
+where to put a force to balance the
+gravitation so that the entire object,
+
+275
+00:15:27,580 --> 00:15:31,826
+如果是刚体的话——不会转动，
+刚体不会发生转动？
+if it's a rigid object, won't
+turn, the rigid body won't turn?
+
+276
+00:15:33,540 --> 00:15:36,440
+答案是，这个力必须
+通过重心。
+And the answer is that this must
+go through the center of gravity.
+
+277
+00:15:36,480 --> 00:15:39,262
+我们用下面的方法来证明。
+And we'll show that in the following way.
+
+278
+00:15:40,739 --> 00:15:41,947
+为了使它不转动，
+In order that it won't turn,
+
+279
+00:15:43,060 --> 00:15:46,440
+所有力产生的力矩
+加起来必须等于零。
+the torque produced by all of
+the forces must add up to zero.
+
+280
+00:15:46,480 --> 00:15:50,122
+因为如果有净力矩，
+角动量就会变化，就会转动。
+Because if there's a torque, there's a
+change of angular momentum and a rotation.
+
+281
+00:15:51,340 --> 00:15:54,430
+所以我们必须计算所有粒子
+产生的总力矩，
+So we must calculate the total of all
+the torques from all the particles
+
+282
+00:15:54,470 --> 00:15:57,440
+看看绕着这根轴有多大。
+and see how much around this axis here.
+
+283
+00:15:57,480 --> 00:16:02,440
+如果这根轴就在重心上，
+总力矩就应该等于零。
+And it should be zero if this
+axis is on the center of gravity.
+
+284
+00:16:02,480 --> 00:16:03,480
+所以我们得到——
+So we have that the--
+
+285
+00:16:03,520 --> 00:16:04,520
+现在我们知道
+now we know
+
+286
+00:16:04,560 --> 00:16:07,323
+力矩就是这些力
+that the torques are the forces
+
+287
+00:16:07,942 --> 00:16:10,978
+在 y 方向的分量乘以 x。
+in the y direction times x.
+
+288
+00:16:11,826 --> 00:16:13,297
+换句话说，更简单点讲，
+That is to say, more easily,
+
+289
+00:16:13,671 --> 00:16:17,703
+它就是力乘以我们想测力矩
+所绕轴的力臂。
+it's the force times the lever arm around
+which we want to measure the torque.
+
+290
+00:16:18,653 --> 00:16:19,895
+而这个力臂就是 x。
+And the lever arm is x.
+
+291
+00:16:20,815 --> 00:16:23,041
+现在，总力矩就是
+所有这些力矩的总和。
+Now, the total torque is
+the sum of all of these.
+
+292
+00:16:25,113 --> 00:16:28,801
+如果总力矩要为零，
+所有这些项之和就得为零。
+And if the total torque is to be zero,
+the sum of all of these is to be zero.
+
+293
+00:16:29,567 --> 00:16:31,794
+因此，只要我们的轴
+选对了位置，
+Therefore, if we've got our
+axis in the right place,
+
+294
+00:16:32,957 --> 00:16:36,958
+mi xi 的总和
+在那个特定位置恰好为零。
+the sum of mi xi, it happens to be
+zero for that particular location.
+
+295
+00:16:37,499 --> 00:16:40,340
+但那其实就是 m 乘以
+But that is m times the distance
+
+296
+00:16:40,380 --> 00:16:42,961
+重心到原点的距离。
+of the center of gravity from the origin.
+
+297
+00:16:44,440 --> 00:16:45,440
+我们真正想说的只是：
+And all we're saying is
+
+298
+00:16:45,480 --> 00:16:48,440
+重心到这个原点的距离为零。
+that the distance of the center of
+gravity from this origin is zero.
+
+299
+00:16:48,480 --> 00:16:52,430
+换句话说，当你从重心
+把这个物体支撑起来时，
+In other words, when you've got the
+thing supported at the center of gravity,
+
+300
+00:16:52,470 --> 00:16:54,265
+重力就不会产生力矩。
+there's no torque due to gravitation.
+
+301
+00:16:54,604 --> 00:16:57,145
+前提是各处的重力
+都是相互平行的。
+Provided that the
+gravitation is all parallel.
+
+302
+00:16:58,306 --> 00:17:01,335
+然后总有些书呆子会担心
+另一种情况：
+Then there's academic people
+who worry about the case.
+
+303
+00:17:01,713 --> 00:17:05,196
+物体太大了，各处重力
+之间有夹角之类的。
+That the object is so big that the
+forces have angles and whatnot.
+
+304
+00:17:05,644 --> 00:17:09,179
+那样的话，你必须施加支撑力的
+中心位置就没那么简单了。
+And then the center where you have to
+apply the force, this isn't so simple.
+
+305
+00:17:09,490 --> 00:17:11,431
+而且它会和质心
+有那么一点点不同。
+And it's slightly different
+than the center of mass.
+
+306
+00:17:11,878 --> 00:17:13,440
+所以他们才喜欢
+把这两个概念区分开。
+And that's why they
+like to have different.
+
+307
+00:17:13,480 --> 00:17:15,303
+但我从来记不住这个区别。
+But I never can remember that.
+
+308
+00:17:15,615 --> 00:17:18,440
+所以我老是把质心
+叫做重心。
+And so I keep calling the center
+of mass the center of gravity.
+
+309
+00:17:18,480 --> 00:17:19,480
+不过严格来说这不太对。
+But that's incorrect.
+
+310
+00:17:22,041 --> 00:17:24,440
+当然，刚才那步只检验了
+x 方向的距离。
+Of course, that will only
+check the x distance.
+
+311
+00:17:24,480 --> 00:17:28,412
+但如果你找到了真正的
+重心或质心，
+But if you find the true center
+of gravity or center of mass,
+
+312
+00:17:29,106 --> 00:17:31,440
+那你在任何姿态下支撑它，
+why, you can support this
+object in any position.
+
+313
+00:17:31,480 --> 00:17:33,440
+它都能保持平衡。
+And it'll balance.
+
+314
+00:17:33,480 --> 00:17:36,440
+因为——哪怕你把它
+转过 90 度，
+Because that-- if you
+turned it at 90 degrees,
+
+315
+00:17:36,480 --> 00:17:38,440
+原本的 x 就变成 y 了，
+以此类推。
+it'll be the y's instead
+of the x's and so on.
+
+316
+00:17:38,480 --> 00:17:41,440
+所以，只要支撑点
+正好就在重心上，
+So it'll be-- if you have it
+exactly at the center of gravity,
+
+317
+00:17:41,480 --> 00:17:43,160
+它在所有姿态下都会平衡。
+it'll balance in all positions.
+
+318
+00:17:45,480 --> 00:17:47,343
+这还有另一个有趣的推论。
+This has another interesting consequence.
+
+319
+00:17:48,826 --> 00:17:53,440
+如果不用重力，而是考虑
+加速度引起的虚拟力。
+If instead of gravitation, we had
+a pseudo force due to acceleration.
+
+320
+00:17:53,480 --> 00:17:56,480
+假设这个物体被固定在
+一个盒子里，或用别的方式固定。
+Suppose that the object is held
+in a box or held in some manner.
+
+321
+00:17:56,520 --> 00:17:57,520
+然后整个物体——
+And the whole object--
+
+322
+00:17:57,560 --> 00:18:02,460
+整个盒子以及里面装的一切
+都在一起做加速运动。
+the whole box and everything
+contained the object is accelerating.
+
+323
+00:18:03,348 --> 00:18:04,490
+那你们知道，如果站在
+一个人的视角来看，
+Then you know that
+looked at from the point
+
+324
+00:18:04,530 --> 00:18:07,440
+这个人相对于物体静止，
+of view of somebody at rest
+relative to this thing,
+
+325
+00:18:07,480 --> 00:18:10,271
+而物体本身在绝对空间中
+正在加速，
+which itself is in absolute
+space accelerating,
+
+326
+00:18:11,048 --> 00:18:12,440
+那么就会出现一个
+等效的惯性力。
+there'll be an effective
+forces of inertia.
+
+327
+00:18:12,480 --> 00:18:15,440
+也就是说，如果东西在盒子里
+而你往上加速，
+That is, if the thing is
+in a box and you go up,
+
+328
+00:18:15,480 --> 00:18:17,416
+你就得推它一把才能让它加速。
+you have to push on it to accelerate it.
+
+329
+00:18:17,815 --> 00:18:20,440
+于是就有了惯性力，
+也就是所谓的虚拟力，
+And there are forces of inertia
+which are pseudo forces,
+
+330
+00:18:20,480 --> 00:18:22,440
+它等于质量乘以加速度——
+which is the mass times the acceleration--
+
+331
+00:18:22,480 --> 00:18:26,912
+假设加速度沿 x 方向——
+即整个盒子的加速度。
+let's say it's in the x
+direction-- of the whole box.
+
+332
+00:18:27,945 --> 00:18:30,000
+所以这在数学上
+完全是同一回事：
+And so it's exactly the same mathematical
+
+333
+00:18:30,040 --> 00:18:32,440
+寻找一个支撑物体的位置，
+business to find the
+position to support something
+
+334
+00:18:32,480 --> 00:18:37,954
+使得加速它产生的惯性力
+不会带来任何力矩。
+so that there are no torques produced by
+the inertial force of accelerating it.
+
+335
+00:18:38,480 --> 00:18:39,480
+嗯，完全是一回事。
+Well, it's the same thing.
+
+336
+00:18:39,520 --> 00:18:41,179
+只不过这里把 g 换成了 a。
+Only here comes an A.
+
+337
+00:18:41,480 --> 00:18:42,480
+但这没有任何区别。
+But that doesn't make any difference.
+
+338
+00:18:42,520 --> 00:18:44,440
+合力依然等效作用在重心上。
+It's still all at the center of gravity.
+
+339
+00:18:44,480 --> 00:18:48,440
+所以我们这儿有个小例子：
+一个形状奇葩的物体，
+So we have here a little example where
+we have an idiotically shaped object,
+
+340
+00:18:48,480 --> 00:18:53,199
+有人把它比作
+喜马拉雅雪人的脚印。
+which somebody has likened to the
+footprint of the abominable snowman.
+
+341
+00:18:53,900 --> 00:18:59,440
+它的支撑点——我们在力所能及的
+范围内尽量做准了——
+And it's located-- it's more or less
+as nearly as we can easily make it--
+
+342
+00:18:59,480 --> 00:19:00,480
+就在它的重心上。
+at the center of gravity.
+
+343
+00:19:00,520 --> 00:19:02,440
+所以它在每个姿态下都能平衡。
+So it balances in every position.
+
+344
+00:19:02,480 --> 00:19:04,440
+在这个问题里，重心跟质心
+是同一个点。
+That's the same as the center
+of mass for this problem.
+
+345
+00:19:04,480 --> 00:19:08,430
+而且照理说，如果我
+从侧面加速推它，
+And that should be true that
+if I accelerate it sideways,
+
+346
+00:19:08,470 --> 00:19:10,278
+我是没法让它转动起来的。
+I can't make it turn.
+
+347
+00:19:10,677 --> 00:19:13,440
+你可能会说，从侧面加速
+本来就不可能让东西转动。
+You say you can never make anything
+turn by accelerating the side.
+
+348
+00:19:13,480 --> 00:19:14,480
+那当然是胡说。
+Of course, that's nonsense.
+
+349
+00:19:14,796 --> 00:19:16,440
+如果你抓着一个不在
+重心上的位置，
+If you hold something that's
+not at the center of gravity,
+
+350
+00:19:16,480 --> 00:19:18,440
+加速的时候它当然会转。
+of course it turns when you accelerate it.
+
+351
+00:19:18,480 --> 00:19:20,440
+但只要你正好抓在
+重心的位置上，
+But if you can get it at
+the center of gravity right,
+
+352
+00:19:20,480 --> 00:19:23,440
+那你来回晃动它，
+它就不会转动。
+then when you shake it back
+and forth, it doesn't turn.
+
+353
+00:19:23,480 --> 00:19:25,440
+这就是背后的道理。
+So that's the idea.
+
+354
+00:19:25,480 --> 00:19:27,440
+不过我们必须记住一点：
+Though we must remember this,
+
+355
+00:19:27,480 --> 00:19:29,990
+由于整个物体加速
+所产生的惯性力，
+that the inertial force
+due to accelerating a whole
+
+356
+00:19:30,030 --> 00:19:33,440
+对重心是没有力矩的。
+object has no torque around
+the center of gravity.
+
+357
+00:19:33,480 --> 00:19:36,915
+这是一个非常有趣的应用，
+That's a very interesting application
+
+358
+00:19:38,861 --> 00:19:40,440
+因为在没有加速的惯性系中，
+because on an inertial frame
+that isn't accelerating,
+
+359
+00:19:40,480 --> 00:19:44,440
+力矩总是等于
+角动量的变化率。
+the torque is always the rate of
+change of the angular momentum.
+
+360
+00:19:44,480 --> 00:19:48,440
+这没错。
+That's true.
+
+361
+00:19:48,480 --> 00:19:52,430
+对于一个没有加速的物体，
+绕其重心也是如此：
+But around the center of gravity of
+an object which is not accelerating,
+
+362
+00:19:52,470 --> 00:19:53,700
+力矩依然等于
+it's still true that the torque is equal
+
+363
+00:19:53,740 --> 00:19:55,451
+角动量的变化率。
+to the rate of change
+of the angular momentum.
+
+364
+00:19:57,384 --> 00:20:00,551
+但如果整个物体在加速，
+But if the whole object is accelerating
+
+365
+00:20:02,719 --> 00:20:05,255
+或者处于一个加速系中，
+or an accelerating system,
+
+366
+00:20:06,190 --> 00:20:09,110
+如果你特意选取一根轴，
+也就是通过重心的轴，
+if you especially take one axis,
+namely the center of gravity,
+
+367
+00:20:09,480 --> 00:20:10,480
+那么这个规律依然成立：
+then it will still be true
+
+368
+00:20:10,520 --> 00:20:12,730
+力矩依然等于
+that the torque is equal to the rate of
+
+369
+00:20:12,770 --> 00:20:14,440
+绕重心的角动量变化率，
+change of angular momentum
+around the center of gravity
+
+370
+00:20:14,480 --> 00:20:17,980
+因为加速引起的惯性力
+because there's no torque
+produced by the inertial
+
+371
+00:20:18,020 --> 00:20:21,440
+对重心不产生任何力矩。
+forces from accelerations
+around the center of gravity.
+
+372
+00:20:21,480 --> 00:20:24,470
+所以这个定理——
+力矩等于角动量变化率——
+So this theorem, torque
+equal to the rate of
+
+373
+00:20:24,510 --> 00:20:27,440
+在两种一般情形下都成立。
+change of angular momentum
+is true in two general cases.
+
+374
+00:20:27,480 --> 00:20:31,520
+第一，惯性空间中任意一根
+不加速的轴，
+One, that the any axis but in
+inertial space, not accelerating,
+
+375
+00:20:31,560 --> 00:20:33,920
+也就是要么静止不动，
+an axis which is either standing still
+
+376
+00:20:33,960 --> 00:20:37,437
+要么沿直线匀速运动的轴。
+or moving at a uniform
+velocity in this straight line.
+
+377
+00:20:37,984 --> 00:20:38,984
+第二，通过重心的轴，
+And second, the center of gravity,
+
+378
+00:20:40,133 --> 00:20:43,450
+也就是计算物体绕重心的
+力矩和角动量，
+axis and angular momentum around
+the center of gravity of an object,
+
+379
+00:20:43,490 --> 00:20:45,869
+哪怕这个物体本身
+正在做加速运动。
+even though that object
+may be accelerating.
+
+380
+00:20:49,859 --> 00:20:52,273
+顺便说一句，关于重心的计算，
+Incidentally, for the calculation
+of centers of gravity,
+
+381
+00:20:52,710 --> 00:20:56,440
+我就留给数学系
+去教你们怎么算了。
+I leave that to the Department of
+Mathematics to show you how to do it.
+
+382
+00:20:56,480 --> 00:21:00,460
+他们就喜欢拿这类题目
+给你们当微积分练习，
+And they like to have these problems
+to give you exercises in calculus
+
+383
+00:21:00,500 --> 00:21:03,440
+抢走他们的饭碗
+实在有点不厚道。
+and it's rather a cheat
+to take it away from them.
+
+384
+00:21:03,480 --> 00:21:07,360
+尽管如此，我还是忍不住
+想给你们展示一个
+Nevertheless, I cannot
+resist showing you a
+
+385
+00:21:07,400 --> 00:21:10,440
+求重心的小技巧，
+little trick to find
+the centers of gravity
+
+386
+00:21:10,480 --> 00:21:12,440
+只要你能记住一个结论，
+if you can remember something,
+
+387
+00:21:12,480 --> 00:21:14,440
+它叫做帕普斯定理。
+which is called the theorem of Pappas.
+
+388
+00:21:14,480 --> 00:21:16,382
+它是这么回事。
+And it works like this.
+
+389
+00:21:17,680 --> 00:21:21,980
+如果你拿任意一个物体，
+比如像这样的一块图形，
+If you could take any object
+such as a shape like this
+
+390
+00:21:22,020 --> 00:21:27,440
+让它在空间里移动扫出一个立体——
+想象它移动了一段然后停下。
+and generate a solid by moving it through
+space-- imagine it moved and stopped.
+
+391
+00:21:27,480 --> 00:21:31,631
+你看，我就造出了一个
+形状古怪的柱体。
+And you see, I've invented-- created
+a cylindrical thing with an odd shape.
+
+392
+00:21:33,049 --> 00:21:34,170
+而这个东西的总体积
+And the total volume of
+
+393
+00:21:34,210 --> 00:21:38,212
+显然就是那个怪形状的面积
+乘以高度。
+that thing is evidently the area
+of the odd shape times the height.
+
+394
+00:21:38,480 --> 00:21:39,480
+毫无疑问。
+Nothing wrong.
+
+395
+00:21:39,520 --> 00:21:40,520
+这很简单。
+That's easy.
+
+396
+00:21:40,611 --> 00:21:42,440
+现在换个问题。
+Now comes another problem.
+
+397
+00:21:42,480 --> 00:21:46,430
+假设我不让这个图形
+沿直线平移，
+Suppose that instead of carrying
+this thing around in a straight line,
+
+398
+00:21:46,470 --> 00:21:48,440
+而是让它绕着圆圈转。
+I moved it in a circle.
+
+399
+00:21:48,480 --> 00:21:50,130
+其实，这对任意曲线都成立，
+Well, actually, it's
+general for any curve,
+
+400
+00:21:50,170 --> 00:21:51,440
+但我们只需要圆形的情况。
+but we'll just need it for a circle.
+
+401
+00:21:51,480 --> 00:21:52,480
+我让它转一圈。
+I move it in a circle.
+
+402
+00:21:52,520 --> 00:21:56,440
+现在，这个截面会一路
+转完一整圈。
+Now, and the carrier will
+stay all the way around.
+
+403
+00:21:56,480 --> 00:22:00,440
+你也可以取别的情况，
+但我们只用这一种。
+For instance, you can take other
+cases, but we only need it in one case.
+
+404
+00:22:00,480 --> 00:22:02,370
+你让它绕圆转完一整圈。
+You carry it all the
+way around in a circle.
+
+405
+00:22:02,901 --> 00:22:08,077
+于是这个傻乎乎的形状转一圈
+就扫出了一个奇特的体积。
+Then it generates a rather peculiar
+volume, this dopey thing rotated.
+
+406
+00:22:08,944 --> 00:22:11,440
+而这个体积的答案
+非常漂亮简洁。
+And the answer to the volume
+is nice and beautiful.
+
+407
+00:22:11,480 --> 00:22:14,320
+它等于横截面的面积
+乘以它走过的路程，
+It's equal to the area of the
+cross section times the distance
+
+408
+00:22:14,360 --> 00:22:16,440
+这你们很容易相信对吧。
+that it went around, as
+you can easily believe.
+
+409
+00:22:16,480 --> 00:22:18,440
+但“什么”走过的路程呢？
+The distance that what went around?
+
+410
+00:22:18,480 --> 00:22:23,480
+外侧转过的距离更远，
+内侧转过的距离更近。
+The outside goes around farther
+than the inside goes around less.
+
+411
+00:22:23,948 --> 00:22:29,477
+答案是：如果是均匀密度物体，
+就是质心走过的路程。
+The answer is that the center of mass goes
+around if it's a uniform density thing.
+
+412
+00:22:30,423 --> 00:22:34,490
+所以如果我们想求均匀密度物体的
+质心在哪里，
+So if we want the center of
+mass of a uniform density thing,
+
+413
+00:22:34,530 --> 00:22:37,480
+只要记住，把它绕轴
+旋转一周所扫出的体积，
+we can remember that
+the volume generated by
+
+414
+00:22:37,520 --> 00:22:39,300
+就等于重心走过的路程
+spinning it around an axis is the distance
+
+415
+00:22:39,340 --> 00:22:42,440
+乘以截面的面积。
+that the center of gravity
+goes around times the area.
+
+416
+00:22:42,480 --> 00:22:46,308
+举个例子，我想求——
+Example, I wish to discover--
+
+417
+00:22:47,460 --> 00:22:50,440
+这里有个直角三角形，
+这是底边，这是高。
+here's a right triangle in which this
+is the base and this is the height.
+
+418
+00:22:50,480 --> 00:22:54,761
+我想知道它的重心
+往这边离多远。
+I want to discover how far this
+way is the center of gravity.
+
+419
+00:22:55,931 --> 00:22:57,397
+我就设它为 y，未知数。
+I'll say y, unknown.
+
+420
+00:22:58,451 --> 00:22:59,480
+呃，别叫 y 了，叫 x 吧。
+Y of y, call it x.
+
+421
+00:22:59,794 --> 00:23:01,327
+好，x 是未知数。
+All right, x, unknown.
+
+422
+00:23:02,619 --> 00:23:04,660
+我是这样解这个问题的。
+And I solved the problem
+in the following way.
+
+423
+00:23:05,586 --> 00:23:09,860
+想象这儿有根轴，
+你把这个三角形绕着这根轴
+Imagine an axis here and that
+you rotate this object around
+
+424
+00:23:09,900 --> 00:23:12,449
+旋转整整 360 度。
+that axis a hundred and 360 degrees.
+
+425
+00:23:13,167 --> 00:23:14,324
+你会得到一个圆锥。
+You'll generate a cone.
+
+426
+00:23:15,753 --> 00:23:21,440
+现在，它的质心走过的路程
+就是 2πx。
+Now, the distance that this center has--
+the center of mass has moved is 2 pi x.
+
+427
+00:23:21,480 --> 00:23:23,496
+这就是质心移动的距离。
+That's how far the
+center of mass has moved.
+
+428
+00:23:25,160 --> 00:23:26,160
+而被带着旋转的面积
+And the area
+
+429
+00:23:26,200 --> 00:23:30,685
+就是这个三角形的面积。
+which is being carried about
+is the area of the triangle.
+
+430
+00:23:32,239 --> 00:23:33,990
+所以质心走过的距离乘以
+So the distance the center
+of mass moves times the
+
+431
+00:23:34,030 --> 00:23:37,440
+被旋转图形的面积，
+就等于扫出的体积。
+area of the thing that's
+carried is the volume swept out.
+
+432
+00:23:37,480 --> 00:23:42,440
+而转完之后得到的体积，
+当然就是一个圆锥。
+Now, the volume, of course, when I'm all
+done, it's one of those-- it's a cone.
+
+433
+00:23:42,480 --> 00:23:43,480
+就是个圆锥。
+It's a cone.
+
+434
+00:23:43,520 --> 00:23:48,154
+它的体积等于底面积乘以高
+再除以 3。
+And the volume is the area of the
+base times the height divided by 3.
+
+435
+00:23:49,778 --> 00:23:53,840
+于是我或聪明或糊涂地发现，
+And so I discover,
+brilliantly or otherwise,
+
+436
+00:23:53,880 --> 00:23:56,308
+x 等于 b 除以 3，
+that x is equal to b over 3,
+
+437
+00:23:57,336 --> 00:23:59,468
+也就是说 x 位于离轴
+三分之一底边的位置。
+which means that x is
+one-third of the base out.
+
+438
+00:24:00,582 --> 00:24:02,990
+你还可以同样欢快地证明，
+You can also show with equal glee
+
+439
+00:24:03,030 --> 00:24:06,430
+绕另一根轴旋转的话，
+重心在三分之一高度处，
+that it's one-third of the height
+up by rotating around the other axis
+
+440
+00:24:06,470 --> 00:24:08,440
+或者用对称性什么的也行。
+or by symmetry or something.
+
+441
+00:24:08,480 --> 00:24:12,100
+事实上，对于任意三角形，
+In fact, for any triangle whatsoever,
+
+442
+00:24:12,140 --> 00:24:16,480
+如果密度均匀，
+三角形面积的质心
+the center of mass of
+the area of the triangle,
+
+443
+00:24:16,520 --> 00:24:22,440
+正好就在它的中……
+if it's uniformly-- is
+right on the meridian--
+
+444
+00:24:22,480 --> 00:24:23,480
+那个叫什么线来着？
+where the meridian-- what are they called?
+
+445
+00:24:23,520 --> 00:24:24,520
+中线。
+Medians.
+
+446
+00:24:24,560 --> 00:24:25,946
+不对，不是角平分线。
+Where this-- no, not the bisector.
+
+447
+00:24:26,781 --> 00:24:30,440
+对，是顶点到对边中点的连线
+相交的地方。
+Yes, the bisectors of the base
+of the opposite sides meet.
+
+448
+00:24:30,480 --> 00:24:32,149
+我想那叫中线。
+Those are called medians, I think.
+
+449
+00:24:33,132 --> 00:24:35,440
+它们相交的那个点
+就是质心所在。
+Anywhere there-- where they
+meet, that's the center of mass.
+
+450
+00:24:35,480 --> 00:24:37,500
+而且它在每条中线上
+靠近底边三分之一处。
+And it's one-third the
+way down each median.
+
+451
+00:24:40,080 --> 00:24:42,817
+试着证明质心
+一定在中线上。
+Try to prove that the center
+of mass lies on a median.
+
+452
+00:24:43,480 --> 00:24:44,480
+提示一下。
+Clue.
+
+453
+00:24:44,520 --> 00:24:47,987
+把三角形切成
+许多平行于底边的小细条。
+Slice the triangle up into
+a lot of little pieces.
+
+454
+00:24:50,333 --> 00:24:53,440
+注意，这条线
+平分了每一个小细条。
+Note that the center of-- that
+this line bisects every piece.
+
+455
+00:24:53,480 --> 00:24:57,262
+因此，质心
+一定就在这条线上。
+And therefore, that the center
+of mass must lie on the line.
+
+456
+00:24:58,184 --> 00:24:59,408
+你们自己把证明写得更严谨些。
+You make the proof more carefully.
+
+457
+00:25:01,480 --> 00:25:04,123
+现在我们来试试更复杂的图形。
+Now let's try a more complicated figure.
+
+458
+00:25:04,528 --> 00:25:07,540
+假设我们想找出
+下面这个东西的重心位置：
+Suppose that it's desired
+to discover the position of
+
+459
+00:25:07,580 --> 00:25:12,440
+一个质量分布均匀的物体——
+the center of gravity of
+a uniformly massed thing--
+
+460
+00:25:12,480 --> 00:25:14,991
+一个半圆——
+把圆盘切成一半。
+a hemis-- a semicircle--
+a disc sliced in half.
+
+461
+00:25:15,480 --> 00:25:16,480
+它的重心在哪里？
+Where is the center of gravity?
+
+462
+00:25:16,520 --> 00:25:18,440
+整个圆盘的话，当然在圆心。
+For a full disc, it's at
+the center, of course.
+
+463
+00:25:18,480 --> 00:25:19,480
+但半圆就难一些了。
+But this is more difficult.
+
+464
+00:25:19,520 --> 00:25:21,440
+于是我们把高度标在这里。
+So we put the height here.
+
+465
+00:25:21,480 --> 00:25:22,480
+y，未知数。
+Y, unknown.
+
+466
+00:25:22,520 --> 00:25:24,520
+x，好吧。
+X. All right.
+
+467
+00:25:24,560 --> 00:25:25,560
+x，未知数。
+X, unknown.
+
+468
+00:25:25,600 --> 00:25:26,600
+我们开始。
+And here we go.
+
+469
+00:25:26,640 --> 00:25:28,480
+设 R 为它的半径，
+让它绕着这根轴旋转。
+Let R be the radius of this
+thing. Spin it around this axis.
+
+470
+00:25:28,520 --> 00:25:30,440
+重心走过的路程是
+It's gone by the center of gravity.
+
+471
+00:25:30,480 --> 00:25:31,650
+2πx。
+2 pi x.
+
+472
+00:25:32,498 --> 00:25:35,630
+绕轴旋转的面积是
+πR²/2——
+Area that's gone around
+pi r squared over 2--
+
+473
+00:25:35,670 --> 00:25:41,440
+因为只有半个圆——
+乘积等于生成的体积，
+because it's only half a circle--
+is equal to the volume generator,
+
+474
+00:25:41,480 --> 00:25:44,270
+那当然是一个球体，
+大家都应该知道，
+which, of course, is a sphere,
+which everybody should know,
+
+475
+00:25:44,310 --> 00:25:45,738
+球体体积是 4πR³/3。
+is 4 pi r cubed over 3.
+
+476
+00:25:47,066 --> 00:25:50,569
+由此得出 x 等于 4/(3π)——
+From which it comes that x
+is equal to 4 over 3 pi--
+
+477
+00:25:52,058 --> 00:25:54,480
+挺复杂的一个公式——
+rather a complicated formula--
+
+478
+00:25:54,520 --> 00:25:59,440
+再乘以半径 R。
+times the radius.
+
+479
+00:25:59,480 --> 00:26:00,480
+于是我们就得到了——
+And here we have it--
+
+480
+00:26:00,520 --> 00:26:04,379
+半圆的重心离开直径轴的距离。
+the distance of the center of
+gravity of a semicircle off the axis.
+
+481
+00:26:05,480 --> 00:26:06,480
+你看，我以前经常用这招——
+You see, I used to use this when I--
+
+482
+00:26:06,520 --> 00:26:09,440
+我告诉你们这个，是因为我当年
+上微积分课时就这么“作弊”。
+I'm telling you this because I cheated
+when I was in the calculus class.
+
+483
+00:26:09,480 --> 00:26:10,480
+老师会给我们留这种作业——
+They would give us these problems--
+
+484
+00:26:10,520 --> 00:26:13,212
+求半圆的重心之类的。
+find the center of gravity
+of a semicircle and whatnot.
+
+485
+00:26:13,480 --> 00:26:14,480
+而我本该老老实实算积分。
+And I had to do integrals.
+
+486
+00:26:14,520 --> 00:26:16,480
+可我不喜欢算积分，
+真不喜欢算积分。
+I didn't like to do the integrals.
+I didn't like to do the integrals.
+
+487
+00:26:16,520 --> 00:26:18,071
+所以我以前总用这个定理来求——
+So I used to use this theorem to find--
+
+488
+00:26:19,219 --> 00:26:23,206
+现在，我再讲一招。
+Now, I do one more thing.
+
+489
+00:26:23,665 --> 00:26:26,260
+这是帕普斯的另一个定理，
+同样千真万确。
+This is a different theorem of
+Pappas, but it's equally true.
+
+490
+00:26:26,863 --> 00:26:30,430
+假设不是实心半圆，
+而是一根铁丝——
+Suppose, instead of the
+semicircle, I had a wire--
+
+491
+00:26:30,470 --> 00:26:34,440
+一根沿线质量分布均匀的铁丝。
+a piece of wire of uniform
+mass density along the wire.
+
+492
+00:26:34,480 --> 00:26:36,440
+我想求它的重心。
+And I want the center of gravity of it.
+
+493
+00:26:36,480 --> 00:26:39,440
+你看，这次内部没有质量，
+You see, that's not the mass--
+there's no mass in the interior.
+
+494
+00:26:39,480 --> 00:26:40,480
+质量只在铁丝上。
+It's only on the wire.
+
+495
+00:26:40,520 --> 00:26:42,440
+好，那结论是这样的：
+Well, then it turns out as follows.
+
+496
+00:26:42,480 --> 00:26:47,435
+物体运动时扫出的表面积——
+That the area which is swept
+by the object when it moves--
+
+497
+00:26:48,317 --> 00:26:50,186
+也就是那条线扫出的面积——
+the area swept by the line--
+
+498
+00:26:50,627 --> 00:26:53,440
+等于重心移动的距离
+乘以这条线的长度。
+is the distance that the center of gravity
+moves times the length of the line.
+
+499
+00:26:53,480 --> 00:26:57,480
+就像直线运动那样，
+旋转时也对应质心。
+Just like it would be for straight,
+so it is for the center of mass.
+
+500
+00:26:57,799 --> 00:26:59,842
+你看，如果你沿直线平移它，
+You see, if you move it straight,
+
+501
+00:27:01,093 --> 00:27:05,349
+扫出的面积就是线长
+乘以移动的距离。
+the area would be the length of the
+line times the distance you move it.
+
+502
+00:27:06,679 --> 00:27:09,990
+如果不走直线，而是让它
+始终垂直于某条线移动，
+When you don't move it straight, but move
+it perpendicular always to some line,
+
+503
+00:27:10,030 --> 00:27:11,030
+也就是绕圆周旋转，明白吗？
+in the case of a circle, see?
+
+504
+00:27:11,508 --> 00:27:15,440
+那面积就是线长
+乘以什么移动的距离？
+It'll be the length of the line times
+the distance that you move what?
+
+505
+00:27:15,480 --> 00:27:17,440
+这条线的质心，好吗？
+The center of mass of the line, OK?
+
+506
+00:27:17,480 --> 00:27:19,440
+好，那这又是一道题了。
+OK, so here we go, another problem.
+
+507
+00:27:19,480 --> 00:27:23,480
+半圆弧的质心和弧长——
+这道题留给你们自己算。
+Center of mass, length of line-- I'll
+let you work that one out yourself.
+
+508
+00:27:27,559 --> 00:27:28,559
+现在，下一件事
+Now, the next thing
+
+509
+00:27:31,570 --> 00:27:37,440
+我们要讨论如何计算
+that discusses the problem of figuring out
+
+510
+00:27:37,480 --> 00:27:40,440
+各种物体的转动惯量。
+the moment of inertia of various objects.
+
+511
+00:27:40,480 --> 00:27:46,430
+转动惯量的公式是：
+把每一块质量加权——
+The formula for the moment of inertia
+was that each mass is weighed--
+
+512
+00:27:46,470 --> 00:27:48,440
+你求和——不对，这不是平均值。
+you sum up-- rather, it's not an average.
+
+513
+00:27:48,480 --> 00:27:53,236
+把每块质量乘以它到转轴
+距离的平方，再全部加起来。
+You sum the masses, each one by the
+square of the distance from the axis.
+
+514
+00:27:53,908 --> 00:27:57,223
+x² + y² 就是到转轴距离的平方。
+X square plus y square is the square
+of the distance from the axis.
+
+515
+00:27:57,749 --> 00:28:01,430
+所以如果这里有一块质量，
+一小块质量在这里，
+So if there's a mass here,
+one little mass here,
+
+516
+00:28:01,470 --> 00:28:02,640
+它绕这根轴的转动惯量就是
+the moment of inertia about this axis is
+
+517
+00:28:02,680 --> 00:28:06,440
+那块质量乘以它到转轴
+径向距离的平方。
+that mass times the radial
+distance to the axis square.
+
+518
+00:28:06,480 --> 00:28:08,440
+我反复强调这一点，是因为
+它不是三维空间里的径向——
+And I keep repeating that
+because it's not the radial--
+
+519
+00:28:08,480 --> 00:28:12,440
+不是三维到原点的距离，
+而是二维到轴的距离。
+it's not the three-dimensional
+thing, but it's only two.
+
+520
+00:28:12,480 --> 00:28:16,430
+如果这是转轴，物体在这外边，
+算的只是它到转轴的距离，
+If this is the axis and this object is out
+here, it's just the distance to the axis,
+
+521
+00:28:16,470 --> 00:28:20,440
+而不是到中心点的距离，
+既然你是绕这根轴转动的话。
+not the distance to the center, if
+you're rotating around this axis.
+
+522
+00:28:20,480 --> 00:28:24,125
+不过不管怎样，我们主要还是
+把自己限制在二维情况。
+But anyway, we should be restricting
+ourselves to two dimensions, though.
+
+523
+00:28:24,644 --> 00:28:28,606
+但我只是提醒你们，这个公式里
+指的是柱坐标系中的半径。
+But I just remind you that this formula
+means the radius in a cylindrical system.
+
+524
+00:28:30,028 --> 00:28:31,440
+当然，如果有更多质点，
+And, of course, if there were more masses,
+
+525
+00:28:31,480 --> 00:28:35,419
+那就是把所有不同质点的
+这一项全部加起来。
+there'd be the sum of all these
+things from all the different masses.
+
+526
+00:28:36,019 --> 00:28:39,447
+我只能给你们举一个例子，
+演示怎么在一种情况下求和，
+I couldn't give you an example of
+how to find such a sum for one case,
+
+527
+00:28:39,810 --> 00:28:41,940
+至于其他情况下的积分练习，
+and we'll leave to the
+mathematics department to
+
+528
+00:28:42,438 --> 00:28:45,440
+我们就留给数学系
+去给你们布置吧。
+give you exercises in doing
+integrals for other cases.
+
+529
+00:28:45,480 --> 00:28:49,238
+不过我来算一个：
+绕一端转动的细杆。
+But I'll do one, which
+is a rod from one end.
+
+530
+00:28:51,065 --> 00:28:55,490
+现在，我们要算的和
+是质量乘以距离的平方，
+Now, the sum which we should have would
+be the masses times the distances,
+
+531
+00:28:55,530 --> 00:28:58,440
+在这种情况下 y 全都是零。
+the y's being all zero in this case.
+
+532
+00:28:58,480 --> 00:28:59,480
+没有 y 坐标。
+There's no y.
+
+533
+00:28:59,520 --> 00:29:00,520
+全都是 x。
+They're all x.
+
+534
+00:29:00,560 --> 00:29:03,620
+我说的求和，当然啦，
+如果你足够聪明，
+And what I mean by the sum is, of
+course, if you're smart enough,
+
+535
+00:29:03,660 --> 00:29:07,087
+就知道它是 x² 乘以
+微小质量元 dm 的积分。
+you know it's the integral of the x
+squared times the little elements of mass.
+
+536
+00:29:07,906 --> 00:29:09,970
+如果我把细杆分成
+许多微小的质量元，
+If I divide this into
+little elements of mass
+
+537
+00:29:10,334 --> 00:29:13,440
+再给每个质量元乘上权重 x²，
+这其实就是个恒等式。
+and I weigh each element of mass by x
+squared, this is sort of an identity.
+
+538
+00:29:13,480 --> 00:29:15,440
+只是同一件事的另一种写法。
+It's just another way of
+writing the same thing.
+
+539
+00:29:15,480 --> 00:29:20,440
+但对于一根总长度为 L、
+But in the case of a rod
+whose total length is L
+
+540
+00:29:20,480 --> 00:29:23,896
+总质量为大写 M 的细杆，
+and whose total mass is capital M,
+
+541
+00:29:25,358 --> 00:29:28,510
+如果我从端点量出距离 x，
+那么这一小段的质量元
+then the little element of mass between--
+if I measure the distance out here x,
+
+542
+00:29:29,160 --> 00:29:32,221
+显然就正比于 dx。
+then the mass is proportional
+to dx, of course.
+
+543
+00:29:33,313 --> 00:29:36,440
+如果 dx 像整根杆那么长，
+质量就是大写 M。
+And if dx were as big as the whole
+line, the mass would be capital M.
+
+544
+00:29:36,480 --> 00:29:39,170
+所以经过二十分钟的苦思冥想，
+你会发现，
+So after 20 minutes of
+mental effort, you'll find
+
+545
+00:29:39,210 --> 00:29:43,790
+对于均匀细杆而言，
+dx 这一小段里的质量
+that the piece of mass in
+the range dx for a uniformly
+
+546
+00:29:43,830 --> 00:29:49,334
+其实就是 dx 除以 L
+再乘以总质量 M。
+loaded rod is simply dx is
+to L times the total mass.
+
+547
+00:29:50,182 --> 00:29:51,182
+所以我把它代进这里，
+So I put that in here
+
+548
+00:29:51,508 --> 00:29:54,943
+再把常数 M/L 提出来
+放到积分号前面。
+and put the constants M over L
+in front of the integral sign.
+
+549
+00:29:55,480 --> 00:29:57,440
+积分号里面就剩下 x² dx。
+And then I have x squared dx.
+
+550
+00:29:57,480 --> 00:29:59,642
+而 x 从零一直积分到
+细杆的另一端 L。
+And x goes from nothing
+to the end of the line.
+
+551
+00:30:01,005 --> 00:30:04,440
+x² 积分得到 x³/3，
+代入上下限就是 L³/3。
+And x gets x cubed over
+3 or L cubed over 3.
+
+552
+00:30:04,480 --> 00:30:06,453
+这就得到了 ML²/3。
+And that gives ML squared over 3.
+
+553
+00:30:08,601 --> 00:30:11,440
+就是这样。
+So there we are.
+
+554
+00:30:11,480 --> 00:30:12,480
+是平方。
+Squared.
+
+555
+00:30:14,576 --> 00:30:17,417
+转动惯量永远是
+质量乘以长度的平方。
+The moment of inertia is always
+a mass times a length squared.
+
+556
+00:30:17,457 --> 00:30:18,457
+必然如此。
+It has to be.
+
+557
+00:30:18,497 --> 00:30:20,480
+所以我刚才连立方都没看，
+根本没看那个。
+That's how I didn't even look at the
+cube. I didn't even look at that.
+
+558
+00:30:20,520 --> 00:30:22,338
+我眼睛只盯着那个 3。
+All I was looking at was a 3.
+
+559
+00:30:22,824 --> 00:30:25,440
+因为从量纲上我就知道
+结果一定是长度的平方。
+I knew it had to be the square because
+of the dimensions of the thing.
+
+560
+00:30:25,480 --> 00:30:28,440
+就算忘了约分，
+我也能写出正确答案。
+Even if I had forgotten that, I
+would have got the right answer.
+
+561
+00:30:28,480 --> 00:30:33,490
+现在，我顺便指出一下
+Now, maybe I point out what happens
+
+562
+00:30:33,530 --> 00:30:35,440
+如果转轴在细杆中心会怎样。
+if the rod is at the center.
+
+563
+00:30:35,480 --> 00:30:36,480
+你会说：哦，我知道。
+You say, oh, I know.
+
+564
+00:30:36,520 --> 00:30:38,440
+我重新算一遍积分就行了。
+I'll just do the integral over again.
+
+565
+00:30:38,480 --> 00:30:41,440
+只不过积分限从负的多少
+到正的多少。
+Only I go for minus and
+something and something.
+
+566
+00:30:41,480 --> 00:30:42,480
+没错，你可以那样算。
+Yeah, you can do it that way.
+
+567
+00:30:42,520 --> 00:30:44,436
+没问题，这是同一个问题。
+It's OK. It's the same problem.
+
+568
+00:30:44,480 --> 00:30:45,480
+完全没问题。
+No problem.
+
+569
+00:30:45,520 --> 00:30:47,439
+不过请允许我指出几个
+关于转动惯量的性质。
+Only let me just notice a few
+things about the moment of inertia.
+
+570
+00:30:47,744 --> 00:30:49,123
+你可以把这看成两根杆。
+You can imagine this is two rods.
+
+571
+00:30:50,453 --> 00:30:51,480
+而这半根细杆的转动惯量
+And the moment of inertia of this rod
+
+572
+00:30:51,520 --> 00:30:54,315
+和另一半细杆的转动惯量
+两者是相等的，
+and the moment of inertia
+of this rod are both equal
+
+573
+00:30:54,947 --> 00:30:56,349
+都可以用这个公式来计算。
+and are both given by this formula.
+
+574
+00:30:57,659 --> 00:31:00,228
+因此，现在的总转动惯量
+是其中一段的
+Therefore, the moment of
+inertia now is twice as big
+
+575
+00:31:01,442 --> 00:31:04,174
+两倍大，也就是
+单个半杆转动惯量的两倍。
+as it would be for one of the hemi rods.
+
+576
+00:31:05,199 --> 00:31:07,440
+这半根细杆的质量是 M/2。
+And the hemi rod has a mass M over 2.
+
+577
+00:31:07,480 --> 00:31:08,480
+就是指这一段。
+That's this thing.
+
+578
+00:31:08,520 --> 00:31:10,766
+质量是 M/2，长度是 L/2。
+M over 2. And the length L over 2.
+
+579
+00:31:11,608 --> 00:31:14,440
+公式是质量乘以
+长度的平方再除以 3。
+And the formula is the mass times
+the square of the length over 3.
+
+580
+00:31:14,480 --> 00:31:18,840
+因为有两段，
+所以总的是 ML²/12，
+And there are two rods that are--
+so it's M L squared over 12,
+
+581
+00:31:18,880 --> 00:31:21,391
+比绕一端转动时小得多。
+much less than it is at one end.
+
+582
+00:31:21,688 --> 00:31:23,140
+当然，绕中心转动一根杆
+Of course, it's easier
+to turn a rod about its
+
+583
+00:31:23,180 --> 00:31:25,751
+比绕着它的一端抡起来
+要容易得多。
+center than it is to
+swing it around an end.
+
+584
+00:31:27,285 --> 00:31:29,440
+它绕中心转动的惯量更小。
+It has less inertia for
+turning it around the center.
+
+585
+00:31:29,480 --> 00:31:30,480
+最后，我想向大家展示
+Finally, I would like to
+
+586
+00:31:34,408 --> 00:31:37,764
+一个非常重要的定理。
+show you an important theorem.
+
+587
+00:31:38,934 --> 00:31:41,440
+哦，还有其他一些关于——
+Oh, there's other formulas
+for the centers of--
+
+588
+00:31:41,480 --> 00:31:44,890
+关于转动惯量的公式，
+我想我们得在某处列个表。
+for the moments of inertia, which
+I guess we ought to list somewhere.
+
+589
+00:31:45,480 --> 00:31:47,260
+而且，嗯，
+And, well,
+
+590
+00:31:47,300 --> 00:31:50,692
+我从别处找找，它们——
+I find them somewhere that they're--
+
+591
+00:31:52,480 --> 00:31:54,762
+我们晚些时候会把
+需要的公式列给你们。
+we'll make a list for you
+later of the ones that we want.
+
+592
+00:31:57,172 --> 00:32:00,991
+不过，有一个非常有趣的
+定理，内容如下。
+There is, however, a very interesting
+theorem, which is the following.
+
+593
+00:32:02,042 --> 00:32:06,956
+假设我们有一个物体，
+想求它绕这条轴的转动惯量。
+Suppose we have an object and we want
+the moment of inertia around this axis.
+
+594
+00:32:07,949 --> 00:32:12,335
+也就是说，我们想知道
+绕该轴转动它所需的惯量。
+That means we want the inertia needed to
+carry this by rotation about that axis.
+
+595
+00:32:14,209 --> 00:32:16,440
+现在，假如我在质心处
+给它装上一个枢轴，
+Now, if I had pivoted it
+at the center of mass,
+
+596
+00:32:16,480 --> 00:32:19,440
+假如我像这样装个枢轴——
+if I had just put a pivot like this--
+
+597
+00:32:19,480 --> 00:32:23,179
+你们不该看到这些配重块，
+you're not supposed to
+see the balancing weights,
+
+598
+00:32:23,498 --> 00:32:25,463
+为了让这东西平衡，
+可费了不少劲。
+which were-- it's hard work
+to get this thing balanced.
+
+599
+00:32:26,391 --> 00:32:30,176
+如果我带着它这么转圈——
+If-- if I were to carry this around so--
+
+600
+00:32:30,871 --> 00:32:32,976
+注意，这个物体自身不转动。
+note that the object does not turn.
+
+601
+00:32:33,976 --> 00:32:39,358
+因为没有任何惯性效应
+对它产生力矩。
+Because there's no torque on
+it from any inertial effects.
+
+602
+00:32:40,586 --> 00:32:45,440
+因此，当我开始转圈时，
+它本身不会转动。
+And, therefore, it isn't going to
+turn when I start to move around.
+
+603
+00:32:45,480 --> 00:32:48,930
+所以如果物体自身不转动，
+作用在它上面的所有力
+So if this object doesn't turn,
+all the forces and everything else
+
+604
+00:32:48,970 --> 00:32:54,440
+就好像全部质量都集中在
+重心处一样。
+that are on it are just as if all the mass
+was concentrated at the center of gravity.
+
+605
+00:32:54,480 --> 00:32:59,305
+因此，如果它不绕自身轴线
+自转的话，它的转动惯量
+And, therefore, the moment of inertia,
+if it didn't rotate about its own axis,
+
+606
+00:33:01,153 --> 00:33:03,200
+岂不就简单地等于总质量
+would it be simply the
+total mass times the
+
+607
+00:33:03,240 --> 00:33:06,440
+乘以重心到转轴距离的平方吗？
+distance to the axis of
+the center of gravity?
+
+608
+00:33:06,480 --> 00:33:11,480
+所以我们把这个距离称为
+质心半径 r 之类的平方。
+So we call this r to the center
+of mass or something squared.
+
+609
+00:33:12,033 --> 00:33:13,971
+这就是等效的转动惯量。
+That's what the moment of
+inertia would effectively be.
+
+610
+00:33:14,623 --> 00:33:17,980
+但这并不是物体真正绕此轴
+But that's not the right formula for
+the moment of inertia of an object
+
+611
+00:33:18,020 --> 00:33:20,307
+转动时的正确转动惯量公式。
+which is really being rotated around here.
+
+612
+00:33:20,805 --> 00:33:23,278
+因为如果它真的绕这里转动，
+Because if it's really
+being rotated around here,
+
+613
+00:33:23,920 --> 00:33:26,180
+不仅它的中心在做圆周运动，
+从而
+not only is the center of
+it going in a circle for
+
+614
+00:33:26,220 --> 00:33:28,104
+贡献了这么多转动惯量，
+which contribute this much inertia,
+
+615
+00:33:28,732 --> 00:33:30,247
+而且我还得扭转它。
+but also I've got to twist it.
+
+616
+00:33:31,105 --> 00:33:35,500
+所以不难理解，为了在转圈时
+扭转它而多出来的那部分惯量，
+And so it's not unreasonable that the
+extra inertia for twisting it to keep it
+
+617
+00:33:35,540 --> 00:33:39,426
+正好等于它绕质心的
+转动惯量。
+going in a circle is equal to the moment
+of inertia about the center of mass.
+
+618
+00:33:40,278 --> 00:33:44,189
+所以很自然会猜到，
+绕此轴的总转动惯量
+So it's a good guess that the total
+moment of inertia about this axis will
+
+619
+00:33:44,623 --> 00:33:49,040
+等于绕质心转动的转动惯量，
+再加上
+be the moment of inertia about the center
+of mass to turn it plus the inertia
+
+620
+00:33:49,080 --> 00:33:52,360
+质心绕转轴运动所具有的
+那部分转动惯量。
+that it has because the hold on
+center is going around the axis.
+
+621
+00:33:53,426 --> 00:33:57,316
+事实上这确实是对的，
+上面黑板已经证明了这个定理。
+And, in fact, it's true and it's proved in
+the upper board that this theorem is true.
+
+622
+00:33:57,785 --> 00:34:00,440
+跟往常一样，只要能记住结论，
+不必担心推导过程。
+As usual, don't worry about the
+derivation if you can remember the result.
+
+623
+00:34:00,480 --> 00:34:03,170
+但我必须给你们推导一下，
+好向你们证明
+But I have to give you
+the derivation to show you
+
+624
+00:34:03,210 --> 00:34:07,440
+我们告诉你们的一切
+都是千真万确、可以证明的。
+that everything that we tell you is
+definitely true and can be proved.
+
+625
+00:34:07,480 --> 00:34:11,098
+绕任意轴的转动惯量
+So here is the moment of
+inertia about any axis is the
+
+626
+00:34:11,559 --> 00:34:15,440
+是各质点质量乘以
+各自的 x² 与 y² 之和。
+mass times the sum of the xi's
+and the yi's each squared.
+
+627
+00:34:15,480 --> 00:34:17,440
+我先只看 x 的部分。
+I'm going to concentrate on the x's.
+
+628
+00:34:17,480 --> 00:34:22,440
+你们可以同理算出 y 的部分，
+再把两者加在一起。
+You can figure out the y's and put it
+to it and add the two features together.
+
+629
+00:34:22,480 --> 00:34:28,440
+这里 x 是某个质点
+到原点的距离。
+Now, x is the distance of a
+particular mass point from the origin.
+
+630
+00:34:28,480 --> 00:34:30,550
+我想讨论一下，如果我不从
+原点测量，
+I want to discuss how it would look
+
+631
+00:34:30,590 --> 00:34:34,291
+而是从大写 X 处测量，
+结果会是什么样。
+if I measured it not from the
+origin but from the capital X.
+
+632
+00:34:35,678 --> 00:34:37,440
+为了展开这个分析，
+And so to get ready with this analysis,
+
+633
+00:34:37,480 --> 00:34:40,430
+我把 xi 写成质点到质心的
+距离，
+I write that xi is the distance
+from the center of mass
+
+634
+00:34:40,470 --> 00:34:43,744
+当然还要加上质心到原点的距离。
+plus the distance of the center of
+mass from the origin, of course.
+
+635
+00:34:44,600 --> 00:34:46,440
+也就是加上再减去大写 X。
+Add and subtract the capital X.
+
+636
+00:34:46,480 --> 00:34:49,268
+然后我把这戏剧性的等式平方。
+And then I just square
+this dramatic equation.
+
+637
+00:34:49,639 --> 00:34:52,930
+于是得到：到质心距离的平方，
+And I get this, that the
+square of the distance from the
+
+638
+00:34:52,970 --> 00:34:55,588
+加上 2 乘以这个乘以那个，
+依此类推。
+center of mass plus 2 times
+this times this and so on.
+
+639
+00:34:57,077 --> 00:34:58,440
+现在我们要计算转动惯量，
+Now, we have to calculate
+for the moment of inertia,
+
+640
+00:34:58,480 --> 00:35:00,440
+至少先算转动惯量的一半。
+at least for half of
+the moment of inertia.
+
+641
+00:35:00,480 --> 00:35:01,480
+后面还有一项 y。
+There's also a y term.
+
+642
+00:35:01,520 --> 00:35:04,440
+其中一部分是 mi xi² 的总和。
+But part of it is the
+sum of mi xi squared.
+
+643
+00:35:04,480 --> 00:35:08,400
+所以我把这里乘以 mi，
+So I have multiplied this by mi here
+
+644
+00:35:08,440 --> 00:35:09,440
+并对所有 i 求和。
+and summed it over all i.
+
+645
+00:35:11,862 --> 00:35:12,862
+接下来会发生什么呢？
+And now what happens?
+
+646
+00:35:14,920 --> 00:35:17,180
+嗯，我把常数项
+Well, I have taken the
+
+647
+00:35:17,220 --> 00:35:19,117
+提到求和符号外面。
+constants outside the sum sign.
+
+648
+00:35:21,779 --> 00:35:24,440
+有意思的是，
+这个求和非常简单。
+The interesting thing is
+that this sum is easy.
+
+649
+00:35:24,480 --> 00:35:26,116
+这个和就是总质量，大写 M。
+This sum is the mass, capital M.
+
+650
+00:35:27,546 --> 00:35:29,153
+所以这一项就是 M X²。
+So this is capital M x squared.
+
+651
+00:35:29,993 --> 00:35:30,993
+那么中间这个和呢？
+Now, what about this sum?
+
+652
+00:35:31,480 --> 00:35:32,480
+这里有两部分。
+There's two pieces here.
+
+653
+00:35:32,520 --> 00:35:35,856
+其中之一是 mi xi 的总和。
+One of them is the sum of mi xi.
+
+654
+00:35:37,516 --> 00:35:40,914
+这等于总质量乘以重心位置 x。
+And that is the total mass
+times the center of gravity, x.
+
+655
+00:35:42,134 --> 00:35:43,520
+而另一部分也正好是
+But the other piece of this is just the
+
+656
+00:35:43,560 --> 00:35:46,440
+总质量乘以重心位置 x。
+total mass times the center
+of gravity position x.
+
+657
+00:35:46,480 --> 00:35:48,008
+所以这一项的贡献为零。
+So that this contributes nothing.
+
+658
+00:35:49,560 --> 00:35:50,560
+换个说法来理解。
+Put it another way.
+
+659
+00:35:50,717 --> 00:35:52,939
+如果我从重心开始测量距离，
+If I measure distances
+from the center of gravity,
+
+660
+00:35:53,688 --> 00:35:57,440
+那么所有质点按质量加权的
+平均位置就是零。
+then the average position of all of the
+particles weighed with the masses is zero.
+
+661
+00:35:57,480 --> 00:35:59,412
+因为我就是从那儿开始测量的。
+Because that's where I measured it from.
+
+662
+00:35:59,480 --> 00:36:00,480
+所以这一项为零。
+So this is zero.
+
+663
+00:36:00,520 --> 00:36:01,520
+没错。
+That's right.
+
+664
+00:36:01,767 --> 00:36:03,440
+因此我只剩下两项。
+And so I have only two terms.
+
+665
+00:36:03,480 --> 00:36:05,980
+把 y 方向对应的部分加回来，
+I recreated the entire
+moment of inertia here
+
+666
+00:36:06,020 --> 00:36:08,094
+我就还原出了完整的转动惯量。
+by adding back the
+corresponding thing in y.
+
+667
+00:36:08,507 --> 00:36:13,440
+我从这里得到这一项，
+y 的交叉项同样抵消了。
+And I obtain this term from here,
+this one canceling again in the y.
+
+668
+00:36:13,480 --> 00:36:16,234
+而这一项就是质量乘以
+x² 加 y²。
+And this one is just the mass
+times x squared plus y squared.
+
+669
+00:36:16,600 --> 00:36:18,465
+这正是我们要证明的。
+That's exactly what we wish to prove.
+
+670
+00:36:19,014 --> 00:36:22,440
+因为如果我们想计算
+绕质心的转动惯量，
+For had we tried to calculate the moment
+of inertia about the center of mass,
+
+671
+00:36:22,480 --> 00:36:26,440
+就要把每个质量乘以
+它到质心距离的平方，
+we would have multiplied each mass by
+the distance to the center of mass,
+
+672
+00:36:26,480 --> 00:36:27,480
+这正是第一项的含义。
+which is what the first term is.
+
+673
+00:36:27,520 --> 00:36:29,646
+因此，这一项无疑就是
+Therefore, this cannot
+be identified with the
+
+674
+00:36:30,324 --> 00:36:32,301
+绕质心的转动惯量。
+moment of inertia about
+the center of mass.
+
+675
+00:36:33,712 --> 00:36:35,430
+而这一项显然就是
+And this is evidently
+simply the mass times the
+
+676
+00:36:35,470 --> 00:36:38,130
+总质量乘以质心到转轴的距离平方，
+distance of the center
+of mass from our axis,
+
+677
+00:36:39,425 --> 00:36:41,440
+这正是我们从日常抡转物体
+which is what we expected from arguments
+
+678
+00:36:41,480 --> 00:36:44,440
+的直观论证中所预期的结果。
+about swinging objects
+around in the world.
+
+679
+00:36:44,480 --> 00:36:45,480
+这确实是对的。
+And that's what's true.
+
+680
+00:36:46,092 --> 00:36:47,092
+确实如此。
+So it's true.
+
+681
+00:36:47,844 --> 00:36:49,440
+我们用一个简单的例子检验一下。
+Let's check it just for one example.
+
+682
+00:36:49,480 --> 00:36:52,126
+这就是我刚才费劲帮你们
+算出前面那个结果的原因。
+That's why I get into the trouble
+of finding this for you here.
+
+683
+00:36:52,480 --> 00:36:54,558
+我们看看这对细杆成不成立。
+Let's just see if it works for the rod.
+
+684
+00:36:56,480 --> 00:36:57,480
+绕一端转动。
+About one end.
+
+685
+00:36:57,520 --> 00:36:59,440
+我们来看绕一端转动的细杆。
+Let's take the rod about one end.
+
+686
+00:36:59,480 --> 00:37:04,440
+细杆绕一端的转动惯量
+应该是 ml²/3。
+Rod about one end, the moment of
+inertia should be ml squared over 3.
+
+687
+00:37:04,480 --> 00:37:05,836
+这我们刚才已经算过了。
+And we calculated that.
+
+688
+00:37:07,872 --> 00:37:12,440
+质量乘以质心到转轴的距离平方。
+Mass times the distance of the
+center of mass from the axis.
+
+689
+00:37:12,480 --> 00:37:14,440
+在这个具体例子里，
+细杆的质心
+Well, in this particular, the
+center of mass, of course,
+
+690
+00:37:14,480 --> 00:37:18,175
+当然就在杆的中间，
+距离一端为 l/2。
+of the rod is in the middle of
+the rod at a distance l over 2.
+
+691
+00:37:19,262 --> 00:37:23,440
+因此，这一项是质量乘以
+距离 l/2 的平方。
+Therefore, this is the mass times
+the distance l over 2 squared.
+
+692
+00:37:23,480 --> 00:37:25,713
+然后我们要加上细杆
+And then we're supposed
+to add the moment of
+
+693
+00:37:26,766 --> 00:37:29,430
+绕自身质心的转动惯量，
+inertia about the center
+of mass of the rod,
+
+694
+00:37:29,470 --> 00:37:32,682
+我们刚刚算出它是 ml²/12。
+which we have just worked
+out as ml squared over 12.
+
+695
+00:37:33,857 --> 00:37:38,393
+四分之一加十二分之一等于三分之一，
+看来我们没犯什么根本错误。
+And since a quarter plus a 12 is a
+third, we've made no fundamental error.
+
+696
+00:37:40,173 --> 00:37:42,440
+顺便一提，你们可以
+用这个来找点乐子。
+Incidentally, you can
+delight yourself by this.
+
+697
+00:37:42,480 --> 00:37:43,740
+你们根本用不着去算那个积分。
+You didn't have to ever do this integral.
+
+698
+00:37:44,711 --> 00:37:45,720
+如果你只要假设它是
+If you would simply assume
+
+699
+00:37:45,760 --> 00:37:48,897
+ml² 乘以一个未知系数 γ，
+that it was ml squared times
+gamma, an unknown coefficient,
+
+700
+00:37:50,304 --> 00:37:53,680
+然后用两半和一半的论证，
+说明因为系数 2 的关系，
+and then use this argument about the two
+halves in terms of the one half to show
+
+701
+00:37:53,720 --> 00:37:57,156
+这里必须是四分之一 γ，
+that this has got to be one
+quarter gamma from the twos here,
+
+702
+00:37:57,525 --> 00:38:01,440
+那么你就会发现
+这里的系数是四分之一 γ。
+then you would find that this gamma
+here from this would be a quarter gamma.
+
+703
+00:38:01,480 --> 00:38:02,480
+而这一项你已经知道了。
+But this you'd know.
+
+704
+00:38:02,520 --> 00:38:04,440
+这样你就能证明
+γ 必须等于三分之一。
+And you could prove that
+it had to be a third.
+
+705
+00:38:04,480 --> 00:38:05,890
+嗯，这只是图个乐子。
+Well, it's just amusement.
+
+706
+00:38:06,746 --> 00:38:07,746
+纯粹图个乐子。
+Just amusement.
+
+707
+00:38:07,786 --> 00:38:08,786
+条条大路通罗马嘛。
+There's always another way to do it.
+
+708
+00:38:16,480 --> 00:38:19,440
+现在我想多讲一点动力学。
+Now I want to talk a
+little more about dynamics.
+
+709
+00:38:19,480 --> 00:38:23,440
+在平动与转动的类比中，
+In the analogy between linear
+motion and angular motion,
+
+710
+00:38:23,480 --> 00:38:25,440
+就是我们上次讨论的那个，
+which we discussed last time,
+
+711
+00:38:25,480 --> 00:38:27,440
+我们讲过功的定理，
+we talked about the work theorem,
+
+712
+00:38:27,480 --> 00:38:31,432
+但还没来得及讲动能。
+but we didn't get to talk
+about the kinetic energy.
+
+713
+00:38:32,156 --> 00:38:36,490
+所以我想讲讲一个物体的
+动能是什么——
+So I would like to talk about what
+the kinetic energy is of an object
+
+714
+00:38:36,530 --> 00:38:38,230
+确切地说，是一个刚体，
+which is a rigid body now,
+
+715
+00:38:38,863 --> 00:38:41,420
+绕着某根轴转动的刚体，
+rotating, definitely a
+rigid body rotating about
+
+716
+00:38:41,460 --> 00:38:44,272
+以角速度 ω 绕轴转动。
+a certain axis with an
+angular velocity omega.
+
+717
+00:38:45,706 --> 00:38:49,440
+嗯，通过类比，我们马上就能
+猜出正确答案。
+Well, we can immediately guess the
+correct answer by making our analogies.
+
+718
+00:38:49,480 --> 00:38:52,547
+转动惯量对应于质量。
+The moment of inertia is
+what corresponds to the mass.
+
+719
+00:38:53,688 --> 00:38:57,440
+既然平动动能是 1/2 mv²，
+And so since the kinetic energy for
+linear motion is a half mv square,
+
+720
+00:38:57,480 --> 00:38:59,440
+转动惯量对应质量，
+moment of inertia corresponds to mass.
+
+721
+00:38:59,480 --> 00:39:02,440
+而与速度对应的就是角速度。
+And what corresponds to the
+velocity is the angular velocity.
+
+722
+00:39:02,480 --> 00:39:04,440
+那么转动动能就应该是那样。
+And so that ought to
+be the kinetic energy.
+
+723
+00:39:04,480 --> 00:39:08,798
+事实也的确如此，
+我们马上就来证明。
+And indeed it is, as will now
+be immediately demonstrated.
+
+724
+00:39:10,432 --> 00:39:14,440
+假设物体绕着中心在这里转动。
+Suppose the object is rotating
+about the center here.
+
+725
+00:39:14,480 --> 00:39:18,315
+那么每一点都有一个速度。
+So that each point has a velocity.
+
+726
+00:39:18,480 --> 00:39:19,480
+它的大小是多少？
+Whose magnitude?
+
+727
+00:39:19,520 --> 00:39:24,440
+这是该特定点到转轴的半径。
+This is the radius of this
+particular point from the axis.
+
+728
+00:39:24,480 --> 00:39:27,339
+而 mi 是该点的质量。
+And mi is the mass of that point.
+
+729
+00:39:28,324 --> 00:39:31,263
+那么速度的大小就是 ω mi。
+Then the velocity has
+a magnitude omega mi.
+
+730
+00:39:31,480 --> 00:39:32,480
+不对。
+No.
+
+731
+00:39:32,520 --> 00:39:35,689
+ω ri 才是该点的速度。
+Omega ri is the velocity of the object.
+
+732
+00:39:36,933 --> 00:39:39,440
+所以整个物体的总动能，
+And so the total kinetic
+energy of the whole thing,
+
+733
+00:39:39,480 --> 00:39:43,440
+也就是每一小块动能的总和，
+which is the sum of the kinetic
+energies of each little piece,
+
+734
+00:39:43,480 --> 00:39:46,590
+就等于 1/2 乘以
+will be equal to one half the sum
+
+735
+00:39:46,630 --> 00:39:50,626
+mi 乘以速度平方的求和，
+of mi times the square of the velocity,
+
+736
+00:39:51,221 --> 00:39:53,621
+也就是 ri² ω²。
+which is ri square omega square.
+
+737
+00:39:56,151 --> 00:39:57,440
+但 ω² 在求和中是公共因子。
+But omega square is common in the sum.
+
+738
+00:39:57,480 --> 00:39:59,938
+我这么写是为了算得快一点。
+I've written it that way
+so I can do this quickly.
+
+739
+00:40:01,394 --> 00:40:03,858
+等式依然成立，
+因为 ω² 是个常数。
+It's still true, the equation,
+because omega square is a constant.
+
+740
+00:40:04,549 --> 00:40:06,072
+而这一部分，当然就是 I。
+And this, of course, is i.
+
+741
+00:40:06,728 --> 00:40:09,408
+它是各质量乘以到转轴距离平方
+的总和。
+It's the sum of the masses times
+the distance from the axes.
+
+742
+00:40:10,982 --> 00:40:12,440
+所以总动能就是 1/2 Iω²。
+And so it's one half i omega square.
+
+743
+00:40:12,480 --> 00:40:13,480
+啊，抱歉。
+Ah, sorry.
+
+744
+00:40:13,520 --> 00:40:15,440
+I 里面不含这个 1/2。
+The i got-- not the one half here.
+
+745
+00:40:15,480 --> 00:40:16,480
+应该这样写。
+Put this this way.
+
+746
+00:40:16,520 --> 00:40:17,520
+很好。
+Good.
+
+747
+00:40:18,392 --> 00:40:19,844
+现在，1/2 Iω² 就是动能。
+Now, one half i omega
+square is the energy.
+
+748
+00:40:21,697 --> 00:40:23,990
+我只是想把这些量之间的
+I just wanted to complete the equations
+
+749
+00:40:24,030 --> 00:40:25,992
+关系式补充完整。
+that relate these things.
+
+750
+00:40:29,760 --> 00:40:32,728
+事实上，有时你也可以这样
+定义转动惯量：
+In fact, sometimes you can define
+a moment of inertia that way,
+
+751
+00:40:33,787 --> 00:40:37,261
+定义为产生一定角速度
+所需的动能。
+as the amount of kinetic energy required
+to develop a certain angular velocity.
+
+752
+00:40:38,652 --> 00:40:42,440
+关于转动，我还想指出几件事。
+I'd like also to point a few
+things out about our rotation.
+
+753
+00:40:42,480 --> 00:40:45,595
+我们遇到过一些有趣的现象，
+是关于一个物体，
+We had some interesting phenomena
+associated with an object
+
+754
+00:40:46,480 --> 00:40:47,480
+它本身并不是刚体，
+which is not rigid,
+
+755
+00:40:47,520 --> 00:40:50,183
+但它会从一种
+but which changes from
+one rigid condition,
+
+756
+00:40:50,724 --> 00:40:53,276
+可以明确定义转动惯量的
+刚性状态，
+in which a moment of inertia
+can be defined as definite,
+
+757
+00:40:53,942 --> 00:40:55,440
+变成另一种刚性状态。
+to another condition that's rigid.
+
+758
+00:40:55,480 --> 00:40:58,440
+比方说，当我站在那个转盘上，
+Namely, when I was standing,
+for example, on that turntable,
+
+759
+00:40:58,480 --> 00:41:02,440
+张开手臂时，我有一个特定的
+转动惯量和角速度。
+I had a certain moment of inertia with the
+arms out and a certain angular velocity.
+
+760
+00:41:02,480 --> 00:41:05,440
+当我收回手臂时，
+我有了一个不同的转动惯量，
+When I put the arms in, I had
+a different moment of inertia,
+
+761
+00:41:05,480 --> 00:41:09,041
+但在动作完成后又恢复成刚体。
+but again was rigid after
+the motion is all over.
+
+762
+00:41:10,535 --> 00:41:14,440
+于是我有了不同的转动惯量
+和不同的角速度。
+And had a different moment of inertia
+and a different angular velocity.
+
+763
+00:41:14,480 --> 00:41:16,990
+而角动量，由于没有外力矩，
+And the angular momentum,
+since there was no torque
+
+764
+00:41:17,030 --> 00:41:20,405
+多亏了这转盘近乎完美的
+滚珠轴承，
+because of the perfect ball
+bearings of this turning table,
+
+765
+00:41:21,109 --> 00:41:22,688
+在前后是相同的。
+is the same before and after.
+
+766
+00:41:23,590 --> 00:41:26,762
+所以如果 ω₁ 是之前的角速度，
+So if omega 1 is the
+angular velocity before,
+
+767
+00:41:28,043 --> 00:41:29,440
+ω₂ 是之后的角速度，
+and omega 2 is the angular velocity after,
+
+768
+00:41:29,480 --> 00:41:32,440
+I₁ 和 I₂ 分别是前后的转动惯量，
+and I1 and I2 are the moments
+of inertia before and after,
+
+769
+00:41:32,480 --> 00:41:33,480
+那么这个关系式必须成立。
+then that relation must hold.
+
+770
+00:41:33,520 --> 00:41:36,940
+现在，张开手臂时的转动惯量 I₁，
+Now I1, the moment of
+inertia without, say,
+
+771
+00:41:36,980 --> 00:41:39,440
+比我收拢身体时要大。
+was larger than when I
+pulled myself together.
+
+772
+00:41:39,480 --> 00:41:43,430
+因此，为了使这两个乘积相等，
+Hence, in order for these
+products to be true,
+
+773
+00:41:43,470 --> 00:41:46,007
+角速度的变化就必须反过来。
+it got to be the other way
+with the angular velocity.
+
+774
+00:41:49,974 --> 00:41:51,037
+那么能量又如何呢？
+Now what about the energy?
+
+775
+00:41:51,697 --> 00:41:52,816
+这是个很有意思的问题。
+That's an interesting question.
+
+776
+00:41:54,221 --> 00:41:57,111
+当我收拢手臂时，我转得更快，
+但我的转动惯量变小了。
+When I'm in, I'm turning faster,
+but my moment of inertia is less.
+
+777
+00:41:58,223 --> 00:41:59,440
+你看，I 变小了，但 ω 变大了。
+See, I have a lower I, but a bigger omega.
+
+778
+00:41:59,480 --> 00:42:01,440
+张开手臂时，I 比较大，
+And when I'm out, I have a higher I,
+
+779
+00:42:01,480 --> 00:42:04,131
+看起来前后能量似乎该相等，
+但其实并不相等。
+and it looks like they ought
+to be equal, but they're not.
+
+780
+00:42:05,574 --> 00:42:08,670
+要知道，守恒的是 I 乘以 ω，
+You see, what does
+balance is I times omega,
+
+781
+00:42:08,710 --> 00:42:09,710
+而不是 I 乘以 ω²。
+not I times omega squared.
+
+782
+00:42:11,661 --> 00:42:14,440
+如果你比较前后的动能，
+If you compare the kinetic
+energy before and after,
+
+783
+00:42:14,480 --> 00:42:17,980
+之前的动能是 1/2 I₁ω₁²，
+the kinetic energy before is
+1/2 I omega 1 squared, which,
+
+784
+00:42:18,020 --> 00:42:21,550
+如果你们不介意，
+我把它写成 1/2 Lω₁，
+if you don't mind, I'll
+write as 1/2 L omega 1,
+
+785
+00:42:21,590 --> 00:42:24,440
+只是为了让它更容易理解。
+just for the sake of making
+it easier to understand.
+
+786
+00:42:24,480 --> 00:42:28,267
+因为 I₁ω₁ 就是 L，
+还剩下一个 ω₁。
+Because I omega 1 is L, and
+that's one more omega 1 to go.
+
+787
+00:42:28,625 --> 00:42:31,440
+而在舞会结束，或者说在我
+收回手臂之后，
+While after the ball is over,
+or after I pulled in my arms,
+
+788
+00:42:31,480 --> 00:42:36,424
+按同样的道理，
+动能会变成 1/2 Lω₂。
+or however it is, it'll be 1/2 L
+omega 2 from the same argument.
+
+789
+00:42:36,896 --> 00:42:41,572
+因为 I₂ω₂ 也是 L，
+在这个过程中 L 是不变的。
+Since I omega 2 is-- and these
+Ls are the same in this case.
+
+790
+00:42:42,796 --> 00:42:45,440
+而既然之后的角速度 ω₂
+比之前的 ω₁ 更大，
+And since the omega later was
+bigger than the omega before,
+
+791
+00:42:45,480 --> 00:42:50,230
+那么后来的转动动能
+就比之前更大了。
+the kinetic energy of rotation
+is larger than it was before.
+
+792
+00:42:51,803 --> 00:42:53,772
+也就是说，手臂张开时
+我有一定的能量，
+So I had a certain energy
+when my arms were out.
+
+793
+00:42:54,911 --> 00:42:58,403
+收回手臂后我转得更快，
+有了更多的能量，也就是动能。
+And when I got them in, I'm turning faster
+and I have more energy, kinetic energy.
+
+794
+00:42:58,480 --> 00:42:59,480
+这是怎么回事？
+What happened?
+
+795
+00:42:59,520 --> 00:43:01,695
+能量守恒定理去哪儿了？
+What happened to the theorem
+of the conservation of energy?
+
+796
+00:43:03,021 --> 00:43:04,050
+有人做了功。
+Somebody did work.
+
+797
+00:43:05,976 --> 00:43:06,976
+是我做了功。
+I did work.
+
+798
+00:43:07,582 --> 00:43:08,582
+当时只有我一个人在那儿。
+I was the only guy there.
+
+799
+00:43:09,480 --> 00:43:10,480
+克服什么做的功？
+Against what?
+
+800
+00:43:10,520 --> 00:43:12,185
+我什么时候做功了？
+When did I do any work?
+
+801
+00:43:13,096 --> 00:43:16,454
+把一个重物从这儿移到那儿，
+你是不做功的。
+When you move a weight from here
+to here, you don't do any work.
+
+802
+00:43:17,356 --> 00:43:19,960
+如果我伸手拿着东西再收回来，
+我并没有做功。
+If I held a thing out here and
+pulled it in, I don't do any work.
+
+803
+00:43:21,298 --> 00:43:22,480
+但那是在我不转动的时候。
+But that's when I'm not rotating.
+
+804
+00:43:22,520 --> 00:43:26,440
+当我转动时，这些重物上
+作用着离心力。
+When I'm rotating, there's
+centrifugal force on these things.
+
+805
+00:43:26,480 --> 00:43:27,480
+它们在往外甩。
+They're flying out.
+
+806
+00:43:27,520 --> 00:43:28,520
+这你们是知道的。
+You know that.
+
+807
+00:43:28,560 --> 00:43:30,440
+所以当我这样转圈时，
+So when I'm going around like this,
+
+808
+00:43:30,480 --> 00:43:34,440
+我必须克服那个力，
+也就是离心力，把重物拉进来。
+I have to pull the weights in against
+the force, the centrifugal force.
+
+809
+00:43:34,480 --> 00:43:37,130
+因此我克服离心力
+And so the work I do
+against the centrifugal
+
+810
+00:43:37,170 --> 00:43:40,520
+所做的功应该正好等于
+这前后的能量差，
+force ought to agree with
+this difference in energy,
+
+811
+00:43:40,560 --> 00:43:41,560
+我们就把这个问题留给你们，
+and we'll leave it up to you
+
+812
+00:43:41,600 --> 00:43:43,630
+或者让你们的助教发挥才智，
+or the ingenuity of your instructors to
+
+813
+00:43:43,670 --> 00:43:46,439
+根据这个绝妙的观察
+编几道习题吧。
+develop problems based on
+that brilliant observation.
+
+814
+00:43:48,854 --> 00:43:50,631
+不管怎样，这正是
+Anyway, that's
+
+815
+00:43:51,301 --> 00:43:54,133
+多出来的动能的来源。
+where the kinetic energy comes from.
+
+816
+00:43:56,204 --> 00:43:58,547
+现在，这里还有另一个
+有趣的现象，
+Now, there's still another
+interesting feature,
+
+817
+00:43:59,335 --> 00:44:01,412
+我只讲给你们听听，图个趣味。
+which I only tell you for your interest.
+
+818
+00:44:01,844 --> 00:44:03,470
+我希望不会有人围绕这个
+I hope that not too much is developed in
+
+819
+00:44:03,510 --> 00:44:06,252
+另一个现象去出太多习题，
+the name of problems with
+regard to this other feature
+
+820
+00:44:06,480 --> 00:44:07,480
+因为这稍微深奥了一点。
+because it's a little bit more advanced.
+
+821
+00:44:07,520 --> 00:44:10,992
+但它非常值得指出，
+因为它是个很奇妙的现象，
+But it is worth pointing out
+because it's quite a curious thing
+
+822
+00:44:11,325 --> 00:44:13,290
+而且有很多有趣的效应。
+and has a lot of interesting effects.
+
+823
+00:44:13,712 --> 00:44:15,440
+我们可以一直深究下去，
+但那样就扯太远了。
+But we can go on and on to go too far.
+
+824
+00:44:15,480 --> 00:44:17,272
+我希望你们别以为我们
+And I hope that you don't think we're not
+
+825
+00:44:18,090 --> 00:44:21,430
+要非常深入地研究这个现象，
+going to study this feature
+in very great detail,
+
+826
+00:44:21,470 --> 00:44:23,165
+不过我还是想把它指出来。
+but I would like to point it out.
+
+827
+00:44:25,129 --> 00:44:26,440
+再来考虑刚才那个实验。
+Consider that experiment again.
+
+828
+00:44:26,480 --> 00:44:31,156
+这里是身体的中心，
+也就是我，我的躯干。
+And here is the center of the body,
+me, the body itself, I mean my body.
+
+829
+00:44:31,480 --> 00:44:32,480
+这是我的两条手臂。
+And there are the arms.
+
+830
+00:44:32,520 --> 00:44:34,277
+当然，这只是个示意图。
+This is only a sketch, of course.
+
+831
+00:44:34,780 --> 00:44:39,440
+手臂向外伸着，
+末端拿着重物。
+And they're sticking out here
+with the weights on the end.
+
+832
+00:44:39,480 --> 00:44:44,322
+现在，让我们从正在转动的
+人的视角来看待这件事。
+Now, let's look at it from the point
+of view of a guy that's rotating.
+
+833
+00:44:46,465 --> 00:44:47,680
+现在，把重物拉进来之后，
+Now, after the thing is pulled in,
+
+834
+00:44:47,720 --> 00:44:51,440
+重物到了这里，
+手臂以某种方式弯曲着。
+the weights are here, the
+arms are bent in some fashion.
+
+835
+00:44:51,480 --> 00:44:52,480
+不过先别管手臂了。
+But never mind the arms.
+
+836
+00:44:52,520 --> 00:44:54,440
+我们只考虑这两个重物。
+Let's just think of the weights.
+
+837
+00:44:54,480 --> 00:44:56,440
+抓住核心原理就行了。
+It's just in principle is all that counts.
+
+838
+00:44:56,480 --> 00:44:58,297
+重物在——哦，不对，
+我不该把手臂收进去。
+The weights are-- well, oh,
+no, I don't put the arms in.
+
+839
+00:44:59,677 --> 00:45:03,303
+现在手臂收回来了，
+人也转得更快了。
+Now, now the arms are in and
+the thing is spinning faster.
+
+840
+00:45:04,222 --> 00:45:06,030
+假设我们在一个坐标系里
+观察这个过程，
+Suppose that we look at
+this in a coordinate system
+
+841
+00:45:06,070 --> 00:45:08,440
+这个坐标系以最初的速度旋转。
+which is rotating with the original speed.
+
+842
+00:45:08,480 --> 00:45:10,520
+我们知道这和静止坐标系不同，
+Then we know that it's different than
+
+843
+00:45:10,560 --> 00:45:13,440
+因为在旋转系里存在离心力。
+if we're at rest because we
+have a centrifugal force.
+
+844
+00:45:13,480 --> 00:45:14,480
+但你看。
+But look.
+
+845
+00:45:15,324 --> 00:45:18,195
+身体的中心部分并没有改变。
+The central part of the
+body is not changed, say.
+
+846
+00:45:18,514 --> 00:45:23,440
+然而它在这件事之后
+却比之前转得更快了。
+Yet it's turning faster
+after the event than before.
+
+847
+00:45:23,480 --> 00:45:27,466
+所以如果我在这里画一个圆，
+So if I were to draw a circle around here
+
+848
+00:45:28,296 --> 00:45:31,078
+只考虑圆圈里面的部分，
+and consider only the
+objects inside the circle,
+
+849
+00:45:32,218 --> 00:45:33,631
+它们的角动量改变了。
+their angular momentum would change.
+
+850
+00:45:34,969 --> 00:45:36,440
+它们转得更快了。
+They're going faster.
+
+851
+00:45:36,480 --> 00:45:39,337
+因此，必然有一个力矩作用在上面。
+Therefore, there must be
+a torque exerted on that.
+
+852
+00:45:41,616 --> 00:45:46,180
+在我收回手臂的过程中，
+必然有一个力矩作用在上面。
+While I pull in my arms, there
+must be a torque exerted on that.
+
+853
+00:45:47,934 --> 00:45:50,000
+也就是说——离心力不可能产生
+That means-- now no torque can be
+
+854
+00:45:50,040 --> 00:45:52,694
+任何力矩，因为它是沿径向的。
+exerted by the centrifugal
+force because it's radial.
+
+855
+00:45:55,059 --> 00:45:58,440
+这意味着，在旋转参考系中
+出现的各种力之中，
+So that means that among the forces
+that are developed in a rotating system,
+
+856
+00:45:58,480 --> 00:46:00,440
+离心力还不是全部。
+centrifugal force is not the entire story.
+
+857
+00:46:00,480 --> 00:46:01,891
+还有另一种力。
+There's another force.
+
+858
+00:46:04,107 --> 00:46:06,211
+这种力叫做科里奥利力。
+This other force is called Coriolis force.
+
+859
+00:46:08,350 --> 00:46:10,440
+它有下面这个特性，
+非常奇怪的特性——
+And it has this following
+property-- very strange property--
+
+860
+00:46:10,480 --> 00:46:15,055
+当你把物体往这边推时，
+它会把它往侧面推。
+that when you move something
+this way, it pushes it sideways.
+
+861
+00:46:16,480 --> 00:46:17,480
+看起来是这样。
+Apparently.
+
+862
+00:46:17,520 --> 00:46:19,440
+我是说，和离心力一样，
+它也是一种惯性力。
+I mean, like the centrifugal
+force, it's an apparent force.
+
+863
+00:46:19,480 --> 00:46:23,440
+但如果你待在旋转参考系里，
+把一个物体沿径向移动，
+But if you stayed in a system that was
+rotating and moved something radially,
+
+864
+00:46:23,480 --> 00:46:26,353
+你会发现必须往侧面推它，
+才能让它沿径向运动。
+you'll see you'll have to push
+it sideways to move it radially.
+
+865
+00:46:27,200 --> 00:46:32,158
+而我必须施加的这个侧向推力，
+正是让我身体转起来的原因。
+And this sideways push, which I had to
+exert, is what turned my body around.
+
+866
+00:46:33,440 --> 00:46:34,990
+现在，我来演示一下这个公式——
+Now, let me demonstrate the formula--
+
+867
+00:46:35,030 --> 00:46:40,094
+推导一个公式，
+向你们展示科里奥利力是如何起作用的。
+develop a formula to show you how it
+really works for this Coriolis force.
+
+868
+00:46:42,047 --> 00:46:44,000
+假设我们取一个坐标系，
+Suppose that we take a coordinate system
+
+869
+00:46:44,040 --> 00:46:47,440
+它在运动，
+这就是莫的坐标系。
+which is moving and which
+is Moe's coordinate system.
+
+870
+00:46:47,480 --> 00:46:52,181
+他正坐在一个以恒定角速度
+旋转的旋转木马上。
+He's sitting on a carousel that's going
+around at a uniform angular velocity.
+
+871
+00:46:52,773 --> 00:46:57,490
+而我们从乔的视角来看待这个世界，
+But we look at the world
+from Joe's point of view,
+
+872
+00:46:57,530 --> 00:47:01,059
+乔站在地面上，
+他知道正确的力学定律。
+which is he's standing on the ground and
+he knows the right laws of mechanics.
+
+873
+00:47:02,515 --> 00:47:06,030
+现在旋转木马正在转动，
+我们在旋转木马上画一条线。
+Now that the carousel is going around,
+we'll draw one line on the carousel.
+
+874
+00:47:06,625 --> 00:47:09,440
+我们假设在旋转木马上
+画了一条径向线，
+And we'll suppose that we've drawn
+a radial line on the carousel
+
+875
+00:47:09,480 --> 00:47:11,490
+并且莫正在移动——
+and that Moe is moving--
+
+876
+00:47:11,530 --> 00:47:14,520
+或者某个物体，这个质量块，
+正在沿径向移动。
+or some object, the
+mass, is moving radially.
+
+877
+00:47:15,784 --> 00:47:18,512
+我想证明这样做需要一个侧向力。
+I'd like to demonstrate there's a
+sideways force required to do that.
+
+878
+00:47:19,678 --> 00:47:22,440
+顺便说一句，下次你坐旋转木马时，
+可以试试看。
+Incidentally, when you get on
+a carousel next time, do it.
+
+879
+00:47:22,480 --> 00:47:24,134
+沿着半径跑进跑出，
+你就会看到了。
+Run in and out along the
+radius and you'll see it.
+
+880
+00:47:24,673 --> 00:47:26,230
+你会亲身感受到我们在说的东西。
+You'll feel what we're talking about.
+
+881
+00:47:28,127 --> 00:47:29,160
+现在的想法是，
+Now, the idea is
+
+882
+00:47:29,200 --> 00:47:33,689
+如果它以角速度 ω 旋转，
+if this is going at an
+angular velocity omega,
+
+883
+00:47:35,196 --> 00:47:38,440
+那么当它在这里时，
+它的动量还比较小。
+then when it was here, it only
+has a relatively low momentum.
+
+884
+00:47:38,480 --> 00:47:40,305
+因为如果 r 是半径——比方说，
+Since if r is the radius-- say,
+
+885
+00:47:40,744 --> 00:47:45,440
+角动量就是 mωr 乘以 r。
+the angular momentum--
+is m omega r times r.
+
+886
+00:47:45,480 --> 00:47:46,480
+为什么呢？
+Why?
+
+887
+00:47:46,816 --> 00:47:48,440
+这边的速度是 ωr。
+This velocity is omega r this way.
+
+888
+00:47:48,480 --> 00:47:51,650
+而切向速度乘以
+And the tangential velocity times the
+
+889
+00:47:51,690 --> 00:47:53,372
+径向距离就是角动量。
+radial distance is the angular momentum.
+
+890
+00:47:56,139 --> 00:48:00,440
+现在，如果我移动到更靠外的新位置，
+我就增大了 r。
+Now, if I move to a new position
+further out, I'd increase r.
+
+891
+00:48:00,480 --> 00:48:02,760
+但如果我还在同一个转盘上，
+But if I'm still on the same turntable,
+
+892
+00:48:02,800 --> 00:48:06,440
+我没有改变 ω，
+而我有了更大的角动量。
+I haven't changed omega and
+I have more angular momentum.
+
+893
+00:48:06,480 --> 00:48:09,440
+因此为了沿着半径奔跑，
+必须施加一个力矩。
+So a torque must be exerted in
+order to run along the radius.
+
+894
+00:48:09,480 --> 00:48:13,330
+为了做到这一点，你得侧身推一下
+或者做点别的，明白吗？
+In order to do it, you've got to lean
+over a push or do something, you see?
+
+895
+00:48:13,927 --> 00:48:15,990
+而所需的力矩
+And the torque that's
+required is the rate of
+
+896
+00:48:16,030 --> 00:48:18,440
+就是当你沿径向移动时，
+角动量随时间的变化率。
+change with time as you
+move along the radius.
+
+897
+00:48:18,480 --> 00:48:22,211
+如果他只沿半径移动，
+ω 保持不变。
+And if he moves just along the
+radius, omega stays constant.
+
+898
+00:48:23,133 --> 00:48:28,430
+这就变成了 2mωr 乘以
+r 随时间 t 的变化率，
+And this becomes 2m omega r times
+the rate of change of r with t,
+
+899
+00:48:28,470 --> 00:48:29,470
+我们可以把这
+which we could
+
+900
+00:48:29,510 --> 00:48:31,807
+叫做径向速度。
+call the radial velocity.
+
+901
+00:48:35,538 --> 00:48:37,440
+好了，这就是力矩。
+Now, that's the torque.
+
+902
+00:48:37,480 --> 00:48:40,110
+我们真正想知道的是，
+为了这样往外跑，
+We really want to know what
+force has to be exerted
+
+903
+00:48:40,150 --> 00:48:42,440
+莫必须对地板施加多大的力。
+by mole against the floor in
+order to run out this way.
+
+904
+00:48:42,480 --> 00:48:46,300
+在任意时刻，这个力矩就等于
+And that torque at any instant would be
+
+905
+00:48:46,340 --> 00:48:50,048
+这个方向上的力乘以径向距离。
+that force in this direction
+times the radial distance.
+
+906
+00:48:52,078 --> 00:48:53,440
+所以我们有“力乘以径向距离”。
+So we have the force
+times the radial distance.
+
+907
+00:48:53,480 --> 00:48:55,270
+换句话说，我们得出
+In other words, we have
+
+908
+00:48:55,310 --> 00:49:01,440
+科里奥利发现的这个力，
+等于 2mω 乘以速度。
+that the force as discovered by
+Coriolis is 2m omega times the velocity.
+
+909
+00:49:01,480 --> 00:49:05,315
+在这个特定情况中，
+是径向速度和切向力。
+In this particular case, a radial
+velocity and a tangential force.
+
+910
+00:49:06,171 --> 00:49:09,458
+我待会儿会提一下其他情况。
+I'll mention something about
+the other cases in a moment.
+
+911
+00:49:10,569 --> 00:49:13,440
+现在的问题是，
+从另一个视角看，为什么会有这个力？
+Now, the question is why is there
+a force from another point of view?
+
+912
+00:49:13,480 --> 00:49:15,440
+让我们从乔的视角来看看。
+Let's look at it from Joe's point of view.
+
+913
+00:49:15,480 --> 00:49:20,440
+当这个人沿着半径往外跑时，
+半径本身在转动。
+As the man runs out along the
+radius, the radius is turning.
+
+914
+00:49:20,480 --> 00:49:25,257
+如果半径以恒定速率转动，
+而他以恒定速率往外跑，
+If the radius is turning at a uniform
+rate and he runs out at a uniform rate,
+
+915
+00:49:25,988 --> 00:49:28,210
+结果他在空间中
+并不是沿直线运动的。
+he doesn't move in space in a
+straight line, it turns out.
+
+916
+00:49:28,480 --> 00:49:31,443
+他走的是一条古怪的曲线。
+He goes in some kind of a nutty curve.
+
+917
+00:49:32,352 --> 00:49:35,205
+既然他在走曲线，
+就必须有力来提供加速度。
+And since he's going in a curve, there
+must be some force to accelerate.
+
+918
+00:49:36,714 --> 00:49:40,307
+首先注意，科里奥利力
+在每个半径处都是一样的。
+Note first that the Coriolis
+force is the same at every radius.
+
+919
+00:49:41,656 --> 00:49:43,142
+在原点处也同样成立。
+It is equally true at the origin.
+
+920
+00:49:44,702 --> 00:49:46,440
+而且在原点处很容易理解它。
+And it's easy to understand
+it at the origin.
+
+921
+00:49:46,480 --> 00:49:47,480
+我们就来看看原点处发生了什么。
+Just let's look at what
+happens at the origin.
+
+922
+00:49:47,520 --> 00:49:49,440
+这条曲线很容易理解。
+It's easy to understand this curve.
+
+923
+00:49:49,480 --> 00:49:55,201
+让我们从站在地面上的乔
+所处的惯性系来看。
+Let's look at it from the inertial system
+of Joe, the one standing on the ground.
+
+924
+00:49:56,453 --> 00:49:58,376
+现在这里有一条半径。
+Here is a radius now.
+
+925
+00:49:58,970 --> 00:49:59,970
+就在这一瞬间，
+And just at this moment,
+
+926
+00:50:00,010 --> 00:50:03,013
+当这条半径或直径横贯这里时，
+我们正在经过。
+while the radius lies or the diameter
+lies across here, we're passing.
+
+927
+00:50:03,618 --> 00:50:07,176
+莫正沿着这条线跑，
+并且正在经过原点。
+The moe is running along this
+line and he's passing the origin.
+
+928
+00:50:08,855 --> 00:50:13,966
+前一瞬间，前一瞬间他在这里。
+A moment before, a moment
+before, he was here.
+
+929
+00:50:14,480 --> 00:50:15,480
+但其实不是这样。
+But that's not true.
+
+930
+00:50:15,520 --> 00:50:16,520
+旋转木马在转动。
+The carousel is turning.
+
+931
+00:50:16,560 --> 00:50:20,440
+所以在前一瞬间，
+他其实还在后面的这条线上。
+So the moment before, he was
+back along the line here.
+
+932
+00:50:20,480 --> 00:50:22,440
+这是更早的时刻。
+This is earlier time.
+
+933
+00:50:22,480 --> 00:50:24,440
+但旋转木马在运动。
+But the carousel is moving.
+
+934
+00:50:24,480 --> 00:50:26,440
+所以他当时在后面那里。
+So he was back there.
+
+935
+00:50:26,480 --> 00:50:28,440
+现在随着旋转木马转动，
+他来到了这里。
+Now as the carousel
+turns, he comes to here.
+
+936
+00:50:28,480 --> 00:50:32,440
+然后随着时间推移，旋转木马
+转到了这边，而他到了这里。
+Then as time goes on, the carousel
+is this way and he's over here.
+
+937
+00:50:32,480 --> 00:50:34,440
+所以这显然是更晚的时刻。
+So this is obviously later.
+
+938
+00:50:34,480 --> 00:50:38,440
+你可以看到这东西走的是曲线。
+And you can see that this
+thing goes in a curve.
+
+939
+00:50:38,480 --> 00:50:42,430
+换句话说，为了在旋转的圆盘上
+沿着半径跑，
+In other words, in order to run
+along a radius on a turning table,
+
+940
+00:50:42,470 --> 00:50:43,480
+你必须走一条曲线。
+you've got to go in a curve.
+
+941
+00:50:43,520 --> 00:50:45,520
+而为了走一条曲线，
+And in order to go in a curve,
+
+942
+00:50:45,560 --> 00:50:50,440
+就必须有力来提供曲线运动
+在绝对空间中产生的加速度。
+there must be a force to the acceleration
+in absolute space generated by the curve.
+
+943
+00:50:50,480 --> 00:50:52,630
+这就是那个力的公式。
+And this is the formula for that force.
+
+944
+00:50:54,480 --> 00:50:55,480
+它叫做科里奥利力。
+It's called the Coriolis force.
+
+945
+00:50:55,520 --> 00:50:58,440
+我时间不多了，但我会向你们展示
+I haven't much time, but I will show you
+
+946
+00:50:58,480 --> 00:51:01,812
+这并不是这种力出现的唯一方式。
+that this is not the only
+way that the force occurs.
+
+947
+00:51:03,204 --> 00:51:04,440
+好吧，再给我半分钟。
+Well, let me have a half a moment more.
+
+948
+00:51:04,480 --> 00:51:09,449
+我还想展示一下，
+如果一个物体不是沿半径跑，
+I would like to show also that if an
+object is running along the radius,
+
+949
+00:51:09,964 --> 00:51:14,928
+而是沿着圆周跑，
+这里同样也有科里奥利力。
+along the circumference of a circle
+here, is also a Coriolis force.
+
+950
+00:51:16,344 --> 00:51:17,480
+这相当有趣。
+That's rather interesting.
+
+951
+00:51:17,520 --> 00:51:18,829
+我试着这样来看待它。
+And I'll try to look at it like this.
+
+952
+00:51:19,818 --> 00:51:21,440
+这是莫所看到的。
+This is Moe as Moe sees it.
+
+953
+00:51:21,480 --> 00:51:23,440
+而这是乔所看到的。
+And this is as Joe sees it.
+
+954
+00:51:23,480 --> 00:51:28,440
+莫看到了一个速度，
+我把它叫做莫的速度。
+Moe sees a velocity, which
+I'll call Moe velocity.
+
+955
+00:51:28,480 --> 00:51:34,440
+这个人正在旋转木马上绕着圆圈跑。
+The man is running around
+a circle on the carousel.
+
+956
+00:51:34,480 --> 00:51:37,440
+乔看到了什么？
+What does Joe see?
+
+957
+00:51:37,480 --> 00:51:41,440
+乔看到这家伙绕着圆圈跑，
+速度是——
+Joe sees the fellow going around
+the circle with a velocity--
+
+958
+00:51:41,480 --> 00:51:43,990
+Vm 加上 ωr，
+Vm plus omega r,
+
+959
+00:51:44,030 --> 00:51:48,394
+因为他同时还被旋转木马带着转。
+because it's carried up
+also by the carousel.
+
+960
+00:51:49,332 --> 00:51:51,435
+因此，我们知道这个力是多少。
+So therefore, we know what the force is.
+
+961
+00:51:51,693 --> 00:51:55,460
+这个力就是由该速度产生的
+总离心力，
+The force is the total centrifugal
+force due to this velocity,
+
+962
+00:51:55,500 --> 00:51:57,920
+也就是质量乘以
+which is the mass times
+
+963
+00:51:57,960 --> 00:52:02,440
+速度的平方除以——
+the square of the velocity over--
+
+964
+00:52:02,480 --> 00:52:03,480
+Mv 平方——是什么来着？
+Mv squared-- what is it?
+
+965
+00:52:03,755 --> 00:52:05,309
+Mv 平方除以 r。
+Mv squared over r.
+
+966
+00:52:07,414 --> 00:52:08,480
+这就是实际的力。
+That's the actual force.
+
+967
+00:52:08,913 --> 00:52:11,440
+这是一个离心力，它包含两部分。
+And it's a centrifugal
+force, which has two pieces.
+
+968
+00:52:11,480 --> 00:52:15,440
+现在，如果把这些全写出来，
+我们会得到下面这些项。
+Now, if we write this all out,
+we get the following terms.
+
+969
+00:52:15,480 --> 00:52:18,440
+Mv 平方除以 r。
+Mv squared over r.
+
+970
+00:52:18,480 --> 00:52:20,463
+让我把它写到黑板高一点的地方。
+Let me put it up on the
+board a little bit higher.
+
+971
+00:52:20,831 --> 00:52:21,831
+我来算一下这个。
+I'm calculating this.
+
+972
+00:52:22,022 --> 00:52:24,921
+我得到 M·Vm² / r。
+And I get Mvm squared over r.
+
+973
+00:52:25,919 --> 00:52:31,440
+再加上这里的交叉项，
+我得到 2vωr 除以 r。
+Plus, when I multiply the cross term
+in here, I get 2v omega r divided by r.
+
+974
+00:52:31,480 --> 00:52:35,854
+也就是 2mω 乘以 Vm。
+2m omega r of V sub m.
+
+975
+00:52:37,563 --> 00:52:42,327
+然后，从这一项的平方，
+我得到 Mω²r。
+And then, from the square of this
+one, I get M omega squared r.
+
+976
+00:52:43,677 --> 00:52:46,119
+现在，这就是莫会看到的力。
+Now, that is the force that Moh would see.
+
+977
+00:52:47,408 --> 00:52:48,480
+让我们试着理解它。
+Let's try to understand it.
+
+978
+00:52:48,520 --> 00:52:50,440
+莫能理解这一项吗？
+Would Moh appreciate this term?
+
+979
+00:52:50,480 --> 00:52:51,480
+是的，他会说，
+Yes, he would say.
+
+980
+00:52:51,520 --> 00:52:53,822
+就算我没有在旋转，
+And even if I weren't turning,
+
+981
+00:52:54,480 --> 00:52:55,480
+也会有一个离心力，
+there would be a centrifugal force
+
+982
+00:52:55,520 --> 00:52:58,440
+如果有人以速度 Vm 绕圆圈跑的话。
+if a man were to run around
+the circle at velocity vm.
+
+983
+00:52:58,480 --> 00:52:59,480
+就是这项。
+This.
+
+984
+00:52:59,520 --> 00:53:02,440
+这就是莫理所当然会预料到的离心力，
+This is the centrifugal force
+that Moh would simply expect,
+
+985
+00:53:02,480 --> 00:53:04,228
+跟系统本身的旋转无关。
+having nothing to do with the rotation.
+
+986
+00:53:05,557 --> 00:53:07,160
+此外，莫也很清楚
+In addition, Moh is quite aware
+
+987
+00:53:07,200 --> 00:53:10,440
+还有另一个同样存在的离心力。
+that there's another centrifugal
+force that's the same.
+
+988
+00:53:10,480 --> 00:53:12,992
+即使物体静止在这里，
+也会有一个力。
+Even if the object was standing
+still here, there'd be a force.
+
+989
+00:53:13,566 --> 00:53:16,259
+这个力即使对静止的物体也存在。
+This is the force that's there
+even for objects that stand still.
+
+990
+00:53:16,640 --> 00:53:18,430
+所以这是他预料中的离心力，
+So this is the centrifugal
+force he expects
+
+991
+00:53:18,470 --> 00:53:21,440
+再加上他看到的绕圆圈运动
+加速度带来的额外动态离心力。
+plus the extra dynamic centrifugal
+force from the acceleration
+
+992
+00:53:21,480 --> 00:53:23,308
+（也就是他看到的绕圆运动。）
+that he sees in going in a circle.
+
+993
+00:53:23,794 --> 00:53:27,630
+但这里还有另一项，另一个额外的力，
+实际上，
+But here's another term, another
+force in addition, which, in fact,
+
+994
+00:53:27,670 --> 00:53:31,441
+它是径向的，因为它沿着半径方向，
+是一种离心方向的力。
+is radial, because it says radial,
+which is a centrifugal force.
+
+995
+00:53:32,434 --> 00:53:35,328
+所以当速度是径向时，
+这个力是切向的。
+So this was tangential when
+the velocity was radial.
+
+996
+00:53:36,771 --> 00:53:39,540
+而另一个力在速度是切向时
+And the other one is radial
+
+997
+00:53:39,580 --> 00:53:43,630
+是径向的，而且
+when the velocity is tangential and,
+
+998
+00:53:43,670 --> 00:53:44,670
+实际上带有一个负号。
+in fact, has a minus.
+
+999
+00:53:44,710 --> 00:53:47,440
+如果你把所有正负号都搞对了，
+其中一个相对于另一个有个负号。
+One of them has a minus sign relative to
+the other if you get all your signs right.
+
+1000
+00:53:47,480 --> 00:53:50,440
+这个力相对于速度的方向
+总是以同样的方式垂直。
+The force is always the same
+way relative to the velocity.
+
+1001
+00:53:50,480 --> 00:53:53,440
+好吧，我不确定正负号，
+但方向关系总是一样的。
+Well, I don't know about the signs,
+but it's always the same way.
+
+1002
+00:53:53,480 --> 00:53:58,440
+所以你得到了一个通用的力的公式。
+So you have a formula for
+the force that's the same.
+
+1003
+00:53:58,480 --> 00:54:00,440
+无论你朝哪个方向运动，
+And no matter which direction you go,
+
+1004
+00:54:00,480 --> 00:54:04,440
+力的方向都垂直于速度，
+大小为 2mω 乘以速度。
+the direction of force is at right
+angles to the velocity and 2m omega.
+
+1005
+00:54:04,480 --> 00:54:10,920
+抱歉，
+So I'm sorry,
+
+1006
+00:54:10,960 --> 00:54:15,030
+我本来
+I should
+
+1007
+00:54:15,070 --> 00:54:20,620
+应该早点
+have written
+
+1008
+00:54:20,660 --> 00:54:25,440
+写下来的。
+that time.
+
+1009
+00:54:25,480 --> 00:54:26,480
+希望我能拼对。
+I hope I can write it.
+
+1010
+00:54:33,480 --> 00:54:34,480
+我觉得是这样。
+I think so.
+
+1011
+00:54:34,520 --> 00:54:35,520
+我不太确定。
+I don't know.
+
+1012
+00:54:35,651 --> 00:54:37,440
+Coriolis 怎么拼来着？
+How do you spell Coriolis?
+
+1013
+00:54:37,480 --> 00:54:38,480
+这样拼不对。
+That's not right.
+
+1014
+00:54:38,520 --> 00:54:39,520
+好吧。
+OK.
+
+1015
+00:54:39,560 --> 00:54:40,560
+我跟人说起过这事。
+I told someone about it.
+
+1016
+00:54:40,600 --> 00:54:43,480
+你是说真有这种事吗？
+You mean that there was such a thing?
+
+1017
+00:54:46,030 --> 00:54:49,930
+哦，
+Oh,
+
+1018
+00:54:49,970 --> 00:54:56,340
+不，
+no,
+
+1019
+00:54:56,380 --> 00:55:03,380
+不是。
+no.
+
+1020
+00:55:04,990 --> 00:55:06,440
+你是沿着一条径向线跑的。
+You're running in a radial line.
+
+1021
+00:55:06,480 --> 00:55:07,480
+是的。
+Yes.
+
+1022
+00:55:08,269 --> 00:55:12,440
+这个力总是和旋转方向一致吗？
+Is the force always in the
+same direction as the rotation?
+
+1023
+00:55:12,480 --> 00:55:15,440
+简单的判断方法——
+我当然总是记不住公式。
+The easy way to figure-- I
+can never remember, of course.
+
+1024
+00:55:15,480 --> 00:55:17,440
+但我从物理上记住它的方法是这样的。
+But the way I can
+physically remember is this.
+
+1025
+00:55:17,480 --> 00:55:20,440
+如果你沿着半径往里跑，
+而转盘朝这边转，
+If you're running in radially
+and it's turning this way,
+
+1026
+00:55:20,480 --> 00:55:23,440
+那么你刚开始往里跑时
+朝那个方向有很多动量，对吧？
+then you have a lot of momentum that
+way when you're starting out, right?
+
+1027
+00:55:23,480 --> 00:55:24,480
+是的。
+Yeah.
+
+1028
+00:55:24,520 --> 00:55:25,560
+你必须把这些动量减掉，
+And you've got to lose it
+because you're not going
+
+1029
+00:55:25,600 --> 00:55:27,480
+因为你靠近中心时速度没那么快。对。
+so fast when you're near the center. Yeah.
+
+1030
+00:55:27,520 --> 00:55:30,440
+所以你得慢下来，
+因此力是朝这边的。
+So you've got to slow down
+so the force is this way.
+
+1031
+00:55:30,480 --> 00:55:32,440
+我是说，有东西把你往这边推。
+I mean, something pushes you this way.
+
+1032
+00:55:32,480 --> 00:55:35,440
+老实说，你总能记住——
+嗯，毕竟是在损失动量，对。
+To be honest, you can always
+remember-- Losing it, though, yeah.
+
+1033
+00:55:35,480 --> 00:55:38,440
+你总能大概记住哪边是——
+You can always remember
+kind of which way is the--
+
+1034
+00:55:38,480 --> 00:55:42,440
+动量发生了改变，明白吗？
+the momentum has changed, you see?
+
+1035
+00:55:42,480 --> 00:55:45,440
+因为当你往里跑时，
+你必须减掉那个速度。
+Because as you come in, you
+have to lose that speed.
+
+1036
+00:55:45,480 --> 00:55:49,440
+所以——我记不住方程。
+And so it-- I can't remember equations.
+
+1037
+00:55:49,480 --> 00:55:53,440
+我只记得那种感觉。
+I just remember the feel of it.
+
+1038
+00:55:53,480 --> 00:55:56,440
+所以，比如说，
+如果你在旋转木马上往里跑，
+So, for instance, if
+you ran in on a carousel
+
+1039
+00:55:56,480 --> 00:56:02,440
+而旋转木马朝这边转，
+你就会往这边倒。
+and the carousel is going
+this way, you'd fall this way.
+
+1040
+00:56:02,480 --> 00:56:05,440
+当你朝那边跑时，你就会倒下。
+As you ran that way, you'd fall.
+
+1041
+00:56:05,480 --> 00:56:09,440
+我们来看看当我把重物拉进来时，
+在这个笨家伙身上是不是也这样。
+And let's see if it works with this
+dopey thing when I pulled in the weights.
+
+1042
+00:56:09,480 --> 00:56:11,440
+它朝那边转，对吧？
+It's turning that way, okay?
+
+1043
+00:56:11,480 --> 00:56:13,940
+现在当我往里拉时，当它进来时，
+And now as I come in, when it gets in,
+
+1044
+00:56:13,980 --> 00:56:16,440
+它本来——它原本不会转这么快。
+it's not turning-- it wouldn't
+be ordinarily turning so fast.
+
+1045
+00:56:16,480 --> 00:56:19,440
+所以这一定意味着——
+So that must mean that--
+
+1046
+00:56:19,480 --> 00:56:23,590
+我对重物施加了一个朝这边的力，
+that I have exerted on the
+weight a force this way,
+
+1047
+00:56:23,630 --> 00:56:26,440
+或者说重物对我施加了朝那边的力，
+把我加速了。
+or the weight is exerted on me a
+force that way and speeded me up.
+
+1048
+00:56:26,480 --> 00:56:29,000
+是的，在搞清楚正负号之前，
+我们总是得记住
+Yeah, we always have to
+remember which exerts
+
+1049
+00:56:29,040 --> 00:56:31,440
+是谁对谁施加了力。
+which on which before
+you get the signs up.
+
+1050
+00:56:31,480 --> 00:56:36,440
+显然，我们施加在球上、
+重物上的力是朝这边的。
+Obviously, we have put on the-- the force
+on the ball, on the weight, is this way.
+
+1051
+00:56:36,480 --> 00:56:39,440
+但作用力等于反作用力，
+所以作用在我身上的力朝那边，对。
+But action equal reaction, so the
+force on me is that way, yeah.
+
+1052
+00:56:39,480 --> 00:56:42,440
+所以我转起来、加速了，
+而这个东西慢了下来。
+So I turn, speed it up,
+and this slows down.
+
+1053
+00:56:42,480 --> 00:56:43,480
+就是这么回事。
+That's all it is.
+
+1054
+00:56:43,520 --> 00:56:46,440
+我是说，我以它的损失
+换取了角动量，仅此而已。
+I mean, I picked up the angular
+momentum at that loss, that's all.
+
+1055
+00:56:46,480 --> 00:56:47,480
+是的。
+Yeah.
+
+1056
+00:56:47,520 --> 00:56:49,241
+我是说，我觉得没问题。
+我觉得没问题。
+I mean, I think it's all
+right. I think it's all right.
+
+1057
+00:56:49,480 --> 00:56:50,480
+我觉得没问题。
+I think it's all right.
+
+1058
+00:56:50,520 --> 00:56:51,520
+我觉得没问题。
+I think it's all right.
+
+1059
+00:56:51,726 --> 00:56:52,726
+我觉得没问题。
+I think it's all right.
+
+1060
+00:57:05,480 --> 00:57:06,480
+是的。
+Yeah.
+
+1061
+00:57:06,520 --> 00:57:10,860
+我是说，
+I mean,
+
+1062
+00:57:10,900 --> 00:57:15,068
+你刚才
+you were
+
+1063
+00:57:15,372 --> 00:57:17,784
+只是
+just
+
+1064
+00:57:18,318 --> 00:57:20,960
+在做
+doing
+
+1065
+00:57:21,000 --> 00:57:25,440
+这个动作。
+this.
+
+1066
+00:57:25,480 --> 00:57:26,480
+我当时坐在那里。
+I was sitting there.
+
+1067
+00:57:26,832 --> 00:57:28,440
+我坐着，闭上眼睛，
+I sat, and with my eyes closed,
+
+1068
+00:57:28,480 --> 00:57:31,440
+调整好自己，
+让我觉得旋转木马没有在动。
+I got myself adjusted so that I thought
+the merry-go-round wasn't moving.
+
+1069
+00:57:31,480 --> 00:57:32,834
+其实它转得相当快。
+It actually moved quite rapidly.
+
+1070
+00:57:33,874 --> 00:57:36,034
+然后我决定把头往后仰一点。
+And then I decided I'll move
+my head back a little bit.
+
+1071
+00:57:36,480 --> 00:57:37,480
+把头往后仰起来。
+My head back up.
+
+1072
+00:57:37,621 --> 00:57:38,621
+大概移动了两英寸。
+It's about two inches.
+
+1073
+00:57:38,661 --> 00:57:42,334
+结果在主观感觉上，
+旋转木马像这样倾斜了。
+And the merry-go-round,
+subjective, tilted like this.
+
+1074
+00:57:43,364 --> 00:57:46,392
+你看，因为那是一个力，
+让我以为自己的身体倾斜了。
+You see, because it was a force and
+made me think that my body was tilted.
+
+1075
+00:57:46,874 --> 00:57:48,440
+你看，因为你知道，
+你能感知方向。
+You see, because, you know,
+you sense the direction.
+
+1076
+00:57:48,480 --> 00:57:53,440
+你通过内耳里液体晃动的方式
+来感知角度。
+You sense angle by the way the
+liquid sloshes are in there.
+
+1077
+00:57:53,480 --> 00:57:54,480
+进动。
+Precession.
+
+1078
+00:57:54,520 --> 00:57:55,520
+是的。
+Yeah.
+
+1079
+00:57:56,654 --> 00:58:01,454
+所以旋转木马倾斜了
+大约 45 度角。
+So the merry-go-round tilted
+to about a 45 degree angle.
+
+1080
+00:58:02,112 --> 00:58:04,480
+是的，就是你耳朵里
+跟着转的那些液体……
+Yeah, the stuff that's
+going around in your...
+
+1081
+00:58:05,144 --> 00:58:06,144
+哦。
+Oh.
+
+1082
+00:58:06,473 --> 00:58:07,473
+明白了吗？
+You see?
+
+1083
+00:58:07,513 --> 00:58:09,480
+不完全明白，但我……
+好吧，换句话说，会有一个力。
+Not exactly, but I... Well, in
+other words, there would be a force.
+
+1084
+00:58:09,520 --> 00:58:10,520
+这些东西把我搞糊涂了。
+Those things confuse me.
+
+1085
+00:58:10,560 --> 00:58:12,440
+在……上会有一个侧向力
+There would be a sideways force on the...
+
+1086
+00:58:12,480 --> 00:58:16,267
+嗯，在半规管里，
+液体是跟着你一起转的。
+Well, in the semicircular canal,
+the liquid is going around with you.
+
+1087
+00:58:16,480 --> 00:58:17,480
+它在跟着转。
+It's going around.
+
+1088
+00:58:17,520 --> 00:58:19,440
+嗯，跟着你。跟着你。
+Well, with you. With you.
+
+1089
+00:58:19,480 --> 00:58:20,480
+现在它相对静止了。
+It's stationary now.
+
+1090
+00:58:20,520 --> 00:58:21,520
+哦，对。
+Oh, yeah.
+
+1091
+00:58:21,560 --> 00:58:26,440
+因为我往后仰着，而且朝外坐，
+你知道，我往后靠着。
+Since I was tilted back, and I was facing
+outward, you know, I was tilted back.
+
+1092
+00:58:26,480 --> 00:58:28,470
+那个力，总合力，
+The force, the total force,
+
+1093
+00:58:28,510 --> 00:58:34,440
+重力和离心力的合力
+正好沿着我的身体方向。
+the resultant force of gravity and the
+centrifugal force was along my body.
+
+1094
+00:58:34,480 --> 00:58:37,377
+所以我以为自己只是坐在那儿，
+感受着普通的重力。
+So I thought I was just sitting there,
+you know, with ordinary gravity.
+
+1095
+00:58:37,480 --> 00:58:38,480
+我明白了，对。
+I see, yeah.
+
+1096
+00:58:38,520 --> 00:58:40,440
+其实我知道自己在转，
+但我感觉……对，对。
+Actually, I knew I was spinning,
+but I felt. Yeah, yeah.
+
+1097
+00:58:40,480 --> 00:58:41,480
+你感觉挺正常的。
+You felt okay.
+
+1098
+00:58:41,520 --> 00:58:42,670
+然后当我往后动时，
+And then when I moved back,
+
+1099
+00:58:42,710 --> 00:58:43,710
+就产生了一个力，
+there was a force
+
+1100
+00:58:43,750 --> 00:58:47,039
+导致半规管里的液体往一侧倾斜，
+which caused the liquid of the
+semicircular canal to tilt to the side,
+
+1101
+00:58:47,806 --> 00:58:49,440
+这让我以为自己往一侧倾斜了。
+which made me think that
+I tilted to the side.
+
+1102
+00:58:49,480 --> 00:58:52,660
+而因为我相对于旋转木马是静止的，
+And since I was stationary
+with respect to the Marigold,
+
+1103
+00:58:52,700 --> 00:58:55,263
+我就以为是旋转木马往一侧倾斜了。
+I thought the Marigold
+is tilted to the side.
+
+1104
+00:58:55,783 --> 00:58:57,205
+我对此感到相当惊讶。
+And I was rather amazed at this.
+
+1105
+00:58:57,855 --> 00:59:00,440
+于是我把头往前倾，
+旋转木马又升起来并向另一侧倾斜。
+So I moved my head forward, Marigold
+is rising and tilted the other way.
+
+1106
+00:59:00,480 --> 00:59:02,440
+于是我把头移回原来的位置。
+So I moved my head back
+to the original position.
+
+1107
+00:59:02,480 --> 00:59:04,440
+它停在倾斜状态，因为我……
+因为你已经习惯了。
+It stayed and tilted because I
+got-- Because you got used to it.
+
+1108
+00:59:04,480 --> 00:59:05,480
+嗯，没错。
+Yeah, right.
+
+1109
+00:59:05,520 --> 00:59:09,440
+然后我决定走下旋转木马，
+睁开了眼睛。
+And then I decided I got off the
+Marigold around and opened my eyes.
+
+1110
+00:59:09,480 --> 00:59:12,440
+我正试着站在那儿——
+然后你就这样晃起来了，对吧。
+And I was trying to stand there and--
+And you're going like this, yeah.
+
+1111
+00:59:12,480 --> 00:59:16,181
+不不，我站在那儿，
+觉得全宇宙都在跟我作对，
+No, no, I was-- I stood there and
+the universe must be against me
+
+1112
+00:59:17,000 --> 00:59:18,440
+因为地面突然迎面扑来，
+直接拍在了我脸上。
+because the ground came
+up and hit me in the face.
+
+1113
+00:59:18,480 --> 00:59:19,480
+哈哈，是啊。
+Yeah, yeah.
+
+1114
+00:59:19,520 --> 00:59:20,520
+哦。
+Oh.
+
+1115
+00:59:20,560 --> 00:59:22,306
+他们就是这么干的。
+真摔倒了，是吗？
+That's the way they did.
+Really fell over, huh?
+
+1116
+00:59:23,119 --> 00:59:24,440
+是啊，我只是放下了……
+Yeah, I just put my .
+
+1117
+00:59:24,480 --> 00:59:25,754
+然后往下看，我当时没看懂
+为什么那一项等于零。
+And then this down and I didn't
+see why that term was zero.
+
+1118
+00:59:29,544 --> 00:59:31,440
+这个 m_i x_i。
+This m i x i.
+
+1119
+00:59:31,480 --> 00:59:32,480
+嗯。
+Yeah.
+
+1120
+00:59:32,616 --> 00:59:34,236
+那就是大写的 M 乘以 x。
+That's just capital M times x.
+
+1121
+00:59:36,338 --> 00:59:39,480
+而这一项，另一项，
+也是大写的 M 乘以 x。
+And this term, the other
+term, is capital M times x.
+
+1122
+00:59:43,876 --> 00:59:45,440
+这里的求和就是大写的 M 乘以 x。
+This sum here is capital M times x.
+
+1123
+00:59:45,480 --> 00:59:46,480
+嗯哼。
+Mm-hmm.
+
+1124
+00:59:47,579 --> 00:59:49,440
+另一个求和也是大写的 M 乘以 x。
+And the other sum is capital M times x.
+
+1125
+00:59:49,480 --> 00:59:51,076
+但它们是同一个 x 吗？
+But are there the same x?
+
+1126
+00:59:52,480 --> 00:59:53,480
+大写的 M 是总质量。
+Capital M is the total mass.
+
+1127
+00:59:53,520 --> 00:59:54,520
+哦，对。
+Oh, yeah.
+
+1128
+00:59:54,560 --> 00:59:56,440
+或者，说得更简单些，
+Or, more easily put,
+
+1129
+00:59:56,480 --> 01:00:00,570
+因为我是从重心、
+从那根轴开始测量距离的，
+since I measure a distance from the
+center of gravity, from that axis,
+
+1130
+01:00:00,610 --> 01:00:04,440
+这就是所有质点偏离重心的
+平均位置，
+this is the mean position of all the
+particles away from the center of gravity,
+
+1131
+01:00:04,480 --> 01:00:06,027
+它必然等于零。
+which has got to be zero.
+
+1132
+01:00:08,480 --> 01:00:11,440
+在下一行，你加上了一些 y——
+我只是——之前没写出来而已。
+In the next line, you added in some
+y's-- I just-- I hadn't written them.
+
+1133
+01:00:11,480 --> 01:00:14,440
+我只是补上了 y 对应的项。
+I just added the
+corresponding terms for y's.
+
+1134
+01:00:14,480 --> 01:00:15,480
+嗯。
+Yeah.
+
+1135
+01:00:15,520 --> 01:00:17,141
+哦，
+Oh,
+
+1136
+01:00:21,164 --> 01:00:23,480
+你要用这台机器。
+you want the machine.
+
+1137
+01:00:25,010 --> 01:00:26,277
+哦，
+Oh,
+
+1138
+01:00:27,389 --> 01:00:28,389
+你要用
+you want
+
+1139
+01:00:31,880 --> 01:00:34,120
+这台
+the
+
+1140
+01:00:34,160 --> 01:00:41,160
+机器。
+machine.
+

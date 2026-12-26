@@ -1,0 +1,3628 @@
+1
+00:00:00,000 --> 00:00:06,840
+ February 6, 1962, Lecture 26.
+
+2
+00:00:06,840 --> 00:00:13,260
+ February 6, 1962, Lecture 26.
+
+3
+00:00:13,260 --> 00:00:18,560
+ February 6, 1962, Lecture 26, Linear Systems.
+
+4
+00:00:18,560 --> 00:00:24,160
+ February 6, 1962, Lecture 26, Linear Systems.
+
+5
+00:00:24,160 --> 00:00:29,520
+ February 6, 1962, Lecture 26, Linear Systems.
+
+6
+00:00:30,000 --> 00:00:32,880
+ Linear systems, February--
+
+7
+00:00:41,760 --> 00:00:45,680
+ Before I start today's lecture, I want to show you something
+
+8
+00:00:45,680 --> 00:00:50,100
+ that one of your-- that Bob Levine made,
+
+9
+00:00:50,100 --> 00:00:54,740
+ to demonstrate that a rotating wheel, which at the same time
+
+10
+00:00:54,740 --> 00:00:58,680
+ is turning around an axis, that in such a wheel
+
+11
+00:00:58,680 --> 00:01:01,800
+ has an acceleration of the particles as they go around.
+
+12
+00:01:01,800 --> 00:01:04,200
+ So he'd make a wheel that you look down on,
+
+13
+00:01:04,200 --> 00:01:06,120
+ and the axis is horizontal.
+
+14
+00:01:06,120 --> 00:01:08,580
+ And the wheel carried a light, which
+
+15
+00:01:08,580 --> 00:01:12,400
+ was turned on while it was on the upper part of the curve.
+
+16
+00:01:12,400 --> 00:01:17,340
+ And he took a time exposure so that the light traces out a line.
+
+17
+00:01:17,340 --> 00:01:20,240
+ And since as the wheel is turning and the axis
+
+18
+00:01:20,240 --> 00:01:23,360
+ is precessing this way, the line is curved,
+
+19
+00:01:23,360 --> 00:01:27,200
+ as shown in the photograph which he made, which is the following.
+
+20
+00:01:27,200 --> 00:01:31,400
+ This is a photograph of the light on the wheel.
+
+21
+00:01:31,400 --> 00:01:34,620
+ The wheel axis is horizontal.
+
+22
+00:01:34,620 --> 00:01:38,160
+ And as the light is carried on the wheel, which is exactly--
+
+23
+00:01:38,160 --> 00:01:40,880
+ if the wheel weren't turning, you'd get a straight line.
+
+24
+00:01:40,880 --> 00:01:44,040
+ But because the wheel is-- axis is precessing,
+
+25
+00:01:44,040 --> 00:01:45,860
+ the particle has to go in a curve.
+
+26
+00:01:45,860 --> 00:01:50,980
+ And it's this curve, which means an acceleration
+
+27
+00:01:50,980 --> 00:01:53,040
+ that you have to push against in order
+
+28
+00:01:53,040 --> 00:01:54,540
+ to keep the wheel turning.
+
+29
+00:01:54,540 --> 00:01:56,240
+ So that's the origin of the precession.
+
+30
+00:01:58,920 --> 00:02:00,180
+ It's a nice demonstration.
+
+31
+00:02:00,180 --> 00:02:04,940
+ If I had had it before, I would have shown it to you.
+
+32
+00:02:04,940 --> 00:02:08,540
+ Today's lecture will be a relatively short one,
+
+33
+00:02:08,540 --> 00:02:10,820
+ maybe half the time.
+
+34
+00:02:10,820 --> 00:02:13,520
+ And then after that, I'll make, in the rest of the time,
+
+35
+00:02:13,520 --> 00:02:16,160
+ a little bit of a review of what we've talked about
+
+36
+00:02:16,160 --> 00:02:17,640
+ on oscillating systems.
+
+37
+00:02:22,360 --> 00:02:25,620
+ I would like now to talk about those aspects of the oscillating
+
+38
+00:02:25,620 --> 00:02:29,000
+ systems, which are somewhat more general than just
+
+39
+00:02:29,000 --> 00:02:31,780
+ the particular system in question.
+
+40
+00:02:31,780 --> 00:02:35,240
+ For our particular system, the differential equation
+
+41
+00:02:35,240 --> 00:02:39,640
+ that we have to solve is something like m times acceleration
+
+42
+00:02:39,640 --> 00:02:42,100
+ plus m gamma times the velocity plus kx is
+
+43
+00:02:42,100 --> 00:02:44,620
+ equal to something, the force.
+
+44
+00:02:44,620 --> 00:02:47,260
+ Now this particular combination of operations
+
+45
+00:02:47,260 --> 00:02:50,640
+ has an interesting property, that if you do everything,
+
+46
+00:02:50,640 --> 00:02:55,080
+ that is if you differentiate, you substitute x plus y in for x,
+
+47
+00:02:55,080 --> 00:03:00,980
+ then you get the sum of the same operations on x and on y.
+
+48
+00:03:00,980 --> 00:03:06,020
+ Or if you multiply by a, then you get just a times
+
+49
+00:03:06,020 --> 00:03:07,960
+ the same combination.
+
+50
+00:03:07,960 --> 00:03:10,720
+ You don't have to write it, it's easy to prove it.
+
+51
+00:03:10,720 --> 00:03:13,920
+ Just in a shorthand, so I write the following.
+
+52
+00:03:13,920 --> 00:03:16,300
+ Because I want to write this combination all the time
+
+53
+00:03:16,300 --> 00:03:19,720
+ and my hand gets tired writing all those letters down,
+
+54
+00:03:19,720 --> 00:03:23,980
+ if you don't mind, I'll use a little symbol, L on x,
+
+55
+00:03:23,980 --> 00:03:25,800
+ just a symbol to represent this.
+
+56
+00:03:25,800 --> 00:03:27,720
+ When you see this, it means all this junk
+
+57
+00:03:27,720 --> 00:03:32,400
+ with x substituted in here and all these derivatives.
+
+58
+00:03:32,400 --> 00:03:36,140
+ In that system of writing, this thing here
+
+59
+00:03:36,140 --> 00:03:38,300
+ would be written, just to show you what I mean.
+
+60
+00:03:38,300 --> 00:03:41,900
+ So when I write the thing, L on x and y.
+
+61
+00:03:41,900 --> 00:03:44,440
+ See, then all this says is that L on x and y
+
+62
+00:03:44,440 --> 00:03:46,620
+ is L on x plus L on y.
+
+63
+00:03:46,620 --> 00:03:48,020
+ I've underlined the L, so you don't
+
+64
+00:03:48,020 --> 00:03:50,300
+ think it's an ordinary function, L of x.
+
+65
+00:03:50,300 --> 00:03:50,800
+ It's nothing.
+
+66
+00:03:50,800 --> 00:03:51,900
+ It's just a shorthand.
+
+67
+00:03:51,900 --> 00:03:53,980
+ It's sometimes called an operator notation.
+
+68
+00:03:53,980 --> 00:03:55,600
+ But it doesn't make a difference to what you call it.
+
+69
+00:03:55,600 --> 00:03:56,820
+ That only frightens you.
+
+70
+00:03:56,820 --> 00:03:59,440
+ It's just a shorthand, so I don't have to write all that out.
+
+71
+00:03:59,440 --> 00:04:01,740
+ And I hope you understand, then, what this symbol means.
+
+72
+00:04:01,740 --> 00:04:05,200
+ It means this every time it appears.
+
+73
+00:04:05,200 --> 00:04:11,560
+ And the second deduction I have is that L of a x is A times L of x.
+
+74
+00:04:11,560 --> 00:04:13,720
+ Now, if you do something to differentiating
+
+75
+00:04:13,720 --> 00:04:16,440
+ and do other combinations on a more complicated problems,
+
+76
+00:04:16,440 --> 00:04:20,800
+ there may be more derivatives and more complex situation.
+
+77
+00:04:20,800 --> 00:04:23,820
+ But it can sometimes happen that in a new problem,
+
+78
+00:04:23,820 --> 00:04:27,020
+ let's say electrical problem, I'd have L's and R's and C's
+
+79
+00:04:27,020 --> 00:04:28,360
+ and all that on i.
+
+80
+00:04:28,360 --> 00:04:31,800
+ And I could also write symbolically L on i.
+
+81
+00:04:31,800 --> 00:04:33,320
+ Or in a more complicated problem,
+
+82
+00:04:33,320 --> 00:04:37,720
+ I could write whatever I have to write as L on something.
+
+83
+00:04:37,720 --> 00:04:40,300
+ The question of interest is whether these two equations
+
+84
+00:04:40,300 --> 00:04:44,860
+ are maintained or not in the more complicated problem.
+
+85
+00:04:44,860 --> 00:04:49,140
+ If they are, I call such a problem a linear problem.
+
+86
+00:04:49,140 --> 00:04:52,100
+ And I want to call your attention today
+
+87
+00:04:52,100 --> 00:04:54,820
+ to some of the special properties that exist
+
+88
+00:04:54,820 --> 00:04:56,580
+ because the system is linear.
+
+89
+00:04:56,580 --> 00:04:59,480
+ In other words, to appreciate the generality of some
+
+90
+00:04:59,480 --> 00:05:03,220
+ of the results that we have rather than the specific application
+
+91
+00:05:03,220 --> 00:05:05,920
+ to the simple, to the special equation,
+
+92
+00:05:05,920 --> 00:05:07,340
+ it turns out that some of the things
+
+93
+00:05:07,340 --> 00:05:10,520
+ that we've said are more general that any equation which
+
+94
+00:05:10,520 --> 00:05:13,340
+ has this property and this--
+
+95
+00:05:13,340 --> 00:05:15,060
+ actually, you'll see they're very closely related.
+
+96
+00:05:15,060 --> 00:05:17,480
+ Because if I put x plus x in here,
+
+97
+00:05:17,480 --> 00:05:20,160
+ I should have L of x and L of x, which is 2L of x.
+
+98
+00:05:20,160 --> 00:05:22,000
+ And that's a special case of that and so on.
+
+99
+00:05:22,000 --> 00:05:24,260
+ So this is undoubtedly connected with that.
+
+100
+00:05:24,260 --> 00:05:25,880
+ They have to go together.
+
+101
+00:05:25,880 --> 00:05:31,560
+ So this is called a linear equation when it has this property.
+
+102
+00:05:31,560 --> 00:05:33,100
+ Now, let me show you some of the properties
+
+103
+00:05:33,100 --> 00:05:34,640
+ of linear equations.
+
+104
+00:05:34,640 --> 00:05:36,960
+ Having illustrated them already with a specific equation,
+
+105
+00:05:36,960 --> 00:05:40,460
+ equation that we have here.
+
+106
+00:05:40,460 --> 00:05:43,680
+ The first property that's of interest is this.
+
+107
+00:05:43,680 --> 00:05:47,600
+ Suppose that we have to solve the equation for a transient,
+
+108
+00:05:47,600 --> 00:05:51,060
+ the free oscillation with no force.
+
+109
+00:05:51,060 --> 00:05:53,060
+ That is, we want to solve this equation.
+
+110
+00:05:53,060 --> 00:05:55,520
+ See, I don't have to write all the M, D, D, D, D, and so on out.
+
+111
+00:05:55,520 --> 00:05:57,180
+ I just put the L. And you know what I mean.
+
+112
+00:05:57,180 --> 00:05:59,180
+ It means all this junk equals 0.
+
+113
+00:05:59,180 --> 00:06:02,560
+ Suppose we have to solve that equation.
+
+114
+00:06:02,560 --> 00:06:05,280
+ Now, suppose that by some hook or crook,
+
+115
+00:06:05,280 --> 00:06:09,280
+ I have found a particular solution, which I'll call x1.
+
+116
+00:06:09,280 --> 00:06:12,780
+ That is, I have an x1, so that L of x1 equals 0.
+
+117
+00:06:12,780 --> 00:06:16,000
+ A special solution by hook or by crook I obtain.
+
+118
+00:06:16,000 --> 00:06:23,720
+ Now, I notice, therefore, that ax1 is also a solution of the same equation.
+
+119
+00:06:23,720 --> 00:06:28,640
+ In other words, I can multiply the solution that I had before, if it's a linear system,
+
+120
+00:06:28,640 --> 00:06:31,000
+ by any constant whatever, and I'll get a new solution.
+
+121
+00:06:31,000 --> 00:06:35,720
+ In other words, if I had a motion like this, then the motion twice as high is, again, a solution.
+
+122
+00:06:35,720 --> 00:06:37,720
+ Proof.
+
+123
+00:06:37,720 --> 00:06:47,600
+ If x equals this, then L of x is L A of x-- just a shorthand over there-- is A L of x.
+
+124
+00:06:47,600 --> 00:06:50,280
+ But this was 0 because it was a solution, so it's 0.
+
+125
+00:06:50,280 --> 00:06:52,320
+ That means this is also a solution.
+
+126
+00:06:52,320 --> 00:06:54,760
+ Oh, very good.
+
+127
+00:06:54,760 --> 00:06:58,520
+ So if you have any solution, you can always multiply it by a certain scale,
+
+128
+00:06:58,520 --> 00:07:00,440
+ and it'll again be a solution.
+
+129
+00:07:00,440 --> 00:07:06,120
+ Next, suppose that, again, by hook and by crook, not only have I found one solution, x1,
+
+130
+00:07:06,120 --> 00:07:08,720
+ but I've also found another solution, x2.
+
+131
+00:07:08,720 --> 00:07:12,840
+ You'll remember that when we substituted e to the i alpha t for finding the transients,
+
+132
+00:07:12,840 --> 00:07:14,800
+ we found two alphas.
+
+133
+00:07:14,800 --> 00:07:21,840
+ So in other words, we found two solutions, x1 and x2, two values of alpha in the trial solution.
+
+134
+00:07:21,840 --> 00:07:29,880
+ Now, let me show you that this combination x1 plus x2 is also a solution.
+
+135
+00:07:29,880 --> 00:07:34,960
+ In other words, if I put x equal x1 plus x2, this is just as good a solution--
+
+136
+00:07:34,960 --> 00:07:37,400
+ I mean, is this again a solution of the equation?
+
+137
+00:07:37,400 --> 00:07:41,520
+ Look, because this is equal to L of x1 plus L of x2,
+
+138
+00:07:41,520 --> 00:07:46,800
+ since the thing is linear by this linear property,
+
+139
+00:07:46,800 --> 00:07:51,720
+ and since L of x1 is equal to 0 because I suppose that x1 was one solution,
+
+140
+00:07:51,720 --> 00:07:56,200
+ and L of x2 is also equal to 0 because I supposed x2 was another solution,
+
+141
+00:07:56,200 --> 00:08:00,040
+ so you see that x1 plus x2 is also a solution.
+
+142
+00:08:00,040 --> 00:08:03,920
+ So in a linear system, if you have found the number of solutions,
+
+143
+00:08:03,920 --> 00:08:06,480
+ you can add them together.
+
+144
+00:08:06,480 --> 00:08:09,880
+ Combining these two ideas, of course, you see this--
+
+145
+00:08:09,880 --> 00:08:11,360
+ that if you have two special solutions,
+
+146
+00:08:11,360 --> 00:08:15,840
+ you can add six of one and two of the other.
+
+147
+00:08:15,840 --> 00:08:18,920
+ That is, you see, by argument, you can make this--
+
+148
+00:08:18,920 --> 00:08:22,240
+ that since x1 is a solution, so is ax1.
+
+149
+00:08:22,240 --> 00:08:25,600
+ And if x2 is a solution, so is bx2.
+
+150
+00:08:25,600 --> 00:08:30,040
+ And therefore, the sum of those two solutions, namely ax1 and bx2,
+
+151
+00:08:30,040 --> 00:08:32,680
+ is also a solution and so forth.
+
+152
+00:08:32,680 --> 00:08:36,000
+ If you happen to be able to find three solutions,
+
+153
+00:08:36,000 --> 00:08:38,640
+ then you'll find that any combination of the three solutions
+
+154
+00:08:38,640 --> 00:08:42,040
+ is, again, a solution and so on.
+
+155
+00:08:42,040 --> 00:08:44,360
+ It turns out that the number of solutions
+
+156
+00:08:44,360 --> 00:08:47,600
+ that we have obtained for this equation is only two.
+
+157
+00:08:47,600 --> 00:08:49,960
+ The number of solutions that you get, in general,
+
+158
+00:08:49,960 --> 00:08:52,720
+ depends upon what's called the number of degrees of freedom
+
+159
+00:08:52,720 --> 00:08:53,520
+ and so on.
+
+160
+00:08:53,520 --> 00:08:55,840
+ And we won't discuss it in detail now.
+
+161
+00:08:55,840 --> 00:08:58,880
+ But if it's a second-order differential equation like this,
+
+162
+00:08:58,880 --> 00:09:01,960
+ there are only two independent solutions.
+
+163
+00:09:01,960 --> 00:09:06,620
+ And we found both of them, so we have the most general solution.
+
+164
+00:09:06,620 --> 00:09:09,520
+ Now, let's go on to another proposition.
+
+165
+00:09:09,520 --> 00:09:13,420
+ This was the characteristic of the free system, namely,
+
+166
+00:09:13,420 --> 00:09:16,360
+ that if you have a series of special solutions
+
+167
+00:09:16,360 --> 00:09:19,580
+ of the free system, then any combination of them
+
+168
+00:09:19,580 --> 00:09:21,800
+ multiplying by constants and adding together
+
+169
+00:09:21,800 --> 00:09:23,180
+ is still a solution.
+
+170
+00:09:23,180 --> 00:09:25,360
+ If this motion is a solution and this motion
+
+171
+00:09:25,360 --> 00:09:28,040
+ is a solution, then this motion would be a solution.
+
+172
+00:09:30,880 --> 00:09:33,200
+ Now, take another problem.
+
+173
+00:09:33,200 --> 00:09:35,760
+ Now, this is the forced problem.
+
+174
+00:09:35,760 --> 00:09:39,720
+ Suppose that someone had a special force, a particular one,
+
+175
+00:09:39,720 --> 00:09:43,420
+ where you have to solve this equation.
+
+176
+00:09:43,420 --> 00:09:47,120
+ And suppose he had a special answer for it.
+
+177
+00:09:47,120 --> 00:09:50,000
+ And he calculated that a particular x does this.
+
+178
+00:09:50,000 --> 00:09:52,600
+ Let's say that's Joe's solution.
+
+179
+00:09:52,600 --> 00:09:57,220
+ That is, that's solved.
+
+180
+00:09:57,220 --> 00:09:58,120
+ Now, I suppose we--
+
+181
+00:09:58,120 --> 00:10:01,440
+ I want to show you can get another solution.
+
+182
+00:10:01,440 --> 00:10:04,060
+ Because suppose you took Joe's solution
+
+183
+00:10:04,060 --> 00:10:07,000
+ and added one of those that was a solution of the free equation
+
+184
+00:10:07,000 --> 00:10:08,720
+ over there.
+
+185
+00:10:08,720 --> 00:10:17,860
+ And you see by this thing that l of x Joe, or anybody, plus x1 is this.
+
+186
+00:10:17,860 --> 00:10:19,040
+ And this is the force.
+
+187
+00:10:19,040 --> 00:10:23,120
+ This is F because Joe's satisfies that.
+
+188
+00:10:23,120 --> 00:10:27,340
+ And this is 0 because I suppose that x1 is a solution.
+
+189
+00:10:27,340 --> 00:10:30,500
+ And therefore, of the free equation.
+
+190
+00:10:30,500 --> 00:10:32,020
+ Therefore, to the forced solution,
+
+191
+00:10:32,020 --> 00:10:34,900
+ you can add any free solution.
+
+192
+00:10:34,900 --> 00:10:36,800
+ That's something we didn't discuss at great length.
+
+193
+00:10:36,800 --> 00:10:39,940
+ But we said we were going to sometime talk about it.
+
+194
+00:10:39,940 --> 00:10:43,580
+ That when you have a force acting and you suddenly turn it on,
+
+195
+00:10:43,580 --> 00:10:47,060
+ you don't get the steady solution that we've solved for with the sine
+
+196
+00:10:47,060 --> 00:10:48,520
+ wave solution.
+
+197
+00:10:48,520 --> 00:10:51,460
+ But for a while, there's a transient which dies out.
+
+198
+00:10:51,460 --> 00:10:53,080
+ You remember in all of the cases we have,
+
+199
+00:10:53,080 --> 00:10:56,100
+ after a while, any solution that's
+
+200
+00:10:56,100 --> 00:10:58,400
+ transient of the free equation dies out.
+
+201
+00:10:58,400 --> 00:11:01,360
+ So if I wait long enough, the force solution doesn't die out.
+
+202
+00:11:01,360 --> 00:11:03,580
+ It's kept on being driven by the force.
+
+203
+00:11:03,580 --> 00:11:06,460
+ So if the force keeps up, the transient only
+
+204
+00:11:06,460 --> 00:11:08,260
+ lasts a little while and dies out.
+
+205
+00:11:08,260 --> 00:11:10,960
+ So ultimately, for long periods of time,
+
+206
+00:11:10,960 --> 00:11:12,460
+ Joe's solution is unique.
+
+207
+00:11:12,460 --> 00:11:13,840
+ And you can add anything you want,
+
+208
+00:11:13,840 --> 00:11:16,200
+ but those extra things die out after a while.
+
+209
+00:11:16,200 --> 00:11:17,500
+ But in the beginning, they're different
+
+210
+00:11:17,500 --> 00:11:19,260
+ for different circumstances, depending
+
+211
+00:11:19,260 --> 00:11:20,580
+ upon how the thing was started.
+
+212
+00:11:23,540 --> 00:11:26,800
+ Next is an interesting proposition.
+
+213
+00:11:26,800 --> 00:11:30,700
+ Suppose that there was a certain particular force, F1.
+
+214
+00:11:30,700 --> 00:11:33,140
+ Let's say an oscillation like this.
+
+215
+00:11:33,140 --> 00:11:35,600
+ And I've already solved that one OK.
+
+216
+00:11:35,600 --> 00:11:37,280
+ Let's say just the steady motion.
+
+217
+00:11:37,280 --> 00:11:39,980
+ It's too bad I'm using the X1 over there for something else.
+
+218
+00:11:39,980 --> 00:11:42,800
+ So let's say that the force is called Fa.
+
+219
+00:11:42,800 --> 00:11:45,920
+ And we've solved this forced motion, Xa.
+
+220
+00:11:45,920 --> 00:11:47,540
+ Let's forget about the transients.
+
+221
+00:11:47,540 --> 00:11:48,800
+ It doesn't make any difference.
+
+222
+00:11:48,800 --> 00:11:50,580
+ We can include them, too.
+
+223
+00:11:50,580 --> 00:11:54,600
+ And now some other force was acting.
+
+224
+00:11:54,600 --> 00:11:55,660
+ Let's say this force.
+
+225
+00:11:55,660 --> 00:11:59,820
+ And we solved that problem, a different force.
+
+226
+00:11:59,820 --> 00:12:02,280
+ And we solved that one, Xb.
+
+227
+00:12:02,280 --> 00:12:06,480
+ But somebody comes along and says, I've got a new problem.
+
+228
+00:12:06,480 --> 00:12:08,160
+ I have the following force.
+
+229
+00:12:08,160 --> 00:12:11,420
+ That's a mess, you say.
+
+230
+00:12:11,420 --> 00:12:12,280
+ I don't know how to solve that mess.
+
+231
+00:12:12,280 --> 00:12:20,740
+ However, it just happens to turn out, see, lucky, that this force is the sum of two sine waves.
+
+232
+00:12:20,740 --> 00:12:21,740
+ And I can do sine waves.
+
+233
+00:12:21,740 --> 00:12:21,740
+ Good.
+
+234
+00:12:21,740 --> 00:12:26,740
+ That is, it just so happens that this force is Fa plus Fb.
+
+235
+00:12:26,740 --> 00:12:34,200
+ And that was the problem, to solve the problem with a force which is the sum of two simple forces, sine wave forces.
+
+236
+00:12:34,200 --> 00:12:35,580
+ Can we do it?
+
+237
+00:12:35,580 --> 00:12:37,200
+ Of course we can do it.
+
+238
+00:12:37,200 --> 00:12:45,140
+ Because this solution is the sum of the two solutions, the most remarkable circumstance indeed.
+
+239
+00:12:45,140 --> 00:12:50,740
+ Because if you do this to here and use this proposition, you'll see that that's true.
+
+240
+00:12:50,740 --> 00:12:56,400
+ Now that's what's called the principle of superposition for linear systems and is very important.
+
+241
+00:12:56,400 --> 00:12:57,400
+ It means the following.
+
+242
+00:12:57,400 --> 00:13:05,200
+ If you have a force which can be resolved in any convenient manner into a sum of separate pieces,
+
+243
+00:13:05,200 --> 00:13:13,200
+ each of which is simple for you for some reason, it's simple in the sense that for each special piece into which you've divided the force,
+
+244
+00:13:13,200 --> 00:13:18,660
+ you can solve the equation, then the answer is available now.
+
+245
+00:13:18,660 --> 00:13:24,860
+ Because for each piece you solve the equation and add the pieces back together again in the same proportion,
+
+246
+00:13:24,860 --> 00:13:28,860
+ in the same manner as the force has been distributed or divided into pieces, huh?
+
+247
+00:13:28,860 --> 00:13:37,860
+ In other words, let me give another example of the principle of superposition.
+
+248
+00:13:37,860 --> 00:13:42,920
+ We already said that it was one of the great facts of the laws of electricity,
+
+249
+00:13:42,920 --> 00:13:48,860
+ that if this is a distribution of charges, Q1, QA is some charges.
+
+250
+00:13:48,860 --> 00:13:52,160
+ And over here we calculated the electric field.
+
+251
+00:13:52,160 --> 00:13:56,400
+ That would be the electric field belonging to the charges A.
+
+252
+00:13:56,400 --> 00:14:01,040
+ If, on the other hand, I had another problem, that's problem one.
+
+253
+00:14:01,040 --> 00:14:02,040
+ Now I have another problem.
+
+254
+00:14:02,040 --> 00:14:06,360
+ Here's charges QA and there's another bunch of charges here, QB.
+
+255
+00:14:06,360 --> 00:14:08,300
+ No, that's going too far.
+
+256
+00:14:08,300 --> 00:14:11,800
+ There's another-- there's a distribution of charges here, QB.
+
+257
+00:14:11,800 --> 00:14:15,160
+ And I calculate the field in the corresponding place.
+
+258
+00:14:15,160 --> 00:14:18,340
+ And I can solve that one, too, and I call that field EB.
+
+259
+00:14:18,340 --> 00:14:21,060
+ Then the situation is this.
+
+260
+00:14:21,060 --> 00:14:27,460
+ If both charges are there at the same time, then the field over here is the sum.
+
+261
+00:14:27,460 --> 00:14:32,660
+ A is the sum of the field due to one set plus the field due to the other.
+
+262
+00:14:32,660 --> 00:14:36,820
+ In other words, if you know the solution of the field due to a single charge,
+
+263
+00:14:36,820 --> 00:14:40,700
+ then the field due to many charges is merely the sum of the fields due to each charge.
+
+264
+00:14:40,700 --> 00:14:50,840
+ This is exactly analogous to the proposition here, that if you know the result from a given force
+
+265
+00:14:50,840 --> 00:14:56,000
+ and for another force, then if the force is considered as the sum of them, then the response
+
+266
+00:14:56,000 --> 00:14:58,100
+ is the sum.
+
+267
+00:14:58,100 --> 00:15:03,300
+ The reason why this is true in electricity is because the great laws of electricity, the
+
+268
+00:15:03,300 --> 00:15:07,960
+ Maxwell's equation, which determines the electric field, turn out to be differential equations
+
+269
+00:15:07,960 --> 00:15:10,860
+ which are linear, which have this property.
+
+270
+00:15:10,860 --> 00:15:15,340
+ What corresponds to the force is the charge generating the electric field, and the equation
+
+271
+00:15:15,340 --> 00:15:19,340
+ to find the electric field in terms of the charge is linear.
+
+272
+00:15:19,340 --> 00:15:24,060
+ And there's an example of the thing.
+
+273
+00:15:24,060 --> 00:15:29,060
+ To give another interesting example of this proposition, I would like to explain how it is
+
+274
+00:15:29,060 --> 00:15:35,020
+ possible to tune into a particular radio station at the same time that all the other stations
+
+275
+00:15:35,020 --> 00:15:38,580
+ are broadcasting.
+
+276
+00:15:38,580 --> 00:15:45,420
+ The radio station transmits, fundamentally, a very high frequency oscillating electric field,
+
+277
+00:15:45,420 --> 00:15:46,660
+ which acts on the antenna.
+
+278
+00:15:46,660 --> 00:15:50,500
+ It's true that the field slowly swells and so forth.
+
+279
+00:15:50,500 --> 00:15:53,940
+ That carries a signal of the voice, but that's very slow, and we're not going to worry about
+
+280
+00:15:53,940 --> 00:15:54,940
+ that.
+
+281
+00:15:54,940 --> 00:15:58,600
+ But the high frequency, when it says, "This station is broadcasting at a frequency of seven
+
+282
+00:15:58,600 --> 00:16:03,540
+ hundred and eighty kilo cycles, at seven hundred and eighty thousand oscillations per second."
+
+283
+00:16:03,540 --> 00:16:09,040
+ That means that out of the antenna is this electric field is coming out, and it drives in our
+
+284
+00:16:09,040 --> 00:16:15,160
+ antenna, the electrons up and down in that way, at that frequency, I mean.
+
+285
+00:16:15,160 --> 00:16:21,560
+ Now, at the same time, we have another radio station in the same town, which is radiating at
+
+286
+00:16:21,560 --> 00:16:26,220
+ a different frequency, five hundred and fifty kilo cycles or something.
+
+287
+00:16:26,220 --> 00:16:30,160
+ So many electrons in here are also being driven by that.
+
+288
+00:16:30,160 --> 00:16:34,620
+ Now, the question is, how is it that we can separate the noise signals that are coming from
+
+289
+00:16:34,620 --> 00:16:40,840
+ the one radio at seven hundred and eighty kilo cycles from the radio at five hundred and fifty
+
+290
+00:16:40,840 --> 00:16:42,160
+ kilo cycles, the transmitters?
+
+291
+00:16:42,160 --> 00:16:46,100
+ We don't hear both of them at the same time.
+
+292
+00:16:46,100 --> 00:16:52,600
+ By the principle of superposition, the response of the electric circuit in the radio, which is a linear--
+
+293
+00:16:52,600 --> 00:16:56,000
+ the first part of it, anyway, is a linear circuit.
+
+294
+00:16:56,000 --> 00:17:02,440
+ The forces that are acting due to the electric field are, for two stations, F_A plus F_B.
+
+295
+00:17:02,440 --> 00:17:06,580
+ And the response, therefore, of the electric circuit is X_A plus X_B.
+
+296
+00:17:06,580 --> 00:17:08,940
+ That, therefore, looks as if we'll never disentangle them.
+
+297
+00:17:08,940 --> 00:17:15,880
+ In fact, the very proposition of the superposition seems to insist that we can't avoid having both of them in our system-- in the system.
+
+298
+00:17:15,880 --> 00:17:28,820
+ But you remember that for a resonant circuit, the response curve, the amount of X per unit force-- if I may be so.
+
+299
+00:17:28,820 --> 00:17:29,700
+ It's a complex number.
+
+300
+00:17:29,700 --> 00:17:30,700
+ I take the real part and so on.
+
+301
+00:17:30,700 --> 00:17:32,420
+ But the idea is this.
+
+302
+00:17:32,420 --> 00:17:39,100
+ As a function of the frequency of the force, looked like this.
+
+303
+00:17:39,100 --> 00:17:44,080
+ And if it was a very high Q circuit, it was a very sharp maximum.
+
+304
+00:17:44,080 --> 00:17:50,040
+ Now, suppose that the two forces, the two frequencies that are generated--
+
+305
+00:17:50,040 --> 00:17:56,880
+ the F_A and the F_B appear as follows-- that this is F_A and that this is F_B.
+
+306
+00:17:56,880 --> 00:18:00,380
+ Whereas the two stations may be comparable in strength--
+
+307
+00:18:00,380 --> 00:18:05,360
+ that is, whereas the two forces might be of the same magnitude--
+
+308
+00:18:05,360 --> 00:18:08,660
+ the response that we get is the sum of X_A and X_B.
+
+309
+00:18:08,660 --> 00:18:12,800
+ But look, X_A is tremendous.
+
+310
+00:18:12,800 --> 00:18:15,360
+ X_B is small.
+
+311
+00:18:15,360 --> 00:18:18,200
+ So in spite of the fact that the two signals are equal strength,
+
+312
+00:18:18,200 --> 00:18:22,780
+ the moment they go through a sharp resonant circuit tuned for F_A--
+
+313
+00:18:22,780 --> 00:18:28,280
+ in other words, so adjusted that the frequency characteristic of the oscillator
+
+314
+00:18:28,280 --> 00:18:31,940
+ is the same as the frequency of the transmission of the station--
+
+315
+00:18:31,940 --> 00:18:36,260
+ then the response to the part of the station is much greater than the other.
+
+316
+00:18:36,260 --> 00:18:41,260
+ In other words, when we solve this equation, we get a big X_A for a unit size force here,
+
+317
+00:18:41,260 --> 00:18:45,540
+ and the small X_B for a unit size force there-- only because the frequency
+
+318
+00:18:45,540 --> 00:18:48,440
+ is different and the resonance is sharp.
+
+319
+00:18:48,440 --> 00:18:52,180
+ And therefore, the complete solution, which is both acting,
+
+320
+00:18:52,180 --> 00:18:56,120
+ is the sum of these two, but the X_B is infinitesimally relative to the X_A.
+
+321
+00:18:56,120 --> 00:18:58,620
+ And you can only pick up-- you only go from there on.
+
+322
+00:18:58,620 --> 00:19:01,260
+ You've selected the station that you want.
+
+323
+00:19:01,260 --> 00:19:02,160
+ Now, what about tuning?
+
+324
+00:19:02,160 --> 00:19:04,400
+ How do you tune it?
+
+325
+00:19:04,400 --> 00:19:09,740
+ You change omega 0, for instance, by changing the L or the C of the circuit,
+
+326
+00:19:09,740 --> 00:19:14,140
+ because the frequency of the circuit has got to do with a combination of L and C.
+
+327
+00:19:14,140 --> 00:19:18,840
+ In particular, most radios are built that you change the capacitance.
+
+328
+00:19:18,840 --> 00:19:21,440
+ There's a bunch of plates that move into each other.
+
+329
+00:19:21,440 --> 00:19:24,480
+ When you turn the knob, you've seen it on the inside, no doubt at all.
+
+330
+00:19:24,480 --> 00:19:27,120
+ And that thing changes the natural frequency.
+
+331
+00:19:27,120 --> 00:19:31,600
+ So when I retune my radio, I can make a new setting of the dials
+
+332
+00:19:31,600 --> 00:19:37,920
+ so that the natural frequency of the circuit is shifted, say, to here.
+
+333
+00:19:37,920 --> 00:19:41,020
+ And to those circumstances, I hear neither one station or the other.
+
+334
+00:19:41,020 --> 00:19:44,620
+ And I get silence, hoping that there's no other station in between.
+
+335
+00:19:44,620 --> 00:19:48,160
+ But as I keep on changing the capacity until the resonant curve is here,
+
+336
+00:19:48,160 --> 00:19:50,000
+ then, of course, I hear the other station.
+
+337
+00:19:50,000 --> 00:19:53,200
+ And so as you turn the knob, it goes one noise,
+
+338
+00:19:53,200 --> 00:19:56,580
+ and then you can turn it to another, and so on.
+
+339
+00:19:56,580 --> 00:19:57,500
+ And that's how it works.
+
+340
+00:19:57,500 --> 00:19:59,300
+ It's, again, the principle of superposition.
+
+341
+00:20:02,640 --> 00:20:05,720
+ We can't go very much further because of the--
+
+342
+00:20:05,720 --> 00:20:07,220
+ in this, we're almost finished.
+
+343
+00:20:07,220 --> 00:20:11,000
+ But I would like to say, what happens in the world
+
+344
+00:20:11,000 --> 00:20:13,060
+ in your future, if you don't mind?
+
+345
+00:20:13,060 --> 00:20:18,400
+ What goes on if you kept on analyzing these things?
+
+346
+00:20:18,400 --> 00:20:20,560
+ This is what would happen.
+
+347
+00:20:20,560 --> 00:20:22,760
+ There would be fundamentally two ways
+
+348
+00:20:22,760 --> 00:20:25,440
+ of solving the general problem.
+
+349
+00:20:25,440 --> 00:20:26,440
+ Well, there's many ways.
+
+350
+00:20:26,440 --> 00:20:29,400
+ But the main central way in which we'll solve--
+
+351
+00:20:29,400 --> 00:20:32,740
+ first of all, first--
+
+352
+00:20:32,740 --> 00:20:36,980
+ yes, the first thing is that if you want to solve a problem that
+
+353
+00:20:36,980 --> 00:20:39,980
+ because of this mathematical form, that's a linear problem
+
+354
+00:20:39,980 --> 00:20:44,980
+ with a given force and the force is quite complicated,
+
+355
+00:20:44,980 --> 00:20:50,160
+ then there are two general ways that you can solve it.
+
+356
+00:20:50,160 --> 00:20:51,420
+ One is this.
+
+357
+00:20:51,420 --> 00:20:55,000
+ Suppose that you can solve it for certain known special forces.
+
+358
+00:20:55,000 --> 00:20:58,200
+ Example-- for our example, those special forces
+
+359
+00:20:58,200 --> 00:21:00,040
+ are sine waves of different frequencies.
+
+360
+00:21:00,040 --> 00:21:01,900
+ Then there's child's play to solve it.
+
+361
+00:21:01,900 --> 00:21:04,900
+ So we have the so-called child's play cases.
+
+362
+00:21:04,900 --> 00:21:09,200
+ Now the question is whether this crazy force can be represented
+
+363
+00:21:09,200 --> 00:21:12,380
+ as the sum of two child's play forces.
+
+364
+00:21:12,380 --> 00:21:16,020
+ Well, obviously no like now.
+
+365
+00:21:16,020 --> 00:21:18,020
+ But look, this was a fairly complicated curve.
+
+366
+00:21:18,020 --> 00:21:20,680
+ And maybe I could get a little more complicated if I add a little more--
+
+367
+00:21:20,680 --> 00:21:23,140
+ I mean more sine wave of this kind.
+
+368
+00:21:23,140 --> 00:21:26,680
+ And if I add that onto this, I get a still more complicated curve.
+
+369
+00:21:26,680 --> 00:21:32,160
+ So it's not unreasonable that it's possible to obtain very complicated curves.
+
+370
+00:21:32,160 --> 00:21:37,360
+ In fact, almost every curve can be, in fact, obtained by adding infinite numbers
+
+371
+00:21:37,360 --> 00:21:41,800
+ of different sine waves with different wavelength or frequencies,
+
+372
+00:21:41,800 --> 00:21:44,580
+ each one of which we know the answer for.
+
+373
+00:21:44,580 --> 00:21:49,620
+ And we just have to know how much of each sine wave to put into this to make this.
+
+374
+00:21:49,620 --> 00:21:53,820
+ And then our answer x is the corresponding sum of the sine waves,
+
+375
+00:21:53,820 --> 00:21:58,960
+ each multiplied by its effective ratio for x to f.
+
+376
+00:21:58,960 --> 00:22:03,500
+ That method of solution is called the method of Fourier transforms,
+
+377
+00:22:03,500 --> 00:22:05,540
+ or Fourier analysis.
+
+378
+00:22:05,540 --> 00:22:07,460
+ I just tell you this, not that you're going to do it,
+
+379
+00:22:07,460 --> 00:22:10,500
+ but just so you understand, I did.
+
+380
+00:22:10,500 --> 00:22:15,340
+ Now there's another way that it can be solved, which is very interesting.
+
+381
+00:22:15,340 --> 00:22:19,280
+ There's a very special force that's sometimes useful to solve.
+
+382
+00:22:19,280 --> 00:22:22,320
+ Suppose that by some tremendous mental effort,
+
+383
+00:22:22,320 --> 00:22:26,520
+ it was possible to solve this problem for a very special force,
+
+384
+00:22:26,520 --> 00:22:27,620
+ namely an impulse.
+
+385
+00:22:27,620 --> 00:22:28,820
+ It went up and it went down.
+
+386
+00:22:28,820 --> 00:22:29,760
+ Boom, it's all over.
+
+387
+00:22:29,760 --> 00:22:31,780
+ Very narrow, very sharp.
+
+388
+00:22:31,780 --> 00:22:33,220
+ Bang.
+
+389
+00:22:33,220 --> 00:22:37,120
+ We did, in fact, solve one of our transient problems for impulse.
+
+390
+00:22:37,120 --> 00:22:40,720
+ And suppose that the response x for the impulse
+
+391
+00:22:40,720 --> 00:22:44,700
+ is some damp oscillation or so.
+
+392
+00:22:44,700 --> 00:22:46,960
+ Now what about for some other force?
+
+393
+00:22:46,960 --> 00:22:49,560
+ Suppose, for instance, a force that were turned on for a while
+
+394
+00:22:49,560 --> 00:22:52,000
+ and then turned off, or any other force.
+
+395
+00:22:52,000 --> 00:22:57,180
+ Note, this force can be considered as someone hitting it perpetually
+
+396
+00:22:57,180 --> 00:22:58,140
+ with a hammer.
+
+397
+00:22:58,140 --> 00:23:00,900
+ It's like no force, and then all of a sudden a steady force
+
+398
+00:23:00,900 --> 00:23:04,180
+ means impulse, impulse, impulse, impulse, impulse, and then stop.
+
+399
+00:23:04,180 --> 00:23:07,840
+ In other words, by imagining this to be a series of impulses
+
+400
+00:23:07,840 --> 00:23:12,680
+ very close together, all added together,
+
+401
+00:23:12,680 --> 00:23:15,220
+ this force can be represented as an impulse, and another one later,
+
+402
+00:23:15,220 --> 00:23:18,220
+ and another one later, and another one later.
+
+403
+00:23:18,220 --> 00:23:20,520
+ Now we know the result for an impulse.
+
+404
+00:23:20,520 --> 00:23:24,140
+ So the result for the whole series of impulses
+
+405
+00:23:24,140 --> 00:23:25,200
+ will be the following.
+
+406
+00:23:25,200 --> 00:23:28,100
+ It'll be the curve for the first impulse,
+
+407
+00:23:28,100 --> 00:23:33,640
+ and then you add to that the curve for the second impulse,
+
+408
+00:23:33,640 --> 00:23:38,120
+ and you add to that the curve for the third impulse, and so on.
+
+409
+00:23:38,120 --> 00:23:40,620
+ And you can represent mathematically the complete solution
+
+410
+00:23:40,620 --> 00:23:42,620
+ for arbitrary function.
+
+411
+00:23:42,620 --> 00:23:46,060
+ If you want it to be going up like this,
+
+412
+00:23:46,060 --> 00:23:47,980
+ then you make the impulses small at the beginning.
+
+413
+00:23:47,980 --> 00:23:48,620
+ And that's easy.
+
+414
+00:23:48,620 --> 00:23:51,680
+ You just multiply the solutions by a, you know.
+
+415
+00:23:51,680 --> 00:23:55,180
+ So you can add the impulse-- if you knew the answer to an impulse,
+
+416
+00:23:55,180 --> 00:23:57,180
+ you can get the answer to any other force
+
+417
+00:23:57,180 --> 00:23:59,620
+ by simply integrating.
+
+418
+00:23:59,620 --> 00:24:04,560
+ This method is called the Green's Function Method.
+
+419
+00:24:04,560 --> 00:24:07,560
+ This thing, a Green's Function,
+
+420
+00:24:07,560 --> 00:24:10,620
+ is that response to an impulse.
+
+421
+00:24:10,620 --> 00:24:12,220
+ And the method of analyzing any force
+
+422
+00:24:12,220 --> 00:24:14,100
+ by putting together the responses of impulses
+
+423
+00:24:14,100 --> 00:24:17,920
+ is called the Green's Function Method.
+
+424
+00:24:17,920 --> 00:24:20,500
+ The physical principles involved in both of these schemes
+
+425
+00:24:20,500 --> 00:24:23,720
+ are so simple, involving just the linear equation,
+
+426
+00:24:23,720 --> 00:24:25,980
+ that you can understand them readily.
+
+427
+00:24:25,980 --> 00:24:27,440
+ But the mathematical problems that
+
+428
+00:24:27,440 --> 00:24:29,720
+ get involved after a while, the complicated integrations,
+
+429
+00:24:29,720 --> 00:24:32,100
+ and so on, are probably a little too stiff for you
+
+430
+00:24:32,100 --> 00:24:33,380
+ to do right now.
+
+431
+00:24:33,380 --> 00:24:35,620
+ So we'll have some day to return to this
+
+432
+00:24:35,620 --> 00:24:37,940
+ when you know how to do mathematics,
+
+433
+00:24:37,940 --> 00:24:39,620
+ have more practice in the mathematics.
+
+434
+00:24:39,620 --> 00:24:44,180
+ But the idea is very simple indeed.
+
+435
+00:24:44,180 --> 00:24:46,940
+ Finally, I'd like to make some remarks
+
+436
+00:24:46,940 --> 00:24:49,840
+ about why the linear systems are so important.
+
+437
+00:24:49,840 --> 00:24:53,280
+ Answer, because you can solve them first.
+
+438
+00:24:53,280 --> 00:24:56,280
+ So most of the time we spend solving linear problems.
+
+439
+00:24:56,280 --> 00:24:58,760
+ Second, it turns out that--
+
+440
+00:24:58,760 --> 00:25:00,520
+ and this is more important--
+
+441
+00:25:00,520 --> 00:25:05,740
+ that the fundamental laws of physics are often linear.
+
+442
+00:25:05,740 --> 00:25:07,640
+ The Maxwell equations, for example,
+
+443
+00:25:07,640 --> 00:25:09,560
+ the laws of electricity are linear.
+
+444
+00:25:09,560 --> 00:25:11,860
+ The great laws of quantum mechanics turn out,
+
+445
+00:25:11,860 --> 00:25:14,120
+ as far as we know, to be linear equations.
+
+446
+00:25:14,120 --> 00:25:15,740
+ And that's why I spend so much time.
+
+447
+00:25:15,740 --> 00:25:18,320
+ Because if you understand the linear equations,
+
+448
+00:25:18,320 --> 00:25:22,640
+ you're ready in the principles to understand a lot of things.
+
+449
+00:25:22,640 --> 00:25:26,840
+ Another situation where things are linear is this.
+
+450
+00:25:26,840 --> 00:25:31,380
+ When displacements are small, almost many functions
+
+451
+00:25:31,380 --> 00:25:33,500
+ can be approximated linearly.
+
+452
+00:25:33,500 --> 00:25:38,060
+ For example, if you have a pendulum, the correct equation is the second derivative
+
+453
+00:25:38,060 --> 00:25:43,180
+ of theta, the angle, with respect to t as some constant or other which will take to be 1, say,
+
+454
+00:25:43,180 --> 00:25:44,340
+ times the sine of theta.
+
+455
+00:25:44,340 --> 00:25:46,520
+ That's the correct equation.
+
+456
+00:25:46,520 --> 00:25:50,840
+ That equation can be solved, it turns out, by elliptic functions.
+
+457
+00:25:50,840 --> 00:25:58,400
+ But the easiest way to solve it is numerically, as the way shown in the lecture on Newton's laws of motion,
+
+458
+00:25:58,400 --> 00:26:01,400
+ in which we, in fact, solved an ordinary linear equation that way.
+
+459
+00:26:01,400 --> 00:26:08,580
+ But a non-linear one can't be solved ordinarily any other way than arithmetically usually.
+
+460
+00:26:08,580 --> 00:26:14,840
+ But for small theta, the sine is practically the angle and we have a linear equation.
+
+461
+00:26:14,840 --> 00:26:18,740
+ And it turns out that there are many circumstances where small effects
+
+462
+00:26:18,740 --> 00:26:19,880
+ are still linear.
+
+463
+00:26:19,880 --> 00:26:21,280
+ For instance, the spring.
+
+464
+00:26:21,280 --> 00:26:24,400
+ If I pull a little bit, the force is proportional to the distance.
+
+465
+00:26:24,400 --> 00:26:26,040
+ If I pull a lot, I break the spring.
+
+466
+00:26:26,040 --> 00:26:30,740
+ The force is completely a different function of the distance.
+
+467
+00:26:30,740 --> 00:26:34,280
+ And so it turns out that small displacements from equilibrium
+
+468
+00:26:34,280 --> 00:26:35,960
+ often produce linear equations.
+
+469
+00:26:35,960 --> 00:26:38,720
+ And therefore, again, the linear equations are important.
+
+470
+00:26:38,720 --> 00:26:41,360
+ In fact, so important I can't exaggerate--
+
+471
+00:26:41,360 --> 00:26:42,900
+ I can always exaggerate it.
+
+472
+00:26:42,900 --> 00:26:46,440
+ I think perhaps 50% of the time, you're
+
+473
+00:26:46,440 --> 00:26:50,880
+ solving linear equations in the physics and in engineering.
+
+474
+00:26:50,880 --> 00:26:53,900
+ As a matter of fact, I might--
+
+475
+00:26:53,900 --> 00:26:56,460
+ I guess you could say the difference between a physicist
+
+476
+00:26:56,460 --> 00:27:00,140
+ and an electrical engineer is not the difference in anything
+
+477
+00:27:00,140 --> 00:27:02,640
+ that he knows except one fact.
+
+478
+00:27:02,640 --> 00:27:04,440
+ Not the mathematical knowledge or anything else.
+
+479
+00:27:04,440 --> 00:27:06,320
+ Just one extra fact that the physicist knows.
+
+480
+00:27:06,320 --> 00:27:09,720
+ And that is that electrical systems are not
+
+481
+00:27:09,720 --> 00:27:12,060
+ the only linear systems in the world.
+
+482
+00:27:12,060 --> 00:27:14,600
+ But all you've got, the same equations,
+
+483
+00:27:14,600 --> 00:27:17,900
+ the same problems exactly in electrical engineering
+
+484
+00:27:17,900 --> 00:27:19,600
+ as you have in all the rest of physics.
+
+485
+00:27:19,600 --> 00:27:22,040
+ And the only difference between a physicist and electrical engineer
+
+486
+00:27:22,040 --> 00:27:25,240
+ is that the physicist knows that the same equation applied
+
+487
+00:27:25,240 --> 00:27:26,320
+ to another circumstance.
+
+488
+00:27:26,320 --> 00:27:28,600
+ And so he gets in on it, you see?
+
+489
+00:27:28,600 --> 00:27:30,600
+ And the electrical engineer always looks puzzled.
+
+490
+00:27:30,600 --> 00:27:31,140
+ Well, that's so simple.
+
+491
+00:27:31,140 --> 00:27:32,140
+ Why did they hire a physicist?
+
+492
+00:27:32,140 --> 00:27:33,140
+ I know that.
+
+493
+00:27:33,140 --> 00:27:36,440
+ But it wasn't an electrical circuit.
+
+494
+00:27:36,440 --> 00:27:39,880
+ Well, that's the end of our lectures on the linear systems.
+
+495
+00:27:39,880 --> 00:27:43,140
+ And now I start a review of the things that we've been talking about.
+
+496
+00:27:43,140 --> 00:27:53,600
+ First of all about these oscillators, it's very easy for the physics to get obscured by the mathematics.
+
+497
+00:27:53,600 --> 00:27:55,680
+ The physics is very simple.
+
+498
+00:27:55,680 --> 00:27:59,020
+ And if you forget the mathematics for a minute, you'll see that you can understand
+
+499
+00:27:59,020 --> 00:28:03,440
+ almost everything that happens in an oscillating system.
+
+500
+00:28:03,440 --> 00:28:08,640
+ First, if we have only the spring and the weight, why it oscillates?
+
+501
+00:28:08,640 --> 00:28:11,760
+ Everybody appreciates it's a consequence of inertia.
+
+502
+00:28:11,760 --> 00:28:14,680
+ And you pull the thing down, then the force pulls it up.
+
+503
+00:28:14,680 --> 00:28:21,680
+ And as it passes zero, which is the place it likes to be, it can't stop because if it can't
+
+504
+00:28:21,680 --> 00:28:23,820
+ suddenly stop, that's the kind of inertia.
+
+505
+00:28:23,820 --> 00:28:27,160
+ So it keeps-- kind of its velocity keeps on going, swings on the other side, and back
+
+506
+00:28:27,160 --> 00:28:28,320
+ and forth.
+
+507
+00:28:28,320 --> 00:28:32,600
+ And so if there were no friction, we would expect that oscillatory motion, and indeed we
+
+508
+00:28:32,600 --> 00:28:35,100
+ get one.
+
+509
+00:28:35,100 --> 00:28:43,840
+ But if there is a little bit of friction, then on the return cycle, it won't come back quite
+
+510
+00:28:43,840 --> 00:28:47,440
+ as high as it went the first time.
+
+511
+00:28:47,440 --> 00:28:51,280
+ Now, what happens the next time?
+
+512
+00:28:51,280 --> 00:28:54,280
+ That depends on the friction.
+
+513
+00:28:54,280 --> 00:29:01,320
+ Suppose that we could concoct a kind of friction that was in the same proportion to the other
+
+514
+00:29:01,320 --> 00:29:08,840
+ forces of inertia and spring when the size of oscillation got lower.
+
+515
+00:29:08,840 --> 00:29:13,000
+ In other words, for small oscillations, the friction should be weaker than for big oscillations.
+
+516
+00:29:13,000 --> 00:29:14,440
+ That's hard.
+
+517
+00:29:14,440 --> 00:29:16,600
+ Ordinary friction doesn't have this property.
+
+518
+00:29:16,600 --> 00:29:22,200
+ So a special kind of friction must be very carefully invented for the very purpose of doing this.
+
+519
+00:29:22,200 --> 00:29:27,800
+ And friction which is proportional directly to the velocity, so that for the big oscillations,
+
+520
+00:29:27,800 --> 00:29:29,640
+ it's stronger, and for the small oscillations, weaker.
+
+521
+00:29:29,640 --> 00:29:37,320
+ Now, if we happen to have that kind of friction, then in the next cycle, it's in the same condition
+
+522
+00:29:37,320 --> 00:29:41,080
+ as it was at the beginning, only a little bit smaller, and everything is in proportion.
+
+523
+00:29:41,080 --> 00:29:43,080
+ All the forces are in the same proportion.
+
+524
+00:29:43,080 --> 00:29:48,520
+ The spring proportion is reduced, and the inertial effects are lower because all the accelerations,
+
+525
+00:29:48,520 --> 00:29:49,960
+ everything's weaker in the oscillation.
+
+526
+00:29:49,960 --> 00:29:52,520
+ And the friction, too, by careful design.
+
+527
+00:29:52,520 --> 00:29:53,520
+ It takes some careful design.
+
+528
+00:29:53,520 --> 00:29:57,520
+ You've got to make a pot with oil with tiny holes and make it move just right to get it.
+
+529
+00:29:57,520 --> 00:30:02,560
+ So when you finally get that kind of friction, you'll see that the next oscillation has this property.
+
+530
+00:30:02,560 --> 00:30:04,320
+ It'll be exactly similar to the first.
+
+531
+00:30:04,960 --> 00:30:10,560
+ If the first dropped the amplitude, say, 10%, then the next will drop it 10% of 10%.
+
+532
+00:30:10,560 --> 00:30:13,440
+ Not 20%, my friends, but 10% of 90%.
+
+533
+00:30:13,440 --> 00:30:16,880
+ You know, you have no bad compound interest if you've ever borrowed any money.
+
+534
+00:30:17,520 --> 00:30:22,320
+ Now, the next thing is a third oscillation again.
+
+535
+00:30:23,120 --> 00:30:27,920
+ And so we see that the amplitude size of the oscillations will go down by the same
+
+536
+00:30:27,920 --> 00:30:30,400
+ fraction of themselves in every cycle.
+
+537
+00:30:31,600 --> 00:30:36,560
+ And that fraction, depending on the friction, of course, means that this curve will be--
+
+538
+00:30:36,560 --> 00:30:40,320
+ a top of it will be at what's called an exponential, which is a curve which does that,
+
+539
+00:30:40,320 --> 00:30:44,080
+ which goes down in the same power in each interval of time.
+
+540
+00:30:46,240 --> 00:30:49,920
+ That is to say, if the amplitude here relative to here is called a,
+
+541
+00:30:50,640 --> 00:30:54,880
+ then the amplitude here is a square and the amplitude here is a cube.
+
+542
+00:30:54,880 --> 00:30:59,520
+ And so you see, it is some power-- if I increase the time, this is one unit of time,
+
+543
+00:30:59,520 --> 00:31:01,200
+ two units of time, three units of time.
+
+544
+00:31:01,200 --> 00:31:04,000
+ You see, it's a power something to the time.
+
+545
+00:31:06,080 --> 00:31:09,840
+ a to the t is the size of the height plus times an oscillation.
+
+546
+00:31:09,840 --> 00:31:16,000
+ So it's perfectly clear that the general solution will be some kind of an oscillation, sine or cosine
+
+547
+00:31:16,000 --> 00:31:22,560
+ omega t-- I drew a cosine, so let's be pedantic and get it right-- times an amplitude, which goes
+
+548
+00:31:22,560 --> 00:31:29,920
+ as a to the t, more or less. But a can be written as e to the b-- I'm sorry-- e to the minus b if b is
+
+549
+00:31:29,920 --> 00:31:36,400
+ positive because a is less than 1. And so that's the reason why the solution looks like that. It's very simple.
+
+550
+00:31:38,320 --> 00:31:43,360
+ What happens if the friction is not so artificial-- say, ordinary rubbing on a table-- so that the friction
+
+551
+00:31:43,360 --> 00:31:48,720
+ force is there a certain amount independent of the size of oscillation? Then the equation is no longer
+
+552
+00:31:48,720 --> 00:31:55,280
+ linear, gets hard to solve, and must be solved by the numerical method that was given in lecture two.
+
+553
+00:31:55,280 --> 00:32:00,240
+ That's the most powerful method of all for solving and can solve any equation-- numerical method.
+
+554
+00:32:00,240 --> 00:32:04,640
+ It's only lucky when you have a simple problem that you can use mathematical analysis part.
+
+555
+00:32:04,640 --> 00:32:11,040
+ Mathematical analysis is not the grand thing it's said to be. It solves only the simplest possible
+
+556
+00:32:11,040 --> 00:32:17,120
+ equations. As soon as they get a little bit more complicated-- just a shade-- constant friction, sine theta,
+
+557
+00:32:17,120 --> 00:32:23,360
+ double-- or if it wasn't quite sine theta-- if it was sine theta plus theta square, boom, they can't do it.
+
+558
+00:32:23,360 --> 00:32:28,320
+ Sine theta, they can still do it, but by some very esoteric elliptic functions. Now they can't do it at all.
+
+559
+00:32:28,880 --> 00:32:33,200
+ But the numerical method that was advertised in the beginning, of course, can take care of it.
+
+560
+00:32:34,800 --> 00:32:46,320
+ Now, we-- the next thing is, if we have this nice artificial friction, what about the resonance curve?
+
+561
+00:32:46,320 --> 00:32:53,600
+ Why is there a resonance like this? First, if there were no-- there were no friction for a moment,
+
+562
+00:32:54,160 --> 00:33:00,800
+ and I had something which could oscillate by itself, then if I just tapped it each time,
+
+563
+00:33:00,800 --> 00:33:06,640
+ it went a-- boing, boing-- of course, it's going to go like mad. But if I close my eyes and don't watch,
+
+564
+00:33:06,640 --> 00:33:11,360
+ and tap at the wrong time, what's going to happen? So I start to tap at the wrong time,
+
+565
+00:33:11,360 --> 00:33:15,200
+ and then I find myself tapping when it's going the wrong way and so on. So it builds up and dies
+
+566
+00:33:15,200 --> 00:33:17,760
+ out and fools around and diddle around and so on. It doesn't get going.
+
+567
+00:33:18,640 --> 00:33:23,760
+ So what happens when you have the timing right, of course, is that it gets-- each time, just give it
+
+568
+00:33:23,760 --> 00:33:29,200
+ just the right time, it goes wild and wild and wilder. And so we get a curve without friction,
+
+569
+00:33:29,920 --> 00:33:33,920
+ which looks like this for different frequencies. I mean, just qualitatively,
+
+570
+00:33:33,920 --> 00:33:38,480
+ you can understand it. In order to get the exact shape of the curve, it's probably just as well to do
+
+571
+00:33:38,480 --> 00:33:45,040
+ the mathematics, which is fairly-- we get a curve that goes toward infinity here. Now, this is the
+
+572
+00:33:45,040 --> 00:33:51,200
+ response to a given size force as you change the frequency of the force. And this is the natural
+
+573
+00:33:51,200 --> 00:33:56,720
+ frequency of the oscillator. Now, suppose that there's a little bit of friction.
+
+574
+00:33:58,880 --> 00:34:04,160
+ Then, when the thing is not moving much, because the friction is small when the displacement is small,
+
+575
+00:34:04,160 --> 00:34:07,360
+ the friction doesn't do anything. The curve is the same with a little bit of friction.
+
+576
+00:34:08,240 --> 00:34:14,720
+ Except when with your tapping it just right, smack, smack, smack. How high is it going to get?
+
+577
+00:34:14,720 --> 00:34:19,120
+ It's only going to get so high that the work you do with the tapping each time is enough to compensate
+
+578
+00:34:19,120 --> 00:34:24,560
+ for the loss in energy. You see, there was a slight loss in energy in one cycle.
+
+579
+00:34:25,360 --> 00:34:31,360
+ When the cycles are small, that's not much energy-- absolute amount. But when the cycles are very large,
+
+580
+00:34:31,360 --> 00:34:36,400
+ that's a considerable loss-- absolute loss of energy. There's a hell of a lot of energy in the oscillator,
+
+581
+00:34:36,400 --> 00:34:40,560
+ and there's a little energy in the force. And pretty soon, you find that you can't drive any further,
+
+582
+00:34:40,560 --> 00:34:45,440
+ because each time you push, you're only doing the work needed to keep-- that's corresponding to the loss in
+
+583
+00:34:45,440 --> 00:34:53,920
+ one cycle. And so the top of this curve is rounded off. It doesn't go to infinity. And if you have more
+
+584
+00:34:53,920 --> 00:35:00,160
+ friction, the top of the curve is rounded off still more. Now, you say, I thought that the curves got
+
+585
+00:35:00,160 --> 00:35:05,280
+ narrower and so on. That's because people always plot them so that the top of the curve is called
+
+586
+00:35:05,280 --> 00:35:09,600
+ one unit. But if you look at the mathematical expression, you see, it's even simpler to understand
+
+587
+00:35:09,600 --> 00:35:13,840
+ that if you just plot them all on the same scale, that all that happens with the friction is it cuts
+
+588
+00:35:13,840 --> 00:35:20,240
+ the top. Of course, if you were to draw the top at one unit, the one curve that goes way up here and
+
+589
+00:35:20,240 --> 00:35:25,360
+ turns is a narrow one, while the one that only goes to here is a wide one, you see. That's all it is.
+
+590
+00:35:25,920 --> 00:35:31,360
+ It's just that you went further up into that little-- into that pinnacle before you cut off.
+
+591
+00:35:32,400 --> 00:35:38,880
+ So it looks relatively narrow. That is, the width at half the height is narrower when you're higher up
+
+592
+00:35:38,880 --> 00:35:49,280
+ than when you lower down. That's all. Finally, we must take one more example, and that's the case of
+
+593
+00:35:49,280 --> 00:35:55,200
+ enormous amount of friction. It turns out that if you have too much friction, it doesn't oscillate at all.
+
+594
+00:35:55,200 --> 00:36:00,880
+ That the energy that you've got in the spring and so on is so that it just coasts down right away and doesn't
+
+595
+00:36:00,880 --> 00:36:10,320
+ oscillate at all. Now, the next aspect of this review is to note that there's a relationship
+
+596
+00:36:11,520 --> 00:36:16,720
+ that the linear systems are not just mechanical, but there are other linear systems. In particular,
+
+597
+00:36:16,720 --> 00:36:23,440
+ there's an electrical system. And in electrical systems, there's a complete analog to mechanical ones.
+
+598
+00:36:25,120 --> 00:36:33,440
+ We did not learn exactly why each of the objects in the electrical system work the way they do. So we--
+
+599
+00:36:33,440 --> 00:36:38,880
+ that's not to be understood at the present moment, but we are supposed that this guy tells us it's true,
+
+600
+00:36:38,880 --> 00:36:48,000
+ it's true. Namely, that if the thing is mechanical, and here's an electrical thing, which is a conductor and
+
+601
+00:36:48,000 --> 00:36:53,680
+ resistance on, that there's the following circumstances. That if the displacement is called x, and the
+
+602
+00:36:53,680 --> 00:37:01,600
+ electrical thing is q, q is the charge that's being carried from one place to another. For example,
+
+603
+00:37:02,320 --> 00:37:08,240
+ let's take the simplest possible circumstance, is we have a piece of wire, which is just a resistance.
+
+604
+00:37:09,040 --> 00:37:16,480
+ And we have here a difference in potential, v. I called it e before. People say I should call it v. All
+
+605
+00:37:16,480 --> 00:37:27,040
+ right, I'll call it v now. Now, the v means this, that if I can carry a charge from one terminal around
+
+606
+00:37:27,040 --> 00:37:33,120
+ to the other terminal, that the work done in carrying a charge q is vq.
+
+607
+00:37:36,480 --> 00:37:40,720
+ The higher the voltage difference, the more work was done when a charge, say, falls from the high
+
+608
+00:37:40,720 --> 00:37:47,360
+ potential end of the terminal to the low potential end. So charges like the-- I mean, they release energy
+
+609
+00:37:47,360 --> 00:37:52,800
+ in going from one end to the other. And on a piece of wire, they'll run right fine, right through the
+
+610
+00:37:52,800 --> 00:37:59,280
+ wire, almost fine. Not quite. They have to work their way through the wire. And so it turns out that they
+
+611
+00:37:59,280 --> 00:38:08,080
+ resist the current. And it has the following law. Almost all metallic resistors have the following law.
+
+612
+00:38:08,080 --> 00:38:14,400
+ That there's a certain coefficient r, and that there's a current that the charges keep tumbling down,
+
+613
+00:38:14,400 --> 00:38:21,440
+ so-and-so many per second. And that the amount of so-and-so many per second come tumbling through this
+
+614
+00:38:21,440 --> 00:38:27,200
+ thing. And that depends upon how hard you push them. In other words, how much voltage there is, how much energy
+
+615
+00:38:27,200 --> 00:38:31,360
+ that would be liberated for each one? And the coefficient is called the resistance. It can be
+
+616
+00:38:31,360 --> 00:38:34,720
+ written in many ways. It's equally true.
+
+617
+00:38:37,520 --> 00:38:40,960
+ So this is the way a resistance works. Now, we'll suppose that that's true.
+
+618
+00:38:42,000 --> 00:38:47,440
+ This is actually not artificial in the case of electricity. In a mechanical situation,
+
+619
+00:38:47,440 --> 00:38:51,520
+ to get a frictional force proportionate to the velocity is hard. In an electrical system,
+
+620
+00:38:51,520 --> 00:38:57,680
+ it's very easy and it's very accurate. That this law is extremely accurate for metals, most metals.
+
+621
+00:39:00,480 --> 00:39:03,760
+ Now, you might be interested in how much is work done per second,
+
+622
+00:39:06,400 --> 00:39:14,000
+ which is the power loss, or the heat, the energy liberated by the charge. In one second, I carry a charge
+
+623
+00:39:15,120 --> 00:39:23,680
+ through this voltage. And so in one second, well, per second, it would be V dq dt, which in that problem
+
+624
+00:39:23,680 --> 00:39:32,320
+ would be I times I times R. I squared R is called the heating loss. That's how much heat is generated in
+
+625
+00:39:32,320 --> 00:39:38,960
+ the resistance per second by the conservation of energy. That's what happens to the energy. It comes out as heat.
+
+626
+00:39:41,360 --> 00:39:49,680
+ So that's the first device that we have with this equation. The thing that corresponds to the velocity over here is the current.
+
+627
+00:39:50,960 --> 00:39:58,080
+ Now, we had a force, which was a force. The thing that corresponds to the force over here, this is the velocity, is the voltage.
+
+628
+00:39:59,520 --> 00:40:11,600
+ That's rather peculiar, but that is the way it comes out. And the thing that corresponds to my term m gamma x dot, which was the artificial friction that was proportional to the velocity,
+
+629
+00:40:15,040 --> 00:40:20,240
+ is replaced over here by the resistor R and the current I, which you leave out the velocity.
+
+630
+00:40:23,440 --> 00:40:31,680
+ Now, of course, much more interesting mechanically is the other properties of the mechanical thing,
+
+631
+00:40:31,680 --> 00:40:36,480
+ the mass, the inertia. And it turns out that there's an electrical analog to inertia.
+
+632
+00:40:37,120 --> 00:40:40,160
+ It turns out it's possible to make something, which is called an inductor,
+
+633
+00:40:41,200 --> 00:40:47,760
+ and has a property called inductance. I mean, a numerical value of inductance, which means this,
+
+634
+00:40:48,480 --> 00:40:56,400
+ that a current, once started through an inductance, doesn't want to stop. In order to change the current,
+
+635
+00:40:56,400 --> 00:41:04,800
+ it takes a voltage. That is to say, the voltage is used, when a voltage is applied to an inductance,
+
+636
+00:41:04,800 --> 00:41:10,720
+ it changes the current. If the current is constant, there's no voltage across an inductance.
+
+637
+00:41:10,720 --> 00:41:15,360
+ DC doesn't know anything about inductance. It's only when you change the current that there's inductance.
+
+638
+00:41:15,360 --> 00:41:21,360
+ It has inertia. It tries to keep on going if there's an inductance in the circuit. It's exactly analogous to L.
+
+639
+00:41:21,360 --> 00:41:32,000
+ And this equation is F equals MA, translated from here. F equals M times dV/dt.
+
+640
+00:41:33,280 --> 00:41:37,120
+ So that's the analog of Newton's law for electricity, if you wish.
+
+641
+00:41:38,160 --> 00:41:44,240
+ Now we have one more thing, which is the analog. Oh, and some of the consequential equations will have
+
+642
+00:41:44,240 --> 00:41:49,280
+ all the same derivation. Because as I tried to explain, the physicist knows that all these equations,
+
+643
+00:41:49,280 --> 00:41:54,400
+ he can change any letter to anything else. If he gets the same equation, everything he deduces will be the
+
+644
+00:41:54,400 --> 00:42:00,640
+ same. For instance, the energy in the circuit, which would have been 1/2 MV squared if it were mass,
+
+645
+00:42:01,360 --> 00:42:09,200
+ becomes the energy in an inductance is 1/2 LI squared when there's a current through it. So there's an energy in the inductance.
+
+646
+00:42:10,000 --> 00:42:17,120
+ Not lost. Just like kinetic energy can be recovered. It's not heat. Not like the resistance or friction.
+
+647
+00:42:18,320 --> 00:42:24,240
+ But this is stored energy. Like kinetic energy. The analog of kinetic energy, if you wish.
+
+648
+00:42:25,040 --> 00:42:30,240
+ And that's just an analog equation. Because this is nothing but 1/2 MV squared. And we know how that
+
+649
+00:42:30,240 --> 00:42:36,800
+ works. That's a consequence of the other one. Newton's law. Now the thing that corresponds to the spring,
+
+650
+00:42:36,800 --> 00:42:43,360
+ in which there was a force proportional to the spring. I don't know about the signs. I give up on the sign.
+
+651
+00:42:44,480 --> 00:42:48,880
+ We need a-- what would that correspond to? That would correspond to an equation like this. That the
+
+652
+00:42:49,440 --> 00:42:57,040
+ voltage is proportional to the charge times something. Turns out, in fact, there is such a thing. In fact,
+
+653
+00:42:57,040 --> 00:43:02,720
+ that one is the one we can understand of all of the three. Because we did study, for example, a pair of
+
+654
+00:43:02,720 --> 00:43:09,920
+ parallel plates. And we explained how, if there were a charge of a certain amount on the ends of this plate,
+
+655
+00:43:11,040 --> 00:43:16,720
+ that the electric field inside here would be proportional to the charge. And so the work done
+
+656
+00:43:16,720 --> 00:43:21,760
+ and going across the plates from one end to the other is also proportional to the charge. But that
+
+657
+00:43:21,760 --> 00:43:27,280
+ work is the voltage difference. That's the definition of the voltage difference. It's the integral of the
+
+658
+00:43:27,280 --> 00:43:32,720
+ electric field across from here to here. And that's proportional to the charge. And therefore, we have such a
+
+659
+00:43:32,720 --> 00:43:37,280
+ thing. It turns out, for engineering or other reasons, that the constant of proportionality has not been
+
+660
+00:43:37,280 --> 00:43:42,880
+ called c, but it's been called 1 over c. It could have been called c. You know, it could have been,
+
+661
+00:43:42,880 --> 00:43:50,080
+ but it wasn't. So they have 1 over c for capacitance. So those are our analogies. And then all our equations
+
+662
+00:43:50,080 --> 00:43:56,640
+ correspond to the point that the oscillating circuit becomes the following equation. L times the second
+
+663
+00:43:56,640 --> 00:44:09,760
+ derivative of q with respect to t. That's m a plus r dq dt. That's m gamma x dot. I mean dx dt. Plus 1 over c q,
+
+664
+00:44:10,400 --> 00:44:18,240
+ that's kx, is equal to v, that's f. So now everything I said is the same. And then all of the consequences
+
+665
+00:44:18,240 --> 00:44:26,080
+ are the same, et cetera. So much the same, in fact, that that's a brilliant thing that you can do. Suppose you
+
+666
+00:44:26,080 --> 00:44:31,680
+ have a mechanical system, which is quite complicated. Not just one thing, weight on a spring, but several
+
+667
+00:44:31,680 --> 00:44:39,360
+ weights and several springs all hooked together. What do you do? Solve it. Or look, you can make an
+
+668
+00:44:39,360 --> 00:44:45,760
+ electrical circuit, which do have the same equations as the thing you're trying to analyze. For instance,
+
+669
+00:44:45,760 --> 00:44:51,680
+ if I wanted to analyze a spring on a weight, why can't I build an electric circuit, which I build of an
+
+670
+00:44:51,680 --> 00:44:57,360
+ inductance proportional to the mass by a certain proportionality, resistance proportional to the
+
+671
+00:44:57,360 --> 00:45:03,520
+ corresponding m gamma, and 1 over c proportional to k in the same ratio, all in the same ratio.
+
+672
+00:45:04,880 --> 00:45:09,440
+ Then, of course, this electrical circuit will be exact analog of my mechanical one in the mechanic,
+
+673
+00:45:09,440 --> 00:45:15,040
+ in the sense that whatever q does, if v is-- oh, v is also corresponding to the forces that are acting.
+
+674
+00:45:15,840 --> 00:45:23,200
+ So whatever q does in response to v, so the x would do in response to the force. And so if I have a more
+
+675
+00:45:23,200 --> 00:45:28,160
+ complicated thing with a whole lot of interconnected things, I can interconnect a whole lot of resistances
+
+676
+00:45:28,160 --> 00:45:35,280
+ and masses and circuits and so on to imitate the mechanically complicated system. What's the advantage of that?
+
+677
+00:45:35,280 --> 00:45:39,840
+ One problem is as hard or as easy as the other because they're both equivalent. The advantage is not
+
+678
+00:45:41,280 --> 00:45:45,840
+ that it's easier to solve the mathematical equations after you discover it's an electrical circuit, although
+
+679
+00:45:45,840 --> 00:45:52,960
+ that is a method used by electrical engineers. But instead, the real reason for looking at the analog is
+
+680
+00:45:52,960 --> 00:45:58,240
+ this, that it's easier to make the electrical circuit and to change something. Suppose you designed an
+
+681
+00:45:58,240 --> 00:46:02,240
+ automobile and you want to know how much it's going to shake when it goes over a certain kind of a bumpy
+
+682
+00:46:02,240 --> 00:46:07,120
+ road. So you build an electrical circuit with inductances to represent the inertia of the wheels,
+
+683
+00:46:07,120 --> 00:46:13,040
+ spring constants, that's capacitances, to represent the springs of the wheels and of other parts of the
+
+684
+00:46:13,040 --> 00:46:19,200
+ automobile, and so on. You build a complicated circuit with the shock absorbers represented by resistors
+
+685
+00:46:19,200 --> 00:46:24,240
+ and so on. Then you take a bumpy road. All right, so you apply a voltage from a generator that represents
+
+686
+00:46:24,240 --> 00:46:29,440
+ no one such kind of bumps. And then you look at how left wheel jiggles by how much measuring the current
+
+687
+00:46:29,440 --> 00:46:35,280
+ or the charge on some pendensis somewhere. What's the advantage? You measure it. It's easy to do. Now,
+
+688
+00:46:35,280 --> 00:46:40,800
+ if you say, oh my god, it's bumping too much. I need-- do I need more shock absorber or less shock absorber?
+
+689
+00:46:40,800 --> 00:46:44,480
+ With a complicated thing like that, you change the shock absorber and solve it all over again? No.
+
+690
+00:46:44,480 --> 00:46:50,400
+ You turn a dial, blob. This is shock absorber number three. More shock absorber. Bumps are worse. All
+
+691
+00:46:50,400 --> 00:46:55,040
+ right, less. Bumps are still worse. Wait, change the stiffness of the spring. And you adjust all these
+
+692
+00:46:55,040 --> 00:47:01,680
+ things electrically. And this is called an analog computer. It's a device which imitates the problem
+
+693
+00:47:01,680 --> 00:47:08,320
+ that you want to solve by making another problem which is in nature. The same equation in nature in another
+
+694
+00:47:08,320 --> 00:47:14,240
+ circumstance but one in which it's easier to build, control, construct, and destroy.
+
+695
+00:47:21,920 --> 00:47:27,680
+ Now, finally, there is one item which is not quite in the nature of review but which is--
+
+696
+00:47:30,800 --> 00:47:35,520
+ it's a little extension. And that has to do with the circumstance when there's more
+
+697
+00:47:36,240 --> 00:47:43,840
+ than one item or more complicated system than just one. For example, when we have an inductance
+
+698
+00:47:45,120 --> 00:47:49,760
+ and the resistance and a condenser connected like this, oh, now let's put another resistance,
+
+699
+00:47:49,760 --> 00:47:57,840
+ another resistance, a condenser inside. Well, let's just take one first. We notes-- we noted that the
+
+700
+00:47:57,840 --> 00:48:04,000
+ voltage across here was this way. That all the charge which went through the wires went through every one of
+
+701
+00:48:04,000 --> 00:48:09,680
+ the three so that the current in a singly connected thing like this is a constant along the wire.
+
+702
+00:48:11,120 --> 00:48:13,760
+ With the constant-- with the current being the same in each one,
+
+703
+00:48:14,880 --> 00:48:19,840
+ then the voltage across this is Ri. The voltage across this is Ldi/dt and so on.
+
+704
+00:48:20,560 --> 00:48:26,080
+ So the total voltage dropped from here to here is Ri. From here to here is Ldi/dt and so on. So it's a sum of these.
+
+705
+00:48:28,160 --> 00:48:34,480
+ And thus we found using the complex numbers that we could solve the equation and we get the corresponding
+
+706
+00:48:34,480 --> 00:48:40,000
+ equation zi. I don't have time to review the important part which is the complex numbers.
+
+707
+00:48:40,640 --> 00:48:45,600
+ But we suppose that this circuit-- this can be represented this way. Well, you know how these
+
+708
+00:48:45,600 --> 00:48:54,080
+ represent oscillations or-- I hope so. Now, this is called the impedance of this particular circuit between
+
+709
+00:48:54,080 --> 00:48:59,920
+ here and here. It tells us that if we apply a voltage V, we get a current I. Now, suppose we have a more
+
+710
+00:48:59,920 --> 00:49:04,880
+ complicated circuit, but we have two pieces of the circuit, each of which has a certain impedance,
+
+711
+00:49:05,600 --> 00:49:08,400
+ z1 and z2. And we add them together.
+
+712
+00:49:11,440 --> 00:49:17,680
+ By mean, we put them in series, excuse me. And we apply a complete voltage here. Then what happens?
+
+713
+00:49:18,480 --> 00:49:24,320
+ It's a little more complicated. But if I is the current flowing through here, the voltage dropped
+
+714
+00:49:24,320 --> 00:49:33,360
+ from here to here is by this law here. The voltage in the first circuit, first section from here to here,
+
+715
+00:49:33,360 --> 00:49:42,240
+ is z1 times I. That is the work done in carrying a charge from here to here. The work done in carrying a
+
+716
+00:49:42,240 --> 00:49:48,080
+ charge from here to here is V2. And the z2 times I. Because the same current goes through both.
+
+717
+00:49:50,160 --> 00:49:54,480
+ So the total work to carry the thing from here to here is the sum of the work in the first section
+
+718
+00:49:54,480 --> 00:50:02,080
+ and the second section. And therefore, is equal to z1 plus z2 I, if you can add and divide quickly
+
+719
+00:50:02,080 --> 00:50:11,040
+ together in one operation. That's one current. That means that the complete circuit can be written V equals
+
+720
+00:50:11,040 --> 00:50:17,840
+ zi also, where the z of the combined system in series is the sum of the two z's of the two pieces
+
+721
+00:50:17,840 --> 00:50:24,160
+ into which have been hooked in series. That's not the only way to hook things together.
+
+722
+00:50:26,240 --> 00:50:31,760
+ I will hook them again another way. Suppose that I had a circuit that looked like this,
+
+723
+00:50:31,760 --> 00:50:35,600
+ a resistance and a condenser and then an inductance across here or something like that.
+
+724
+00:50:37,760 --> 00:50:43,680
+ That circuit has the general form as follows. You have one particular impedance here and one impedance here.
+
+725
+00:50:47,040 --> 00:50:50,480
+ Now, how we do that one? If this is the voltage across here,
+
+726
+00:50:51,680 --> 00:50:56,320
+ then that's because these are perfect wires. There's the same voltage from here to here and from here to here.
+
+727
+00:50:58,640 --> 00:51:01,600
+ Therefore, the current which is flowing down here, I1,
+
+728
+00:51:03,840 --> 00:51:11,680
+ is equal to the voltage over z1. And the current which is flying, uh, current down there is I2,
+
+729
+00:51:11,680 --> 00:51:16,240
+ is equal to the voltage over z2. The same voltage because this is a conductor.
+
+730
+00:51:18,800 --> 00:51:23,360
+ Now, these two currents are supplied, the electrical charges go, some of them down here and other ones
+
+731
+00:51:23,360 --> 00:51:29,600
+ keep on going and go through here. So the current which is in this wire here is the sum of the two
+
+732
+00:51:29,600 --> 00:51:36,800
+ currents in the two sections. That is to say, the actual current drawn from the terminals is the sum of
+
+733
+00:51:36,800 --> 00:51:45,920
+ the two currents. Which in, when I add these two together, can be written as v over z1 plus v over z2.
+
+734
+00:51:48,240 --> 00:52:05,040
+ That means that v equals i times 1 over 1 over z1 plus 1 over z2. And this is z. So in the, in this kind of a circuit here,
+
+735
+00:52:05,760 --> 00:52:16,960
+ the law is that the reciprocal of z is 1 over z1 plus 1 over z2. This is for parallel connection. So that's a way to combine the circuits.
+
+736
+00:52:16,960 --> 00:52:26,560
+ Uh, I have no time to talk about the general rules, but if you have more complicated circuits,
+
+737
+00:52:26,560 --> 00:52:32,480
+ you can do them. You want to, sometimes can do them by taking pieces of and working out the succession
+
+738
+00:52:32,480 --> 00:52:38,960
+ of impedances of the pieces and combining the circuit together, step by step using these rules.
+
+739
+00:52:39,840 --> 00:52:44,560
+ Another proposition, but the general principle in general is the following. That if you have any kind
+
+740
+00:52:44,560 --> 00:52:50,960
+ of circuit with impedances all over the place, connected together in all kinds of ways,
+
+741
+00:52:53,200 --> 00:53:01,760
+ and so on, then here's what's true. If you include the voltages that you're applying in the form of little generators,
+
+742
+00:53:01,760 --> 00:53:07,760
+ imagining that this object merely, when you go through it, adds a voltage v, or minus v if it's a generator.
+
+743
+00:53:08,960 --> 00:53:20,560
+ Then the following equations, the following principles work. That at any junction, the sum of the currents into a junction
+
+744
+00:53:20,560 --> 00:53:30,400
+ is zero. That is, all the current that comes in must come out. So the sum of all the ins, taking the signs
+
+745
+00:53:30,400 --> 00:53:38,320
+ right, is zero. That's one rule. Now, including all the generating sources as advertised as voltage differences,
+
+746
+00:53:38,880 --> 00:53:46,080
+ the second rule is the following. That if you carry a charge around any loop and back to here, that's the
+
+747
+00:53:46,080 --> 00:53:51,040
+ work done to get the charge from here to here, from here, yes, to here, is zero.
+
+748
+00:53:51,040 --> 00:53:59,600
+ So the next thing is that the sum of the voltages around any loop
+
+749
+00:54:04,240 --> 00:54:11,520
+ is equal to zero. Now, I want to make a special appeal. It's quite possible from these rules to solve
+
+750
+00:54:11,520 --> 00:54:18,160
+ all kinds of circuit problems at infinitum. My appeal is to the instructors. It is not my intention that
+
+751
+00:54:18,160 --> 00:54:23,200
+ everybody should learn immediately how to solve all kinds of circuit problems. The reason for the
+
+752
+00:54:23,200 --> 00:54:29,680
+ necessity to make this remark is the obvious desire to test you out on the infinite number of possible
+
+753
+00:54:29,680 --> 00:54:35,040
+ circuits that can be managed here. But some circuits, some simple things are okay. But I don't think it's a
+
+754
+00:54:35,040 --> 00:54:43,120
+ good idea that everybody be highly practiced, most mildly practiced, in these complicated circuits. Thank you.
+
+755
+00:54:48,160 --> 00:54:53,200
+ I'm sorry, I don't think it's a good idea.
+
+756
+00:54:53,200 --> 00:54:53,200
+ I don't think it's a good idea.
+
+757
+00:54:53,200 --> 00:54:57,200
+ I don't think it's a good idea.
+
+758
+00:54:57,200 --> 00:54:59,200
+ I don't think it's a good idea.
+
+759
+00:54:59,200 --> 00:55:01,200
+ I don't think it's a good idea.
+
+760
+00:55:01,200 --> 00:55:03,200
+ I don't think it's a good idea.
+
+761
+00:55:03,200 --> 00:55:05,120
+ I don't think it's a good idea.
+
+762
+00:55:05,120 --> 00:55:07,200
+ I don't think it's a good idea.
+
+763
+00:55:07,200 --> 00:55:09,120
+ I don't think it's a good idea.
+
+764
+00:55:09,120 --> 00:55:11,200
+ I don't think it's a good idea.
+
+765
+00:55:11,200 --> 00:55:13,200
+ I don't think it's a good idea.
+
+766
+00:55:13,200 --> 00:55:15,200
+ I don't think it's a good idea.
+
+767
+00:55:15,200 --> 00:55:16,240
+ I don't think it's a good idea.
+
+768
+00:55:16,240 --> 00:55:18,240
+ I don't think it's a good idea.
+
+769
+00:55:18,240 --> 00:55:19,280
+ I don't think it's a good idea.
+
+770
+00:55:19,280 --> 00:55:20,280
+ I don't think it's a good idea.
+
+771
+00:55:20,280 --> 00:55:21,280
+ I don't think it's a good idea.
+
+772
+00:55:21,280 --> 00:55:22,280
+ I don't think it's a good idea.
+
+773
+00:55:22,280 --> 00:55:24,280
+ I don't think it's a good idea.
+
+774
+00:55:24,280 --> 00:55:25,280
+ I don't think it's a good idea.
+
+775
+00:55:25,280 --> 00:55:26,280
+ I don't think it's a good idea.
+
+776
+00:55:26,280 --> 00:55:27,280
+ I don't think it's a good idea.
+
+777
+00:55:27,280 --> 00:55:28,280
+ I don't think it's a good idea.
+
+778
+00:55:28,280 --> 00:55:29,280
+ I don't think it's a good idea.
+
+779
+00:55:29,280 --> 00:55:30,280
+ I don't think it's a good idea.
+
+780
+00:55:30,280 --> 00:55:31,280
+ I don't think it's a good idea.
+
+781
+00:55:31,280 --> 00:55:32,280
+ I don't think it's a good idea.
+
+782
+00:55:32,280 --> 00:55:33,280
+ I don't think it's a good idea.
+
+783
+00:55:33,280 --> 00:55:34,280
+ I don't think it's a good idea.
+
+784
+00:55:34,280 --> 00:55:36,280
+ I don't think it's a good idea.
+
+785
+00:55:36,280 --> 00:55:37,280
+ I don't think it's a good idea.
+
+786
+00:55:37,280 --> 00:55:41,320
+ You hook up a resistor here.
+
+787
+00:55:41,320 --> 00:55:42,320
+ Yeah.
+
+788
+00:55:42,320 --> 00:55:48,320
+ And measure with a VT, throw VTBM across here.
+
+789
+00:55:48,320 --> 00:55:49,320
+ What?
+
+790
+00:55:49,320 --> 00:55:51,320
+ Back into the voltmeter.
+
+791
+00:55:51,320 --> 00:55:52,320
+ Yes, across here.
+
+792
+00:55:52,320 --> 00:55:53,360
+ Yeah.
+
+793
+00:55:53,360 --> 00:55:57,360
+ Well, it depends what you're asking for and what you calculate.
+
+794
+00:55:57,360 --> 00:56:00,360
+ What I was calculating was the following problem.
+
+795
+00:56:00,360 --> 00:56:06,360
+ Let's suppose we take a resistor and a condenser, OK?
+
+796
+00:56:06,360 --> 00:56:11,360
+ Now suppose that we apply a voltage here.
+
+797
+00:56:11,360 --> 00:56:12,360
+ That's what we apply.
+
+798
+00:56:12,360 --> 00:56:16,360
+ And suppose you wanted to know what you'd see on a scope
+
+799
+00:56:16,360 --> 00:56:19,360
+ or another meter which was applied here.
+
+800
+00:56:19,360 --> 00:56:20,360
+ What is the voltage here?
+
+801
+00:56:20,360 --> 00:56:21,360
+ This is applied.
+
+802
+00:56:21,360 --> 00:56:24,360
+ You see, it's driven.
+
+803
+00:56:24,360 --> 00:56:27,000
+ And the question is, what's the voltage here?
+
+804
+00:56:27,000 --> 00:56:29,840
+ Let's take that example, OK?
+
+805
+00:56:29,840 --> 00:56:33,160
+ Then the answer is if the current going through this loop,
+
+806
+00:56:33,160 --> 00:56:35,160
+ disregarding the current drawn by the voltmeter,
+
+807
+00:56:35,160 --> 00:56:39,200
+ supposing it's perfect, the current is I through the loop,
+
+808
+00:56:39,200 --> 00:56:43,080
+ then the voltage that's applied is the sum of the two voltages
+
+809
+00:56:43,080 --> 00:56:44,480
+ from here to here and from here to here.
+
+810
+00:56:44,480 --> 00:56:46,600
+ It's V1 plus V2.
+
+811
+00:56:46,600 --> 00:56:51,160
+ That is to say it's Ri plus the capacitance,
+
+812
+00:56:51,160 --> 00:56:55,640
+ which in the theory of the complex numbers can be written as Ci omega times I.
+
+813
+00:56:55,640 --> 00:57:00,120
+ That's right.
+
+814
+00:57:00,120 --> 00:57:10,160
+ Now, the voltage that you measure on the vacuum tube voltmeter is V1 and then this problem is Ri.
+
+815
+00:57:10,160 --> 00:57:14,120
+ Therefore, we must-- if we want it in terms of V, we have to do the following.
+
+816
+00:57:14,120 --> 00:57:22,600
+ First, from this equation, we find that Ri is equal to the applied voltage divided by R plus C--
+
+817
+00:57:22,600 --> 00:57:26,440
+ 1 over Ci omega.
+
+818
+00:57:26,440 --> 00:57:27,960
+ But then V1 is Ri.
+
+819
+00:57:27,960 --> 00:57:40,960
+ So V1, which is what we're going to measure, is Ri or is equal to Rv over R plus 1 over Ci omega and so on.
+
+820
+00:57:40,960 --> 00:57:44,920
+ So you can solve all the problems if you pay attention to what the letters mean.
+
+821
+00:57:44,920 --> 00:57:45,920
+ And my problem was--
+
+822
+00:57:45,920 --> 00:57:46,920
+ Oh, excuse me.
+
+823
+00:57:46,920 --> 00:57:49,400
+ When I measured, I measured one across here and one across here.
+
+824
+00:57:49,400 --> 00:57:50,400
+ Yeah.
+
+825
+00:57:50,400 --> 00:57:51,400
+ And--
+
+826
+00:57:51,400 --> 00:57:52,400
+ Yes.
+
+827
+00:57:52,400 --> 00:57:53,400
+ Oh.
+
+828
+00:57:53,400 --> 00:57:54,400
+ And they add up to more than total--
+
+829
+00:57:54,400 --> 00:57:55,400
+ Oh, that's easy.
+
+830
+00:57:55,400 --> 00:57:56,400
+ That you can calculate it.
+
+831
+00:57:56,400 --> 00:58:00,240
+ Yeah, but you know why that is.
+
+832
+00:58:00,240 --> 00:58:05,400
+ They add up more than the total voltage because I'm talking about adding that voltage as complex numbers.
+
+833
+00:58:05,400 --> 00:58:11,560
+ And what your vacuum tube voltmeter measures is not the complex number but the size of the vector.
+
+834
+00:58:11,560 --> 00:58:15,900
+ So in this case here, if there's an I-- suppose there's a given I--
+
+835
+00:58:15,900 --> 00:58:17,900
+ then the voltage V1 is proportional to I.
+
+836
+00:58:17,900 --> 00:58:20,580
+ That is, it's represented by a real vector.
+
+837
+00:58:20,580 --> 00:58:21,820
+ This is R.
+
+838
+00:58:21,820 --> 00:58:29,360
+ And the voltage across the I is represented by a pure complex, actually, down this way, vector.
+
+839
+00:58:29,360 --> 00:58:32,580
+ Now, when you measured one voltage, you measure this size.
+
+840
+00:58:32,580 --> 00:58:35,640
+ When you measure the other voltage, you measure this size.
+
+841
+00:58:35,640 --> 00:58:41,320
+ But the voltages across the two is the sum of the two complex numbers and is this side.
+
+842
+00:58:41,320 --> 00:58:42,960
+ Vectorially.
+
+843
+00:58:42,960 --> 00:58:43,460
+ Yeah.
+
+844
+00:58:43,460 --> 00:58:49,320
+ So you should find this, that this voltage will be less than the sum of these two.
+
+845
+00:58:49,320 --> 00:58:51,300
+ Because the diagonal is less than the sum of them.
+
+846
+00:58:51,300 --> 00:58:57,240
+ And furthermore, if you'll check your measurements, if it was a good condenser, pure condenser,
+
+847
+00:58:57,240 --> 00:58:58,700
+ this is a pure imaginary.
+
+848
+00:58:58,700 --> 00:59:00,520
+ So it's vertical and horizontal.
+
+849
+00:59:00,520 --> 00:59:05,020
+ You'll find that this voltage, in fact, is the sum of the squares of these two.
+
+850
+00:59:05,020 --> 00:59:06,340
+ Square root.
+
+851
+00:59:06,340 --> 00:59:08,260
+ And that ought to work.
+
+852
+00:59:08,260 --> 00:59:10,960
+ It was a measuring circuit for determining capacity.
+
+853
+00:59:10,960 --> 00:59:11,960
+ Yeah.
+
+854
+00:59:11,960 --> 00:59:13,260
+ It works this way.
+
+855
+00:59:13,260 --> 00:59:14,220
+ OK?
+
+856
+00:59:14,220 --> 00:59:16,180
+ It needs to be measured.
+
+857
+00:59:16,180 --> 00:59:16,680
+ That's right.
+
+858
+00:59:16,680 --> 00:59:18,960
+ There's all complex numbers.
+
+859
+00:59:18,960 --> 00:59:19,540
+ Well, it doesn't.
+
+860
+00:59:19,540 --> 00:59:20,780
+ It's a vacuum tube voltmeter.
+
+861
+00:59:20,780 --> 00:59:21,680
+ So it's all right.
+
+862
+00:59:21,680 --> 00:59:23,660
+ Be sure it has a good frequency response.
+
+863
+00:59:23,660 --> 00:59:28,720
+ What did you mean when you said these two rules?
+
+864
+00:59:28,720 --> 00:59:31,660
+ I said that these are two rules that will help you analyze the circuit.
+
+865
+00:59:31,660 --> 00:59:33,000
+ It will give you the equations.
+
+866
+00:59:33,000 --> 00:59:35,000
+ You label everything you draw.
+
+867
+00:59:35,000 --> 00:59:37,920
+ You call this I1, I2, and so on.
+
+868
+00:59:37,920 --> 00:59:44,960
+ But the current, for instance, if this is drawn this way and this way, you can right away write in here that the current is I1 plus I2 going that way.
+
+869
+00:59:44,960 --> 00:59:47,840
+ Because the sum of all occurrences of junction is 0.
+
+870
+00:59:47,840 --> 00:59:48,340
+ OK.
+
+871
+00:59:48,340 --> 00:59:51,220
+ And so it goes all the way through.
+
+872
+00:59:51,220 --> 00:59:57,100
+ If this is I1 and this is called ZA, then the voltage here would be ZA I1 here.
+
+873
+00:59:57,100 --> 00:59:59,740
+ And there'll be something else here and some voltage V here and so on.
+
+874
+00:59:59,740 --> 01:00:00,320
+ You go all the way.
+
+875
+01:00:00,320 --> 01:00:05,100
+ And this one would be ZB I1 plus I2.
+
+876
+01:00:05,100 --> 01:00:08,980
+ I didn't have time to do it so it's-- so that's the trouble with it.
+
+877
+01:00:08,980 --> 01:00:09,980
+ I didn't have time.
+
+878
+01:00:09,980 --> 01:00:13,440
+ So therefore, in this particular thing, it would start out like this.
+
+879
+01:00:13,440 --> 01:00:15,820
+ That Z-- the second rule.
+
+880
+01:00:15,820 --> 01:00:31,100
+ ZA I1, which is the drop across here, plus-- I don't know what this is-- plus the voltage drop here, plus-- going up this side, would be ZB times I1 plus I2 is equal to 0.
+
+881
+01:00:31,100 --> 01:00:37,820
+ And so you get a series of equations and then you have to solve all the equations to find out anything you want to know about the circuit.
+
+882
+01:00:37,820 --> 01:00:40,520
+ It wasn't explained very well.
+
+883
+01:00:40,520 --> 01:00:41,520
+ Not very good.
+
+884
+01:00:41,520 --> 01:00:43,520
+ I should never have said anything.
+
+885
+01:00:43,520 --> 01:00:46,120
+ Well, I wanted also to review the complex numbers.
+
+886
+01:00:46,120 --> 01:00:47,420
+ I'm always running out of time.
+
+887
+01:00:50,380 --> 01:00:50,880
+ Huh?
+
+888
+01:00:50,880 --> 01:00:51,880
+ ZA I1: Yeah, the story, my love.
+
+889
+01:00:51,880 --> 01:00:52,880
+ Oh, you want the amplifier.
+
+890
+01:00:52,880 --> 01:00:54,880
+ You're going to eat now?
+
+891
+01:00:54,880 --> 01:00:55,880
+ ZA I1: Sure.
+
+892
+01:00:55,880 --> 01:00:56,880
+ ZA I1: Over at the Athenaeum.
+
+893
+01:00:56,880 --> 01:01:01,880
+ ZA I1: Oh, what-- why do I need a-- I got my own coat this time.
+
+894
+01:01:01,880 --> 01:01:02,880
+ ZA I1: Congratulations.
+
+895
+01:01:02,880 --> 01:01:03,880
+ ZA I1: I think I'll even wear it.
+
+896
+01:01:03,880 --> 01:01:04,880
+ ZA I1: All right.
+
+897
+01:01:04,880 --> 01:01:05,880
+ ZA I1: Thank you.
+
+898
+01:01:05,880 --> 01:01:06,880
+ ZA I1: Thank you.
+
+899
+01:01:06,880 --> 01:01:07,880
+ ZA I1: Thank you.
+
+900
+01:01:07,880 --> 01:01:07,880
+ ZA I1: Thank you.
+
+901
+01:01:07,880 --> 01:01:08,880
+ ZA I1: Thank you.
+
+902
+01:01:08,880 --> 01:01:09,880
+ ZA I1: Thank you.
+
+903
+01:01:09,880 --> 01:01:10,880
+ ZA I1: Thank you.
+
+904
+01:01:10,880 --> 01:01:11,880
+ ZA I1: Thank you.
+
+905
+01:01:11,880 --> 01:01:12,880
+ ZA I1: Thank you.
+
+906
+01:01:12,880 --> 01:01:13,880
+ ZA I1: Thank you.
+
+907
+01:01:13,880 --> 01:01:16,840
+ Thank you.
+

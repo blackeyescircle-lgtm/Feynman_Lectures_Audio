@@ -1,0 +1,7276 @@
+﻿1
+00:00:02,270 --> 00:00:04,140
+第28讲，
+Lecture 28,
+
+2
+00:00:04,180 --> 00:00:07,240
+1962年2月13日，
+February 13th, 1962,
+
+3
+00:00:07,280 --> 00:00:12,960
+第28讲，1962年2月13日。
+Lecture 28, February 13th, 1962.
+
+4
+00:00:13,000 --> 00:00:15,620
+第28讲，
+Lecture 28,
+
+5
+00:00:15,660 --> 00:00:21,520
+1962年2月13日。
+February 13th, 1962.
+
+6
+00:00:21,560 --> 00:00:26,660
+第28讲，1962年2月13日，
+几何光学。
+Lecture 28, February 13th,
+1962, Geometrical Optics.
+
+7
+00:00:26,700 --> 00:00:33,280
+第28讲，1962年2月13日，
+几何光学。
+Lecture 28, February 13th,
+1962, Geometrical Optics.
+
+8
+00:00:33,320 --> 00:00:39,171
+第28讲，1962年2月13日，
+Lecture 28, February 13th,
+
+9
+00:00:39,380 --> 00:00:45,400
+1962年，几何光学。
+1962, Geometrical Optics.
+
+10
+00:00:51,020 --> 00:00:52,020
+第28讲，1962年2月13日，
+几何光学。
+Lecture 28, February 13th,
+1962, Geometrical Optics.
+
+11
+00:00:52,060 --> 00:00:54,020
+第28讲，1962年2月13日。
+你真是个小捣蛋。
+Lecture 28, February 13th,
+1962. You're a stinker.
+
+12
+00:00:54,060 --> 00:00:55,060
+你来弄吧。
+You do it.
+
+13
+00:00:55,100 --> 00:00:59,980
+我可不干。
+I'm not going to do it.
+
+14
+00:01:00,020 --> 00:01:06,360
+好，今天我们要
+Well, today we're going
+
+15
+00:01:06,400 --> 00:01:12,950
+讨论一下如何把
+to discuss applications of
+
+16
+00:01:12,990 --> 00:01:19,360
+前面的概念应用到
+一些实际器件中。
+the previous ideas to a
+number of practical devices.
+
+17
+00:01:19,400 --> 00:01:22,499
+这门学科就叫做
+几何光学。
+And that's called a subject
+of geometrical optics.
+
+18
+00:01:23,396 --> 00:01:25,230
+它在许多光学系统和
+It's useful in the practical design
+
+19
+00:01:25,270 --> 00:01:29,151
+光学仪器的实际设计中
+非常有用。
+of many optical systems
+and optical instruments.
+
+20
+00:01:29,742 --> 00:01:33,180
+这门学科要么非常简单，
+要么非常复杂。
+Now, this subject is either very
+simple or else it's very complicated.
+
+21
+00:01:33,220 --> 00:01:37,740
+意思是，你可以学一学，
+大致就能设计出任何东西。
+By that I mean you can either study it
+so you can more or less design anything.
+
+22
+00:01:37,780 --> 00:01:39,300
+但那些规则实在太简单了，
+But then those rules are so easy
+
+23
+00:01:39,340 --> 00:01:41,100
+我们几乎没必要在这里讲，
+that we hardly need to deal with them
+
+24
+00:01:41,140 --> 00:01:44,880
+因为它们基本上只是
+高中水平。
+here as they're practically
+a high school level.
+
+25
+00:01:44,920 --> 00:01:49,220
+另一方面，如果你想谈论
+透镜的像差之类的细节，
+Or else, if you want to talk about the
+errors in the lenses and such details,
+
+26
+00:01:49,260 --> 00:01:55,900
+它又会变得非常复杂，
+深奥得没法在这里讨论。
+it gets so complicated but it's
+too advanced to discuss it.
+
+27
+00:01:55,940 --> 00:01:59,840
+所以我们在这里只勾勒
+最简单的方面，
+So it's only the simplest
+aspects that we'll outline here
+
+28
+00:01:59,880 --> 00:02:03,460
+并谈论一两个
+特别有趣的应用。
+and talk about one or two
+specially interesting applications.
+
+29
+00:02:03,500 --> 00:02:07,490
+关于计算透镜像差等的
+更高深理论，
+The more advanced theory of
+calculating errors in lenses and
+
+30
+00:02:07,530 --> 00:02:12,600
+在细节上太复杂，
+也太专门，不适合在此探讨。
+so on is too complicated in its details
+and too special to consider here.
+
+31
+00:02:12,640 --> 00:02:16,750
+如果你在透镜设计中
+遇到任何真正的细节问题，
+And if you have any real
+detailed problem in lens design,
+
+32
+00:02:16,790 --> 00:02:19,720
+包括对像差的分析，
+including analysis of the aberrations,
+
+33
+00:02:19,760 --> 00:02:24,100
+那我建议你去查相关书籍，
+或者干脆直接追踪透镜，
+then I advise you to read about the
+subject or else simply trace the lens,
+
+34
+00:02:24,140 --> 00:02:27,480
+也就是追踪光线，
+这也是整本书教的方法。
+the rays, which is what
+the whole book says to do.
+
+35
+00:02:27,520 --> 00:02:29,870
+利用折射定律，让光线
+穿过各个表面，
+Trace the rays through the
+various surfaces using the
+
+36
+00:02:29,910 --> 00:02:32,030
+从一个表面到另一个表面，
+law of refraction from
+one surface to the other
+
+37
+00:02:32,070 --> 00:02:35,700
+算出它们从哪里射出，
+看看能否形成满意的像。
+and find out where they come out and
+see if they form a satisfactory image.
+
+38
+00:02:35,740 --> 00:02:38,280
+事实证明，这是唯一
+合理的做法。
+That turns out to be
+the only reasonable way.
+
+39
+00:02:38,320 --> 00:02:40,420
+过去人们常说这太繁琐。
+People have said that that's too tedious.
+
+40
+00:02:40,460 --> 00:02:43,540
+但如今有了计算机，
+这正是正确的做法。
+But today with the computing machines,
+that's the right way to do it.
+
+41
+00:02:43,580 --> 00:02:48,100
+你可以很容易地设置好，
+一条接一条地计算光线。
+You can set it up to make the calculation
+for one ray after the other very easily.
+
+42
+00:02:48,140 --> 00:02:51,020
+所以这门学科归根结底
+其实相当简单，
+So the subject is really
+ultimately quite simple
+
+43
+00:02:51,060 --> 00:02:53,606
+并不涉及任何新原理。
+and doesn't involve any new principles.
+
+44
+00:02:54,704 --> 00:02:57,600
+而且，事实证明
+光学的规则，
+And furthermore, it turns
+out that the rules of optics,
+
+45
+00:02:57,640 --> 00:02:59,860
+光学中比较高深的部分，
+the more advanced parts of optics,
+
+46
+00:02:59,900 --> 00:03:01,660
+甚至光学中的基础部分，
+even the elementary parts of optics,
+
+47
+00:03:01,700 --> 00:03:04,660
+在其他领域里
+并不怎么常见。
+are not characteristic of
+other fields very much.
+
+48
+00:03:05,346 --> 00:03:10,220
+所以没有特别的理由
+把这门学科追得太深，
+So that there's no special reason
+to follow the subject very far,
+
+49
+00:03:10,260 --> 00:03:11,260
+只有一个可能的例外。
+with one possible exception.
+
+50
+00:03:11,300 --> 00:03:12,310
+几何光学中最深奥、
+The most advanced
+
+51
+00:03:12,350 --> 00:03:16,420
+最抽象的理论，
+是由哈密顿建立的。
+and abstract theory of geometrical
+optics was worked out by Hamilton.
+
+52
+00:03:16,460 --> 00:03:21,220
+而事实证明，这套理论
+在力学中有非常重要的应用。
+And it turns out that this has very
+important applications in mechanics.
+
+53
+00:03:21,260 --> 00:03:25,106
+实际上它在力学中
+比在光学中还要重要。
+But it's even more important in
+mechanics than it is in optics.
+
+54
+00:03:25,545 --> 00:03:27,394
+因此，我们把哈密顿理论
+And so we leave Hamilton's theory for
+
+55
+00:03:28,118 --> 00:03:30,780
+留到力学这门课里，
+作为高等力学来学。
+the subject of mechanics
+as an advanced mechanic.
+
+56
+00:03:30,820 --> 00:03:32,960
+也许将来有一天，你会在
+Someday, perhaps, you'll study it in
+
+57
+00:03:33,000 --> 00:03:35,570
+研究生院的高等力学课上
+an advanced mechanics
+course in graduate school
+
+58
+00:03:35,610 --> 00:03:36,980
+学到它，或者大四之类的。
+or perhaps senior or something.
+
+59
+00:03:37,020 --> 00:03:38,980
+高等分析力学。
+Advanced analytical mechanics.
+
+60
+00:03:39,020 --> 00:03:42,780
+除此之外，光学能
+贡献的东西就很少了——
+Otherwise, then, there's very little
+that optics contributes except--
+
+61
+00:03:42,820 --> 00:03:46,780
+我是说几何光学，
+除了它本身的价值之外。
+the geometric optics contributes
+except for its own sake.
+
+62
+00:03:46,820 --> 00:03:51,140
+所以明白了这一点，
+这就是我们继续往下讲的缘由。
+So if we appreciate that, that's
+the situation why we go along now.
+
+63
+00:03:51,180 --> 00:03:55,307
+我们将基于上次课
+概述的原理，
+We're discussing the elementary
+properties of simple optical systems
+
+64
+00:03:55,793 --> 00:03:58,195
+讨论简单光学系统的
+基本性质。
+on the basis of the
+principles outlined last time.
+
+65
+00:03:58,932 --> 00:04:02,196
+为了继续往下讲，我必须
+先引入一个几何公式，
+In order to go on, I must
+have one geometrical formula,
+
+66
+00:04:02,993 --> 00:04:04,340
+我将为你们推导它。
+which I will derive for you.
+
+67
+00:04:04,380 --> 00:04:07,460
+就是下面这个，
+纯粹是个几何问题。
+And that's the following,
+just a geometrical thing.
+
+68
+00:04:08,020 --> 00:04:10,920
+如果我们有一个三角形，
+高度 h 很小，
+If we have a triangle
+with a small altitude h
+
+69
+00:04:10,960 --> 00:04:13,080
+而水平距离 s 很长，
+and a long horizontal distance s,
+
+70
+00:04:13,710 --> 00:04:15,980
+那么斜边——你们马上会
+看到我们为什么需要它。
+then the diagonal-- you see
+why we're going to need it.
+
+71
+00:04:16,020 --> 00:04:19,379
+我们必须计算两条不同
+路径之间的时间差。
+We're going to have to take the difference
+of time between two different routes.
+
+72
+00:04:20,040 --> 00:04:23,929
+斜边比水平边更长，
+这你们都知道。
+The diagonal is longer than the
+horizontal part, as you know.
+
+73
+00:04:24,214 --> 00:04:26,340
+我们需要知道它长了多少？
+How much longer is what we need?
+
+74
+00:04:26,380 --> 00:04:30,280
+如果你在这里画一个圆，
+让这一段保持同样的距离 s，
+If you draw a circle through here
+and draw this at the same distance s,
+
+75
+00:04:30,320 --> 00:04:33,230
+那么超出的距离——也就是，
+the excess distance-- that is,
+
+76
+00:04:33,270 --> 00:04:34,270
+水平位置的斜边
+the excess in
+
+77
+00:04:34,310 --> 00:04:38,380
+超出这里直线的部分——
+which the horizontal hypotenuse
+exceeds the straight line here--
+
+78
+00:04:38,420 --> 00:04:44,787
+当 s 远大于 h 时，
+它近似等于 h 平方除以 2s。
+is equal approximately for long distances
+s compared to h, h squared over 2s.
+
+79
+00:04:45,117 --> 00:04:46,564
+这就是我需要用到的公式。
+And that's the formula that I need.
+
+80
+00:04:47,727 --> 00:04:49,130
+当然，这很容易推导，
+And it's, of course, easy to get at
+
+81
+00:04:49,170 --> 00:04:52,693
+因为实际距离是
+s 平方加 h 平方再开根号。
+because the actual distance is s
+squared plus h squared square root.
+
+82
+00:04:53,561 --> 00:04:55,900
+如果 s——好，这显然
+可以写成 s 乘以
+And if s is-- well, this
+certainly can be written as a
+
+83
+00:04:55,940 --> 00:05:00,161
+1 加 h 平方除以 s 平方
+的平方根，毫无疑问。
+square root of 1 plus h squared
+over s squared, no doubt.
+
+84
+00:05:00,728 --> 00:05:04,520
+现在，只要 h 相对于 s
+比较小，
+Now, as long as h is
+relatively small compared to s,
+
+85
+00:05:04,560 --> 00:05:08,220
+这就是 1 加上一个
+小量的平方根，
+this is the square root of
+1 plus a small quantity,
+
+86
+00:05:08,260 --> 00:05:12,350
+因此近似等于
+1 加上那个小量的一半。
+and is therefore approximately equal to
+1 plus of half of that small quantity.
+
+87
+00:05:13,131 --> 00:05:18,230
+于是乘以 s 后，我们发现
+斜边等于 s 加上一个超出量，
+So multiplying by s, we find that the
+diagonal is equal to s plus an excess,
+
+88
+00:05:18,270 --> 00:05:19,601
+也就是 h 平方除以 2s。
+which is h squared over 2s.
+
+89
+00:05:20,258 --> 00:05:23,890
+好了，这就是我讨论
+表面成像行为时
+Now, that's all the
+geometry formula I need to
+
+90
+00:05:23,930 --> 00:05:29,114
+所需要的全部几何公式。
+discuss the behavior of the
+formation of images by surfaces.
+
+91
+00:05:29,692 --> 00:05:33,730
+最先也是最简单的情况，
+是分隔两种不同折射率
+And the first and simplest
+situation is a single
+
+92
+00:05:33,770 --> 00:05:38,580
+介质的单个表面。
+surface separating two media with
+different indices of refraction.
+
+93
+00:05:38,620 --> 00:05:42,180
+任意折射率的情况
+留给你们自己去推导。
+I leave you to do the case of
+arbitrary indices of refraction.
+
+94
+00:05:42,220 --> 00:05:44,780
+首先，因为物理图像
+总是最重要的，
+And first, because it's the site
+is always the important thing
+
+95
+00:05:44,820 --> 00:05:46,085
+而不是具体的数值。
+and not the specific matter.
+
+96
+00:05:46,673 --> 00:05:48,602
+而且任何情况都不难处理。
+And it's easy enough to do any case.
+
+97
+00:05:49,185 --> 00:05:52,152
+所以我们假设这边的
+光速是 1，
+So we suppose that the index
+here is the speed is 1 in here
+
+98
+00:05:52,534 --> 00:05:54,980
+而里面的光速是 1 除以 n。
+and that the speed is 1 over n in here.
+
+99
+00:05:55,020 --> 00:05:56,220
+这个 n 就是折射率。
+The n is the index of refraction.
+
+100
+00:05:56,260 --> 00:05:57,715
+光在里面慢了 n 倍。
+It goes slower in there by a factor n.
+
+101
+00:05:58,260 --> 00:06:00,470
+所以如果你想对应具体介质，
+So if you want the right here,
+
+102
+00:06:00,510 --> 00:06:02,430
+这边是空气，这边是玻璃，
+this is air and this is glass
+
+103
+00:06:02,470 --> 00:06:05,119
+或者像有机玻璃之类的
+其他材料。
+or some other material like
+lucite or what have you.
+
+104
+00:06:06,813 --> 00:06:12,138
+现在，假设我们考虑这样
+一种情况：这里有个点 O，
+Now, suppose that we would like to take a
+situation where there's a point here at O,
+
+105
+00:06:13,018 --> 00:06:14,296
+距离比如说 s，
+at a distance, say, s,
+
+106
+00:06:15,434 --> 00:06:20,020
+在玻璃或别的什么材料的
+前表面前方。
+from the front surface of the surface
+of the glass or whatever it is.
+
+107
+00:06:20,060 --> 00:06:22,520
+然后在表面后面
+有段距离 s 撇。
+And then there's a distance
+s prime behind the surface.
+
+108
+00:06:22,560 --> 00:06:23,942
+那里有另一个点 O 撇。
+There's another point O prime.
+
+109
+00:06:24,464 --> 00:06:29,630
+我们的愿望是把曲面
+安排成这样一种形状，
+And the desire is to arrange the
+curved surface in such a manner
+
+110
+00:06:29,670 --> 00:06:31,860
+使得每一条射中表面的光线，
+that every ray which hits the surface,
+
+111
+00:06:31,900 --> 00:06:33,188
+比如射在某点 P，
+say, at some point P,
+
+112
+00:06:34,900 --> 00:06:37,441
+都会向下偏折，
+来到这里的点 O 撇。
+will come down over here
+to the point O prime.
+
+113
+00:06:39,742 --> 00:06:44,528
+为了实现这一点，我们必须
+找到这样的表面，使 OP，
+In order for that to be true, we have to
+find the surface in such a way that OP,
+
+114
+00:06:45,202 --> 00:06:47,320
+也就是从这里到这里
+所需的时间，
+the time it takes to go from here to here,
+
+115
+00:06:47,360 --> 00:06:49,510
+即距离除以光速——
+is the distance divided
+by speed of light--
+
+116
+00:06:49,550 --> 00:06:51,790
+我们把外面的光速设为 1——
+let's call the speed unity out there--
+
+117
+00:06:52,675 --> 00:06:58,477
+加上 n 倍的 O 撇 P，
+plus n times O prime P,
+
+118
+00:06:59,020 --> 00:07:00,780
+也就是从这里到这里
+所需的时间，
+which is the time it takes
+to go from here to here,
+
+119
+00:07:00,820 --> 00:07:03,200
+它比单纯按距离算的时间要长，
+which exceeds what it would be
+just because of the distance,
+
+120
+00:07:03,240 --> 00:07:07,600
+因为光速慢了 n 倍，
+所以时间也长了 n 倍。
+because the speed is slower by a factor
+n, so it exceeds it by a factor n.
+
+121
+00:07:07,640 --> 00:07:11,448
+这就是从这里到这里、
+再到那里的总时间，
+So this is the total time to go from
+here to here and from here to here,
+
+122
+00:07:11,845 --> 00:07:16,305
+它必须等于一个与点 P
+无关的常数。
+and that this is equal to a
+constant independent of the point P.
+
+123
+00:07:17,337 --> 00:07:20,583
+这就为我们提供了
+一个确定该表面的方程。
+Supplies us with an equation
+to determine the surface.
+
+124
+00:07:21,520 --> 00:07:25,530
+答案是，这个表面是
+一条非常复杂的四次曲线，
+The answer is that the surface is a
+very complicated fourth degree curve,
+
+125
+00:07:26,420 --> 00:07:30,143
+如果你们想用解析几何
+来算算看，也可以自娱自乐。
+which you may entertain yourselves by
+trying to figure out by analytic geometry.
+
+126
+00:07:31,040 --> 00:07:35,790
+如果你们真想找点乐子，
+我建议你们试试一个特例，
+If you really want to have some fun, I
+would suggest that you try a special case
+
+127
+00:07:35,830 --> 00:07:37,600
+对应于 s 趋于无穷大，因为
+that corresponds to S to infinity because
+
+128
+00:07:37,640 --> 00:07:40,760
+那样曲线就是二次曲线，
+更容易认出来。
+then the curve is a secondary degree
+curve and is more recognizable.
+
+129
+00:07:40,800 --> 00:07:44,474
+假设光从无穷远处
+入射到某个平面上，
+Suppose that the light has come in
+from infinity to a certain plane,
+
+130
+00:07:44,832 --> 00:07:46,660
+所有光线耗时相等，
+而这就是我们的表面。
+all at equal time, and
+that this is our surface.
+
+131
+00:07:46,700 --> 00:07:49,660
+这只是个供你们回家
+消遣的小问题，如果有兴趣的话。
+This is a problem just to play
+with at home if you would like.
+
+132
+00:07:49,700 --> 00:07:51,620
+假设这段距离是 s 撇。
+And that this is a distance S prime.
+
+133
+00:07:51,660 --> 00:07:53,800
+我们要解决的问题是安排好，
+And the problem is to arrange
+
+134
+00:07:53,840 --> 00:07:57,940
+让从这里到这里的距离
+加上从这里到那里的某项为常数。
+that the distance from here to here
+plus from here to here is a constant.
+
+135
+00:07:57,980 --> 00:07:59,840
+我们把这几个点叫 T、P
+和 O 撇。
+Call this point T, P, and O prime.
+
+136
+00:07:59,880 --> 00:08:02,840
+T 在一个平面上，
+所以其他光线也一样。
+And T is on a plane so that
+the other one is at the same.
+
+137
+00:08:02,880 --> 00:08:07,751
+于是 TP 加上 O 撇 P
+乘以折射率 n 是个常数。
+So that T, P plus O prime P
+times index n is a constant.
+
+138
+00:08:08,170 --> 00:08:10,960
+它是个常数，试着找出那个
+表面，因为你会发现
+It's a constant and try to find that
+surface because you'll find that
+
+139
+00:08:11,000 --> 00:08:14,500
+那个表面至少还算常见，
+而原本那个实在太复杂了。
+that surface is at least recognizable
+while this one is a very complicated one.
+
+140
+00:08:16,298 --> 00:08:18,360
+所以它很难制造出来。
+So it can't be easily made.
+
+141
+00:08:18,400 --> 00:08:20,990
+实际上，要把一个点
+聚焦到另一个点的表面，
+Actually, the surface to
+focus the thing from one
+
+142
+00:08:21,030 --> 00:08:23,159
+是一个相当复杂的表面。
+point to the other is a
+rather complicated surface.
+
+143
+00:08:24,186 --> 00:08:26,280
+在实践中人们发现，
+It turns out in practice
+
+144
+00:08:26,320 --> 00:08:29,140
+通常我们并不去试图制造
+这么复杂的表面，
+that we don't try to make such
+complicated surfaces ordinarily,
+
+145
+00:08:29,770 --> 00:08:32,178
+而是做一个折中。
+but instead make a compromise.
+
+146
+00:08:32,540 --> 00:08:35,452
+我们会说，别指望让所有
+光线都聚焦到焦点了。
+We say, let's not try to get all
+the rays to come to the focus.
+
+147
+00:08:35,906 --> 00:08:38,510
+假设我们只安排让那些
+Suppose that we arrange
+it only that the rays
+
+148
+00:08:38,550 --> 00:08:40,540
+离得不远的光线，换句话说，
+that are not far away, in other words,
+
+149
+00:08:40,580 --> 00:08:43,160
+靠近轴的光线都聚到焦点，
+the near ones all come to the focus,
+
+150
+00:08:43,200 --> 00:08:46,940
+而更远的光线
+就随它们偏离去吧，
+and that the further ones
+may deviate if they want to,
+
+151
+00:08:46,980 --> 00:08:49,325
+很遗憾，因为精确的表面
+实在太复杂了。
+unfortunately, because the
+surface is complicated.
+
+152
+00:08:49,645 --> 00:08:54,120
+我们转而使用在这一点具有
+合适曲率的表面，也就是球面。
+And we use instead a surface with the
+right curvature at this point, a sphere.
+
+153
+00:08:54,160 --> 00:08:56,840
+磨制球面比磨制其他
+复杂表面容易得多。
+It's easier to grind a sphere
+than the other surfaces.
+
+154
+00:08:56,880 --> 00:08:59,572
+所以我们要做的，就是放弃
+制造一个完美的透镜，
+So what we're going to do is we're
+going to give up making a perfect lens,
+
+155
+00:09:00,124 --> 00:09:01,243
+或者说这里的完美表面，
+or a perfect surface here,
+
+156
+00:09:01,693 --> 00:09:04,393
+我们只去看看如果这是一个
+球面的话会发生什么。
+and we're going to just find out what
+happens if this were a spherical surface.
+
+157
+00:09:05,225 --> 00:09:07,820
+同时还假设，只有靠近
+And also suppose that only the rays near
+
+158
+00:09:07,860 --> 00:09:10,111
+光轴的光线
+才会被完美聚焦。
+the axis are going to
+be focused perfectly.
+
+159
+00:09:10,414 --> 00:09:13,388
+走得太远的光线
+可能会偏离正确的焦点，
+Rays that go out too far
+may miss the correct focus,
+
+160
+00:09:13,775 --> 00:09:18,369
+只有附近的光线是对的，
+因为这不是精确的曲面。
+but only the rays nearby will be right
+because it's not the correct surface.
+
+161
+00:09:20,320 --> 00:09:25,688
+那些靠近光轴的光线
+有时被称为近轴光线。
+And those rays which are near the axis
+are sometimes called paraxial rays.
+
+162
+00:09:26,062 --> 00:09:31,188
+我们正在分析的，正是
+近轴光线的聚焦等条件。
+And what we're analyzing is the conditions
+for focusing and so on of paraxial rays.
+
+163
+00:09:32,190 --> 00:09:35,440
+我们以后再讨论误差，
+也就是由于实际上并非所有光线
+We'll discuss it later, the errors
+due to the fact that all rays are,
+
+164
+00:09:35,480 --> 00:09:37,929
+都严格靠近光轴而引起的误差。
+in fact, not exactly close to the axis.
+
+165
+00:09:38,527 --> 00:09:40,000
+但假设它靠近光轴，
+But supposing it's close to the axis,
+
+166
+00:09:40,040 --> 00:09:45,190
+如果我在这里作一条垂线，
+叫它 Q，使这段高度为 h，
+and if I drop a perpendicular here and
+call it Q, so that this height is H,
+
+167
+00:09:45,230 --> 00:09:50,500
+那么这个方程实质上
+意味着我们要的是这个：
+then this equation can be means--
+essentially what we want is this,
+
+168
+00:09:50,540 --> 00:09:53,760
+从这里到这里的时间，
+加上从这里到这里的时间是常数。
+that the time from here to here plus
+the time from here to here be constant.
+
+169
+00:09:53,800 --> 00:09:55,840
+现在我们可以这样来看它。
+And now we can look at it this way.
+
+170
+00:09:55,880 --> 00:09:57,060
+请暂时想象一下，
+For a moment, please,
+
+171
+00:09:57,100 --> 00:10:00,799
+就想象一会儿，如果这个
+表面从这里到这里是个平面。
+imagine just for a moment that the
+surface were plain from here to here.
+
+172
+00:10:01,920 --> 00:10:02,920
+就想象一下。
+Just for a moment.
+
+173
+00:10:02,960 --> 00:10:07,330
+那么，从这里到这里的时间
+就会超过从这里到这里的时间，
+Now then, the time to go from here to here
+would exceed the time from here to here
+
+174
+00:10:07,370 --> 00:10:08,880
+因为它向上倾斜了一个大角度，
+because it's up at a bigger angle,
+
+175
+00:10:08,920 --> 00:10:13,660
+而从这里到这里的时间
+也会超过从这里到这里的时间。
+and this time from here to here would
+also exceed the time from here to here.
+
+176
+00:10:13,700 --> 00:10:17,610
+但这就是为什么
+中间这块会凸出来的原因，
+But that's why the thing
+is sticking out over here
+
+177
+00:10:17,650 --> 00:10:21,280
+因为这段距离上多出的时间，
+正好被穿过
+because the excess time in
+this distance is compensated
+
+178
+00:10:21,320 --> 00:10:23,835
+从这里到这里的延迟所补偿。
+by the delay in passing from here to here.
+
+179
+00:10:24,657 --> 00:10:27,080
+所以我们只需要把这个算出来。
+And so we'll need only to figure that out.
+
+180
+00:10:27,120 --> 00:10:28,740
+所以我们需要计算超出的时间。
+So we need the excess time.
+
+181
+00:10:28,780 --> 00:10:32,160
+你可以用方程相减，
+或者用其他任何你喜欢的方法。
+You can do it from the equations and
+subtraction any other way you want.
+
+182
+00:10:32,200 --> 00:10:38,400
+无论如何，沿着这条路径
+超出的时间是 h 平方除以 2s。
+At any rate, the excess time along
+this root is H squared over 2S.
+
+183
+00:10:38,440 --> 00:10:44,795
+而另一条路径上超出的时间
+是 h 平方除以 2s 撇。
+And the excess time on the other
+root is H squared over 2S prime.
+
+184
+00:10:45,164 --> 00:10:47,310
+如果我把这里的顶点，
+也就是这一点，
+If I call a vertex point here, this point,
+
+185
+00:10:47,350 --> 00:10:50,520
+叫做 V，这一点叫做 Q，
+那么这必须等于——
+say V and this one Q,
+then this must be equal--
+
+186
+00:10:50,560 --> 00:10:55,388
+这个超出的时间必须由
+沿着 VQ 行进的延迟来匹配——
+this excess time must be matched
+by the delay in going along VQ--
+
+187
+00:10:56,440 --> 00:11:00,420
+它和在真空中不同，
+因为这里存在介质。
+different than it would have been in a
+vacuum because there's a medium present.
+
+188
+00:11:00,460 --> 00:11:04,360
+换句话说，从 V 到 Q
+的时间并不像
+In other words, the time
+to go from V to Q is not as
+
+189
+00:11:04,400 --> 00:11:08,160
+在空气中直行那样，
+而是慢了 n 倍。
+if it was straight in the
+air, but is slower by N.
+
+190
+00:11:08,200 --> 00:11:12,456
+所以这段距离上超出的延迟
+是 (n 减 1) 乘以 VQ。
+So the excess delay in this
+distance is N minus 1VQ.
+
+191
+00:11:13,248 --> 00:11:15,699
+那么 VQ 是多少呢？
+And VQ-- how much is VQ?
+
+192
+00:11:17,465 --> 00:11:19,840
+换一支不同颜色的粉笔吧，
+不过不管怎样，
+A piece of different colored
+chalk, but at any rate,
+
+193
+00:11:19,880 --> 00:11:21,520
+为了画一种不同的线，
+there's-- to draw a
+different kind of a line,
+
+194
+00:11:21,560 --> 00:11:27,060
+这里有一个点，它是球心，
+这段半径是 R。
+there's a point here, which is the center
+of the sphere, and that this radius is R.
+
+195
+00:11:27,100 --> 00:11:29,440
+我在这里也画上同样的线。
+I draw the same thing here.
+
+196
+00:11:29,480 --> 00:11:34,130
+你看，再用同一个公式，
+这段距离——这是半径，
+You see that by the same formula again,
+this distance-- this is the radius,
+
+197
+00:11:34,170 --> 00:11:36,950
+所以这里的差值，
+用我刚才那个公式，
+so that the defect here
+is by my same formula,
+
+198
+00:11:37,261 --> 00:11:40,900
+就是 h 平方除以两倍半径，
+道理完全一样。
+H squared over twice the
+radius, it's the same way.
+
+199
+00:11:40,940 --> 00:11:42,900
+换句话说，我们这样来看。
+In other words, let's look at it this way.
+
+200
+00:11:42,940 --> 00:11:45,948
+画这条垂线，
+从球心到这里这段距离，
+To draw this vertical, this
+distance from the center,
+
+201
+00:11:46,344 --> 00:11:51,900
+只要角度非常小，
+就和那段差不多。
+is about the same as that, as
+long as the angles are very small.
+
+202
+00:11:51,940 --> 00:11:53,900
+所以这就是我在上面
+得到的那段超出量。
+So that's the excess that I have up there.
+
+203
+00:11:53,940 --> 00:11:57,900
+因此再用同一个公式，
+这就是 h 平方除以 2R。
+So by the same formula again, this
+is H squared over twice the radius.
+
+204
+00:11:57,940 --> 00:12:00,470
+于是我们发现，
+把这些距离和半径、
+And therefore, we discover that the law
+
+205
+00:12:00,953 --> 00:12:02,840
+也就是我们需要的曲率
+联系起来的定律——
+that connects the
+distances and the radius,
+
+206
+00:12:02,880 --> 00:12:04,700
+换句话说，如果我们要为
+s 和 s 撇这两个距离
+the curvature that we
+need-- in other words,
+
+207
+00:12:04,740 --> 00:12:07,780
+设计一个透镜——
+if we have to design a lens for the
+two distances of S and S prime--
+
+208
+00:12:07,820 --> 00:12:12,780
+就是除以 2R 的这个公式，
+不过我犯了个错。
+is given by this formula
+over 2R with an error.
+
+209
+00:12:12,820 --> 00:12:13,820
+注意第 2 项。
+Note 2.
+
+210
+00:12:13,860 --> 00:12:15,522
+我刚才犯了个错误。
+There's an error I made.
+
+211
+00:12:16,527 --> 00:12:18,870
+这是空气中超出的距离，
+这没问题，
+So this is the excess
+distance all right in the air,
+
+212
+00:12:19,282 --> 00:12:22,660
+而这是玻璃中这段路径上
+超出的距离。
+and this is the excess distance
+along here in the glass.
+
+213
+00:12:22,700 --> 00:12:24,660
+但我要的不是超出的距离。
+But I don't want the excess distance.
+
+214
+00:12:24,700 --> 00:12:28,790
+我要的是超出的时间，
+我忘了那个因子 n，
+I want the excess time,
+and I forgot that factor n,
+
+215
+00:12:28,830 --> 00:12:31,660
+所以正确的公式
+应该是下面这个式子。
+so that the correct formula
+is the following formula.
+
+216
+00:12:31,700 --> 00:12:35,660
+那么，换句话说，
+Then, in other words,
+
+217
+00:12:35,700 --> 00:12:38,670
+如果你有一个位置 s
+和另一个位置 s 撇，
+if you have a position S and
+another position S prime,
+
+218
+00:12:38,710 --> 00:12:40,660
+你想把光从 O 聚焦到 O 撇，
+and you want to focus from O to O prime,
+
+219
+00:12:40,700 --> 00:12:44,220
+你就可以用那个公式计算出
+所需的表面曲率半径。
+then you can calculate the radius
+of the curvature of the surface
+
+220
+00:12:44,260 --> 00:12:46,246
+有意思的是，
+that you need to do that by that formula.
+
+221
+00:12:49,664 --> 00:12:52,530
+有意思的是，同一个透镜
+在同样的曲率 R 下，
+Now, it turns out rather interestingly
+
+222
+00:12:52,570 --> 00:12:57,220
+还能聚焦其他距离。
+that the same lens at the same
+curvature R will focus other distances.
+
+223
+00:12:57,260 --> 00:13:01,220
+你看，只要一对距离满足
+这两项之和——
+You see, any pair of distances so that the
+sum of these two quantities at some of the
+
+224
+00:13:01,260 --> 00:13:04,199
+也就是其中一个倒数
+加上另一个倒数乘以 n——
+reciprocals in 1 multiplied
+by n is a constant
+
+225
+00:13:04,527 --> 00:13:07,220
+等于一个常数，这个表面
+就能同样好地把它们聚焦。
+will also focus it just
+as well with this surface.
+
+226
+00:13:07,260 --> 00:13:12,104
+所以只要我们把自己限制在
+近轴光线上，同一个透镜
+So the same lens will, as long as
+we limit ourselves to paraxial rays,
+
+227
+00:13:12,991 --> 00:13:16,889
+不仅能把 O 聚焦到 O 撇，
+还能聚焦其他成对的点。
+focus not only from O to O prime,
+but to other pairs of points.
+
+228
+00:13:18,140 --> 00:13:20,660
+只要那几对点
+满足这样的关系：
+As long as those pairs of
+points bear the relationship
+
+229
+00:13:20,700 --> 00:13:23,286
+1 除以 s 加上 n 除以 s 撇
+that 1 over S plus n over S
+
+230
+00:13:23,736 --> 00:13:25,946
+是一个取决于透镜本身的常数。
+prime is a constant
+characteristic of the lens.
+
+231
+00:13:28,480 --> 00:13:30,250
+特别地，
+In particular,
+
+232
+00:13:30,290 --> 00:13:35,980
+一个有趣的情况是，
+如果 s 趋向于无穷大。
+an interesting case is if
+S goes toward infinity.
+
+233
+00:13:36,020 --> 00:13:39,220
+如果这个点趋向无穷大，
+从式子的性质你可以看出，
+If this point goes toward infinity,
+what you can see from the character,
+
+234
+00:13:39,260 --> 00:13:41,786
+当 s 增大时，这一项减小。
+as this S rises, this term falls.
+
+235
+00:13:42,284 --> 00:13:44,980
+为了保持和为常数，
+另一项就必须增大。
+So to keep it constant,
+this term must rise.
+
+236
+00:13:45,020 --> 00:13:46,020
+所以 s 撇就必须减小。
+So this must fall.
+
+237
+00:13:46,060 --> 00:13:49,980
+换句话说，当这个点往外移，
+那个点就往里收。
+In other words, as this point
+goes out, this point comes in.
+
+238
+00:13:50,020 --> 00:13:52,930
+好，当这个点趋向无穷大时，
+Well, as this point goes toward infinity,
+
+239
+00:13:52,970 --> 00:13:57,860
+那个点就一直往里移动，
+直到等于某个特定值，
+this point keeps moving in until
+it's equal to a certain amount,
+
+240
+00:13:57,900 --> 00:14:01,860
+这被称为材料内部的
+焦距 f 撇。
+which is called the focal length
+inside the material F prime.
+
+241
+00:14:01,900 --> 00:14:05,800
+f 撇是这样定义的：
+如果你有一个表面，
+F prime is defined this way,
+that if you have a surface,
+
+242
+00:14:05,840 --> 00:14:08,686
+你问如果平行光线射进来，
+它们会聚在哪里？
+you ask if parallel rays
+come in, where will they end?
+
+243
+00:14:09,959 --> 00:14:13,620
+那个距离就是 f 撇。
+And that distance is F prime.
+
+244
+00:14:13,660 --> 00:14:15,620
+哦，你会说，我在这里
+量错地方了。
+Oh, you say, I measured
+from the wrong places here.
+
+245
+00:14:15,660 --> 00:14:17,180
+这段距离应该从这里量等等，
+但对于近轴光线来说，
+This distance should
+be from here and so on,
+
+246
+00:14:17,220 --> 00:14:19,970
+这些都是无穷小量。
+but these are all infinitesimal
+quantities for paraxial rays.
+
+247
+00:14:21,402 --> 00:14:22,733
+所以这就是 f 撇。
+So this is as F prime.
+
+248
+00:14:23,646 --> 00:14:25,620
+同样，我们也可以反过来想。
+Likewise, we could imagine the other way.
+
+249
+00:14:25,660 --> 00:14:28,100
+你们记得光路可逆原理。
+You remember the reciprocity rule.
+
+250
+00:14:28,140 --> 00:14:31,510
+如果光能从这里走到这里，
+当然它也能从这里走回那里。
+If light will go from here to here, of
+course, it will also go from here to here.
+
+251
+00:14:32,490 --> 00:14:34,700
+因此，如果我在玻璃内部
+放一个光源，
+And therefore, if I had a
+light source inside the glass
+
+252
+00:14:34,740 --> 00:14:36,022
+让它射向空气中，
+and wanted to go into the air,
+
+253
+00:14:36,376 --> 00:14:37,900
+我就能看到焦点会落在哪里。
+I could see where the focus came out.
+
+254
+00:14:37,940 --> 00:14:43,780
+特别地，我可以问，如果光
+在玻璃里来自无穷远，同理。
+In particular, I could ask if the light in
+the glass were at infinity, same problem.
+
+255
+00:14:43,820 --> 00:14:47,800
+你看，它会在哪里聚焦？
+You see, where would it come to a focus?
+
+256
+00:14:48,839 --> 00:14:50,444
+这段距离就叫做 f。
+And this distance is called F.
+
+257
+00:14:53,258 --> 00:14:55,080
+顺便说一句，当然你也可以
+把它反过来表述。
+Incidentally, of course, you
+can also put it the other way.
+
+258
+00:14:55,120 --> 00:14:57,534
+如果你在 f 处放一个光源，
+让光穿过这个表面，
+If you had a light source at F
+and went through the surface,
+
+259
+00:14:57,882 --> 00:14:59,197
+那么它就会平行射出。
+then it will go out parallel.
+
+260
+00:15:00,513 --> 00:15:01,792
+这是同一回事，只是互易的。
+It's the same thing, but it's reciprocal.
+
+261
+00:15:02,421 --> 00:15:07,461
+所以当 s 撇趋于无穷大时，
+s 就变成了 f。
+So as S prime goes to
+infinity, S becomes F.
+
+262
+00:15:07,822 --> 00:15:09,932
+现在我们很容易算出
+这些量是什么。
+Now, we easily find out
+what those things are.
+
+263
+00:15:10,283 --> 00:15:16,103
+你看，例如在第一种情况下，
+n 比 f 撇等于 n 减 1 比 R。
+You see, for instance, in the first case,
+that N is to F prime is N minus 1 is to R.
+
+264
+00:15:17,008 --> 00:15:21,540
+同样，从另一个例子你看到，
+1 除以 f 等于 n 减 1 除以 R。
+And also, you see by the other example,
+that 1 over F is N minus 1 over R.
+
+265
+00:15:23,058 --> 00:15:24,700
+因此我们看到，例如，
+So that we see, for instance,
+
+266
+00:15:24,740 --> 00:15:29,867
+有一件很有意思的事：
+f 撇比 n 等于 f 比 1。
+that one thing is interesting is
+that F prime is to N is as F is to 1.
+
+267
+00:15:30,573 --> 00:15:33,270
+如果你把一侧的焦距
+除以该侧的折射率，
+If you divide the focal length
+by the index of refraction
+
+268
+00:15:34,553 --> 00:15:37,760
+从这一侧的焦距与折射率出发，
+from 1 to focal length on
+one side from the index,
+
+269
+00:15:37,800 --> 00:15:39,160
+你得到的结果，
+you get the same result as
+
+270
+00:15:39,200 --> 00:15:43,760
+和把另一侧焦距除以
+它的折射率（这里是 1）一样。
+if you divide the other focal length
+by its index-- in our case, 1.
+
+271
+00:15:43,800 --> 00:15:45,920
+实际上，这个定理是普遍的。
+This theorem, in fact, is general.
+
+272
+00:15:45,960 --> 00:15:48,760
+它对任何透镜系统都成立，
+无论多么复杂。
+It's true of any system of
+lenses, no matter how complicated.
+
+273
+00:15:48,800 --> 00:15:50,760
+所以记住它很有意思。
+So it's interesting to remember.
+
+274
+00:15:50,800 --> 00:15:51,800
+我们现在并没有证明它的普遍性。
+We didn't prove it's general now.
+
+275
+00:15:51,840 --> 00:15:54,150
+我们只是针对单个表面
+指出了这一点，
+We just pointed it out
+for the single surface,
+
+276
+00:15:54,190 --> 00:15:56,047
+但它在一般情况下恰好也成立，
+but it happens to be true in general
+
+277
+00:15:56,494 --> 00:15:59,103
+也就是那两个焦距
+that those two foci focal lengths are--
+
+278
+00:15:59,578 --> 00:16:01,257
+总是保持这样的比例。
+bear that ratio always.
+
+279
+00:16:03,505 --> 00:16:05,480
+于是我们得到了单个表面
+焦距的公式：
+So we have a formula for the focal length
+
+280
+00:16:05,520 --> 00:16:08,127
+R 除以 n 减 1。
+of a single surface as R over N minus 1.
+
+281
+00:16:11,706 --> 00:16:15,560
+一个有趣的例子是
+Interesting example is
+
+282
+00:16:15,600 --> 00:16:16,600
+对于这个公式——
+for this formula--
+
+283
+00:16:19,000 --> 00:16:21,868
+一个非常有趣的例子是
+R 等于无穷大的情况。
+a very amusing example is
+the case R is infinite.
+
+284
+00:16:22,892 --> 00:16:24,280
+这意味着它是一个平面。
+That means it's a plain surface.
+
+285
+00:16:25,616 --> 00:16:29,420
+然后——哦，在讲 R 无穷大
+之前，我还需要先讨论另一件事。
+And then the-- oh, before I get to R
+infinite, I need another discussion.
+
+286
+00:16:29,460 --> 00:16:30,788
+请稍等一下。
+Just a moment, please.
+
+287
+00:16:32,150 --> 00:16:35,148
+现在我们用这个公式
+再深入一步，我们问，会怎样？
+Now we go still further with the
+formula, and we ask, what would happen?
+
+288
+00:16:37,418 --> 00:16:40,420
+哦，有时你会看到
+这个公式写成这样：
+Oh, sometimes you'll see
+this formula this way.
+
+289
+00:16:40,460 --> 00:16:45,766
+1 除以 s 加上 n 除以 s 撇
+等于 1 除以 f。
+1 over S plus N over S
+prime equal 1 over F.
+
+290
+00:16:46,671 --> 00:16:49,380
+这比刚才那个式子更有用，
+因为你不必去——
+That's more useful even than this
+one, because you don't have to--
+
+291
+00:16:49,420 --> 00:16:52,380
+测量 f 比测量透镜的曲率
+要容易得多。
+you can measure the F easier than you
+can measure the curvature of the lens.
+
+292
+00:16:52,420 --> 00:16:55,080
+而且如果你对设计透镜
+或它是怎么磨出来的没兴趣，
+And if you're not interested in designing
+the lens or how it got that way,
+
+293
+00:16:55,120 --> 00:16:56,263
+只是从架子上拿来就用，
+but you lift it off a shelf,
+
+294
+00:16:56,820 --> 00:17:01,120
+那你关心的量就是 f，
+而不是 n、1 和 R 之类。
+the interesting quantity is F, not the N
+and the 1 and the R and all that stuff.
+
+295
+00:17:01,160 --> 00:17:04,860
+所以这就是你通常
+在书里看到的公式形式。
+So this is a formula that
+you usually see written in.
+
+296
+00:17:04,900 --> 00:17:07,078
+它当然等价于刚才那个
+加上这个公式。
+It's, of course, the equivalent
+to that plus this formula.
+
+297
+00:17:08,613 --> 00:17:09,613
+现在，
+Now,
+
+298
+00:17:13,322 --> 00:17:17,000
+如果发生一种有趣的情况，
+when an interesting situation occurs, if,
+
+299
+00:17:17,040 --> 00:17:21,320
+比方说，S 变得小于 F，
+for example, S becomes less than F,
+
+300
+00:17:22,774 --> 00:17:24,080
+那么如果 S 小于 F，
+then if S is less than F,
+
+301
+00:17:24,120 --> 00:17:28,589
+这一项就大于 1/F，
+因此 S' 就是负的。
+this term is greater than 1 over F,
+and therefore S prime is negative.
+
+302
+00:17:29,568 --> 00:17:31,040
+这说明它只有在 S' 取负值时
+And it says that it'll only focus with
+
+303
+00:17:31,080 --> 00:17:33,864
+才会聚焦，
+不管这到底是什么意思。
+a negative value of S
+prime, whatever that means.
+
+304
+00:17:34,522 --> 00:17:38,520
+而当它确实有非常有趣
+且非常明确的意义时，
+And when it does mean something
+very interesting and very definite,
+
+305
+00:17:38,560 --> 00:17:39,700
+这就是个很有用的公式。
+it's a useful formula.
+
+306
+00:17:39,740 --> 00:17:41,672
+换句话说，即使数值是负的
+也依然成立。
+In other words, even when
+the numbers are negative.
+
+307
+00:17:42,588 --> 00:17:45,185
+它的意思是，如果我把
+这个东西放得很近，
+And what it means is this, if I
+have this thing very close in,
+
+308
+00:17:45,946 --> 00:17:49,771
+我来画一下从这里
+发散出来的光线，
+and I were to draw the rays,
+which are diverging from here,
+
+309
+00:17:50,288 --> 00:17:52,065
+它们确实会在表面发生偏折。
+they will be bent, that's
+true, at the surface.
+
+310
+00:17:57,329 --> 00:17:59,846
+但它们不会聚到一个焦点，
+And they will not come to a focus,
+
+311
+00:18:00,188 --> 00:18:03,562
+因为我放得太近了，
+它们甚至比平行光还要发散。
+because I'm so close in, that
+they're beyond parallel even.
+
+312
+00:18:04,881 --> 00:18:07,132
+距离小于焦距 F，
+所以比平行光更发散。
+They're closer than F, so
+they're beyond parallel.
+
+313
+00:18:07,697 --> 00:18:12,277
+不过，它们看起来像是
+从后面的某一点发散出来的。
+However, they seem or they appear
+to diverge from a point behind.
+
+314
+00:18:12,848 --> 00:18:14,500
+也就是说，如果眼睛放在
+这个区域，
+In other words, an eye put in this region,
+
+315
+00:18:14,540 --> 00:18:17,000
+假设你能把眼睛放到水下
+再配好自己的透镜，
+if you can get your eye under water
+and then fix up your own lens,
+
+316
+00:18:17,040 --> 00:18:18,266
+这样就不用操心眼睛本身了。
+so you don't have to worry about no eye.
+
+317
+00:18:18,688 --> 00:18:19,915
+总之，你会看到
+Anyway, you would see
+
+318
+00:18:20,542 --> 00:18:23,575
+光线似乎是从这个点
+而不是原来的点发出来的。
+that the light seemed to be coming
+from this point rather than this point.
+
+319
+00:18:24,896 --> 00:18:26,600
+所以这是一个表观像。
+So this is an apparent image.
+
+320
+00:18:26,640 --> 00:18:29,257
+它有时也被称为这个物体的虚像。
+It's sometimes called a
+virtual image of this.
+
+321
+00:18:29,825 --> 00:18:33,280
+而那边是实像，
+光线实实在在从这里到达那里。
+While this is a real image, the
+light is taken from here to here.
+
+322
+00:18:33,320 --> 00:18:36,045
+光线真正汇聚成一点，
+这就是实像。
+The light really comes to
+a point, is a real image.
+
+323
+00:18:36,418 --> 00:18:39,234
+但在这里，光线只是看起来
+像是从一个点发出来的，
+But here, the light only appears
+to be coming from a point,
+
+324
+00:18:39,661 --> 00:18:42,275
+一个不同于原来位置的假点。
+a fake point that's different
+than the original point.
+
+325
+00:18:42,827 --> 00:18:45,080
+这段距离就是负 s'。
+And this is a distance minus s.
+
+326
+00:18:45,120 --> 00:18:47,221
+这就是距离为负的一个例子。
+This is an example when s is negative.
+
+327
+00:18:48,720 --> 00:18:49,720
+所以当算出负值时，
+So when it comes on negative,
+
+328
+00:18:49,760 --> 00:18:51,809
+就表示它在另一侧，
+一切都没问题。
+it means it's on the other side,
+and everything's all right.
+
+329
+00:18:53,908 --> 00:18:56,400
+现在我想讨论的下一个问题
+是一个很有趣的特例。
+Now the point that I wanted to
+take was an interesting case.
+
+330
+00:18:56,440 --> 00:19:00,738
+如果 r 等于无穷大，
+我们就得到 1/s 加上 n'……
+If r is equal to infinity, we
+have 1 over s plus n prime--
+
+331
+00:19:01,300 --> 00:19:03,700
+或者说 n/s' 等于 0。
+or n over s prime is equal to 0.
+
+332
+00:19:03,740 --> 00:19:06,640
+换句话说，s' 等于 -ns。
+Or in other words, s prime
+is equal to minus ns.
+
+333
+00:19:10,373 --> 00:19:11,973
+哦，我太容易搞混了。
+Oh, I get mixed up so fast.
+
+334
+00:19:12,420 --> 00:19:13,420
+不过这是对的。
+That's right, though.
+
+335
+00:19:13,880 --> 00:19:16,097
+这意味着如果我们看……
+And that means that if we look--
+
+336
+00:19:19,221 --> 00:19:21,080
+或者反过来，让我换个说法。
+or put it-- let me put it the other way.
+
+337
+00:19:21,120 --> 00:19:22,220
+反过来说更有意思。
+It's more fun the other way.
+
+338
+00:19:22,260 --> 00:19:24,520
+s 等于……好吧，怎么都行。
+s is equal-- OK, either way.
+
+339
+00:19:24,560 --> 00:19:26,122
+s' 等于 -ns。
+s prime equal minus ns.
+
+340
+00:19:26,477 --> 00:19:29,060
+这意味着如果你从密介质
+看向疏介质，
+That means if you look from a
+dense medium to a rare medium,
+
+341
+00:19:29,100 --> 00:19:33,364
+看到疏介质中的一个点，
+它看起来会深 n 倍。
+and you saw a point in the rare medium, it
+would appear to be deeper by a factor n.
+
+342
+00:19:33,946 --> 00:19:36,140
+同样地，你也可以把
+这个方程反过来用。
+Likewise, you can make the
+same equation backwards.
+
+343
+00:19:36,180 --> 00:19:37,180
+它的意思是
+And what that means is that
+
+344
+00:19:37,520 --> 00:19:39,370
+如果你透过一个平面去看
+if you look into a plain surface at
+
+345
+00:19:39,410 --> 00:19:41,430
+后面某一段距离处的物体，
+an object that's back here
+at a certain distance,
+
+346
+00:19:42,244 --> 00:19:46,920
+光线看起来会像是从
+没那么远的地方发出来的。
+it will appear that as though the
+light is coming from not as far back.
+
+347
+00:19:46,960 --> 00:19:50,040
+如果我们看相反的情况，
+物体在介质里面……
+If we do the opposite case where
+this thing is in the material--
+
+348
+00:19:50,080 --> 00:19:51,566
+现在这是一个平面……
+this is a flat surface now--
+
+349
+00:19:52,075 --> 00:19:54,330
+那么从这里射出来的光线
+then the rays which are
+coming out of here will
+
+350
+00:19:54,370 --> 00:19:57,903
+偏折后看起来像是
+从更远的一点发出来的。
+be deflected as though they're
+coming from a point further back.
+
+351
+00:19:58,585 --> 00:19:59,585
+不对。
+Nope.
+
+352
+00:20:00,127 --> 00:20:01,420
+它们是向远离法线的方向偏折，
+They're deflected away from the normal,
+
+353
+00:20:01,460 --> 00:20:07,176
+所以是一个更近的点，
+没那么深。
+so it's a point closer
+in that's not as deep.
+
+354
+00:20:07,449 --> 00:20:09,812
+因此当你从上方看
+游泳池的池底时，
+So when you look at the bottom
+of a swimming pool from above,
+
+355
+00:20:10,373 --> 00:20:13,240
+它看起来没有实际那么深，
+只有原来的 3/4，
+it doesn't look as deep as it
+really is by a factor of 3/4,
+
+356
+00:20:13,280 --> 00:20:15,260
+也就是水的折射率的倒数。
+which is the 1 over the index of water.
+
+357
+00:20:20,184 --> 00:20:23,218
+当然，我还可以继续
+讨论球面镜。
+Now I can go on, of course, and
+discuss the spherical mirror.
+
+358
+00:20:24,732 --> 00:20:26,250
+但只要你理解了这些思想，
+But if you appreciate the ideas,
+
+359
+00:20:26,290 --> 00:20:29,070
+你就应该能自己把
+球面镜推导出来。
+then you should be able to work out
+the spherical mirror for yourself.
+
+360
+00:20:29,484 --> 00:20:32,985
+因此，我就把球面镜
+留给你们自己去推导了。
+I leave it, therefore, to you to
+work out the spherical mirror.
+
+361
+00:20:33,603 --> 00:20:37,384
+不过要定一个正负号约定，
+约定如下：
+But to please make a convention,
+and the convention is the following,
+
+362
+00:20:39,328 --> 00:20:42,040
+距离总是从镜面
+往这个方向量度，
+that the distances are always
+measured this way from the mirror,
+
+363
+00:20:42,080 --> 00:20:45,040
+所以如果你聚焦的点
+实际上在这一侧，
+so that if actually the point that
+you're focusing is on this side,
+
+364
+00:20:45,080 --> 00:20:49,402
+就像刚才那样用负数，
+这只是个约定。
+use a negative number analogous to the
+situation here, just for convention.
+
+365
+00:20:50,294 --> 00:20:52,780
+其次，如果你遇到一个
+朝这边弯曲的表面，
+Secondly, if you ever have a
+surface that's bent this way,
+
+366
+00:20:52,820 --> 00:20:55,178
+你能得到……哦，我刚才没说，
+但这确实是对的。
+you can get the-- oh, I didn't
+even say so, but it's true.
+
+367
+00:20:55,542 --> 00:20:58,160
+对于朝另一边弯曲的表面，
+你也能得到正确答案。
+You can get the correct answer
+for a surface bent the other way.
+
+368
+00:20:58,200 --> 00:21:00,495
+我们这里讲的是凸面。
+We talked about a convex surface here.
+
+369
+00:21:01,746 --> 00:21:03,540
+你也可以自己验证一下，
+You can also check me by trying it out,
+
+370
+00:21:03,580 --> 00:21:06,300
+如果表面是反过来做的，
+也就是说，
+that if the surface were
+built the other way, that is,
+
+371
+00:21:06,340 --> 00:21:11,687
+如果它是凹面，
+这边是玻璃，这边是空气，
+if it were a concave surface
+with glass here and air here,
+
+372
+00:21:12,092 --> 00:21:14,983
+那么它可以看作
+具有负的半径。
+that this can be considered
+as having a negative radius.
+
+373
+00:21:15,375 --> 00:21:19,002
+只要我把这里的公式拿来，
+给半径代入一个负值，
+That if I'll take the formula in here
+and use a negative value for the radius,
+
+374
+00:21:19,760 --> 00:21:22,172
+就能得到那种情况下
+完全正确的公式。
+I'll get exactly the right
+formula in that case.
+
+375
+00:21:22,730 --> 00:21:25,560
+现在我希望你们在家里
+或任何地方亲自验证一下，
+Now I would like you to
+demonstrate at home or anywhere,
+
+376
+00:21:25,600 --> 00:21:27,483
+如果考虑镜子的情况，
+that if you take the case of a mirror,
+
+377
+00:21:27,925 --> 00:21:32,353
+你会发现只要在这些公式里
+把 n 都代成 -1，
+you'll find if you put n equals
+minus 1 throughout the formulas here,
+
+378
+00:21:33,673 --> 00:21:37,335
+就好像镜面后面的材料
+折射率是 -1 一样。
+it's as though the material behind
+the mirror had an index minus 1.
+
+379
+00:21:37,803 --> 00:21:40,096
+只要这么做，你就会得到
+镜子的正确公式。
+And if you do that, you'll find
+the right formula for a mirror.
+
+380
+00:21:40,350 --> 00:21:41,380
+这只是个有趣的小巧合。
+It's just a curiosity.
+
+381
+00:21:41,420 --> 00:21:43,800
+你们可以独立推导出
+镜子的情况。
+You can work out the case
+of a mirror independently.
+
+382
+00:21:43,840 --> 00:21:45,660
+我不想再从头讲一遍了。
+I don't want to go through it again.
+
+383
+00:21:45,700 --> 00:21:46,964
+基本思路是一样的。
+It's the same general idea.
+
+384
+00:21:48,688 --> 00:21:49,720
+你可能会觉得
+You might get the impression
+
+385
+00:21:49,760 --> 00:21:52,770
+我们用最短时间原理
+推导这个公式的过程
+that the derivation of this
+formula here was so simple
+
+386
+00:21:52,810 --> 00:21:55,862
+是如此简洁优雅，
+简直……
+and elegant from least time
+that it would probably be--
+
+387
+00:21:56,164 --> 00:21:57,420
+简直是件非常了不起的事。
+that it's quite a marvelous thing.
+
+388
+00:21:57,460 --> 00:22:01,500
+不过，如果你用斯涅尔定律
+来推导同一个公式，
+However, if you work out the same
+formula by using the Snell's law,
+
+389
+00:22:01,540 --> 00:22:03,570
+并记住角度非常小，
+and remember that the angles are so small
+
+390
+00:22:03,610 --> 00:22:05,700
+正弦值可以直接用角度代替，
+that the signs can be
+replaced by the angles,
+
+391
+00:22:06,297 --> 00:22:09,760
+那也差不多一样快——
+其实一样快就能推出来。
+it's almost as quick-- well, this is
+just as quick to get the derivation.
+
+392
+00:22:09,800 --> 00:22:12,540
+所以如果你愿意，
+完全可以用斯涅尔定律来推，
+So if you would like to, you
+could try it from Snell's law,
+
+393
+00:22:12,580 --> 00:22:14,706
+不必管这套花哨的
+最短时间原理。
+and never mind this fancy
+least time business.
+
+394
+00:22:18,794 --> 00:22:24,070
+现在我想转向另一种情况，
+一种非常实用的情况，
+Now I'd like to go to another situation,
+which is a very practical one,
+
+395
+00:22:24,110 --> 00:22:26,120
+那就是我们平时用的透镜
+is that most of our lenses
+
+396
+00:22:26,160 --> 00:22:28,270
+大多数
+that we use
+
+397
+00:22:28,310 --> 00:22:29,310
+都是
+are
+
+398
+00:22:29,350 --> 00:22:30,910
+薄
+thin
+
+399
+00:22:30,950 --> 00:22:36,520
+透镜。
+lenses.
+
+400
+00:22:36,560 --> 00:22:39,080
+某种意义上，
+这涉及两个表面。
+In a sense, there are
+two surfaces involved.
+
+401
+00:22:39,120 --> 00:22:44,392
+不止一个面，光线从一个面
+进去，再从另一个面出来。
+Not just one, and that the stuff goes into
+one surface and then comes out at another.
+
+402
+00:22:47,054 --> 00:22:51,780
+假设我们首先有
+不一定很薄的两个表面，
+Suppose that we have, first, not
+necessarily thin, two surfaces,
+
+403
+00:22:51,820 --> 00:22:54,652
+一个曲面和一个平面，
+或者一个负曲率的面。
+a curved one and a plain one,
+or one curved negatively.
+
+404
+00:22:55,909 --> 00:22:59,820
+好，就说两个不同曲率的曲面吧。
+Well, let's say two curves
+of different curvature.
+
+405
+00:22:59,860 --> 00:23:00,860
+这就是透镜。
+That's the lens.
+
+406
+00:23:00,900 --> 00:23:01,994
+中间这里是玻璃。
+This is the glass here.
+
+407
+00:23:03,080 --> 00:23:05,430
+现在我们要研究从 O 点
+And now we want to study the
+problem of focusing from a
+
+408
+00:23:05,470 --> 00:23:09,706
+聚焦到这边最终某一点
+O' 之类的问题。
+point O to an ultimate point
+over here, O prime or something.
+
+409
+00:23:11,004 --> 00:23:12,004
+那我们要怎么处理呢？
+Now how can we do that?
+
+410
+00:23:12,620 --> 00:23:13,780
+答案是这样的。
+Then the answer is this.
+
+411
+00:23:15,906 --> 00:23:18,560
+首先，对第一个表面
+使用这个公式，
+First, use this formula
+for the first surface,
+
+412
+00:23:18,600 --> 00:23:20,275
+先忘掉第二个表面。
+forgetting about the second surface.
+
+413
+00:23:20,840 --> 00:23:22,411
+这会告诉你下面这件事：
+This will tell you the following thing,
+
+414
+00:23:22,940 --> 00:23:27,400
+原本从 O 发散出来的光
+会看起来像是正在汇聚……
+that the light which was diverging
+from O will appear to be converging--
+
+415
+00:23:27,440 --> 00:23:30,793
+或者发散，取决于正负号——
+朝向或来自另一个点。
+or diverging, depending on the
+signs-- from some other point.
+
+416
+00:23:33,020 --> 00:23:37,280
+那些正在发散或汇聚向
+某一点的光线……
+Now lights that diverging or
+otherwise to a point is coming--
+
+417
+00:23:37,320 --> 00:23:39,880
+就是现在正在汇聚的光。
+that light, which is converging now.
+
+418
+00:23:39,920 --> 00:23:42,140
+比方说，O 在第一个表面
+成的焦点在
+Let's say that the focus of O in the
+
+419
+00:23:42,180 --> 00:23:45,419
+O' ——或者叫 O₁。
+first surface is at O prime-- or O one.
+
+420
+00:23:46,820 --> 00:23:48,080
+这是 O 的第一个焦点。
+That's the first focus of O.
+
+421
+00:23:48,120 --> 00:23:51,260
+当然，光线并不会真走到那儿，
+因为中间还有玻璃挡着。
+Of course, it isn't really going to get
+there, because this glass is in the way.
+
+422
+00:23:51,300 --> 00:23:52,450
+但你先别管那个。
+But you forget that for a minute.
+
+423
+00:23:53,600 --> 00:23:56,215
+光线走的方向
+就像是要瞄准那个点一样。
+The rays are coming as though
+they're aiming for there.
+
+424
+00:23:57,200 --> 00:23:58,345
+现在我们有了一个新问题。
+Now we have a new problem.
+
+425
+00:23:59,314 --> 00:24:03,156
+我们有一个玻璃表面，
+即玻璃和空气的分界面，
+We have a surface of glass, a
+surface between glass and air,
+
+426
+00:24:03,689 --> 00:24:07,180
+光线正朝向某一点汇聚。
+in which rays are converging
+toward a certain point.
+
+427
+00:24:07,220 --> 00:24:08,805
+它们最终会实际汇聚在哪里？
+Where will they actually converge?
+
+428
+00:24:09,560 --> 00:24:12,685
+我们再次使用同一个公式就行了。
+And we have the same formula again to use.
+
+429
+00:24:13,070 --> 00:24:15,750
+所以就算有 75 个表面，
+你也可以一个接一个地
+And so you can go through
+75 surfaces by just
+
+430
+00:24:15,790 --> 00:24:18,780
+连续使用同一个公式算下去。
+using the same formula in
+succession from one to the next.
+
+431
+00:24:19,408 --> 00:24:20,960
+有人说这种方法
+This is the way that is said to be
+
+432
+00:24:21,000 --> 00:24:23,700
+太繁琐了，
+所以我们得学别的公式。
+so tedious that we have
+to learn other formulas.
+
+433
+00:24:23,740 --> 00:24:25,461
+我们不打算学别的公式，
+We will not learn any other formulas,
+
+434
+00:24:25,857 --> 00:24:28,140
+因为我们不会算那么多题目，
+because we are not going
+to do that many problems,
+
+435
+00:24:28,180 --> 00:24:31,240
+去学那些高大上的公式
+反而更麻烦，
+that it would be more tedious to
+learn all the other high class
+
+436
+00:24:31,280 --> 00:24:34,750
+省下的力气还不如花在
+你这辈子屈指可数的
+formulas than it would save energy
+in the few times in your life
+
+437
+00:24:34,790 --> 00:24:37,380
+追迹五层表面的次数上。
+that you're going to have to
+chase it through five surfaces.
+
+438
+00:24:37,420 --> 00:24:39,881
+直接一步步追迹五个表面，
+It's easier to just chase
+it through five surfaces
+
+439
+00:24:40,362 --> 00:24:42,920
+比背一堆公式省事多了，
+than it is to memorize a lot of formulas,
+
+440
+00:24:42,960 --> 00:24:45,786
+因为你可能一辈子都用不着
+追迹任何表面。
+because it may be you'll never have to
+chase it through any surfaces at all.
+
+441
+00:24:47,852 --> 00:24:50,320
+不管怎样，原理就是：
+当你穿过一个表面，
+So anyhow, the principle is that
+when you go through one surface,
+
+442
+00:24:50,360 --> 00:24:51,670
+就找到一个新的位置，
+you find a new position,
+
+443
+00:24:51,710 --> 00:24:52,780
+一个新的焦点，
+a new focus point,
+
+444
+00:24:52,820 --> 00:24:55,281
+然后把这个焦点交给
+下一个表面继续算，以此类推。
+and then you take that focus point
+for the next surface, and so on.
+
+445
+00:24:55,851 --> 00:24:57,490
+为了真正能这么算，
+In order to actually do this,
+
+446
+00:24:57,831 --> 00:25:01,674
+因为在第二个表面上，
+我们是从 n 到 1 而不是从 1 到 n，
+since on the second surface we're going
+from n to 1 rather than from 1 to n,
+
+447
+00:25:02,270 --> 00:25:05,180
+而且在很多系统里
+还不止一种玻璃，
+and since in many systems there
+are more than one kind of glass,
+
+448
+00:25:05,220 --> 00:25:06,974
+所以会有 n₁ 和 n₂ 之类，
+so that there's n1s and n2s,
+
+449
+00:25:07,572 --> 00:25:11,260
+我们确实需要把这个公式
+推广到更一般的情况：
+we'll really need a generalization
+of this formula for a case
+
+450
+00:25:11,300 --> 00:25:14,920
+两边折射率不同，
+不一定是左边 1 右边 n。
+when there's a different index,
+not necessarily 1 here and n there.
+
+451
+00:25:14,960 --> 00:25:20,753
+比方说左边是 n₁ 右边是 n₂，
+我们就写成 n₁ 和 n₂。
+Let's say it's n1 and n2,
+or let's say n1 and n2.
+
+452
+00:25:21,349 --> 00:25:22,760
+接下来我让你们自己试着证明，
+Then I'll let you try to prove this,
+
+453
+00:25:22,800 --> 00:25:24,798
+这里该填的是 n₁，
+that what belongs in here is n1 here
+
+454
+00:25:25,665 --> 00:25:29,940
+这里和这里填 n₂，
+右边是 n₂ 减 n₁。
+and n2 here and here, n2 minus n1.
+
+455
+00:25:29,980 --> 00:25:30,980
+就这么简单。
+That's all.
+
+456
+00:25:31,020 --> 00:25:32,798
+这就是推广后的公式，
+有了它就能算所有这些表面了。
+That's a generalization, and then
+you can do all these surfaces.
+
+457
+00:25:36,377 --> 00:25:37,853
+不过，有一个特别简单的
+Particularly simple, however,
+
+458
+00:25:38,570 --> 00:25:42,240
+特例，就是当这两个表面
+靠得非常近的时候，
+is a special case when these two
+surfaces are very close together,
+
+459
+00:25:42,280 --> 00:25:45,389
+近到在我们关心的距离尺度上，
+so close that in the distances
+in which we're interested,
+
+460
+00:25:46,120 --> 00:25:49,520
+不必去担心偏差带来的小误差。
+we're not going to worry about
+small errors of deviation.
+
+461
+00:25:49,560 --> 00:25:52,631
+我在这里这样画一个透镜，
+I'll draw a lens this way in here,
+
+462
+00:25:52,955 --> 00:25:56,287
+然后我们穿过它，
+提出下面这个问题。
+and we'll come across this
+way and ask this question.
+
+463
+00:25:57,439 --> 00:25:58,956
+透镜要做成什么样，才能
+How does the lens be built so
+
+464
+00:25:59,395 --> 00:26:02,198
+在这种条件下让光线聚焦呢？
+that the thing comes to a focus
+under those circumstances?
+
+465
+00:26:02,527 --> 00:26:04,540
+假设透镜很薄，
+我们暂时先考虑
+Supposing that the lens is
+thin, and just for a moment,
+
+466
+00:26:04,580 --> 00:26:06,576
+光线正好走到这个点，
+supposing I come exactly to this point,
+
+467
+00:26:07,467 --> 00:26:11,180
+那么从这里走到这里的额外时间，
+then the excess time in
+going from here to here,
+
+468
+00:26:11,220 --> 00:26:17,060
+由于两边现在都是空气，
+如果这段距离是 s，
+since both of these are air
+now, and if this distance is s,
+
+469
+00:26:17,100 --> 00:26:20,608
+这边和前面一样是 s'，
+高度是 h，
+and this is s prime as before,
+and if this distance is h,
+
+470
+00:26:22,092 --> 00:26:25,400
+那么额外时间当然就是 h²/2s，
+then of course, the excess
+time is h squared over 2s,
+
+471
+00:26:25,440 --> 00:26:28,780
+再加上 h²/2s'，
+这就是相比直线路径的
+because an h squared over
+2s prime is a total excess
+
+472
+00:26:28,820 --> 00:26:32,608
+总额外时间，
+假设中间没有玻璃的话。
+time over the direct route through
+here, supposing there were no glass.
+
+473
+00:26:34,214 --> 00:26:35,780
+那么，为了让这些时间相等，
+Well, to make those times equal,
+
+474
+00:26:35,820 --> 00:26:39,230
+我们必须在中间放一块玻璃，
+它中心的厚度，
+we have to use a piece of glass in
+here whose thickness at the center,
+
+475
+00:26:39,270 --> 00:26:40,900
+我暂时叫它 t，
+which for a moment I'll call t,
+
+476
+00:26:40,940 --> 00:26:43,150
+玻璃的厚度必须满足：
+the thickness of the glass, must be such
+
+477
+00:26:43,190 --> 00:26:45,890
+光线穿过厚度 t 时
+产生的延迟，
+that the delay instituted in
+the light in going through
+
+478
+00:26:45,930 --> 00:26:49,248
+刚好足以补偿那段额外时间。
+the thickness t is enough to
+compensate for the excess time.
+
+479
+00:26:49,614 --> 00:26:51,610
+因此，透镜在中心处的厚度
+And therefore, the
+thickness of the lens at the
+
+480
+00:26:51,650 --> 00:26:54,980
+必须满足这个关系式，
+center of it must be given
+by this relationship,
+
+481
+00:26:55,020 --> 00:27:00,118
+因为 (n-1)t 就是光线穿过
+中心那块玻璃的总时间
+because n minus 1 times t is the
+total time going through the central
+
+482
+00:27:00,831 --> 00:27:04,560
+比原本没有玻璃时
+多出来的部分。
+piece excess over what it would have
+been, t, if this glass were in here.
+
+483
+00:27:04,600 --> 00:27:06,279
+nt 是它实际花费的时间。
+nt is the time it actually takes.
+
+484
+00:27:06,697 --> 00:27:08,276
+t 是空气的话会花的时间。
+t is what it would take if it were air.
+
+485
+00:27:09,031 --> 00:27:13,647
+所以差值 nt - t 就是额外时间，
+必须和那边匹配。
+So the difference nt minus t is the
+excess time, and that has to match that.
+
+486
+00:27:15,017 --> 00:27:18,493
+好了，接下来我们需要求 t。
+Well, the next thing we need is t.
+
+487
+00:27:19,057 --> 00:27:23,680
+如果一个透镜有某种曲率，
+高度为 h，
+And if we have a lens with a certain
+curvature, and it has a certain height h,
+
+488
+00:27:23,720 --> 00:27:28,621
+我们已经解释过，
+这段距离是 h² 除以两倍半径。
+we've already explained that this distance
+here is h squared over twice the radius.
+
+489
+00:27:29,265 --> 00:27:32,140
+因此如果有两个曲面，
+两个表面，
+And so if there were two
+curvatures, two surfaces,
+
+490
+00:27:32,442 --> 00:27:36,500
+另一个表面就是 h² 乘上
+第二个表面的曲率。
+the other would be h squared times
+the curvature of the second surface.
+
+491
+00:27:36,540 --> 00:27:40,140
+所以这个 t，
+纯属几何问题，
+And therefore, this t,
+it's a geometrical matter,
+
+492
+00:27:40,180 --> 00:27:43,687
+大约等于 h² 除以
+两倍第一个面的半径，
+is equal to approximately h squared
+over two times the first surface,
+
+493
+00:27:44,288 --> 00:27:46,140
+加上——我马上修正这个符号——
+plus-- and I'll correct that in a moment--
+
+494
+00:27:46,180 --> 00:27:48,261
+第二个表面的曲率半径。
+on the radius of curvature
+of the second surface.
+
+495
+00:27:49,087 --> 00:27:52,680
+其实，如果你们不介意，
+我想把它写成减号。
+Actually, if you do not mind,
+I wish to call it minus.
+
+496
+00:27:52,720 --> 00:27:54,897
+为了和我前面的规定保持一致，
+In order to be consistent
+with my proposition,
+
+497
+00:27:55,371 --> 00:27:57,593
+任何朝这边弯曲的曲面
+that any curve which is curved this way
+
+498
+00:27:58,163 --> 00:28:00,080
+都应理解为具有负的半径。
+is to be understood as
+having a negative radius.
+
+499
+00:28:00,120 --> 00:28:01,120
+为了使每……
+In order to make every--
+
+500
+00:28:01,160 --> 00:28:03,554
+使我所有的方程都完全符合
+正负号规则，
+all my equations absolutely
+consistent with the rules of sines,
+
+501
+00:28:04,083 --> 00:28:09,580
+曲率中心应该在右边，
+那样才是正的。
+centers of surfaces are supposed to be--
+to the right, and that'd be positive.
+
+502
+00:28:09,620 --> 00:28:11,840
+所以按这个规定，
+这是一个负表面。
+So this is a negative
+surface in that sense.
+
+503
+00:28:11,880 --> 00:28:12,980
+所以我放一个减号。
+And so I put minus.
+
+504
+00:28:13,020 --> 00:28:15,788
+实际的半径——如果它真的是
+朝这边弯的话，
+The actual radius-- if it
+were actually built this way,
+
+505
+00:28:16,180 --> 00:28:18,273
+r 当然是个负数。
+of course, r is a negative number.
+
+506
+00:28:20,042 --> 00:28:23,060
+所以它等于这个表面的曲率——
+So it's equal to the
+curvature of this surface--
+
+507
+00:28:23,100 --> 00:28:25,982
+这个表面的曲率半径是 -r₂。
+the radius of curvature of
+this surface is minus r2.
+
+508
+00:28:26,401 --> 00:28:28,060
+换句话说，我想的是这样一种透镜——
+In other words, I'm thinking
+of a thing like this--
+
+509
+00:28:28,100 --> 00:28:33,255
+一个曲面和另一个曲面，
+两个正曲面，各自有不同的半径。
+one curve and another curve, both
+positive curves with two different radii.
+
+510
+00:28:33,678 --> 00:28:34,934
+那么公式就是这个。
+Then the formula is this one.
+
+511
+00:28:35,501 --> 00:28:38,076
+但如果另一个面朝反方向弯，
+我就得往里代一个负数。
+But if the other one is bent the other
+way, I must put a negative number in it.
+
+512
+00:28:38,434 --> 00:28:41,400
+于是，我再次得到了
+这种形式的公式。
+Therefore, I obtain, again,
+a formula of this kind.
+
+513
+00:28:41,440 --> 00:28:42,960
+把这个式子代进这里，
+By substituting this in here,
+
+514
+00:28:43,000 --> 00:28:47,650
+我得到 1/s + 1/s' 等于
+I obtain 1 over s plus 1 over
+s prime is equal to something
+
+515
+00:28:47,690 --> 00:28:52,200
+(n - 1) 乘以 (1/r₁ - 1/r₂)——
+or other n minus 1 times 1
+over r1 minus 1 over r2--
+
+516
+00:28:52,240 --> 00:28:54,900
+这就是薄透镜公式。
+the formula for a thin lens.
+
+517
+00:28:54,940 --> 00:29:01,030
+然后，还是老办法，
+And then, again, again, again,
+
+518
+00:29:01,070 --> 00:29:03,240
+在这种情况下甚至更简单，
+even easier in this case,
+
+519
+00:29:03,280 --> 00:29:07,250
+如果其中一个点在无穷远处，
+that if one of the points is at infinity,
+
+520
+00:29:07,290 --> 00:29:11,960
+另一个就会聚焦到一点，
+我们把这距离叫做焦距 f'。
+the other one will focus down to a point
+which we'll call the focal length f prime.
+
+521
+00:29:13,934 --> 00:29:15,779
+而焦距 f' 的倒数
+And f prime, the focal length,
+
+522
+00:29:16,335 --> 00:29:17,335
+就等于
+is equal to
+
+523
+00:29:19,193 --> 00:29:23,430
+(1/r₁ 减去
+1 over r1 minus
+
+524
+00:29:23,470 --> 00:29:27,000
+1/r₂) 乘以 (n - 1)。
+1 over r2 times n minus 1.
+
+525
+00:29:27,040 --> 00:29:29,040
+这就是透镜焦距的公式。
+That's the formula for the
+focal length of a lens.
+
+526
+00:29:29,080 --> 00:29:30,658
+够复杂的了，对吧？
+That's complicated enough, huh?
+
+527
+00:29:31,942 --> 00:29:34,480
+如果你考虑相反的情况，
+让 s' 趋于无穷大，
+If you take the opposite case
+where s prime goes to infinity,
+
+528
+00:29:34,520 --> 00:29:36,780
+你会发现 s 就在焦距处。
+you see that s is at the focal length.
+
+529
+00:29:36,820 --> 00:29:38,693
+所以这一次，两个焦距是相等的。
+So this time, the focal lengths are equal.
+
+530
+00:29:39,637 --> 00:29:44,320
+这是我告诉过你们的那条
+普遍规律的又一个特例：
+This is another special case of the rule
+that I told you that's true in general,
+
+531
+00:29:44,360 --> 00:29:46,510
+两个焦距之比等于
+that the ratio of the
+two focal lengths is the
+
+532
+00:29:46,550 --> 00:29:49,300
+两种介质的折射率之比。
+ratio of the indices of
+refraction in the two media.
+
+533
+00:29:49,340 --> 00:29:52,648
+但在当前这个光学系统里，
+两边的介质是一样的。
+But in this particular optical
+system, the two media are the same.
+
+534
+00:29:53,016 --> 00:29:54,400
+所以两个焦距相等。
+So the focal lengths are equal.
+
+535
+00:29:54,938 --> 00:29:56,340
+这跟光线中间经历了什么无关。
+It doesn't mean as what you went through.
+
+536
+00:29:56,380 --> 00:29:57,663
+它只取决于你从哪边出来。
+It depends on how you came out.
+
+537
+00:29:59,666 --> 00:30:00,666
+所以它们相等。
+So they are equal.
+
+538
+00:30:03,863 --> 00:30:06,620
+现在，先忘掉焦距的具体公式，
+Now, forgetting about the actual
+formula for the focal length,
+
+539
+00:30:06,660 --> 00:30:10,650
+如果我们买了一块别人用特定
+曲率、半径和折射率设计的透镜，
+if we bought a lens that somebody
+designed with certain curvature, radii,
+
+540
+00:30:10,690 --> 00:30:13,570
+我们就能测量它的焦距，
+比方说，通过这个方程，
+and a certain index, we could
+measure the focal length, say,
+
+541
+00:30:13,610 --> 00:30:18,156
+看无穷远处的点聚焦在哪里。
+by using this equation, by seeing where
+a point at infinity focuses, for example.
+
+542
+00:30:18,660 --> 00:30:21,000
+而一旦我们用焦距
+把它表示出来，
+And once we had it in
+terms of the focal length,
+
+543
+00:30:21,040 --> 00:30:26,560
+直接用焦距来写方程
+就会更好。
+it would be better to write our equation
+in terms of the focal length directly.
+
+544
+00:30:26,600 --> 00:30:29,333
+于是公式就变成这样。
+And the formula in then
+in is equal to this.
+
+545
+00:30:32,888 --> 00:30:35,729
+唯一的区别在于
+第二种介质的折射率是 1。
+The only difference is that the
+second medium has an index 1.
+
+546
+00:30:38,489 --> 00:30:40,086
+所以本质上还是同一个公式。
+So that's the same formula.
+
+547
+00:30:41,020 --> 00:30:43,140
+现在，让我们看看这个公式
+怎么用，
+Now, let's see how the formula works
+
+548
+00:30:43,180 --> 00:30:47,253
+以及在不同情况下它意味着什么。
+and what it implies under
+different circumstances.
+
+549
+00:30:47,586 --> 00:30:52,420
+首先，它意味着如果一个是无穷大，
+另一个就是 f，这没问题。
+First, it implies that if one of these is
+infinite, the other one is f, which is OK.
+
+550
+00:30:52,460 --> 00:30:55,661
+也就是说平行光在距离 f 处
+聚焦，这也正是 f 的定义。
+That means that parallel light focuses
+at a distance f, and that defines f.
+
+551
+00:30:57,957 --> 00:31:00,900
+另一个有意思的结论是：
+其中一个点往里移，
+Another interesting thing it says
+is that one of the points goes in,
+
+552
+00:31:00,940 --> 00:31:01,940
+另一个就往外跑。
+the other one goes out.
+
+553
+00:31:01,980 --> 00:31:04,800
+我们马上就来验证一下。
+We'll check that in a minute.
+
+554
+00:31:04,840 --> 00:31:06,940
+还有一个好玩的结论，
+Another thing that it
+says is, just for fun,
+
+555
+00:31:06,980 --> 00:31:11,440
+在什么情况下 s 和 s' 会相等？
+what would happen if s and s-- under
+what circumstances s and s prime equal?
+
+556
+00:31:11,480 --> 00:31:15,280
+折腾一番后你会发现，
+当它们都等于 2f 时，两者相等。
+After fiddling around, you'll find
+out if they're both 2f, it's equal.
+
+557
+00:31:15,821 --> 00:31:18,504
+换句话说，如果你想
+做一个对称的情况，
+In other words, if you wanted
+to make a symmetrical situation,
+
+558
+00:31:19,141 --> 00:31:24,043
+你会发现它们都聚焦在
+等于 2f 的距离上。
+you'll find that they're both
+focused at a distance equal to 2f.
+
+559
+00:31:25,310 --> 00:31:26,620
+这段距离必须是 2f。
+This distance has to be 2f.
+
+560
+00:31:26,660 --> 00:31:27,860
+也就是说，s 是 2f。
+That is, the s is 2f.
+
+561
+00:31:27,900 --> 00:31:28,900
+焦点在这里。
+The focus is here.
+
+562
+00:31:29,688 --> 00:31:30,688
+然后两边就平衡了。
+And then it'll balance.
+
+563
+00:31:30,926 --> 00:31:35,160
+好，我这里的这套设备
+正好就摆在
+Well, this equipment here is set
+
+564
+00:31:35,200 --> 00:31:38,306
+距离这里 2f 的地方。
+so that it's 2f away from here.
+
+565
+00:31:38,840 --> 00:31:43,980
+不出意外的话，它会在
+大约相等的距离处成像。
+And it'll show, presumably, a focus
+at the distance approximately equal.
+
+566
+00:31:44,020 --> 00:31:45,357
+所以你们能看到，
+So that if you see that,
+
+567
+00:31:45,647 --> 00:31:48,680
+就像我上次展示的那样，
+它聚焦在大约相等的距离上。
+like I showed you last time, it
+focuses at approximately equal.
+
+568
+00:31:48,720 --> 00:31:52,406
+现在我们说，如果减小其中一个距离，
+另一个就会增大。
+Now what we say is that if we decrease one
+of the distances, the other will increase.
+
+569
+00:31:52,755 --> 00:31:56,643
+所以如果我把这个往这边移，
+我就得往更远处找焦点。
+So if I move this one toward here, I'll
+have to go further out to get the focus.
+
+570
+00:31:57,554 --> 00:31:59,160
+事实上，如果我继续往里移，
+And in fact, if I keep on moving in,
+
+571
+00:31:59,200 --> 00:32:03,237
+我就能让焦点越跑越远，
+直到趋近无穷大。
+I can get the focus to go further and
+further out until it approaches infinity.
+
+572
+00:32:04,419 --> 00:32:07,093
+现在如果我再往里移，
+连在无穷远都聚不了焦了。
+Now if I go still further, I
+can't even focus at infinity.
+
+573
+00:32:07,422 --> 00:32:08,916
+我得把屏幕放到另一边去。
+I need a screen on the other side.
+
+574
+00:32:10,272 --> 00:32:13,180
+但那边并没有屏幕——我的意思是，
+根本没有光线往那边去。
+But there isn't any screen over-- I mean,
+there's no light going out over there.
+
+575
+00:32:13,610 --> 00:32:15,500
+相反，它的意思是
+如果我往里面看……
+But instead, what it means
+is if I look through there--
+
+576
+00:32:15,540 --> 00:32:16,620
+我可不想伤着眼睛。
+I don't want to hurt my eyes.
+
+577
+00:32:16,660 --> 00:32:19,977
+如果我透过透镜去看，
+我会看到一个放大的像。
+If I would look through the lens,
+I would see a magnified image.
+
+578
+00:32:20,278 --> 00:32:23,800
+光线看起来就像是来自
+某个等效光源，
+It would look as though light were
+coming from some effective source,
+
+579
+00:32:23,840 --> 00:32:27,580
+它实际上位于真实光源
+后面的某个位置——
+which is, in fact, behind
+the actual one somewhere--
+
+580
+00:32:27,620 --> 00:32:29,871
+被放大了，尺寸也变了等等——
+magnified and changed in size and so on--
+
+581
+00:32:31,776 --> 00:32:34,976
+所以这一切都完全符合这个公式。
+so that this thing works in
+accordance with this formula.
+
+582
+00:32:39,350 --> 00:32:45,160
+现在我还想讨论一下
+物体的聚焦问题，
+Now I would like to discuss
+also the focus of objects,
+
+583
+00:32:45,200 --> 00:32:46,572
+不仅仅是光轴上的点，
+not just on the axis,
+
+584
+00:32:47,280 --> 00:32:48,280
+还有稍微偏离光轴的点，
+but a little bit off,
+
+585
+00:32:48,659 --> 00:32:51,366
+这样我们就能理解
+放大率的性质了。
+so that we can understand the
+properties of magnification.
+
+586
+00:32:52,023 --> 00:32:54,200
+比方说，在这套装置的一端，
+We can say, suppose
+that at one end of this,
+
+587
+00:32:54,240 --> 00:32:56,880
+我刚才摆了一个灯丝。
+when I set this thing up,
+there were a filament.
+
+588
+00:32:56,920 --> 00:32:58,091
+你看，它是有一定大小的。
+You see, it had a certain size.
+
+589
+00:32:58,473 --> 00:33:00,420
+你注意到在这边的屏幕上——
+Well, you notice that on
+the screen over here--
+
+590
+00:33:00,819 --> 00:33:02,320
+这正好是对称的情况。
+this happens to be the symmetrical case.
+
+591
+00:33:02,360 --> 00:33:03,360
+这太简单了。
+It's too easy.
+
+592
+00:33:03,446 --> 00:33:06,649
+但在屏幕上，出现了和这边
+一模一样的物体的像。
+But on the screen, there was a picture
+of the same object that was here.
+
+593
+00:33:07,229 --> 00:33:09,720
+这一定意味着从灯丝上的……
+That must mean that from one of these--
+
+594
+00:33:09,760 --> 00:33:13,238
+从每一个点发出的光线
+也都能聚焦到一点。
+from each of these points also
+comes-- things come to a focus.
+
+595
+00:33:13,804 --> 00:33:16,633
+为了把这一点理解得更透彻，
+In order to understand
+that a little bit better,
+
+596
+00:33:17,170 --> 00:33:21,898
+我想向大家展示一下
+如何分析薄透镜系统。
+I would like to show you how you
+can analyze the thin lens system.
+
+597
+00:33:24,870 --> 00:33:25,880
+它是这样进行的。
+And it goes as follows.
+
+598
+00:33:25,920 --> 00:33:26,920
+这就是透镜。
+Here's the lens.
+
+599
+00:33:27,539 --> 00:33:30,300
+我不管透镜在哪里，
+也不管透镜实际有多厚。
+I don't care where the lens--
+how thick the lens actually is.
+
+600
+00:33:30,340 --> 00:33:33,520
+不管怎样，
+这就是透镜所在的平面。
+If something happens to me,
+this is the plane of the lens.
+
+601
+00:33:34,594 --> 00:33:36,463
+现在，我知道以下事实：
+Now, I know the following facts--
+
+602
+00:33:37,361 --> 00:33:42,880
+任何从这里平行射入的光束，
+都会汇聚到某个特定点，
+that any beam that comes in parallel
+here comes to a certain particular point,
+
+603
+00:33:42,920 --> 00:33:44,020
+这个点就叫做焦点。
+which is called the focus.
+
+604
+00:33:44,060 --> 00:33:46,764
+它距离这一端为 f。
+And it's a distance f from this end.
+
+605
+00:33:47,252 --> 00:33:48,500
+我还知道另一件事。
+I know something else.
+
+606
+00:33:48,670 --> 00:33:49,670
+我知道任何一束光
+I know that any beam
+
+607
+00:33:49,710 --> 00:33:52,520
+如果从这一侧平行射入，
+就会汇聚到
+that comes in parallel
+from this side comes to
+
+608
+00:33:52,560 --> 00:33:54,658
+这一侧距离为 f 的焦点上。
+a focus on this side at a point f.
+
+609
+00:33:55,352 --> 00:33:59,140
+这就是我用几何方法
+推导这个公式所需的全部条件，
+And that's all I need to geometrically
+determine this formula here--
+
+610
+00:34:00,165 --> 00:34:02,732
+就是这个公式，推导如下。
+this one-- as follows.
+
+611
+00:34:03,917 --> 00:34:06,800
+假设我有一个物体，
+Suppose that I have an object that's
+
+612
+00:34:06,840 --> 00:34:10,377
+在这里某个其他距离处。
+over here somewhere at
+some other distance.
+
+613
+00:34:11,737 --> 00:34:15,166
+我们暂且把离焦点的距离
+叫做 x，
+And let's call the distance away
+from the focus for a moment x
+
+614
+00:34:15,601 --> 00:34:17,953
+把物体的高度叫做 y。
+and the height of the object y.
+
+615
+00:34:18,541 --> 00:34:20,640
+那么我知道物体的某一点，
+Then I know that one of
+the points of the object,
+
+616
+00:34:20,680 --> 00:34:24,000
+也就是这一点，
+会作为光束从另一侧射出。
+namely this point, will come
+out as a beam on the other side.
+
+617
+00:34:24,040 --> 00:34:26,061
+来自那一点的光线会这样射出。
+The ray from that point will come out so.
+
+618
+00:34:26,826 --> 00:34:31,098
+如果透镜能把这一点聚焦，
+我就能找出它在哪里——
+Now, if the lens will focus this
+point anywhere, I can find out where--
+
+619
+00:34:31,607 --> 00:34:34,040
+只要我能找出另一条光线
+最终会到达哪里，
+if I can find out where
+one other ray ends up,
+
+620
+00:34:34,080 --> 00:34:37,936
+因为它们再次相交的地方，
+就是新的位置，新的焦点。
+because where they'll intersect again,
+will be the new place, the new focus.
+
+621
+00:34:38,704 --> 00:34:42,955
+所以我只需要想办法
+算出另一条光线的确切方向。
+So I only need to figure out my ingenuity,
+the exact direction of one other ray.
+
+622
+00:34:43,790 --> 00:34:48,130
+但你记得平行光线会穿过焦点，
+反之亦然。
+But you remember that a parallel ray
+goes through the focus and vice versa.
+
+623
+00:34:48,731 --> 00:34:54,209
+任何穿过焦点的光线，
+射出时都会变成平行的。
+Any ray which goes through the
+focus will come out parallel.
+
+624
+00:34:54,504 --> 00:34:56,665
+所以我可以这样画出来。
+And so I can draw this thing this way.
+
+625
+00:34:57,461 --> 00:34:59,160
+你说，哦，你画到透镜外面了。
+You say, oh, you're outside the lens.
+
+626
+00:34:59,200 --> 00:35:00,200
+那没关系。
+That's irrelevant.
+
+627
+00:35:00,704 --> 00:35:03,707
+这只是为了用几何方法
+确定这个点的位置。
+It's only to locate geometrically
+the position of this point.
+
+628
+00:35:04,263 --> 00:35:05,720
+确实，真正参与聚焦的
+It is true that the actual rays
+
+629
+00:35:05,760 --> 00:35:08,170
+实际光线可能要局限得多，
+which are doing the focusing
+may be much more limited,
+
+630
+00:35:08,519 --> 00:35:09,589
+但那些光线更难计算。
+but they're harder to figure.
+
+631
+00:35:10,409 --> 00:35:13,680
+所以我假装能画出这条光线，
+这样完全没问题。
+So I make believe that I can make
+this ray, and it will be all right.
+
+632
+00:35:14,380 --> 00:35:18,693
+这就能确定正确的位置
+和正确的高度。
+And this will determine the correct
+place and the correct height.
+
+633
+00:35:19,440 --> 00:35:22,760
+我们把它叫做 y'，
+像这样倒着测量，
+Let's call it y prime, measure
+it upside down like this,
+
+634
+00:35:22,800 --> 00:35:24,487
+把这段距离叫做 x'。
+and call this distance x prime.
+
+635
+00:35:26,445 --> 00:35:28,514
+这就是薄透镜的情况。
+That is the situation for a thin lens.
+
+636
+00:35:28,900 --> 00:35:31,120
+我想由此推导出一个
+透镜公式。
+And I'd like to derive a
+lens formula from this.
+
+637
+00:35:31,160 --> 00:35:34,152
+秘诀就在于你只需要
+取两条光线，
+The secret is only that you
+need only take two rays,
+
+638
+00:35:35,414 --> 00:35:37,200
+最好取的是平行射入
+and the best ones to take are the parallel
+
+639
+00:35:37,240 --> 00:35:39,714
+后穿过焦点的光线，
+以及穿过焦点后平行射出的光线。
+that goes through the focus and
+the focus which goes out parallel.
+
+640
+00:35:40,993 --> 00:35:42,080
+那么，透镜公式是什么呢？
+Now, what's the lens formula?
+
+641
+00:35:42,120 --> 00:35:48,420
+你看，这段距离是 y'，
+而这条线平行于光轴。
+Now, look, this distance is y prime,
+but this was parallel to the axis.
+
+642
+00:35:48,460 --> 00:35:50,524
+因此，这段也是 y'。
+And therefore, this is also y prime.
+
+643
+00:35:50,801 --> 00:35:52,398
+同样地，这段是 y。
+Likewise, this is y.
+
+644
+00:35:53,201 --> 00:35:56,155
+现在我就可以像这样
+得到所有需要的方程。
+And now I can get all the
+equations that I need as follows.
+
+645
+00:35:57,634 --> 00:36:01,560
+你看 y' 比 f 等于 y 比 x。
+See that y prime is to f as y is to x.
+
+646
+00:36:01,600 --> 00:36:07,770
+或者更好一点，y' 比 y 等于 f
+Or better, y prime is to y as f
+
+647
+00:36:07,810 --> 00:36:12,100
+比 x，从这个三……
+is to x from this tri--
+
+648
+00:36:12,140 --> 00:36:13,176
+从这里这一对三角形得出。
+this pair here.
+
+649
+00:36:14,986 --> 00:36:18,352
+但显然，同样的关系也适用于
+这里的这一对三角形。
+But obviously, the same thing works
+in this pair of triangles here.
+
+650
+00:36:18,725 --> 00:36:19,820
+只是上下颠倒了而已。
+Only upside down.
+
+651
+00:36:19,860 --> 00:36:23,805
+y 比 y——嗯，
+y' 比 y 等于 x' 比 f。
+y is to y-- well, y prime
+is to y as x prime is to f.
+
+652
+00:36:24,192 --> 00:36:27,960
+这就是著名的透镜公式。
+And that's the famous lens formula.
+
+653
+00:36:28,000 --> 00:36:29,000
+这就是全部了。
+There's everything.
+
+654
+00:36:29,040 --> 00:36:30,727
+这就是全部，关于透镜的一切。
+There's everything. All about lenses.
+
+655
+00:36:32,000 --> 00:36:33,000
+它给出了一个规律。
+It gives a rule.
+
+656
+00:36:33,040 --> 00:36:37,110
+它给出了放大率 y 比 y'
+It tells the magnification y as to y prime
+
+657
+00:36:37,150 --> 00:36:39,610
+与距离及焦距之间的关系。
+in terms of the distances
+and the focal lengths.
+
+658
+00:36:41,098 --> 00:36:43,705
+它还把两个距离与焦距联系起来。
+It also connects the two
+distances with the focal length.
+
+659
+00:36:44,071 --> 00:36:47,137
+特别地，它告诉我们
+x 乘 x' 等于 f 的平方。
+In particular, it tells us
+that xx prime equal f square.
+
+660
+00:36:48,008 --> 00:36:51,040
+相当遗憾的是，你们在高中
+学的是另一种形式，
+It is rather unfortunate that this is
+the form that you learn in high school,
+
+661
+00:36:51,080 --> 00:36:53,120
+因为如果你们在高中
+学的是这个形式，
+because if you had learned this
+one in high school instead,
+
+662
+00:36:53,160 --> 00:36:56,620
+如果你们从焦点而不是从表面
+来测量距离，
+if you'd measure the distance from
+the focuses instead of the surfaces,
+
+663
+00:36:56,660 --> 00:36:57,997
+你们就会得到一个更简单的定律。
+you'd have a simpler law.
+
+664
+00:36:58,641 --> 00:37:00,780
+我留给你们自己去证明，
+I leave it to you to demonstrate that
+
+665
+00:37:00,820 --> 00:37:05,520
+如果令 s 为 x 加 f，而 s' 为
+if you call s x plus f and s prime,
+
+666
+00:37:05,560 --> 00:37:07,080
+x' 加 f，
+x prime plus f,
+
+667
+00:37:07,120 --> 00:37:11,453
+那么这里的这个公式
+在数学上和这个完全一样。
+that this formula here is exactly
+the same mathematics as this.
+
+668
+00:37:12,465 --> 00:37:15,440
+它们俩是完全一样的。
+They're both the same.
+
+669
+00:37:15,480 --> 00:37:17,291
+这是最简单的透镜公式了。
+This is a simple as possible lens formula.
+
+670
+00:37:18,637 --> 00:37:21,520
+我忍不住想告诉你们，
+I cannot resist telling you what happens
+
+671
+00:37:21,560 --> 00:37:25,020
+如果有更多透镜会怎样，
+不过这里就不做推导了。
+with more lenses now without
+actually deriving it.
+
+672
+00:37:25,060 --> 00:37:28,409
+我想告诉你们一般性的结果。
+I would like to tell you
+what the general result is.
+
+673
+00:37:29,140 --> 00:37:32,195
+首先，假设我们有一个
+由多个透镜组成的系统。
+First of all, suppose we have
+a system of several lenses.
+
+674
+00:37:32,890 --> 00:37:34,726
+我们怎么去分析它呢？
+How can we possibly analyze it?
+
+675
+00:37:35,422 --> 00:37:36,422
+非常简单。
+Very simple.
+
+676
+00:37:36,781 --> 00:37:39,600
+你从某个物体开始，先算出
+You start with some
+object and you figure out
+
+677
+00:37:39,640 --> 00:37:43,940
+它在第一个透镜中的像在哪里，
+用这个公式
+where its image is in the first
+lens by using this formula
+
+678
+00:37:43,980 --> 00:37:46,637
+或那个公式，或任何其他公式，
+或者画图也行，
+or that formula or any other
+formula or drawing diagram,
+
+679
+00:37:47,197 --> 00:37:48,980
+用几何或代数方法都可以。
+either by geometry or by algebra.
+
+680
+00:37:49,020 --> 00:37:50,020
+它们都很简单。
+They're very simple.
+
+681
+00:37:50,060 --> 00:37:52,081
+于是你发现它的像，比如在这里。
+So you find it's got an image, say, here.
+
+682
+00:37:53,378 --> 00:37:56,380
+然后你说，好，这个像就是光源，
+Then you say, OK, this
+image is the source,
+
+683
+00:37:56,420 --> 00:37:58,302
+是下一个透镜的起点。
+is the beginning for the next lens.
+
+684
+00:37:58,772 --> 00:38:00,380
+接着我用第二个透镜，不管
+And I use the second lens with whatever
+
+685
+00:38:00,420 --> 00:38:03,100
+它的焦距是多少，
+再次求出一个像。
+its focal length is to
+find an image again.
+
+686
+00:38:03,140 --> 00:38:05,449
+我就这样一路追踪着它
+穿过这一连串的透镜。
+And I just chase the thing
+through the succession of lenses.
+
+687
+00:38:05,854 --> 00:38:07,260
+全部过程就是这样。
+That's all there is to it.
+
+688
+00:38:07,300 --> 00:38:10,046
+原则上没有新东西，
+我就不深入讲了。
+It involves nothing new in
+principle, and I will not go into it.
+
+689
+00:38:11,259 --> 00:38:15,753
+不过很有意思的是，
+任何一串透镜的最终净结果，
+However, it's very interesting that the
+net result of any sequence of lenses
+
+690
+00:38:16,416 --> 00:38:17,880
+只要是从空气进入再回到空气，
+that goes from air to air,
+
+691
+00:38:17,920 --> 00:38:19,940
+最终在任何光学仪器里，
+in the end, in any optical instrument,
+
+692
+00:38:19,980 --> 00:38:23,758
+无论是望远镜、显微镜
+还是有很多透镜的仪器，
+a telescope or a microscope or
+something with a lot of lenses,
+
+693
+00:38:24,746 --> 00:38:28,880
+都具有这样一个性质，
+整个系统可以这样概括：
+has the following property that the whole
+thing can be summarized by saying this--
+
+694
+00:38:28,920 --> 00:38:30,780
+这只是讲给你们听着玩的。
+and this is only for your own interest.
+
+695
+00:38:30,820 --> 00:38:32,220
+只是——我不去证明它了。
+It's just-- I'm not proving it.
+
+696
+00:38:32,260 --> 00:38:37,060
+这是件很奇妙的事：
+存在着两个平面。
+It's just a curious thing--
+that there exist two planes.
+
+697
+00:38:37,100 --> 00:38:42,000
+这两个平面通常相当靠近
+第一个透镜的前表面
+And these planes are often fairly close
+to the first surface of the first lens
+
+698
+00:38:42,040 --> 00:38:43,800
+和最后一个透镜的后表面，
+大致如此。
+and the last surface of
+the last lens, roughly.
+
+699
+00:38:43,840 --> 00:38:44,840
+这说法很粗略。
+It's very crude.
+
+700
+00:38:44,947 --> 00:38:49,097
+但确实存在两个表面，
+它们被称为主面，
+But there are two surfaces, which
+are called the principal surfaces,
+
+701
+00:38:49,620 --> 00:38:51,580
+它们具有以下有趣的性质。
+and which have the following
+interesting property.
+
+702
+00:38:51,620 --> 00:38:56,450
+首先，如果光从这边平行射来——
+顺便说一下，我假设
+First, that if light comes parallel
+from this region-- and I'm assuming,
+
+703
+00:38:56,490 --> 00:38:59,720
+我们讨论的是从空气到空气的特例。
+by the way, the special case
+that we go from air to air.
+
+704
+00:38:59,760 --> 00:39:02,631
+如果在两种不同折射率间传播，
+会有一点小修正。
+If you go between two different
+indices, there's a small modification.
+
+705
+00:39:03,641 --> 00:39:04,641
+思路是一样的。
+Same idea.
+
+706
+00:39:04,867 --> 00:39:09,340
+结果就是，平行射入的光，
+会汇聚到某个焦点上。
+That a light that's going parallel, it
+turns out, comes out at a certain focus.
+
+707
+00:39:09,380 --> 00:39:12,770
+从焦点到这个主平面的距离，
+我们称之为焦距。
+And this distance to this principal
+plane, we call the focal length.
+
+708
+00:39:13,592 --> 00:39:15,440
+主平面是这样定义的，
+And the principal plane
+is defined this way,
+
+709
+00:39:15,480 --> 00:39:19,547
+如果你想象把这条线延长，
+它会像这样折下来。
+that if you imagine this
+extended, it comes down like so.
+
+710
+00:39:21,817 --> 00:39:24,146
+就好像这一端这里
+是一个薄透镜一样。
+It's just as though we're a
+thin lens here for this end.
+
+711
+00:39:25,010 --> 00:39:28,700
+但反过来并不对称，如果有一束
+平行光从另一侧射来，
+But what doesn't work backwards, if you
+had a parallel ray coming the other way,
+
+712
+00:39:29,194 --> 00:39:33,160
+你必须回到这个平面，
+然后才会汇聚到焦点。
+you have to go back to this surface
+before you come to the focus.
+
+713
+00:39:33,750 --> 00:39:35,308
+而这同样是距离 f。
+And this is the same distance, f.
+
+714
+00:39:37,775 --> 00:39:41,700
+当然，你再看，
+如果我像之前那样测量距离 x
+Of course, you see, again, that
+if I measure the distances x
+
+715
+00:39:41,740 --> 00:39:45,330
+和 x'，以及像之前那样测量
+y' 和 y，
+and x prime as before and
+y prime and y as before,
+
+716
+00:39:45,877 --> 00:39:48,260
+那么我们这里写下的透镜公式，
+that the formula that we have
+written here for the lens,
+
+717
+00:39:48,300 --> 00:39:53,080
+那个薄透镜公式，
+是通用的，绝对通用的，
+for the thin lens, this formula
+is general, absolutely general,
+
+718
+00:39:53,120 --> 00:39:55,340
+只要你是从主平面
+provided that you're
+measuring from the principal
+
+719
+00:39:55,380 --> 00:39:57,080
+来测量焦距的距离，
+planes the distances for the focal length
+
+720
+00:39:57,120 --> 00:39:58,576
+而不是从透镜的中心测量。
+and not from the center of the lens.
+
+721
+00:39:59,086 --> 00:40:00,620
+只不过对于薄透镜来说，
+It just so happens that for a thin lens,
+
+722
+00:40:00,660 --> 00:40:02,397
+两个主平面恰好重合在一起。
+the principal planes are
+on top of each other.
+
+723
+00:40:03,229 --> 00:40:04,871
+那么，主平面究竟是什么呢？
+Now, what are the principal planes again?
+
+724
+00:40:05,234 --> 00:40:06,234
+它们非常有趣。
+They're very interesting.
+
+725
+00:40:07,284 --> 00:40:09,441
+这就好像你拿一个薄透镜，
+It's just as though you
+would take a thin lens,
+
+726
+00:40:09,707 --> 00:40:13,588
+从中间切开并拉远，
+却假装没注意到它被拉开了。
+slice it down the middle, and separate
+it, and not notice that it was separated.
+
+727
+00:40:13,888 --> 00:40:17,800
+每一条射入的光线，
+都会立刻从另一侧冒出来——
+Every ray that comes in pops out
+immediately on the other side of this--
+
+728
+00:40:17,840 --> 00:40:21,640
+在第二个平面上，
+以射入时相同的状态出来。
+on the second plane, the
+same condition as it went in.
+
+729
+00:40:21,680 --> 00:40:24,460
+举个简单的例子，
+在薄透镜里，
+To take a simple example,
+in the thin lens,
+
+730
+00:40:24,500 --> 00:40:27,440
+还有另一条很有趣
+也很容易算出来的光线。
+there's another ray which is very
+interesting and easy to figure out.
+
+731
+00:40:27,480 --> 00:40:29,421
+正穿过透镜中心的那条光线——
+The ray which goes dead
+center through the lens--
+
+732
+00:40:29,718 --> 00:40:32,140
+我让你们试着证明——
+最终会落到这里。
+I'll let you try to prove--
+will end up over here.
+
+733
+00:40:32,180 --> 00:40:33,928
+这和那些方程是一致的。
+And that's consistent
+with those equations.
+
+734
+00:40:35,831 --> 00:40:39,220
+穿过透镜中心的光线不会偏折。
+That the ray that goes through the
+center of the lens isn't deviated.
+
+735
+00:40:39,260 --> 00:40:40,880
+它在两个表面偏折量相同，
+It's deviated the same
+amount at each surface,
+
+736
+00:40:40,920 --> 00:40:43,465
+所以射出时与自身平行，
+直接穿过这里。
+so it comes out parallel to itself
+and goes right through here.
+
+737
+00:40:43,760 --> 00:40:44,760
+这也是一致的。
+That's also consistent.
+
+738
+00:40:44,800 --> 00:40:46,329
+如果你需要，这就是第三条光线。
+That's a third ray if you wanted one.
+
+739
+00:40:47,082 --> 00:40:49,158
+但在这个情况里发生的是：
+But what happens in
+this situation is this--
+
+740
+00:40:49,661 --> 00:40:52,546
+如果对应的光线来到这里，
+that if the ray, the corresponding
+ray which comes to here,
+
+741
+00:40:53,228 --> 00:40:58,000
+它会直接跳到这里，
+并以完全相同的平行角度射出。
+pops over to here and comes out of here at
+the same angle exactly parallel to that.
+
+742
+00:40:58,040 --> 00:40:59,782
+换句话说，它和薄透镜一样，
+In other words, it's
+the same as a thin lens,
+
+743
+00:41:00,264 --> 00:41:04,241
+只不过我得把输入和输出
+这两个表面分开。
+except that I have to separate the two
+surfaces, the input and the output.
+
+744
+00:41:05,055 --> 00:41:06,400
+而那些——存在着特殊的平面。
+And those-- there are special planes.
+
+745
+00:41:06,440 --> 00:41:09,680
+你必须通过实验来找出
+这个光学系统的主平面，
+You have to find them by
+experiment with the optical system
+
+746
+00:41:09,720 --> 00:41:12,324
+或者通过计算来找，
+that you have, or also by calculation,
+
+747
+00:41:12,652 --> 00:41:13,811
+先找到主平面，再找出焦距，
+first, and then find the focal lengths,
+
+748
+00:41:14,233 --> 00:41:17,440
+然后整个光学系统的性质
+就完全描述清楚了。
+and then the whole properties of
+the optical system are described.
+
+749
+00:41:17,480 --> 00:41:19,910
+我只是觉得你们会感兴趣：
+当你把大系统弄完后，
+I just thought you'd be interested
+that it is not complicated
+
+750
+00:41:19,950 --> 00:41:23,600
+搞清它怎么工作其实并不复杂。
+when you're all finished with a big
+system to figure out how it works.
+
+751
+00:41:30,926 --> 00:41:32,920
+不过，接下来我想提的一件事是，
+The next thing that I would
+like to mention, however,
+
+752
+00:41:32,960 --> 00:41:35,640
+在我们为透镜的神奇
+而过于兴奋之前，
+before we get so excited about
+how marvelous are the lenses,
+
+753
+00:41:36,214 --> 00:41:37,740
+它其实存在着很大的局限性，
+that there's the great limitations,
+
+754
+00:41:37,780 --> 00:41:42,426
+严格来说，我们一直把自己
+限制在近轴光线上，
+that we have limited ourselves,
+strictly speaking, to paraxial rays,
+
+755
+00:41:43,828 --> 00:41:48,044
+也就是靠近光轴的光线，
+而真实的透镜是这样工作的。
+the rays near the axis, and
+that a real lens will work.
+
+756
+00:41:49,525 --> 00:41:53,863
+也就是说，具有一定尺寸的
+真实透镜，通常会这样。
+That is, a real lens having a definite
+size, in general, will do this.
+
+757
+00:41:54,294 --> 00:41:56,790
+靠近光轴的光线——
+当然，有的直接穿过光轴——
+That a ray that's near the axis--
+of course, goes through the axis--
+
+758
+00:41:57,396 --> 00:42:00,082
+非常靠近的光线
+会汇聚到这里的焦点，
+a ray that's very close
+will come to the focus here,
+
+759
+00:42:00,420 --> 00:42:03,080
+而更靠近的光线
+会汇聚得非常非常好。
+and the ray that's still
+closer will do very, very well.
+
+760
+00:42:03,560 --> 00:42:06,580
+而当你越往外走，
+光线就开始偏离了，
+And as you go further out,
+the ray begins to deviate,
+
+761
+00:42:06,620 --> 00:42:09,270
+也许汇聚得太近，
+也许汇聚得太远。
+perhaps by falling short,
+maybe by falling in excess.
+
+762
+00:42:09,668 --> 00:42:13,542
+当你到了最边缘，光线下来后
+会偏离焦点相当多。
+And when you go right near the top, the
+ray comes down and misses by quite a bit.
+
+763
+00:42:13,962 --> 00:42:16,400
+所以实际上在这里，
+我们得到的不是一个点的像，
+So that actually here, instead
+of getting an image of a point,
+
+764
+00:42:16,440 --> 00:42:17,734
+而是一团模糊的光斑。
+we get a smear of a point.
+
+765
+00:42:18,840 --> 00:42:21,540
+对于向外特定距离的光线，
+可以通过改造
+It could be remedied for
+a specific distance out
+
+766
+00:42:21,580 --> 00:42:25,290
+前表面的形状来补救。
+here by reforming the
+shape of the front surface.
+
+767
+00:42:25,884 --> 00:42:28,200
+顺便一提，这叫做球面像差，
+This, by the way, is called
+spherical aberration,
+
+768
+00:42:28,240 --> 00:42:31,555
+因为这是由于我们用了完美球面，
+而不是正确的形状。
+because it's due to the fact that we use a
+perfect sphere instead of the right shape.
+
+769
+00:42:32,467 --> 00:42:34,080
+也可以通过调整来补救，
+It can also be remedied by adjusting,
+
+770
+00:42:34,120 --> 00:42:38,229
+通过使用多个透镜并精心设计，
+使它在下一级近似下
+by using several lenses and having them
+so built that to the next approximation,
+
+771
+00:42:38,862 --> 00:42:39,862
+表现得更好一点。
+you do a little bit better.
+
+772
+00:42:40,037 --> 00:42:42,009
+你看，你可以在一定程度上修正它。
+See, you can fix it up to some extent.
+
+773
+00:42:43,300 --> 00:42:45,179
+这是透镜的缺陷之一。
+That's one of the faults of lenses.
+
+774
+00:42:45,706 --> 00:42:48,517
+现在还有另一种透镜的缺陷，
+就是这个：
+Now, there's another fault
+of lenses, and that is this--
+
+775
+00:42:49,170 --> 00:42:52,140
+不同颜色的光在玻璃中
+有不同的速度，
+that light of different
+colors has different speeds,
+
+776
+00:42:52,180 --> 00:42:54,430
+或者说有不同的折射率。
+or different indices of
+refraction in the glass.
+
+777
+00:42:55,320 --> 00:42:59,571
+因此，一个给定透镜的焦距
+对不同颜色的光是不同的。
+And therefore, the focal length of a given
+lens is different than different colors.
+
+778
+00:42:59,993 --> 00:43:03,460
+所以如果你有一个白点，
+它的焦点就会带有颜色。
+And so if you had a white spot,
+the focus will have colors.
+
+779
+00:43:03,500 --> 00:43:05,760
+我想我们刚才在那边
+可能已经注意到一些颜色了。
+I think we might have noticed
+some colors over there.
+
+780
+00:43:05,800 --> 00:43:07,462
+我敢肯定这个透镜并不完美。
+I'm sure that this lens isn't perfect.
+
+781
+00:43:08,197 --> 00:43:09,708
+那我们来看看能不能找到这些颜色。
+So let's see if we can find the colors.
+
+782
+00:43:10,638 --> 00:43:14,161
+嗯，等风扇转起来，
+我马上给你们演示。
+Well, I'll show it to you in a
+minute when the fan gets going.
+
+783
+00:43:15,088 --> 00:43:16,622
+你看，这上面到处都是颜色。
+See, there's colors all over the thing.
+
+784
+00:43:17,724 --> 00:43:18,724
+看到这些颜色了吗？
+See the colors?
+
+785
+00:43:18,807 --> 00:43:20,469
+这是因为当我把中间对焦时，
+That's because when I focus in the middle,
+
+786
+00:43:20,815 --> 00:43:24,640
+蓝光就失焦了，
+或者橙光就失焦了。
+the blue is out of focus, or
+the orange is out of focus.
+
+787
+00:43:24,680 --> 00:43:27,203
+在这里面，短距离上也是如此。
+And in here, the same
+way on a short distance.
+
+788
+00:43:27,602 --> 00:43:28,780
+你看，它周围有一圈蓝色。
+You see, there's a blue around it.
+
+789
+00:43:28,820 --> 00:43:32,586
+当我移到另一侧时，
+它周围有一圈橙色，一个橙色光环。
+When I come on the other side, there's
+an orange around it, an orange ring.
+
+790
+00:43:33,365 --> 00:43:35,540
+这是因为不同东西的焦点，
+It's because the focuses
+of the different things,
+
+791
+00:43:35,580 --> 00:43:37,380
+不同颜色的焦点是不一样的。
+of the different colors, is different.
+
+792
+00:43:38,080 --> 00:43:39,320
+这是透镜的另一个缺陷。
+And that's another fault of the lens.
+
+793
+00:43:39,360 --> 00:43:40,863
+这叫做色差。
+That's called chromatic aberration.
+
+794
+00:43:41,842 --> 00:43:43,496
+透镜还有其他的缺陷。
+There are still other faults of the lens.
+
+795
+00:43:43,919 --> 00:43:48,320
+如果物体偏离了光轴，
+那么聚焦就真的不再完美了。
+If the object is off the axis, then
+the focus really isn't perfect anymore.
+
+796
+00:43:48,360 --> 00:43:52,260
+因为当它偏离光轴足够远时。
+Because when it gets enough off the axis.
+
+797
+00:43:52,300 --> 00:43:56,087
+验证这一点最简单的方法，
+就是保持同样的情况，
+The easiest way to tell that that's
+right is to take the same situation
+
+798
+00:43:56,989 --> 00:43:58,320
+然后把透镜倾斜，
+and tilt the lens
+
+799
+00:43:58,683 --> 00:44:02,379
+这就相当于光线来自
+偏离光轴的某个物体。
+that corresponds to a ray coming
+from something that's off the axis.
+
+800
+00:44:02,822 --> 00:44:06,573
+我想这样所成的像
+会变得特别粗糙。
+Then I think that the image that's
+formed will be particularly crude.
+
+801
+00:44:06,983 --> 00:44:08,940
+我倾斜得越厉害，
+像肯定就越粗糙。
+When I make more tilt, I'll
+certainly get it crude.
+
+802
+00:44:08,980 --> 00:44:10,307
+但你看，你没法让它对焦。
+But see, you can't get it focused.
+
+803
+00:44:12,526 --> 00:44:13,910
+没有任何地方能让它聚焦。
+There's no place where it focuses.
+
+804
+00:44:14,501 --> 00:44:19,153
+所以透镜里有各种各样的误差，
+光学设计师必须去补救。
+So there are all kinds of errors in lenses
+that the optical designer has to remedy.
+
+805
+00:44:20,178 --> 00:44:23,288
+方法是使用多个透镜，
+让它们互相补偿彼此的误差，
+It's by using many lenses to
+compensate each other's errors,
+
+806
+00:44:23,800 --> 00:44:26,600
+使用具有不同折射率的
+不同种类材料，
+using different kinds of
+materials with different indices,
+
+807
+00:44:26,640 --> 00:44:31,730
+把透镜组合起来，
+使两部分组合系统的焦距，
+combining lenses so that the focal length
+of the combined system of two parts,
+
+808
+00:44:31,770 --> 00:44:33,650
+举例来说，它可能包含
+which may have, for instance,
+
+809
+00:44:33,690 --> 00:44:35,760
+用两种不同玻璃做的
+两个不同的透镜，
+two different lenses with
+two different kinds of glass,
+
+810
+00:44:35,800 --> 00:44:38,640
+是这两个焦距的某种组合。
+is some combination of
+the two focal lengths.
+
+811
+00:44:38,680 --> 00:44:41,080
+当你改变折射率时，
+每个透镜的焦距都会变。
+Each one changes when
+you change the index.
+
+812
+00:44:41,120 --> 00:44:42,580
+而它被设计得非常巧妙，
+And it's so cleverly designed
+
+813
+00:44:42,620 --> 00:44:45,140
+使得折射率的差异
+that the difference in
+index doesn't make any
+
+814
+00:44:45,180 --> 00:44:47,580
+对整个系统的焦距
+不产生任何影响。
+difference for the focal
+length of the whole system.
+
+815
+00:44:47,620 --> 00:44:48,620
+它们两个都会变化，
+They both change
+
+816
+00:44:48,660 --> 00:44:50,620
+因为是两种不同的玻璃，
+变化方式也不同。
+because they're two different
+kinds of glasses in different ways.
+
+817
+00:44:50,660 --> 00:44:53,520
+你巧妙地把它们搭配好，
+使净结果恰好相互抵消。
+And you've cooked it up so that
+it balances out in a net result.
+
+818
+00:44:53,560 --> 00:44:57,222
+制造所有这些器件时，
+人们做了非常巧妙的工作。
+The very ingenious work is done
+in making all these devices.
+
+819
+00:45:02,506 --> 00:45:04,740
+当然，我应该介绍一些器件。
+I should, of course,
+describe a number of devices.
+
+820
+00:45:04,780 --> 00:45:07,300
+但在那之前，
+我还有几个要点要讲。
+But I have a few points
+to make before I do that.
+
+821
+00:45:07,340 --> 00:45:09,449
+而且由于时间有限，
+And because of the limitation of time,
+
+822
+00:45:09,830 --> 00:45:10,830
+我宁愿先把我想讲的要点
+I'd rather get the points
+
+823
+00:45:10,870 --> 00:45:16,305
+仔细地讲清楚，
+然后再谈一些具体应用。
+that I want to make across carefully
+before I talk about some applications.
+
+824
+00:45:16,820 --> 00:45:17,820
+所以请大家见谅，
+So if you'll excuse me,
+
+825
+00:45:17,860 --> 00:45:22,250
+我先假设我们已经知道
+显微镜和望远镜的存在，
+I will anticipate that there
+exist microscopes and telescopes,
+
+826
+00:45:23,323 --> 00:45:26,214
+也知道它们里面存在这些缺陷。
+and that they have these faults in them.
+
+827
+00:45:26,913 --> 00:45:29,522
+而且通过重新设计，
+通过使用多个透镜，
+And that by redesigning,
+by using several lenses,
+
+828
+00:45:29,801 --> 00:45:31,940
+显微镜之所以结构复杂、
+带有很多透镜，
+the reason the microscope is
+complicated with lots of lenses
+
+829
+00:45:31,980 --> 00:45:35,700
+就是为了校正色差和球面像差。
+is to correct for the chromatic
+aberration and the spherical aberration.
+
+830
+00:45:35,740 --> 00:45:37,644
+否则，一台显微镜里
+只需要两个透镜就够了。
+Otherwise, you'd only need
+two lenses in a microscope.
+
+831
+00:45:39,743 --> 00:45:42,100
+现在，假设的情况是
+Now, the situation is supposed
+
+832
+00:45:42,140 --> 00:45:43,930
+我们造了一台显微镜，
+that we have built a microscope that's
+
+833
+00:45:43,970 --> 00:45:46,780
+比如说，要把某个东西
+聚焦成像。
+supposed to focus something
+into an image, say.
+
+834
+00:45:46,820 --> 00:45:49,140
+实际上在显微镜里，
+成的是虚像。
+Actually, in a microscope,
+it's a virtual image.
+
+835
+00:45:49,180 --> 00:45:50,340
+但这没有任何区别。
+But it doesn't make any difference.
+
+836
+00:45:50,380 --> 00:45:52,164
+假设这里有一个光学系统，
+Let's suppose that there's
+an optical system here
+
+837
+00:45:52,445 --> 00:45:54,640
+应该把某个东西汇聚到一点，
+that's supposed to bring
+something to a point
+
+838
+00:45:54,912 --> 00:45:59,154
+使得这里的光线到达这里，
+那里的光线也汇聚到这里。
+so that the ray here works and
+the ray here brings it here, too.
+
+839
+00:45:59,788 --> 00:46:02,060
+那么，从最短时间的角度来看，
+Now, how, from the point
+of view of least time,
+
+840
+00:46:02,415 --> 00:46:06,228
+我们如何陈述这个条件：
+这东西必须做到多好才行？
+can we state the condition that
+how good does the thing have to be?
+
+841
+00:46:06,992 --> 00:46:08,620
+如果我们取最外侧的光线——
+If we take the furthest ray out--
+
+842
+00:46:08,660 --> 00:46:11,500
+这里有某种供光线进入的孔径。
+there's some kind of an opening
+in here for the entrance light.
+
+843
+00:46:11,540 --> 00:46:14,900
+如果我们取能到达焦点的
+最外侧的那条光线。
+If we take the furthest ray
+out, that can come to the focus.
+
+844
+00:46:14,940 --> 00:46:17,586
+它最终到达焦点，
+如果这个系统是完美的，
+It finally comes, and
+if the thing is perfect,
+
+845
+00:46:18,376 --> 00:46:20,682
+当然，它们的时间完全相等。
+of course, the times are exactly equal.
+
+846
+00:46:21,250 --> 00:46:22,700
+但没有什么是完美的。
+But nobody is perfect.
+
+847
+00:46:22,740 --> 00:46:23,864
+所以第一个问题是，
+So the question is first,
+
+848
+00:46:24,358 --> 00:46:28,480
+误差大到什么程度以内，
+就不值得再进一步改进了？
+how wrong can you be and not be
+worth improving it any further?
+
+849
+00:46:29,707 --> 00:46:32,272
+这取决于你想把像
+做得多精细。
+That depends on how carefully
+you want to make the image.
+
+850
+00:46:33,128 --> 00:46:37,220
+但假设你想把像做得
+尽可能完美。
+But suppose you want to make the image
+as perfect as it possibly can be made.
+
+851
+00:46:37,260 --> 00:46:39,920
+起初，你的印象是
+你必须安排好，
+And at first, your impression
+is that you have to arrange
+
+852
+00:46:39,960 --> 00:46:44,320
+让一切尽可能完美，
+所有光线的时间尽可能相等。
+that everything is as perfect and equal
+in time as can be possibly arranged.
+
+853
+00:46:44,360 --> 00:46:45,898
+但结果发现并非如此，
+But it turns out it's not true
+
+854
+00:46:46,580 --> 00:46:48,900
+做到一定程度后，我们就开始
+追求过分精细的东西了，
+that we're beginning to do
+something that's too fine after a
+
+855
+00:46:48,940 --> 00:46:51,697
+因为几何光学理论
+在那里已经失效了。
+while because the theory of
+geometrical optics doesn't work.
+
+856
+00:46:52,424 --> 00:46:54,080
+你记得最短时间原理
+You remember that the principle of least
+
+857
+00:46:54,120 --> 00:46:56,140
+并不是对光的精确表述，
+time is not an accurate
+formulation of light,
+
+858
+00:46:56,180 --> 00:46:58,180
+不像能量守恒原理
+unlike the principle of
+conservation of energy
+
+859
+00:46:58,220 --> 00:47:01,262
+或动量守恒原理那样精确。
+or the principle of
+conservation of momentum.
+
+860
+00:47:01,529 --> 00:47:05,160
+最短时间原理只是一个近似。
+The principle of least time
+is only an approximation.
+
+861
+00:47:05,200 --> 00:47:08,920
+有趣的是，系统允许你
+有多大的误差，
+And it's interesting how
+much error you're allowed,
+
+862
+00:47:08,960 --> 00:47:11,000
+却仍然不会造成
+任何明显的区别。
+and it still won't make
+any apparent difference.
+
+863
+00:47:11,040 --> 00:47:12,868
+你没法再进一步改善了。
+You can't improve things any further.
+
+864
+00:47:13,592 --> 00:47:17,540
+答案是，如果你已经安排好，
+使最极端的边缘光线、
+And the answer is that if you have
+arranged that between the maximal ray,
+
+865
+00:47:17,580 --> 00:47:20,772
+也就是最差、最外侧的光线，
+和中心光线之间，
+the worst ray, the ray that's
+furthest out, and the central ray,
+
+866
+00:47:21,129 --> 00:47:23,622
+时间差小于——
+the difference in time is less--
+
+867
+00:47:24,143 --> 00:47:26,345
+时间差小于一个周期，
+the time difference is less than a period
+
+868
+00:47:26,836 --> 00:47:29,292
+也就是对应于光
+一次振荡的周期，
+that corresponds to one
+oscillation of the light,
+
+869
+00:47:30,827 --> 00:47:32,500
+那就没必要再进一步改进了。
+then there's no use in
+proving any further.
+
+870
+00:47:34,244 --> 00:47:35,900
+你看，光是一种振荡的东西，
+You see, the light is an oscillatory thing
+
+871
+00:47:35,940 --> 00:47:38,119
+具有与波长相关的确定频率。
+with a definite frequency that's
+related to the wavelength.
+
+872
+00:47:38,680 --> 00:47:39,680
+而如果你已经安排好，
+And if you've arranged
+
+873
+00:47:39,720 --> 00:47:42,355
+使不同光线之间的时间差
+小于一个周期，
+that the time difference for
+different rays is less than a period,
+
+874
+00:47:42,715 --> 00:47:44,242
+那就没必要再往下改进了。
+there's no use going any further.
+
+875
+00:47:46,571 --> 00:47:48,216
+现在还有另一个有趣的问题，
+Now, there's another interesting question,
+
+876
+00:47:48,579 --> 00:47:51,472
+对所有光学仪器来说
+都是非常重要的技术问题，
+a very important technical question
+with all optical instruments,
+
+877
+00:47:51,964 --> 00:47:54,807
+那就是它们有多大的分辨本领。
+and that is how much
+resolving power they have.
+
+878
+00:47:56,131 --> 00:47:59,780
+如果我造一台显微镜，
+我想看清我正在观察的物体。
+If I build a microscope, I want to
+see the objects that I'm looking at.
+
+879
+00:47:59,820 --> 00:48:02,148
+这意味着，举个例子，
+如果我在看一个细菌，
+That means that, for instance,
+if I'm looking at a bacterium,
+
+880
+00:48:02,555 --> 00:48:05,138
+这代表细菌一端上的一个点，
+and this represents a point
+on one end of the bacterium,
+
+881
+00:48:05,506 --> 00:48:09,059
+而这代表另一端
+或其他某个地方的一个点，
+and this represents a point on
+another end or some other else,
+
+882
+00:48:09,710 --> 00:48:12,500
+我希望当我放大这个像时，
+能看到这两个点。
+I would like, when I magnify
+the image, to see the two spots.
+
+883
+00:48:12,540 --> 00:48:14,600
+换句话说，取最简单的情况，
+In other words, to take the simplest case,
+
+884
+00:48:14,640 --> 00:48:16,741
+假设显微镜下有两个点。
+suppose there were two
+dots under the microscope.
+
+885
+00:48:17,642 --> 00:48:20,247
+我希望放大之后，
+能看出那是两个点。
+I want to see that there are
+two dots after I magnified it.
+
+886
+00:48:20,817 --> 00:48:22,801
+你会说，你所要做的
+只是获得足够的放大率。
+When you say, all you have to
+do is get enough magnification.
+
+887
+00:48:23,781 --> 00:48:25,680
+获得足够的放大率非常简单。
+It's very easy to get
+enough magnification.
+
+888
+00:48:25,720 --> 00:48:27,220
+你总可以再加一个透镜上去。
+You can always put another lens on it.
+
+889
+00:48:27,260 --> 00:48:29,661
+你总可以一再放大、一再放大。
+You can always magnify
+again and magnify again.
+
+890
+00:48:30,098 --> 00:48:33,460
+而且凭借设计师们的聪明才智，
+And with the cleverness of designers,
+
+891
+00:48:33,500 --> 00:48:36,745
+所有这些球面像差和色差
+都可以被压低。
+all these spherical aberrations and
+chromatic aberrations can be kept down.
+
+892
+00:48:37,038 --> 00:48:40,088
+也没有理由说你不能
+继续放大这个像。
+And there's no reason why you
+can't keep on magnifying the image.
+
+893
+00:48:40,662 --> 00:48:42,680
+所以显微镜的局限性不在于
+So the limitations of a microscope are not
+
+894
+00:48:42,720 --> 00:48:46,540
+造不出放大倍数超过
+2000 倍的透镜。
+that it's impossible to build a lens
+that has more than 2,000 diameters.
+
+895
+00:48:46,580 --> 00:48:49,647
+你可以造一套透镜系统，
+放大率达到一万倍。
+You can build a system of lenses
+that has 10,000 diameters.
+
+896
+00:48:50,274 --> 00:48:52,853
+但靠得太近的两个点，
+你还是分辨不出来。
+You still couldn't see two points
+that are too close together.
+
+897
+00:48:53,378 --> 00:48:55,780
+这是因为几何光学本身
+存在局限性，
+Because of the limitations
+of geometrical optics,
+
+898
+00:48:55,820 --> 00:48:58,342
+因为最小时间原理
+并不是绝对精确的。
+because of the fact that at
+least time is not precise.
+
+899
+00:48:58,938 --> 00:49:01,207
+而要找出决定规则的答案，
+And the answer to discover the rule
+
+900
+00:49:01,564 --> 00:49:08,020
+也就是两点要隔多远
+才能在后面的像这里
+that determines how far apart two points
+have to be so that back here at the image,
+
+901
+00:49:08,060 --> 00:49:10,780
+产生出区别来，
+也可以用一种非常
+it makes a difference, can
+be stated also in a very
+
+902
+00:49:10,820 --> 00:49:13,937
+优美的方式来表述，
+这与不同光线所花的时间有关。
+beautiful way associated with the
+time it takes for different rays.
+
+903
+00:49:14,962 --> 00:49:15,962
+具体来说是这样的。
+And that's the following.
+
+904
+00:49:17,665 --> 00:49:21,648
+假设我们现在先忽略
+透镜的各种像差。
+Let us suppose that we disregard
+the aberrations now of the lenses.
+
+905
+00:49:22,166 --> 00:49:25,419
+想象从这个特定点出发
+到达这里的光，
+And we imagine that for this
+particular point to get to here,
+
+906
+00:49:26,447 --> 00:49:32,720
+我们假定所有光线
+花的时间完全相同。
+all of the rays took exactly
+the same time, we suppose.
+
+907
+00:49:32,760 --> 00:49:35,139
+其实并不完全相同，因为
+透镜不完美，但那是另一回事。
+It's not true because it's not
+perfect, but that's another problem.
+
+908
+00:49:36,084 --> 00:49:37,440
+假设我们把它做得
+要多完美有多完美。
+Suppose we've got it
+as perfect as we want.
+
+909
+00:49:37,480 --> 00:49:38,793
+于是它们花的时间都一样。
+So they all take the same time.
+
+910
+00:49:39,329 --> 00:49:41,185
+现在在这里另取一点，
+Now take another point here
+
+911
+00:49:42,045 --> 00:49:45,413
+问它的像能不能
+和这个像区分开来。
+and ask whether its image will
+be distinct from this one.
+
+912
+00:49:45,752 --> 00:49:47,380
+换句话说，你能不能
+看出两者的区别。
+In other words, you can
+make out the difference.
+
+913
+00:49:47,420 --> 00:49:49,884
+当然，按几何光学来算，
+它的像应该在这边。
+Of course, according to the geometrical
+optics, it should be over here.
+
+914
+00:49:50,287 --> 00:49:52,709
+但它可能会有点模糊糊的，
+让你分辨不出来。
+But it may be sort of smeared and
+you may not be able to make it out.
+
+915
+00:49:53,228 --> 00:49:56,507
+而你能分辨出它没有
+汇聚到这个焦点的条件，
+And the condition that you make
+out as not coming to this focus,
+
+916
+00:49:56,937 --> 00:49:59,720
+也就是这个东西没有
+聚焦在这里的条件，
+the condition that this
+thing is not focused here,
+
+917
+00:49:59,760 --> 00:50:02,513
+而是聚焦在明显不同的地方，
+条件是这样的——
+but focused in a distinctly
+different place, is this--
+
+918
+00:50:04,609 --> 00:50:08,060
+从透镜一端和另一端
+经过的光线时间，
+that the times for the light
+of one end and the other,
+
+919
+00:50:08,100 --> 00:50:11,860
+也就是透镜大孔径两侧
+最边缘的那些光线，
+the maximal rays on each side of
+the big opening of the lenses,
+
+920
+00:50:12,360 --> 00:50:14,970
+它们到达这里
+the times to come to here
+
+921
+00:50:15,010 --> 00:50:18,712
+和到达这里的时间
+自然不能相等。
+and here must not be equal, naturally.
+
+922
+00:50:19,474 --> 00:50:21,480
+因为如果时间相等，
+它当然就会聚焦在这里。
+Because if the times were equal,
+of course, it would focus here.
+
+923
+00:50:21,520 --> 00:50:23,059
+但这些时间不会相等。
+But the times are not going to be equal.
+
+924
+00:50:23,794 --> 00:50:24,820
+当然，这很正常。
+Of course, that's all right.
+
+925
+00:50:24,860 --> 00:50:27,380
+但它们必须差多少，
+你才能说
+But how much unequal do they
+have to be so that you can say
+
+926
+00:50:27,420 --> 00:50:30,407
+它没有聚焦在这里，
+从而能分辨这两个点呢？
+that it doesn't come to focus here and
+that you can distinguish these two points?
+
+927
+00:50:31,271 --> 00:50:32,271
+答案就是，
+And the answer is
+
+928
+00:50:32,515 --> 00:50:35,634
+任何光学仪器分辨率的
+普遍规则是这样的——
+that the general rule of the resolution
+of any optical instrument is this--
+
+929
+00:50:35,909 --> 00:50:40,220
+只有满足这个条件，你才能
+把两个不同的光源分辨开来：
+that you can resolve two different
+sources as being different only
+
+930
+00:50:40,260 --> 00:50:44,160
+如果其中一个聚焦在某一点，
+if one is focused at a point
+
+931
+00:50:44,200 --> 00:50:49,740
+那么另一个光源的
+最边缘光线
+that the times for the
+maximal rays for the other one
+
+932
+00:50:49,780 --> 00:50:53,194
+到达该点的时间差
+必须大于一个光周期。
+to reach the point shall
+differ by more than one period.
+
+933
+00:50:54,480 --> 00:51:00,000
+也就是说，最上面的光线
+和最下面的光线
+It is necessary that the difference
+in time between the top ray
+
+934
+00:51:00,040 --> 00:51:01,702
+之间的时间差，
+and the bottom ray,
+
+935
+00:51:03,287 --> 00:51:06,700
+到达错误焦点的时间——
+这是指到达错误焦点的时间，
+to the wrong focus-- this is
+the time to the wrong focus,
+
+936
+00:51:06,740 --> 00:51:08,220
+也就是原本那个点的焦点——
+to the focus of the old point--
+
+937
+00:51:14,060 --> 00:51:15,660
+必须超过一定的数值。
+must exceed a certain amount.
+
+938
+00:51:15,700 --> 00:51:19,135
+它必须大于
+光的振荡周期。
+It has to be bigger than the
+period of oscillation of the light.
+
+939
+00:51:19,801 --> 00:51:22,760
+如果大于这个周期，你就能
+清楚地看到这两个点，
+And if it is, then you can
+see the two points distinct,
+
+940
+00:51:22,800 --> 00:51:25,300
+前提是透镜的其余部分
+都制造得完美无瑕。
+provided that all the rest of
+the lenses are made perfectly.
+
+941
+00:51:25,760 --> 00:51:26,833
+否则，你就分辨不出来。
+Otherwise, you cannot.
+
+942
+00:51:27,374 --> 00:51:31,450
+因此，显微镜的极限
+与光的周期有关。
+And so the limitations to microscopes
+have to do with the period of the light.
+
+943
+00:51:33,468 --> 00:51:35,520
+我没时间在这里推导它了，
+I won't-- I haven't
+time to derive it here,
+
+944
+00:51:35,560 --> 00:51:38,249
+但我把它留作一道思考题，
+看你们能不能自己推出来。
+but I'll leave it as a problem
+to see if you can figure it out.
+
+945
+00:51:38,776 --> 00:51:41,274
+你会发现这个条件
+和下面这个完全等价。
+You can see that this condition
+is exactly the same as this.
+
+946
+00:51:41,704 --> 00:51:44,230
+如果这两个点
+在这里的间隔距离
+That if the distance
+of separation of these
+
+947
+00:51:44,270 --> 00:51:48,370
+记作 D，
+two on this point here is called D,
+
+948
+00:51:50,427 --> 00:51:53,231
+透镜的张角
+记作 θ，
+and if the opening angle of
+the lens is called theta,
+
+949
+00:51:54,145 --> 00:51:57,849
+那么你可以证明，这完全
+等价于下面这个结论：
+then you can demonstrate that that is
+exactly equivalent to the statement
+
+950
+00:51:58,313 --> 00:52:00,600
+N 乘以 sin θ，
+that N times the sine of theta,
+
+951
+00:52:00,640 --> 00:52:02,727
+其中 N 是这一区域的折射率，
+where N is the index in this region,
+
+952
+00:52:03,231 --> 00:52:06,753
+假设这里全都浸在油里，
+或折射率为 N 的介质里，
+supposing that this is all built on
+the oil or something with an index N,
+
+953
+00:52:07,229 --> 00:52:08,802
+这个 N sin θ 必须……
+that N sine theta must be
+
+954
+00:52:14,470 --> 00:52:15,620
+是哪边来着？
+which way?
+
+955
+00:52:15,660 --> 00:52:17,980
+那就是 D、λ 除以 N sin θ。
+Then D, lambda N sine theta.
+
+956
+00:52:18,020 --> 00:52:20,965
+D 必须大于 λ 除以 N sin θ。
+D must exceed lambda N sine theta.
+
+957
+00:52:22,690 --> 00:52:24,669
+D 必须大于那个值，
+否则你就看不见。
+D must be greater than
+that or you can't see it.
+
+958
+00:52:25,467 --> 00:52:27,580
+因此，你能看到的
+最小物体尺寸，
+The smallest things that you can see,
+
+959
+00:52:27,620 --> 00:52:30,757
+大约就是
+光的波长量级。
+therefore, are approximately
+the wavelength of light.
+
+960
+00:52:32,845 --> 00:52:35,704
+这个公式和前面那个是等价的。
+And this formula is
+equivalent to this one.
+
+961
+00:52:36,065 --> 00:52:39,200
+对于望远镜也有对应的公式，
+用来描述你能分辨的
+The corresponding formula exists
+for telescopes with regard to
+
+962
+00:52:39,240 --> 00:52:41,260
+最小角度差是多少。
+what the difference in
+angle is that you can see.
+
+963
+00:52:41,300 --> 00:52:45,760
+很遗憾我没时间给你们讲
+所有那些具体的光学仪器，
+I'm just sorry that I haven't time to
+tell you about all the specific devices
+
+964
+00:52:45,800 --> 00:52:47,077
+本来我是打算讲的，
+that I had planned to tell you about,
+
+965
+00:52:47,582 --> 00:52:49,073
+但时间不够了，
+but that's-- I've run out of time,
+
+966
+00:52:49,387 --> 00:52:51,340
+不过至少我已经把
+正确的原理留给你们了。
+but I've left you at least
+with the right principles.
+
+967
+00:52:51,380 --> 00:52:53,220
+不过我可以向你们保证，
+However, I can assure you that when--
+
+968
+00:52:53,552 --> 00:52:55,080
+这门学科其实足够简单，
+that the subject is simple enough
+
+969
+00:52:55,120 --> 00:52:59,928
+你们在任何讨论这些内容的
+书上都能轻松读懂。
+that it should be possible to simply read
+it anywhere that discusses these matters.
+
+970
+00:53:00,602 --> 00:53:01,602
+谢谢大家。
+Thank you.
+
+971
+00:53:30,020 --> 00:53:31,020
+谢谢。
+Thank you.
+
+972
+00:54:02,210 --> 00:54:04,780
+请讲。
+Yeah.
+
+973
+00:54:04,820 --> 00:54:06,860
+在这个意义上，
+In this sense,
+
+974
+00:54:06,900 --> 00:54:08,950
+波长……
+the wavelength
+
+975
+00:54:08,990 --> 00:54:14,980
+能量相对于光子来说很高吗？
+and energy is high compared to the photon?
+
+976
+00:54:15,020 --> 00:54:18,920
+距离相对于波长来说很长，
+The distance is long
+compared to the wavelength
+
+977
+00:54:18,960 --> 00:54:22,980
+而能量相对于光子能量很高。
+and energy is high compared
+to the photon energy.
+
+978
+00:54:23,020 --> 00:54:26,960
+我忘了把
+I forgot to put
+
+979
+00:54:27,000 --> 00:54:29,940
+面镜的
+the mirror
+
+980
+00:54:29,980 --> 00:54:34,600
+公式写上去了，
+formula there,
+
+981
+00:54:34,640 --> 00:54:35,950
+不过我
+but I
+
+982
+00:54:35,990 --> 00:54:42,630
+想大家应该都
+presume everybody
+
+983
+00:54:42,670 --> 00:54:45,980
+知道面镜公式吧。
+knows the mirror formula.
+
+984
+00:54:46,020 --> 00:54:50,340
+如果我们有一个系统，比方说，
+If we have a system of, let's say,
+
+985
+00:54:50,380 --> 00:54:55,980
+有不止一个透镜，
+那应该成多少个像呢？
+more than one lens, how
+many images should we form?
+
+986
+00:54:56,020 --> 00:54:59,980
+我们不是总只用第一个成一个像，
+再用第二个成一个像吧。
+We don't just form always one
+with one and one with the second.
+
+987
+00:55:00,020 --> 00:55:02,980
+有时候是不是得继续算到
+第三个或第四个？
+Sometimes we have to go over
+to the third or fourth one.
+
+988
+00:55:03,020 --> 00:55:04,020
+没错。
+That's right.
+
+989
+00:55:04,060 --> 00:55:05,980
+是的。不过正确的做法
+是这样的。
+Yeah. But the way to
+do is you go like this.
+
+990
+00:55:06,020 --> 00:55:08,980
+物体通过第一个透镜，
+会形成一个像。
+From the first lens, the
+object forms a certain image.
+
+991
+00:55:09,020 --> 00:55:10,020
+对。
+Right.
+
+992
+00:55:10,060 --> 00:55:14,160
+然后这个像就可以看作
+下一个透镜的物体，
+Then that can be considered as
+an object for the next lens,
+
+993
+00:55:14,200 --> 00:55:15,200
+再形成另一个像。
+and that forms another image.
+
+994
+00:55:15,240 --> 00:55:17,980
+对，但这个像是不是还要
+再经过第一个透镜算一遍？
+Yeah, but this image should be
+taken with the first lens again.
+
+995
+00:55:18,020 --> 00:55:20,980
+不不不，绝对不会，绝不。
+No, no, no, no, never, never, no, no.
+
+996
+00:55:21,020 --> 00:55:22,020
+不会的。
+No, no.
+
+997
+00:55:22,060 --> 00:55:23,980
+不，那个像并没有真的停在那。
+No, the image is not really formed.
+
+998
+00:55:24,020 --> 00:55:26,980
+你看，所谓的像，只不过是
+光线行进的方向而已。
+You see, what the image is, only the
+direction that the light is going.
+
+999
+00:55:27,020 --> 00:55:28,980
+它正准备进入下一个透镜呢。
+And it's getting ready for the next lens.
+
+1000
+00:55:29,020 --> 00:55:32,980
+不会再穿过之前的透镜了，
+除非光被反射回来。
+No, that doesn't go through the other
+lens again, never, unless it's reflected.
+
+1001
+00:55:33,020 --> 00:55:37,980
+如果是面镜，那确实得
+再穿过第一个透镜，没错。
+If it's a mirror, then you have to
+go through the first lens again, yes.
+
+1002
+00:55:38,020 --> 00:55:40,990
+你只需要留心区分
+并不存在的虚光线
+You just have to watch yourself
+between the imaginary rays
+
+1003
+00:55:41,030 --> 00:55:42,980
+和真实存在的光线。
+that aren't there and
+the rays that are right.
+
+1004
+00:55:43,020 --> 00:55:46,726
+你看，第一片透镜在这里，
+光线穿过后，比方说发散了。
+See, if the first lens is here, the rays
+go along, and let's say they diverge.
+
+1005
+00:55:47,045 --> 00:55:49,980
+所以看起来就像是从
+另一个光源发出来的。
+So it looks as if they're
+coming from another source.
+
+1006
+00:55:50,020 --> 00:55:51,020
+这就是给下一个透镜看的。
+That's for the next lens.
+
+1007
+00:55:51,060 --> 00:55:52,980
+那些真实的光线在这里。
+Those real rays are here.
+
+1008
+00:55:53,020 --> 00:55:54,980
+然后它们会再次成像。
+And then they form again an image.
+
+1009
+00:55:55,020 --> 00:55:57,130
+就算成的像在后面这边，
+And even if the image is back over here,
+
+1010
+00:55:57,170 --> 00:56:00,980
+那也只是说明经过这片透镜后，
+光线是那样发散的。
+it only means that after this
+lens, they're diverging so.
+
+1011
+00:56:01,020 --> 00:56:03,980
+这并不意味着它们又
+穿回第一个透镜了。
+It doesn't mean that they're going
+through the first lens again.
+
+1012
+00:56:04,020 --> 00:56:08,980
+所以你只要顺着光线往下追，
+别再去管第一个透镜就行了。
+So you just keep following them, and
+don't worry about the first lens anymore.
+
+1013
+00:56:09,020 --> 00:56:12,980
+除非那真的是面反射镜，
+使得实际光线又得再次穿过——
+Except if it's really a mirror, so that
+the actual rays now have again to pass--
+
+1014
+00:56:13,020 --> 00:56:14,020
+其实我刚才想的就是反射镜。
+Actually, I was thinking about a mirror.
+
+1015
+00:56:14,060 --> 00:56:16,980
+哦，那你就得算它们
+反射后再次穿过第一片透镜。
+Yeah, then you have to check that
+they pass back through the first lens.
+
+1016
+00:56:17,020 --> 00:56:19,980
+能再说一下这里的
+V 和 Q 代表什么吗？
+Could you repeat what
+V and Q were in here?
+
+1017
+00:56:20,020 --> 00:56:22,750
+这是 V，这是 Q。
+This is V and this is Q.
+
+1018
+00:56:23,581 --> 00:56:25,990
+您刚才提到了
+You were talking
+
+1019
+00:56:26,030 --> 00:56:30,980
+关于收音机的事。
+about the radios before.
+
+1020
+00:56:31,020 --> 00:56:32,020
+是的。
+Yes.
+
+1021
+00:56:32,299 --> 00:56:34,131
+您说当调谐收音机时——
+是的。
+And you were saying when
+you tune a radio-- Yes.
+
+1022
+00:56:35,228 --> 00:56:38,980
+——某种机械装置会改变位置。
+--some mechanism will change the position.
+
+1023
+00:56:39,020 --> 00:56:40,980
+固有频率，没错。
+Natural frequency, right.
+
+1024
+00:56:41,020 --> 00:56:44,980
+那为什么在我的收音机里——
+嗯。
+How is it possible if, in my radio-- Yes.
+
+1025
+00:56:45,020 --> 00:56:46,020
+——偏偏收不到某一个台呢？
+--it doesn't get one station?
+
+1026
+00:56:46,060 --> 00:56:47,060
+这怎么可能呢？
+How is that possible?
+
+1027
+00:56:48,486 --> 00:56:51,919
+其他台都收得清清楚楚，
+唯独这一个台收不到。
+It gets all the others perfectly,
+but it doesn't get one.
+
+1028
+00:56:52,395 --> 00:56:53,868
+这有几种可能。
+There's several possibilities.
+
+1029
+00:56:54,199 --> 00:56:56,980
+一种是那个台信号弱——
+不不，那个台信号很强。
+One is that the station is weak and
+that you're-- No, no, it's very strong.
+
+1030
+00:56:57,020 --> 00:57:00,980
+另一种可能是你恰好
+处在这样一个位置，
+Another is that you happen
+to be in such a location
+
+1031
+00:57:01,020 --> 00:57:02,980
+刚好把那个波长
+给屏蔽掉了，
+that it happens to be
+shielded for that wavelength
+
+1032
+00:57:03,020 --> 00:57:06,980
+或者针对你那根天线的
+摆放位置刚好屏蔽了。
+or for the position of
+that particular antenna.
+
+1033
+00:57:07,020 --> 00:57:12,955
+也有可能阴差阳错地
+在某处产生了另一个共振，
+It's possible, accidentally, that
+they get another resonance somewhere
+
+1034
+00:57:13,477 --> 00:57:14,980
+结果正好抵消成零了。
+and that you get an exact zero.
+
+1035
+00:57:15,020 --> 00:57:18,920
+你看，电波到达你收音机
+和天线的路径
+You see, the waves can come by more than
+
+1036
+00:57:18,960 --> 00:57:21,980
+可能不止一条。
+one route to your radio
+and to your antenna.
+
+1037
+00:57:22,020 --> 00:57:24,980
+它们完全有可能
+互相抵消掉，
+And it's possible that
+they cancel each other out
+
+1038
+00:57:25,020 --> 00:57:26,980
+或者是天线本身的反射——
+or that the reflections
+in the antenna itself--
+
+1039
+00:57:27,020 --> 00:57:29,160
+很多地方都可能发生这种情况——
+there's a lot of places
+where it can happen--
+
+1040
+00:57:29,200 --> 00:57:30,980
+让信号意外地相互抵消平衡了。
+makes it accidentally balance out.
+
+1041
+00:57:31,020 --> 00:57:33,980
+如果抵消得这么准，
+那真是个神奇的巧合。
+It's a miraculous accident,
+if it's quite accurate.
+
+1042
+00:57:34,020 --> 00:57:36,100
+所以改变天线的长度，
+So changing the length of the antenna
+
+1043
+00:57:36,140 --> 00:57:39,980
+或者天线的位置，
+或者收音机的位置——
+or the position of the antenna
+or the position of the radio--
+
+1044
+00:57:40,278 --> 00:57:42,980
+如果它没有拉杆天线，
+用的是那种环形天线——
+or if it hasn't got an antenna
+and uses one of those loops--
+
+1045
+00:57:43,020 --> 00:57:45,980
+仅仅把收音机转一下方向，
+有时就会大不一样。
+by merely turning the thing, it
+sometimes makes a difference.
+
+1046
+00:57:46,020 --> 00:57:49,290
+你能找到一个信号节点，
+只要转一转就行—— 是的，
+You can get a nice node, but
+just turning it around-- Yeah,
+
+1047
+00:57:49,330 --> 00:57:51,980
+你可以试试——比方说，
+如果你用的是环形天线，
+you can get it-- You see, for
+instance, if you have a loop antenna,
+
+1048
+00:57:52,020 --> 00:57:54,980
+我们以后会学到，
+广播电台发出的波
+as we'll learn later, a
+radio station makes a wave
+
+1049
+00:57:55,020 --> 00:57:57,970
+带有朝特定方向振动的电场。
+which has an electric field that
+goes in a certain direction.
+
+1050
+00:57:58,230 --> 00:58:00,230
+如果把环形天线摆得
+大致平行于
+And by making the loop
+antenna sort of parallel to
+
+1051
+00:58:00,270 --> 00:58:03,980
+那个方向之类，
+接收到的信号就会为零。
+that direction or something like
+that, you can get zero result.
+
+1052
+00:58:04,020 --> 00:58:05,680
+它驱动不了任何电流。
+It doesn't drive anything.
+
+1053
+00:58:06,290 --> 00:58:10,160
+所以把便携式收音机在空间里
+转一转——对任何电台，
+So by turning a portable radio
+about in space-- for any station,
+
+1054
+00:58:10,200 --> 00:58:14,980
+我想总有某个方向拿着它
+会让信号变成零。
+I believe, there's some direction that
+you can hold it that'll give zero.
+
+1055
+00:58:15,020 --> 00:58:17,160
+你会非常有趣地发现，
+And you'll be very interested to discover
+
+1056
+00:58:17,200 --> 00:58:19,980
+要是你在家真拿便携收音机
+做这个实验——
+if you could actually do this
+at home with a portable radio--
+
+1057
+00:58:20,020 --> 00:58:23,980
+当你调到信号为零后，
+如果有人走进房间，它就变了。
+that after you've set it for zero, if
+somebody walks in the room, it'll change.
+
+1058
+00:58:24,020 --> 00:58:26,957
+或者你拿一块金属——
+打开房间里另一路灯的开关。
+Or if you had a piece of metal-- Turn
+on a different light circuit here.
+
+1059
+00:58:27,684 --> 00:58:31,980
+或者在房间里移动一块金属
+之类的东西，信号也会变。
+Or you have a piece of metal or something
+and move it in the room, it'll change.
+
+1060
+00:58:32,020 --> 00:58:34,200
+因为到达这里的信号，
+实际上是所有
+Because what's actually
+here is the sum of all
+
+1061
+00:58:34,240 --> 00:58:35,980
+不同路径传来的波
+叠加的结果，明白吗。
+the different ways it
+can get there, you know.
+
+1062
+00:58:36,020 --> 00:58:37,980
+这时又多了一道新的反射。
+And you get one new reflection.
+
+1063
+00:58:38,020 --> 00:58:40,980
+原本其他波合起来是零，
+多出的反射又把声音带回来了。
+And so everything else was zero, but
+the extra reflection brings it back in.
+
+1064
+00:58:41,020 --> 00:58:44,080
+你可以重新调角度让它归零，
+You can focus it for zero again, again,
+
+1065
+00:58:44,120 --> 00:58:45,980
+换个新方向就又会得到新结果。
+so a new result out by
+taking a new direction.
+
+1066
+00:58:46,020 --> 00:58:48,980
+然后再动一下“镜子”又变了。
+And then move the mirror and change.
+
+1067
+00:58:49,020 --> 00:58:50,891
+这面“镜子”可能是
+走进房间的人，
+And the mirror could
+be somebody walking in
+
+1068
+00:58:51,310 --> 00:58:53,993
+也可能是周围电磁环境的
+某种变化。
+or some change in the
+electrical conditions.
+
+1069
+00:58:54,370 --> 00:58:56,140
+不过我很惊讶它能抵消得
+这么完美，
+But I'm surprised that it's so perfect
+
+1070
+00:58:56,180 --> 00:58:58,980
+这么强的台竟然能
+干干净净地变成零。
+that you get zero so cleanly
+for such a strong station.
+
+1071
+00:58:59,020 --> 00:59:02,910
+是的，信号时好时坏的原因
+很可能跟
+Yes, the reason it varies
+from time to time might very
+
+1072
+00:59:02,950 --> 00:59:06,980
+高层大气的反射有关。
+likely have something to do with
+reflections from the upper atmosphere.
+
+1073
+00:59:07,020 --> 00:59:10,980
+无线电波从高层大气
+和地面反射回来。
+The radio waves are reflected from the
+upper atmosphere and from the ground.
+
+1074
+00:59:11,020 --> 00:59:13,980
+它们沿着地面传播，
+有时这两路波会发生干涉。
+And they come along the ground
+and sometimes those two interfere.
+
+1075
+00:59:14,020 --> 00:59:16,980
+电台在哪？
+Where is it?
+
+1076
+00:59:17,020 --> 00:59:18,020
+它在哪里？
+Where is it?
+
+1077
+00:59:18,060 --> 00:59:19,980
+我是说，有多远？
+I mean, what distance?
+
+1078
+00:59:20,020 --> 00:59:21,020
+发射台在什么位置？
+Where is it located?
+
+1079
+00:59:21,140 --> 00:59:22,973
+我住在威尔逊那边或这附近。
+I'm at Wilson or over here.
+
+1080
+00:59:23,306 --> 00:59:26,980
+离得这么近还会出现零点，
+真有意思。
+It's funny that it should
+have a zero with it so close.
+
+1081
+00:59:27,020 --> 00:59:28,020
+但确实可能发生。
+But it can happen.
+
+1082
+00:59:28,060 --> 00:59:29,060
+真是奇怪。
+It's strange.
+
+1083
+00:59:29,144 --> 00:59:30,478
+我发现一件有意思的事。
+I found a funny thing.
+
+1084
+00:59:31,097 --> 00:59:33,964
+我有个内置偶极天线的调频机。
+I got an FM that was built in a dipole.
+
+1085
+00:59:34,652 --> 00:59:36,980
+我坐着的时候只要动动脑袋，
+And just by moving my head
+when I'm sitting down,
+
+1086
+00:59:37,020 --> 00:59:39,249
+就能让原本清晰的接收变样。
+I can change the perfect reception.
+
+1087
+00:59:40,020 --> 00:59:41,020
+直接变成零。
+Zero.
+
+1088
+00:59:41,060 --> 00:59:42,060
+是啊，没错。
+Yeah, right.
+
+1089
+00:59:42,100 --> 00:59:43,980
+因为你让两路不同的波
+发生了干涉。
+Because you're making two
+different things interfere.
+
+1090
+00:59:44,020 --> 00:59:45,487
+这正是我们接下来要讨论的。
+That's what we're going to discuss next.
+
+1091
+00:59:46,025 --> 00:59:48,517
+整个干涉现象的课题，
+That whole subject of interference
+
+1092
+00:59:48,799 --> 00:59:51,919
+还有你脑袋引起的散射等等。
+and scattering by your
+head and all that stuff.
+
+1093
+00:59:52,440 --> 00:59:53,980
+你看，这非常像光学。
+See, that's very much optics.
+
+1094
+00:59:54,020 --> 00:59:55,980
+毕竟，这些都是同一个道理。
+I mean, after all,
+that's part of the game.
+
+1095
+00:59:56,020 --> 00:59:57,020
+只不过尺度比较大而已。
+Although on a large scale.
+
+1096
+00:59:57,060 --> 00:59:58,476
+我是说，波长比较长。长波长。
+I mean, long wavelength. Long wavelength.
+
+1097
+00:59:59,020 --> 01:00:00,020
+老师，请问。
+Yes, sir.
+
+1098
+01:00:00,060 --> 01:00:04,980
+我不太明白您刚才到底是怎么
+表述最小时间原理的。
+I don't understand exactly
+how you state the least time.
+
+1099
+01:00:05,020 --> 01:00:06,980
+因为我们可以有一个透镜。
+Because we could have a lens.
+
+1100
+01:00:07,020 --> 01:00:10,980
+光束来到这里再出去，
+这里的时间是相等的。
+The light beam comes here
+and it goes, this is equal.
+
+1101
+01:00:11,020 --> 01:00:12,020
+对。
+Yes.
+
+1102
+01:00:12,060 --> 01:00:16,980
+它在这里平行于光轴，
+然后穿出去。
+And it would be parallel to
+the axis here, then go out.
+
+1103
+01:00:17,020 --> 01:00:19,980
+我们也可以让另一束光
+从这里进来，穿过后平行。
+And we could have one coming here,
+go through here, go parallel.
+
+1104
+01:00:20,020 --> 01:00:21,020
+没错。
+Right.
+
+1105
+01:00:21,060 --> 01:00:22,980
+然后在里面放一块……
+And put in something
+that's not as a greater.
+
+1106
+01:00:23,020 --> 01:00:24,020
+嗯。
+Yes.
+
+1107
+01:00:24,060 --> 01:00:25,980
+让光慢下来，
+结果这束光就晚到了。
+And it slows down and
+this gets there later.
+
+1108
+01:00:26,020 --> 01:00:27,020
+对。
+Right.
+
+1109
+01:00:27,060 --> 01:00:28,060
+没错。
+That's right.
+
+1110
+01:00:28,100 --> 01:00:30,980
+好吧，在那种情况下，
+你有点像是在耍我。
+Well, what happens in that case
+is that you've kind of cheated me.
+
+1111
+01:00:31,020 --> 01:00:32,020
+情况大概是这样的。
+It's something like this.
+
+1112
+01:00:32,060 --> 01:00:34,555
+这和面镜的问题是一样的。
+It's the same problem with the mirror.
+
+1113
+01:00:35,020 --> 01:00:36,020
+这里简化得多了。
+Much simplified here.
+
+1114
+01:00:36,060 --> 01:00:37,980
+我们会遇到这个问题。
+We would have this problem.
+
+1115
+01:00:38,020 --> 01:00:39,020
+光线从这里过来。
+This thing comes here.
+
+1116
+01:00:39,060 --> 01:00:40,980
+但它也可以走这里。
+But it also can go here.
+
+1117
+01:00:41,020 --> 01:00:42,810
+所以存在一个邻域，
+So that there is a neighborhood of
+
+1118
+01:00:42,850 --> 01:00:46,020
+最小时间原理的精确表述
+其实是这样的。
+the principle least time
+is precisely the following.
+
+1119
+01:00:46,297 --> 01:00:49,340
+光会沿着这样一条路径走，
+That a light will take any ray such
+
+1120
+01:00:49,380 --> 01:00:54,495
+对路径作一阶微扰时，
+时间的一阶变化为零。
+that a first order change in the
+ray will produce zero change.
+
+1121
+01:00:55,020 --> 01:00:56,020
+一阶变化。
+First order.
+
+1122
+01:00:56,060 --> 01:00:57,060
+对。
+Yeah.
+
+1123
+01:00:57,100 --> 01:01:00,843
+比方说，把路径处处
+移动一小段距离 δ。
+Of 1% to say, remove a
+distance delta everywhere.
+
+1124
+01:01:01,020 --> 01:01:02,020
+δ。
+Delta.
+
+1125
+01:01:02,060 --> 01:01:04,980
+那么时间差应该是
+δ 平方量级的。
+Then the time difference should
+be of the order delta squared.
+
+1126
+01:01:05,020 --> 01:01:10,509
+如果是这样，那么光
+就会走这条路径。
+And if that's the case, then the
+ray will be taken by the light.
+
+1127
+01:01:11,584 --> 01:01:14,390
+你看，如果我把时间画成
+You see, if I plot the time against,
+
+1128
+01:01:14,430 --> 01:01:19,980
+某个偏离量——我们叫它
+距离 δ——的函数图像。
+I mean the time, against some
+deviation, let's call it distance delta.
+
+1129
+01:01:20,020 --> 01:01:22,523
+在某处有一个极小值。
+There's a minimum somewhere.
+
+1130
+01:01:23,122 --> 01:01:26,980
+如果 δ 是从那个极小值算起，
+那变化就是二阶的。
+And if the delta is measured from
+that minimum, then it's second order.
+
+1131
+01:01:27,020 --> 01:01:28,980
+你看，它按平方规律变化。
+You see, it goes as a square.
+
+1132
+01:01:29,020 --> 01:01:30,630
+所以这个原理真正说的是，
+So what it says, the principle is that
+
+1133
+01:01:30,670 --> 01:01:34,980
+最小时间原理的实质是，
+光会沿着这样的路径传播。
+when the first principle of the principle
+least time is that light will take a ray.
+
+1134
+01:01:35,020 --> 01:01:37,230
+当光沿着某条路径传播时，
+When light is going along a certain ray,
+
+1135
+01:01:37,270 --> 01:01:40,980
+这条路径有个性质：如果你取
+一条距离为 δ 的邻近路径，
+that ray has a property that if you
+take a nearby ray of distance delta,
+
+1136
+01:01:41,020 --> 01:01:44,780
+时间误差不是 δ 量级的，
+而是二阶小量。
+the error in time is not of
+order delta, but of second order.
+
+1137
+01:01:47,042 --> 01:01:48,980
+所以这些光线和那些光线
+贡献一样强。
+So that these rays are
+just as loud as these.
+
+1138
+01:01:49,020 --> 01:01:51,980
+刚才我说，当你把所有光
+汇聚到一个焦点时，
+Now when I said that when you
+brought all the light to a focus,
+
+1139
+01:01:52,020 --> 01:01:53,980
+必须让所有光线的时间相等。
+you have to have all the times equal.
+
+1140
+01:01:54,020 --> 01:01:56,980
+其实我——我说错了，
+我当时没考虑到这一点。
+What I really--I said it
+wrong, I didn't think of this.
+
+1141
+01:01:57,020 --> 01:01:58,196
+真正正确的说法是，
+What's really right is
+
+1142
+01:01:58,507 --> 01:02:02,980
+所有相邻的光线到达焦点时
+都没有问题。
+that all the adjacent rays going to
+the focus, everything's all right.
+
+1143
+01:02:03,020 --> 01:02:04,900
+但在中间有一些光线，
+But there are some rays in the middle
+
+1144
+01:02:04,940 --> 01:02:06,980
+在这里你没法把它
+做得完全完美。
+here that'll just--you
+can't quite make it perfect.
+
+1145
+01:02:07,020 --> 01:02:09,170
+所以这里有些光线
+时间是不对的，
+So there are some rays
+here which will be wrong
+
+1146
+01:02:09,210 --> 01:02:10,980
+因为它们会穿过这里的边角。
+because they'll go
+through a corner of this.
+
+1147
+01:02:11,020 --> 01:02:12,980
+那些光线就会被排斥掉。
+And those will be thrown out.
+
+1148
+01:02:13,020 --> 01:02:15,980
+所以你实际上相当于
+造出了两个焦点。
+So really what you've done is
+you've made sort of two focuses.
+
+1149
+01:02:16,020 --> 01:02:21,020
+这就像你拿一片透镜
+把光聚焦到一个点。
+It would be just as if you were to take
+a lens which is focusing into a point.
+
+1150
+01:02:23,590 --> 01:02:24,980
+然后比方说我在这里
+再放另一片透镜。
+And then say I put another lens here.
+
+1151
+01:02:25,020 --> 01:02:26,980
+它也会把光聚焦到
+这里的同一个点。
+That would focus it
+say to this point here.
+
+1152
+01:02:27,020 --> 01:02:28,980
+然后你在这里放一面镜子。
+And then you put a mirror here.
+
+1153
+01:02:29,020 --> 01:02:30,980
+把这个点再反射回这里。
+And you just put this one back to here.
+
+1154
+01:02:31,020 --> 01:02:33,980
+这只是个巧合，你把两个
+系统叠在了一起。
+It's just an accident, you
+put two on top of each other.
+
+1155
+01:02:34,020 --> 01:02:36,980
+所以从某种意义上说，
+你有了两套不同的透镜系统。
+So in a certain sense you've
+got two different lens systems.
+
+1156
+01:02:37,020 --> 01:02:38,020
+如果我从这里切到那里，
+If I cut it from here to here,
+
+1157
+01:02:38,060 --> 01:02:39,980
+这一半干得对，
+另一半也干得对。
+this one's doing it right and
+the other one's doing it right.
+
+1158
+01:02:40,020 --> 01:02:43,140
+但对于它们各自的
+那一部分来说，
+But for each of those
+in their own section,
+
+1159
+01:02:43,180 --> 01:02:44,830
+所有光线的时间确实是相等的。
+it's true that all the times are equal.
+
+1160
+01:02:46,799 --> 01:02:48,920
+那他们在铁路信号灯里用的
+What about this lens they
+
+1161
+01:02:48,960 --> 01:02:52,980
+那种透镜又是怎么回事呢？
+use in railroad lanterns and that?
+
+1162
+01:02:53,020 --> 01:02:56,643
+对，那叫作菲涅耳透镜。
+Yeah, Fresnel lens is
+something that's called.
+
+1163
+01:02:57,020 --> 01:02:58,020
+是一样的道理。
+It's the same idea.
+
+1164
+01:02:58,060 --> 01:03:00,903
+透镜的每一圈都在
+各自形成自己的焦点。
+For each section of the lens
+is producing its own focus.
+
+1165
+01:03:02,376 --> 01:03:04,392
+我们之前试着拍风景照。
+We were trying to take a
+picture of the landscape.
+
+1166
+01:03:06,553 --> 01:03:07,980
+嗯，照片上会出现各种线条。
+Well, you get all kinds
+of lines across them.
+
+1167
+01:03:08,020 --> 01:03:09,020
+那些线条都不一样。
+All the lines are different.
+
+1168
+01:03:09,965 --> 01:03:10,965
+他们说所有光都汇向同一焦点。
+They say all the lights are
+going down in the same focus.
+
+1169
+01:03:12,053 --> 01:03:15,414
+视场非常非常小。
+The field of view is exceedingly small.
+
+1170
+01:03:16,020 --> 01:03:17,020
+哦。
+Oh.
+
+1171
+01:03:17,060 --> 01:03:22,980
+但难道不会看到
+透镜的那些边缘吗？
+But do you not see
+those edges of the lens?
+
+1172
+01:03:23,020 --> 01:03:24,980
+还是它做得很巧妙，
+不用担心这个问题？
+Or is it made so you don't
+have to worry about that?
+
+1173
+01:03:25,020 --> 01:03:26,809
+嗯，那些边缘确实有影响。
+Well, there are effects due to those.
+
+1174
+01:03:27,191 --> 01:03:31,585
+但它实际上会成出
+不同大小的像。
+But it makes different
+size images effectively.
+
+1175
+01:03:33,145 --> 01:03:35,980
+是啊，他对通常的表述
+提出的反驳很有道理。
+Yeah, it's just a real objection he has
+to the statement that's usually stated.
+
+1176
+01:03:36,020 --> 01:03:37,980
+现在很难把它准确地表述出来。
+It's hard to formulate it correctly now.
+
+1177
+01:03:38,020 --> 01:03:39,020
+你看，他指出了，
+He points out, you know,
+
+1178
+01:03:39,341 --> 01:03:42,916
+如果有不止一条路径
+碰巧把光带到同一个焦点。
+that if there's more than one root that
+brings it accidentally to the same focus.
+
+1179
+01:03:43,285 --> 01:03:44,285
+对。
+Yeah.
+
+1180
+01:03:44,347 --> 01:03:46,980
+比方说，你有两种
+不同的透镜系统，
+So that, for instance, you had two
+different kinds of lens systems
+
+1181
+01:03:47,020 --> 01:03:48,020
+还有一面镜子之类的。
+and you had a mirror and so on.
+
+1182
+01:03:48,060 --> 01:03:49,980
+它们碰巧把光
+聚焦到了同一个焦点。
+So they happen to bring
+it to the same focus.
+
+1183
+01:03:50,020 --> 01:03:51,020
+但所需的时间并不相等。
+The times are not equal.
+
+1184
+01:03:51,060 --> 01:03:53,980
+然而确实所有的光线
+都汇聚到了同一点。
+And yet it's true that all the
+rays are coming to the same.
+
+1185
+01:03:54,020 --> 01:03:56,980
+他把我难住了，该怎么
+才能把这话讲得滴水不漏。
+He's got me bothered about
+how to state it exactly right.
+
+1186
+01:03:57,020 --> 01:04:01,980
+不过只需要动点脑筋，
+我就能给出正确的表述。
+But it's just some ingenuity I
+need to get the correct statement.
+
+1187
+01:04:02,020 --> 01:04:04,980
+因为这显然算是在用一种
+取巧的办法难为我。
+Because it's obviously sort of
+cheating me in a trivial way.
+
+1188
+01:04:05,020 --> 01:04:08,980
+但我一时还真想不出
+怎么把话圆得严丝合缝。
+But I can't quite figure
+out how to say it right.
+
+1189
+01:04:09,020 --> 01:04:10,020
+哦，好。
+Oh, yeah.
+
+1190
+01:04:10,060 --> 01:04:12,980
+把麦克风还给他吧。
+Let's give him back the microphone.
+
+1191
+01:04:13,020 --> 01:04:14,020
+好的。
+Okay.
+
+1192
+01:04:14,060 --> 01:04:15,060
+你要这个吗？
+You want that?
+
