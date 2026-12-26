@@ -1,0 +1,5328 @@
+1
+00:00:01,719 --> 00:00:05,960
+Lecture S24, January
+17th, 1963, Waveguides.
+
+2
+00:00:06,000 --> 00:00:10,775
+Lecture S24, January
+17th, 1963, Waveguides.
+
+3
+00:00:11,676 --> 00:00:15,666
+Lecture S24, January
+17th, 1963, Waveguides.
+
+4
+00:00:31,710 --> 00:00:38,340
+Last, ah,
+
+5
+00:00:38,380 --> 00:00:43,390
+that's
+
+6
+00:00:43,430 --> 00:00:46,780
+what
+
+7
+00:00:46,820 --> 00:00:50,950
+I'm,
+
+8
+00:00:50,990 --> 00:00:56,960
+for the next, the,
+
+9
+00:00:57,000 --> 00:00:59,980
+well, I'm not sure what the next one is.
+
+10
+00:01:00,120 --> 00:01:02,940
+What the next lecture is going
+to be, so I better not say.
+
+11
+00:01:02,980 --> 00:01:07,970
+Well, I give you 70% odds that it's
+worthwhile reviewing Lecture 49,
+
+12
+00:01:08,010 --> 00:01:09,940
+number one, which is the
+
+13
+00:01:09,980 --> 00:01:11,650
+lecture on modes,
+
+14
+00:01:11,690 --> 00:01:15,940
+which you're supposed to have already
+reviewed for the cavity resonators,
+
+15
+00:01:15,980 --> 00:01:20,447
+but I'm not sure what the next lecture
+is going to be, so I may be wrong.
+
+16
+00:01:21,125 --> 00:01:23,370
+Ah, incidentally,
+
+17
+00:01:23,410 --> 00:01:29,960
+I often suggest that you
+review these, ah, lectures.
+
+18
+00:01:30,100 --> 00:01:32,080
+The idea, for the following reason,
+
+19
+00:01:32,120 --> 00:01:34,920
+that the material we're taking
+up now is to a large extent,
+
+20
+00:01:34,960 --> 00:01:37,920
+has already been taken
+up to a large extent.
+
+21
+00:01:37,960 --> 00:01:40,330
+Many of the properties of
+electromagnetic waves are
+
+22
+00:01:40,370 --> 00:01:41,920
+the same as sound waves and so on,
+
+23
+00:01:41,960 --> 00:01:44,920
+and so many things have
+already been discussed.
+
+24
+00:01:44,960 --> 00:01:49,880
+Ah, some points have
+emphasized more before
+
+25
+00:01:49,920 --> 00:01:51,960
+and some points more now.
+
+26
+00:01:52,100 --> 00:01:53,270
+Now, at the beginning,
+
+27
+00:01:53,310 --> 00:01:56,920
+we had so many subjects that we were
+kind of laying out the whole thing
+
+28
+00:01:56,960 --> 00:01:59,920
+and building a lot of pigeon
+holes into which to put things.
+
+29
+00:01:59,960 --> 00:02:02,960
+Now we're going back and we're
+putting things in the pigeon holes.
+
+30
+00:02:03,100 --> 00:02:06,920
+It's worthwhile looking at the
+pigeon, what's in there already.
+
+31
+00:02:06,960 --> 00:02:10,639
+Otherwise, you learn two different
+things in two different places,
+
+32
+00:02:11,100 --> 00:02:14,920
+both partially and gradually
+the image fades as time goes on.
+
+33
+00:02:14,960 --> 00:02:16,140
+But if you put them together,
+
+34
+00:02:16,180 --> 00:02:17,930
+you'll see they're almost exactly the same
+
+35
+00:02:17,970 --> 00:02:20,960
+and one image reinforces the other
+and then gradually it gets absorbed.
+
+36
+00:02:21,100 --> 00:02:26,180
+So I say, I think that it's a very
+good idea to look back at the things
+
+37
+00:02:26,220 --> 00:02:28,220
+which are very similar to the things
+
+38
+00:02:28,260 --> 00:02:31,600
+that we're talking about
+now to make both now's stuff
+
+39
+00:02:31,640 --> 00:02:33,960
+and last time's stuff
+easier to understand.
+
+40
+00:02:34,100 --> 00:02:38,920
+Okay, now I start the
+lecture today on waveguides.
+
+41
+00:02:38,960 --> 00:02:44,107
+Last time we compared the lumped
+elements and circuits to the,
+
+42
+00:02:45,439 --> 00:02:48,920
+we saw what happened when the
+frequency went up and we found,
+
+43
+00:02:48,960 --> 00:02:52,930
+for example, that a resonant
+circuit could, at high frequencies,
+
+44
+00:02:52,970 --> 00:02:58,794
+be replaced by a cavity with
+the fields resonating inside.
+
+45
+00:02:59,486 --> 00:03:02,120
+The other problem is to
+connect one object to another
+
+46
+00:03:02,160 --> 00:03:04,920
+and we use wires in the
+low frequency circuit.
+
+47
+00:03:04,960 --> 00:03:07,930
+And, of course, it doesn't work
+very well at high frequencies
+
+48
+00:03:07,970 --> 00:03:11,920
+because there's radiation from the wires,
+
+49
+00:03:11,960 --> 00:03:15,920
+usually, and complexity.
+
+50
+00:03:15,960 --> 00:03:18,930
+That is that the field spread
+out around the wires so far
+
+51
+00:03:18,970 --> 00:03:21,970
+that the wire doesn't guide
+very well the currents
+
+52
+00:03:22,010 --> 00:03:23,960
+and voltage and so on the way we want.
+
+53
+00:03:24,100 --> 00:03:29,920
+So we should look further in the direction
+of how to connect one object to another.
+
+54
+00:03:29,960 --> 00:03:32,920
+That's one way of presenting
+or initiating the subject.
+
+55
+00:03:32,960 --> 00:03:35,050
+Another one is to simply say
+
+56
+00:03:35,090 --> 00:03:39,710
+that we've been discussing the
+behavior of waves when they were,
+
+57
+00:03:39,750 --> 00:03:43,960
+first when they were free and later when
+they're confined in three dimensions.
+
+58
+00:03:44,100 --> 00:03:46,010
+And we find an interesting phenomena
+
+59
+00:03:46,050 --> 00:03:48,920
+when the waves are only
+confined in two dimensions
+
+60
+00:03:48,960 --> 00:03:50,920
+and allowed to go free
+in the third dimension.
+
+61
+00:03:50,960 --> 00:03:55,920
+And that's another way of claiming
+that's what we're going to talk about.
+
+62
+00:03:55,960 --> 00:04:01,970
+But I begin first with the
+simplest transmission line,
+
+63
+00:04:02,010 --> 00:04:03,920
+a general theory of the transmission line,
+
+64
+00:04:03,960 --> 00:04:06,935
+and then we'll apply
+it to a coaxial cable.
+
+65
+00:04:07,251 --> 00:04:11,710
+The ordinary transmission line that
+sits out over the desert has the trouble
+
+66
+00:04:11,750 --> 00:04:13,920
+that it does radiate some power,
+
+67
+00:04:13,960 --> 00:04:16,588
+but the frequencies used are
+so low that that's not serious.
+
+68
+00:04:16,979 --> 00:04:21,220
+By building, instead of the open lines,
+a line with a closed can around it,
+
+69
+00:04:21,260 --> 00:04:25,960
+then there's no radiation from the line
+and it's a much more effective thing.
+
+70
+00:04:26,100 --> 00:04:27,660
+But for the very high power,
+
+71
+00:04:27,700 --> 00:04:30,920
+large dimensions of power
+circuits in Boulder Dam,
+
+72
+00:04:30,960 --> 00:04:34,920
+it's hard to make a great big pipe, you
+see, with the central conductor inside.
+
+73
+00:04:34,960 --> 00:04:38,210
+So it's easier just to string
+two wires on the great towers,
+
+74
+00:04:38,250 --> 00:04:40,920
+and that's the reason
+why it's done that way.
+
+75
+00:04:40,960 --> 00:04:44,960
+But we'll discuss the general
+problem of a transmission line.
+
+76
+00:04:45,100 --> 00:04:47,888
+But I think it's just
+as well to keep in mind,
+
+77
+00:04:48,145 --> 00:04:51,914
+say, a coaxial arrangement, where
+there's a central conductor,
+
+78
+00:04:52,206 --> 00:04:56,930
+which I'm going to suppose is
+hollow, and an outer conductor,
+
+79
+00:04:56,970 --> 00:04:59,920
+although they may be just the
+two wires of a transmission line.
+
+80
+00:04:59,960 --> 00:05:04,735
+You might say there was a wire and
+the ground or any other arrangement.
+
+81
+00:05:05,556 --> 00:05:08,040
+And now we try to figure
+out what this is going to
+
+82
+00:05:08,080 --> 00:05:13,444
+behave like approximately by thinking of
+it at the relatively low frequency end.
+
+83
+00:05:14,404 --> 00:05:16,670
+We already described it as a
+matter of fact because we said
+
+84
+00:05:16,710 --> 00:05:20,920
+that there's a certain amount of
+inductance in the line per unit length.
+
+85
+00:05:20,960 --> 00:05:22,810
+In fact, let L be the inductance
+
+86
+00:05:22,850 --> 00:05:25,920
+that there is in a line of
+unit length of this stuff,
+
+87
+00:05:25,960 --> 00:05:29,920
+whatever it is, whether it's a coaxial
+cable or a pair of transmission lines.
+
+88
+00:05:29,960 --> 00:05:33,920
+And also there's a certain
+capacity between the conductors,
+
+89
+00:05:33,960 --> 00:05:35,920
+which is proportional also to the length.
+
+90
+00:05:35,960 --> 00:05:40,883
+And let's see, the script C represent
+the capacity per unit length.
+
+91
+00:05:41,846 --> 00:05:42,960
+Then what will happen?
+
+92
+00:05:43,100 --> 00:05:48,390
+We can make a circuit, a filter, which
+imitates this by taking small elements,
+
+93
+00:05:48,430 --> 00:05:50,920
+L, delta S, and then capacities and so on.
+
+94
+00:05:50,960 --> 00:05:53,060
+And we worked that out and found
+
+95
+00:05:53,100 --> 00:05:57,842
+that there would be a propagation
+of the influence down the filter.
+
+96
+00:05:58,095 --> 00:06:01,776
+But I'd rather do it now from a point
+of view of a differential equation.
+
+97
+00:06:02,362 --> 00:06:05,530
+Suppose that we compare
+the situation at two
+
+98
+00:06:05,570 --> 00:06:10,920
+points along the coaxial
+cable or transmission line,
+
+99
+00:06:10,960 --> 00:06:13,066
+the distance X down the line.
+
+100
+00:06:14,240 --> 00:06:15,240
+Or say, yeah, all right.
+
+101
+00:06:15,280 --> 00:06:19,920
+This is at X and this
+is at X plus delta X.
+
+102
+00:06:19,960 --> 00:06:21,920
+And then here's the situation.
+
+103
+00:06:21,960 --> 00:06:25,920
+If there's a current here,
+I flowing through here,
+
+104
+00:06:25,960 --> 00:06:28,920
+then because of the inductance,
+
+105
+00:06:28,960 --> 00:06:30,960
+there's a difference in
+voltage between here and here.
+
+106
+00:06:31,100 --> 00:06:32,100
+That is a change in voltage,
+
+107
+00:06:34,019 --> 00:06:38,634
+the difference in voltage
+between these things,
+
+108
+00:06:39,053 --> 00:06:40,960
+which is L di dt.
+
+109
+00:06:41,100 --> 00:06:45,920
+Well, it's really the inductance of
+this section, which is L delta X di dt.
+
+110
+00:06:45,960 --> 00:06:50,960
+So the difference in voltage at
+the two ends is L delta X di dt.
+
+111
+00:06:51,100 --> 00:06:55,920
+Or the rate of change of voltage with
+distance along the thing is L di dt.
+
+112
+00:06:55,960 --> 00:06:58,920
+And that's the way the inductance work.
+
+113
+00:06:58,960 --> 00:07:00,920
+Now, how about the capacitance?
+
+114
+00:07:00,960 --> 00:07:04,750
+There's a certain amount of
+charge being built up on here
+
+115
+00:07:04,790 --> 00:07:06,920
+if the voltage is changing.
+
+116
+00:07:06,960 --> 00:07:10,920
+That is, in this little section
+here, some charge changes.
+
+117
+00:07:10,960 --> 00:07:13,930
+In a given amount of time, well,
+
+118
+00:07:13,970 --> 00:07:16,960
+if there's a change in voltage,
+there's a change in charge.
+
+119
+00:07:17,100 --> 00:07:22,730
+By the rule that the capacitance
+in the element delta X,
+
+120
+00:07:23,864 --> 00:07:26,574
+that should be a change in charge.
+
+121
+00:07:27,500 --> 00:07:29,170
+Well, the charge, rather,
+
+122
+00:07:29,210 --> 00:07:31,546
+is equal to delta X times the
+capacitance times the voltage.
+
+123
+00:07:34,622 --> 00:07:36,812
+But the charge is on
+this little element here.
+
+124
+00:07:38,599 --> 00:07:41,943
+And if we take the rate
+of change of this charge,
+
+125
+00:07:42,371 --> 00:07:44,960
+we take the rate of change
+of the voltage with time,
+
+126
+00:07:45,100 --> 00:07:46,920
+then the charge is changing with time.
+
+127
+00:07:46,960 --> 00:07:48,920
+How is it that the
+charge changes with time?
+
+128
+00:07:48,960 --> 00:07:49,960
+It changes in time
+
+129
+00:07:50,000 --> 00:07:52,920
+because there's a different amount
+of current coming in at this end,
+
+130
+00:07:52,960 --> 00:07:54,920
+then going out at that end.
+
+131
+00:07:54,960 --> 00:07:58,300
+And so the rate of change of
+the charge by the conservation
+
+132
+00:07:58,340 --> 00:08:01,920
+of charge is proportional to the change
+in current with respect to distance.
+
+133
+00:08:01,960 --> 00:08:03,920
+And if you get all the
+differentials right,
+
+134
+00:08:03,960 --> 00:08:05,960
+which I admit I haven't got
+straightened out right now,
+
+135
+00:08:06,100 --> 00:08:10,920
+you get this relationship between the
+voltage and the current difference.
+
+136
+00:08:10,960 --> 00:08:13,190
+You see the difference in current in
+
+137
+00:08:13,230 --> 00:08:15,920
+two places represents the
+charge that's building up,
+
+138
+00:08:15,960 --> 00:08:18,960
+and that changes the voltage on
+account of the capacity of the thing.
+
+139
+00:08:19,100 --> 00:08:24,090
+So we have two equations for
+the two unknown things V and I,
+
+140
+00:08:24,130 --> 00:08:26,590
+and we can study what the behavior is.
+
+141
+00:08:27,506 --> 00:08:30,920
+These pair of equations are
+important for transmission lines.
+
+142
+00:08:30,960 --> 00:08:34,920
+Actually, you can add other terms for the
+resistance and get the complete theory,
+
+143
+00:08:34,960 --> 00:08:36,920
+but we'll just take the
+simple example here.
+
+144
+00:08:36,960 --> 00:08:38,960
+These can be combined.
+
+145
+00:08:39,100 --> 00:08:44,920
+For example, if I differentiate
+this with respect to x,
+
+146
+00:08:44,960 --> 00:08:48,849
+I get rid of the i because
+I have L di dt di dx.
+
+147
+00:08:49,462 --> 00:08:51,920
+But the i dx is c dv dt.
+
+148
+00:08:51,960 --> 00:08:54,839
+So it's L c...
+
+149
+00:08:58,068 --> 00:08:59,068
+That's crazy.
+
+150
+00:08:59,896 --> 00:09:02,825
+Times the second derivative
+of v with respect to t.
+
+151
+00:09:06,030 --> 00:09:07,920
+Q equals cv rather than...
+
+152
+00:09:07,960 --> 00:09:10,618
+Yeah, that's why my delta x
+has got thrown for a loss too.
+
+153
+00:09:10,976 --> 00:09:13,707
+Because the delta x belongs
+the other way around.
+
+154
+00:09:14,479 --> 00:09:15,920
+Now it works.
+
+155
+00:09:15,960 --> 00:09:17,920
+See, I had a derivation that didn't work.
+
+156
+00:09:17,960 --> 00:09:20,960
+The q in this little interval...
+
+157
+00:09:22,222 --> 00:09:24,920
+The small change, the amount of
+q in this little interval here,
+
+158
+00:09:24,960 --> 00:09:27,920
+is equal to, with the
+change of the width of time,
+
+159
+00:09:27,960 --> 00:09:30,920
+is the difference in the current
+coming in at one end and the other,
+
+160
+00:09:30,960 --> 00:09:32,920
+which is the rate of change
+of the current times delta x
+
+161
+00:09:32,960 --> 00:09:34,960
+and everything straightened out.
+
+162
+00:09:35,090 --> 00:09:37,920
+So then you get this equation
+here with the c over here.
+
+163
+00:09:37,960 --> 00:09:39,920
+And we have this relationship.
+
+164
+00:09:39,960 --> 00:09:45,920
+Assuming, of course, that the line
+is uniform, L and C are constant.
+
+165
+00:09:45,960 --> 00:09:47,630
+And lo, behold,
+
+166
+00:09:47,670 --> 00:09:52,920
+there again once more is the
+wave equation for one dimension.
+
+167
+00:09:52,960 --> 00:09:53,960
+And so the voltage runs down.
+
+168
+00:09:54,000 --> 00:09:59,920
+Wave, for instance, one possible solution
+is the voltage goes down at a velocity v.
+
+169
+00:09:59,960 --> 00:10:00,960
+What velocity?
+
+170
+00:10:01,100 --> 00:10:02,920
+Well, this is the general wave equation.
+
+171
+00:10:02,960 --> 00:10:05,785
+For velocity v, this should
+be one over v square.
+
+172
+00:10:06,069 --> 00:10:10,000
+And so the velocity of waves in a
+transmission line is one over the
+
+173
+00:10:10,040 --> 00:10:14,792
+square root of the inductance per unit
+length times the capacity per unit length.
+
+174
+00:10:16,840 --> 00:10:21,453
+I'll leave you to show that the total
+current in the line is to the voltage.
+
+175
+00:10:21,960 --> 00:10:22,960
+That the voltage, rather,
+
+176
+00:10:23,000 --> 00:10:25,920
+if the voltage is written as
+something or other times the current,
+
+177
+00:10:25,960 --> 00:10:28,960
+that this something or other
+is the square root of L over C.
+
+178
+00:10:29,100 --> 00:10:32,920
+And there's the impedance of a line
+and acts like a pure resistance,
+
+179
+00:10:32,960 --> 00:10:33,960
+just like the filter did.
+
+180
+00:10:34,000 --> 00:10:35,931
+We get the same result from the filter.
+
+181
+00:10:36,487 --> 00:10:38,370
+But what you do is you
+substitute this voltage into one
+
+182
+00:10:38,410 --> 00:10:40,460
+or the other of the two equations.
+
+183
+00:10:41,405 --> 00:10:43,930
+And you get then a relation
+between the strength of the voltage
+
+184
+00:10:43,970 --> 00:10:44,970
+and the strength of the current,
+
+185
+00:10:45,100 --> 00:10:49,243
+which shows that they're
+proportional with this factor.
+
+186
+00:10:50,874 --> 00:10:54,010
+For ordinary transmission,
+for an ordinary coaxial cable,
+
+187
+00:10:54,050 --> 00:10:55,920
+something like the one that's
+connected from here to here,
+
+188
+00:10:55,960 --> 00:10:58,920
+that's about a 50 ohm cable
+or something like that.
+
+189
+00:10:58,960 --> 00:11:00,920
+It always comes in the
+hundreds of ohms, more or less.
+
+190
+00:11:00,960 --> 00:11:02,431
+See if you can figure out.
+
+191
+00:11:03,365 --> 00:11:07,730
+The other thing is now to find out
+
+192
+00:11:08,603 --> 00:11:10,936
+what the speed is
+
+193
+00:11:11,550 --> 00:11:15,841
+on an open transmission line
+
+194
+00:11:16,364 --> 00:11:18,447
+or on a coaxial cable and so forth.
+
+195
+00:11:19,169 --> 00:11:23,920
+Now if we take a coaxial cable, we have to
+calculate the inductance per unit length.
+
+196
+00:11:23,960 --> 00:11:26,617
+And I calculated the inductance
+per unit length here.
+
+197
+00:11:27,066 --> 00:11:29,960
+But I won't go over it rapidly
+because it's back in the old days.
+
+198
+00:11:30,000 --> 00:11:31,000
+It's very simple.
+
+199
+00:11:31,040 --> 00:11:34,960
+And I just outlined quickly how the main
+principle, but don't go through the step.
+
+200
+00:11:35,478 --> 00:11:36,920
+There's a coaxial line looking down on it.
+
+201
+00:11:36,960 --> 00:11:41,920
+I suppose all the current I
+is on the central conductor.
+
+202
+00:11:41,960 --> 00:11:43,920
+Of course, there's minus I on the outside.
+
+203
+00:11:43,960 --> 00:11:47,060
+And then there's a current,
+a magnetic field B,
+
+204
+00:11:47,100 --> 00:11:50,920
+which is given by the law of the
+magnetic field from a current,
+
+205
+00:11:50,960 --> 00:11:55,592
+which is I over 2 pi epsilon North
+C squared R is a magnetic field.
+
+206
+00:11:56,090 --> 00:11:57,990
+Now to find out what the
+inductance per unit length is,
+
+207
+00:11:58,030 --> 00:11:59,030
+or the inductance of anything,
+
+208
+00:11:59,100 --> 00:12:03,894
+is the energy in a thing, the
+magnetic energy is 1/2 Li square.
+
+209
+00:12:04,198 --> 00:12:07,920
+And the energy can also be computed
+as we saw as epsilon North C square
+
+210
+00:12:07,960 --> 00:12:11,920
+over 2 times the integral of the square
+of the magnetic field over the volume.
+
+211
+00:12:11,960 --> 00:12:13,920
+Though the magnetic field is known,
+
+212
+00:12:13,960 --> 00:12:17,920
+I integrate over the volume
+and say that's 1/2 Li square.
+
+213
+00:12:17,960 --> 00:12:20,873
+And then I get the coefficient
+that tells me what L is.
+
+214
+00:12:22,106 --> 00:12:23,960
+Turns out it's proportional
+to the length of the line.
+
+215
+00:12:24,070 --> 00:12:26,930
+So the inductance per unit
+length, which I need over there,
+
+216
+00:12:26,970 --> 00:12:30,920
+is given by some formula like this, which
+looks just like the formula for capacity.
+
+217
+00:12:30,960 --> 00:12:34,960
+In fact, for 1 over the capacity,
+except for the C square.
+
+218
+00:12:35,100 --> 00:12:37,180
+And lo and behold, for that case,
+
+219
+00:12:37,805 --> 00:12:41,887
+the velocity 1 over the square root
+of LC is exactly the speed of light.
+
+220
+00:12:42,865 --> 00:12:46,875
+So for a coaxial cable without any
+dielectric or magnetic materials inside,
+
+221
+00:12:47,151 --> 00:12:48,151
+it's the speed of light.
+
+222
+00:12:48,523 --> 00:12:51,430
+It turns out that this
+result is independent,
+
+223
+00:12:51,470 --> 00:12:54,110
+really, of the shape of the line,
+
+224
+00:12:54,150 --> 00:12:56,310
+that even for transmission
+lines going in a
+
+225
+00:12:56,350 --> 00:12:59,160
+straight line with a
+plain ground or something,
+
+226
+00:12:59,200 --> 00:13:00,960
+or a pair of wires or anything,
+
+227
+00:13:01,100 --> 00:13:05,430
+this is always the speed of light
+if there are no dielectrics.
+
+228
+00:13:07,086 --> 00:13:08,510
+Even if it was a pentagonal
+
+229
+00:13:08,550 --> 00:13:14,030
+or a central conductor
+off-center in an ellipsoidal can,
+
+230
+00:13:14,070 --> 00:13:17,653
+provided it's uniform all the way
+along, it'll go at the speed of light.
+
+231
+00:13:18,874 --> 00:13:22,920
+Strictly, it's necessary that we talk
+only about the highest frequencies
+
+232
+00:13:22,960 --> 00:13:25,960
+or that the conductors
+are perfect conductors.
+
+233
+00:13:26,100 --> 00:13:27,100
+Then it's true.
+
+234
+00:13:27,985 --> 00:13:30,300
+We don't have to worry about resistance.
+
+235
+00:13:33,519 --> 00:13:37,920
+The next thing that I want to talk about,
+though, is a most striking phenomenon.
+
+236
+00:13:37,960 --> 00:13:40,930
+You take a coaxial cable and
+take out the central cable,
+
+237
+00:13:40,970 --> 00:13:44,795
+the central wire, and you can
+still carry power down the line.
+
+238
+00:13:46,306 --> 00:13:50,100
+That is, at a hollow tube,
+as well as one with wires,
+
+239
+00:13:50,140 --> 00:13:52,920
+will work just as well,
+at high enough frequency,
+
+240
+00:13:52,960 --> 00:13:54,960
+will work very well as carrying power.
+
+241
+00:13:55,100 --> 00:13:56,100
+This is the kind of mysterious thing in
+
+242
+00:13:58,085 --> 00:13:59,750
+which the condenser with its wires
+
+243
+00:13:59,790 --> 00:14:03,920
+and inductances suddenly
+becomes nothing but a can.
+
+244
+00:14:03,960 --> 00:14:06,920
+And so it's the same general idea.
+
+245
+00:14:06,960 --> 00:14:09,517
+If I imagine a hollow can,
+
+246
+00:14:10,154 --> 00:14:13,580
+but I'll take a rectangular one
+with a distance A across this way,
+
+247
+00:14:13,620 --> 00:14:18,930
+say, and B this way, it's possible
+that waves go down the can.
+
+248
+00:14:18,970 --> 00:14:21,960
+Electromagnetic waves go down
+inside the can down through there.
+
+249
+00:14:22,960 --> 00:14:23,960
+What a remarkable thing.
+
+250
+00:14:24,000 --> 00:14:25,000
+Not at all.
+
+251
+00:14:25,040 --> 00:14:27,922
+After all, I can demonstrate
+that immediately.
+
+252
+00:14:29,184 --> 00:14:30,877
+Perhaps I will, perhaps I will,
+
+253
+00:14:31,141 --> 00:14:33,690
+that I've been told
+
+254
+00:14:33,730 --> 00:14:36,960
+that the electromagnetic
+waves go down through a pipe.
+
+255
+00:14:37,960 --> 00:14:40,960
+Here's a piece, it's called a wave guide.
+
+256
+00:14:42,100 --> 00:14:46,060
+And, uh, you see there's electromagnetic
+waves going down through there
+
+257
+00:14:46,100 --> 00:14:47,960
+because you can see me through it.
+
+258
+00:14:51,080 --> 00:14:53,960
+So certainly electromagnetic
+waves go down through a pipe.
+
+259
+00:14:54,960 --> 00:15:00,980
+Well, no, because as what happens, as
+we increase the wavelength of the wave,
+
+260
+00:15:01,020 --> 00:15:03,960
+they should be able to go through and
+go through and go through and so on.
+
+261
+00:15:04,070 --> 00:15:05,450
+So why should it not be possible,
+
+262
+00:15:05,490 --> 00:15:08,920
+at least at some wavelengths, for
+electromagnetic waves go through?
+
+263
+00:15:08,960 --> 00:15:10,960
+We know that they go through
+at the short enough wavelength.
+
+264
+00:15:11,960 --> 00:15:15,911
+So we're going to discuss now the
+limiting case of the longest wavelength
+
+265
+00:15:16,848 --> 00:15:20,960
+or the lowest frequency that can get
+through a pipe of a given diameter.
+
+266
+00:15:21,960 --> 00:15:23,950
+So then it gets an interesting
+question because certainly
+
+267
+00:15:23,990 --> 00:15:26,920
+if the wavelength of the
+field is moving slowly enough,
+
+268
+00:15:26,960 --> 00:15:28,960
+it isn't going to work its way
+down through such a pipe forever.
+
+269
+00:15:30,386 --> 00:15:33,960
+But if we move fast enough,
+it goes through easily.
+
+270
+00:15:34,960 --> 00:15:35,960
+So the question is, what's
+the lowest condition?
+
+271
+00:15:36,960 --> 00:15:38,920
+And I'm going to draw the answer for you
+
+272
+00:15:38,960 --> 00:15:41,920
+and calculate everything
+mathematically as I believe
+
+273
+00:15:41,960 --> 00:15:44,960
+that that is fundamentally the best
+way to understand the wave guides.
+
+274
+00:15:45,960 --> 00:15:46,960
+Although at the end, if there's time,
+
+275
+00:15:47,000 --> 00:15:49,920
+I'll describe a much more elementary way
+
+276
+00:15:49,960 --> 00:15:51,960
+to see what's happening
+for a rectangular guide.
+
+277
+00:15:53,665 --> 00:15:54,900
+But for a guide in general
+of arbitrary shape,
+
+278
+00:15:54,940 --> 00:15:57,735
+only the mathematical scheme makes sense.
+
+279
+00:15:59,040 --> 00:16:01,960
+So I'm only going, in this particular
+case, to tell you what the solution is.
+
+280
+00:16:03,180 --> 00:16:08,030
+Just like in the condenser, there's an
+electric field which varies with distance,
+
+281
+00:16:08,070 --> 00:16:10,920
+but which is oscillating up
+and down between the plates.
+
+282
+00:16:13,022 --> 00:16:14,920
+It varies with distance and
+becomes zero at the edge.
+
+283
+00:16:14,960 --> 00:16:16,920
+You say, oh yes, it's a Bessel function.
+
+284
+00:16:16,960 --> 00:16:17,960
+No, it's not a Bessel function.
+
+285
+00:16:18,960 --> 00:16:21,960
+A Bessel function is for a round
+thing, like a cylinder, can't.
+
+286
+00:16:23,090 --> 00:16:24,960
+But if it's a rectangular
+thing, it's even easier.
+
+287
+00:16:25,960 --> 00:16:27,960
+It's just a sine wave arch
+that goes from here to here.
+
+288
+00:16:29,833 --> 00:16:31,930
+Now, what's going to be,
+is that there's a little,
+
+289
+00:16:31,970 --> 00:16:34,960
+at the one end of this pipe, the
+electric field will be going this way.
+
+290
+00:16:35,960 --> 00:16:37,960
+And of course, it'll be some kind
+of oscillating wave that goes down.
+
+291
+00:16:39,050 --> 00:16:40,960
+So the electric field, maybe
+as we go down the pipe,
+
+292
+00:16:41,000 --> 00:16:42,960
+may be the opposite way,
+this way, and so on.
+
+293
+00:16:43,960 --> 00:16:46,930
+So we would like to represent the
+situation in which, if I draw it sideways,
+
+294
+00:16:46,970 --> 00:16:52,280
+the electric field is up here and
+maybe down here and up here and so on,
+
+295
+00:16:52,320 --> 00:16:54,960
+with nodes which ride down the guide.
+
+296
+00:16:56,100 --> 00:17:01,660
+So let's try getting some guesses to
+what the mathematical form is to see
+
+297
+00:17:01,700 --> 00:17:05,230
+if it'll satisfy the Maxwell equations,
+
+298
+00:17:05,270 --> 00:17:08,920
+which I remind you are
+equivalent inside the guide
+
+299
+00:17:08,960 --> 00:17:15,160
+where there are no currents in
+
+300
+00:17:15,200 --> 00:17:17,030
+an empty space inside the guide,
+
+301
+00:17:17,070 --> 00:17:18,070
+as given by this.
+
+302
+00:17:19,336 --> 00:17:24,660
+But that the currents and charges and
+everything on the guide adjust themselves,
+
+303
+00:17:24,700 --> 00:17:29,400
+provided that the normal component
+of E at the tangential component
+
+304
+00:17:29,440 --> 00:17:32,859
+of E at the surface of
+the guide is always zero.
+
+305
+00:17:34,494 --> 00:17:37,460
+Now, in our particular case, let's
+set up an axis Z in this direction,
+
+306
+00:17:37,500 --> 00:17:40,920
+say, and let's call the
+vertical direction Y
+
+307
+00:17:40,960 --> 00:17:44,960
+and the horizontal direction X.
+
+308
+00:17:46,283 --> 00:17:49,960
+Under those circumstances, the
+equation will be that only EY exists.
+
+309
+00:17:51,240 --> 00:17:52,240
+Furthermore, you'll see
+that EY at the upper
+
+310
+00:17:52,280 --> 00:17:55,450
+and lower faces has no tangential
+component against the thing,
+
+311
+00:17:55,490 --> 00:17:56,960
+so that part's all right.
+
+312
+00:17:58,132 --> 00:17:59,840
+But all we have to do is make
+it vary across here somehow,
+
+313
+00:17:59,880 --> 00:18:01,960
+so that it comes to zero at each end.
+
+314
+00:18:03,728 --> 00:18:06,920
+Why it varies sinusoidally
+in this direction,
+
+315
+00:18:06,960 --> 00:18:10,960
+we are not in a position to
+prove directly, but it is true.
+
+316
+00:18:12,100 --> 00:18:15,712
+That is, it varies like sine
+of some constant times X.
+
+317
+00:18:17,303 --> 00:18:18,303
+Well, let's try it anyway.
+
+318
+00:18:19,659 --> 00:18:23,130
+Now, in addition, we would expect that
+the thing would be a wave going down,
+
+319
+00:18:23,170 --> 00:18:26,960
+and if we had a definite frequency,
+we suppose it is a definite frequency,
+
+320
+00:18:28,080 --> 00:18:30,760
+we would have something like
+cosine of omega T minus KZ
+
+321
+00:18:30,800 --> 00:18:32,920
+or some such thing propagating down,
+
+322
+00:18:32,960 --> 00:18:34,920
+but it's much easier to do the mathematics
+
+323
+00:18:34,960 --> 00:18:39,920
+if we use the real part of an imaginary,
+
+324
+00:18:39,960 --> 00:18:41,791
+you know, this kind of stuff.
+
+325
+00:18:43,183 --> 00:18:44,960
+So we try this solution in the equation.
+
+326
+00:18:46,257 --> 00:18:47,257
+What then is the equation?
+
+327
+00:18:48,256 --> 00:18:51,920
+The equation is the second
+derivative of EY with respect to X
+
+328
+00:18:51,960 --> 00:18:56,960
+plus the second derivative of
+EY with respect to Z, no, X.
+
+329
+00:18:57,960 --> 00:18:58,960
+Y, Y comes next, always.
+
+330
+00:19:00,100 --> 00:19:03,470
+The second derivative of EY
+with respect to Z must minus
+
+331
+00:19:03,510 --> 00:19:08,960
+or equals one over C squared under the
+second derivative of EY with respect to T.
+
+332
+00:19:10,050 --> 00:19:11,920
+So if we put this thing in
+and see if we got an answer,
+
+333
+00:19:11,960 --> 00:19:16,040
+we put it in and it gives--oh,
+
+334
+00:19:16,080 --> 00:19:17,960
+this shouldn't be--excuse
+me, this is some constant.
+
+335
+00:19:18,960 --> 00:19:19,960
+Let's call it E naught in front.
+
+336
+00:19:20,960 --> 00:19:24,960
+Now, if I differentiate with respect to
+X twice, first I differentiate the sign.
+
+337
+00:19:25,960 --> 00:19:26,960
+This doesn't depend on X.
+
+338
+00:19:27,000 --> 00:19:28,000
+I get a cosine times KX.
+
+339
+00:19:29,100 --> 00:19:31,960
+Now, if I differentiate again,
+I get a sine back again, KX.
+
+340
+00:19:32,960 --> 00:19:36,960
+So this thing here is minus KX
+squared times the same expression.
+
+341
+00:19:37,960 --> 00:19:39,960
+So to simplify writing, I just
+say times the same expression.
+
+342
+00:19:41,740 --> 00:19:42,740
+Now, if you differentiate
+with respect to Y,
+
+343
+00:19:42,780 --> 00:19:45,960
+you get nothing because
+it doesn't depend upon Y.
+
+344
+00:19:46,960 --> 00:19:47,960
+Now, we differentiate with respect to Z,
+
+345
+00:19:48,000 --> 00:19:50,960
+and then it's very easy because
+we differentiate an exponential,
+
+346
+00:19:51,960 --> 00:19:54,960
+and that means that we multiply by
+the exponent coefficient minus IKZ.
+
+347
+00:19:56,371 --> 00:19:58,930
+But we differentiate twice,
+so we get IKZ squared,
+
+348
+00:19:58,970 --> 00:20:02,960
+which is minus KZ squared
+times the same expression.
+
+349
+00:20:04,024 --> 00:20:05,920
+And if we differentiate
+with respect to the time,
+
+350
+00:20:05,960 --> 00:20:09,920
+we get the frequency, so on,
+down there with a minus sign.
+
+351
+00:20:09,960 --> 00:20:10,960
+That's the same expression.
+
+352
+00:20:11,960 --> 00:20:13,990
+And lo and behold, we do have a solution,
+
+353
+00:20:14,030 --> 00:20:15,030
+provided we can arrange
+
+354
+00:20:15,070 --> 00:20:20,897
+that KX squared plus KZ squared
+equals Omega squared over C squared.
+
+355
+00:20:21,960 --> 00:20:22,960
+So this is a possible solution.
+
+356
+00:20:23,000 --> 00:20:24,000
+Wait.
+
+357
+00:20:25,100 --> 00:20:26,910
+The boundary condition has to be satisfied
+
+358
+00:20:26,950 --> 00:20:31,960
+that the tangential component
+of E is zero at the surfaces.
+
+359
+00:20:33,353 --> 00:20:36,960
+If I take the origin of X, well, where
+is the tangential component in danger?
+
+360
+00:20:38,289 --> 00:20:40,930
+When there's a Y component and
+I'm looking at the vertical faces,
+
+361
+00:20:40,970 --> 00:20:42,920
+then there may be a
+tangential component of E.
+
+362
+00:20:42,960 --> 00:20:43,960
+I've got to make sure that's zero.
+
+363
+00:20:44,960 --> 00:20:45,960
+It's zero when X is zero,
+
+364
+00:20:46,000 --> 00:20:49,960
+so let's arrange that our origin
+happens to be at this first plane.
+
+365
+00:20:51,462 --> 00:20:52,960
+But we also have to
+make it zero over here.
+
+366
+00:20:54,286 --> 00:20:56,930
+So we must make that when X equals A,
+
+367
+00:20:56,970 --> 00:20:59,960
+EY is zero, or we're going
+to not have a real solution.
+
+368
+00:21:01,045 --> 00:21:06,960
+And that means that the sign
+of KXA is equal to zero.
+
+369
+00:21:07,960 --> 00:21:08,960
+So that KXA equals zero?
+
+370
+00:21:09,000 --> 00:21:10,920
+No, that's no solution anymore at all.
+
+371
+00:21:10,960 --> 00:21:14,960
+The KXA can equal pi, though,
+because the sign of pi is zero.
+
+372
+00:21:15,100 --> 00:21:17,960
+So one possibility is
+that KXA is pi over A.
+
+373
+00:21:19,497 --> 00:21:23,090
+There are other possibilities like 2
+pi over A and 3 pi over A and so on,
+
+374
+00:21:23,130 --> 00:21:25,960
+which represent more complicated
+arrangements of the field in here.
+
+375
+00:21:26,960 --> 00:21:28,920
+But the lowest one, the
+simplest one, is pi over A.
+
+376
+00:21:28,960 --> 00:21:29,960
+So let's take that one.
+
+377
+00:21:31,100 --> 00:21:32,960
+Then this quantity is pi over A.
+
+378
+00:21:34,019 --> 00:21:35,019
+And we're finished with the analysis.
+
+379
+00:21:35,960 --> 00:21:36,960
+We have the theory.
+
+380
+00:21:37,960 --> 00:21:39,960
+Because the frequency is
+something we can adjust.
+
+381
+00:21:42,570 --> 00:21:43,960
+We can set by the way we drive the thing.
+
+382
+00:21:44,960 --> 00:21:46,960
+And KZ then is a result of this equation.
+
+383
+00:21:48,450 --> 00:21:50,960
+And the behavior of the
+thing can be figured out.
+
+384
+00:21:51,960 --> 00:21:52,960
+See if we have the,
+
+385
+00:21:53,000 --> 00:21:57,960
+if you spend the time to take the
+square root and see what it looks like.
+
+386
+00:21:58,960 --> 00:22:00,960
+You get an equation like this.
+
+387
+00:22:04,960 --> 00:22:05,960
+What is this KZ?
+
+388
+00:22:06,960 --> 00:22:09,960
+This KZ represents the dist one over KZ.
+
+389
+00:22:11,965 --> 00:22:15,960
+Well, it's the propagator of
+how fast the signs oscillate.
+
+390
+00:22:17,100 --> 00:22:20,960
+And if we ask what the
+wavelength is inside the guide.
+
+391
+00:22:21,992 --> 00:22:24,960
+How far is it from, from
+around, from here to here.
+
+392
+00:22:25,960 --> 00:22:29,960
+That means how far do we have to go
+so the whole phase changes by 2 pi.
+
+393
+00:22:30,960 --> 00:22:33,960
+Then we know that this
+times KZ must be 2 pi.
+
+394
+00:22:34,960 --> 00:22:39,960
+Or the wavelength in the
+guide is 2 pi over KZ.
+
+395
+00:22:44,960 --> 00:22:45,960
+What's omega over C?
+
+396
+00:22:46,000 --> 00:22:47,000
+That's just the frequency over C.
+
+397
+00:22:47,960 --> 00:22:50,960
+Incidentally, if the same
+frequency was propagated in vacuum,
+
+398
+00:22:52,101 --> 00:22:56,960
+then omega over C would
+be the K in the vacuum.
+
+399
+00:22:58,072 --> 00:23:01,960
+And the wavelength in the vacuum
+of the same, at the same frequency,
+
+400
+00:23:02,960 --> 00:23:05,960
+the wavelength that would be in
+vacuum is 2 pi over omega over C.
+
+401
+00:23:07,335 --> 00:23:09,960
+So these things, this formula can be
+written in several different ways.
+
+402
+00:23:10,960 --> 00:23:11,960
+And by fooling around with this,
+
+403
+00:23:12,000 --> 00:23:14,060
+you can also write what's equivalent is
+
+404
+00:23:14,100 --> 00:23:18,960
+that the wavelength in the guide is
+equal to the wavelength in vacuum
+
+405
+00:23:20,040 --> 00:23:24,950
+over the square root of 1 minus, uh,
+
+406
+00:23:24,990 --> 00:23:28,960
+wavelength in vacuum over 2A it comes out.
+
+407
+00:23:29,960 --> 00:23:32,960
+The 2 comes because there's only 1 pi
+here and there are 2 pi's everywhere.
+
+408
+00:23:34,040 --> 00:23:35,960
+So there are several different
+forms for the same thing.
+
+409
+00:23:39,726 --> 00:23:42,180
+Now, in getting this solution here,
+
+410
+00:23:42,220 --> 00:23:44,920
+there were 2 roots really, plus and minus.
+
+411
+00:23:44,960 --> 00:23:45,960
+And what does that mean?
+
+412
+00:23:47,618 --> 00:23:50,960
+That means not only can the thing
+propagate the positive phase velocity,
+
+413
+00:23:51,960 --> 00:23:53,960
+it can also propagate the
+opposite way in the pipe,
+
+414
+00:23:54,960 --> 00:23:56,960
+so that there can be waves
+naturally going in either direction.
+
+415
+00:23:59,490 --> 00:24:00,960
+And they want to be
+there for standing waves.
+
+416
+00:24:02,212 --> 00:24:03,960
+So that's one thing we should
+look for, standing waves.
+
+417
+00:24:05,100 --> 00:24:07,960
+Next, everything's all
+right in this analysis.
+
+418
+00:24:08,960 --> 00:24:13,960
+It says that as we decrease this
+frequency, we decrease the k,
+
+419
+00:24:15,022 --> 00:24:17,960
+or if we increase the vacuum
+wavelength, that's the same thing.
+
+420
+00:24:18,960 --> 00:24:20,960
+We increase the length
+of the wave in the guide.
+
+421
+00:24:21,960 --> 00:24:24,960
+So as we cut down the frequency, the
+wave in the guide gets longer and longer,
+
+422
+00:24:26,100 --> 00:24:32,070
+it only happens at an instant when the
+lambda in the vacuum becomes equal to
+
+423
+00:24:32,110 --> 00:24:37,897
+or less than 2A, something
+happens because greater than.
+
+424
+00:24:38,960 --> 00:24:40,960
+In other words, when the
+frequency, it's exactly the same.
+
+425
+00:24:41,960 --> 00:24:46,960
+When the frequency gets smaller
+than c pi over A, this is imaginary.
+
+426
+00:24:48,846 --> 00:24:49,960
+And we haven't got a solution?
+
+427
+00:24:50,960 --> 00:24:51,960
+Yes, we do have a solution.
+
+428
+00:24:53,100 --> 00:24:54,100
+That this had to be real.
+
+429
+00:24:55,170 --> 00:24:56,960
+Suppose that it comes out imaginary.
+
+430
+00:24:57,960 --> 00:25:00,960
+Suppose that omega over c is
+less, that this is the condition,
+
+431
+00:25:01,960 --> 00:25:03,960
+is less than pi over A, the same
+thing, this is the same thing.
+
+432
+00:25:04,960 --> 00:25:09,960
+Then, this formula for k
+becomes kz is equal to i,
+
+433
+00:25:10,960 --> 00:25:12,960
+from taking your things
+backwards in the square root,
+
+434
+00:25:14,087 --> 00:25:16,960
+over the square root of pi over A square,
+
+435
+00:25:18,100 --> 00:25:22,960
+minus, what's minus, minus
+omega squared over c squared.
+
+436
+00:25:23,960 --> 00:25:24,960
+Now this is positive,
+
+437
+00:25:25,000 --> 00:25:26,960
+and the i comes because I flipped
+the sign of the square root.
+
+438
+00:25:28,199 --> 00:25:29,199
+Of course, it's plus or minus i.
+
+439
+00:25:30,507 --> 00:25:32,960
+What does it mean if kz is imaginary?
+
+440
+00:25:34,586 --> 00:25:35,960
+Let's look at the dependence here.
+
+441
+00:25:36,960 --> 00:25:41,712
+It says it goes e to the i omega t,
+times e to the minus i, k sub z, z.
+
+442
+00:25:43,100 --> 00:25:45,930
+But if k sub z is itself imaginary,
+and to be perfectly definite,
+
+443
+00:25:45,970 --> 00:25:48,960
+let's say, plus or minus i, times k sub i.
+
+444
+00:25:49,960 --> 00:25:50,960
+That's a real object now.
+
+445
+00:25:52,091 --> 00:25:56,960
+If I put that in here, I get e
+to the minus and plus k sub i, z.
+
+446
+00:25:58,000 --> 00:25:59,000
+I'm still exponential.
+
+447
+00:25:59,960 --> 00:26:01,960
+And that means that when I'm
+below the critical frequency,
+
+448
+00:26:02,960 --> 00:26:06,960
+the strength of the wave decreases
+or increases exponentially.
+
+449
+00:26:08,270 --> 00:26:09,920
+Of course, it isn't going
+to, in a long guide,
+
+450
+00:26:09,960 --> 00:26:12,920
+continue to increase exponentially
+and burn out the other end,
+
+451
+00:26:12,960 --> 00:26:13,960
+unless there's a source at that end.
+
+452
+00:26:14,960 --> 00:26:17,960
+These equations, we assume
+there was nothing anywhere,
+
+453
+00:26:18,960 --> 00:26:20,960
+but there has to be some source
+to start the whole thing.
+
+454
+00:26:21,960 --> 00:26:22,960
+And if there is a source at one end,
+
+455
+00:26:23,000 --> 00:26:25,960
+the exponential, of course,
+dies out from that end.
+
+456
+00:26:26,960 --> 00:26:27,960
+Once it gets too low,
+
+457
+00:26:28,000 --> 00:26:32,960
+we'd expect that the wave would get weak
+exponentially as we go down the guard.
+
+458
+00:26:33,960 --> 00:26:35,920
+That, and this is the exponential.
+
+459
+00:26:35,960 --> 00:26:40,150
+Furthermore, the rate, the size
+of the exponential will be,
+
+460
+00:26:40,984 --> 00:26:46,610
+the kz will be very, very, uh,
+this formula can't be right.
+
+461
+00:26:47,960 --> 00:26:48,960
+Right, thank you.
+
+462
+00:26:49,000 --> 00:26:50,960
+This formula is wrong. It
+should be up in the numerator.
+
+463
+00:26:52,040 --> 00:26:53,960
+And that's how you find, you start to
+think about it, and you automatically see.
+
+464
+00:26:54,960 --> 00:26:57,930
+Because when omega over c and pi
+over a are very close together,
+
+465
+00:26:57,970 --> 00:27:01,960
+nearly zero, when kz is nearly
+zero, the exponential is very slow.
+
+466
+00:27:03,608 --> 00:27:04,920
+But as you get further away
+from the critical condition,
+
+467
+00:27:04,960 --> 00:27:08,970
+you get lower and lower frequencies, the
+exponential gets sharper and sharper,
+
+468
+00:27:09,010 --> 00:27:10,920
+and it gets, penetrates less and less,
+
+469
+00:27:10,960 --> 00:27:12,960
+and pretty soon you might as
+well not have the guide there.
+
+470
+00:27:13,100 --> 00:27:14,100
+Nothing's happening.
+
+471
+00:27:14,327 --> 00:27:17,920
+Well, I would like to demonstrate
+these things with this apparatus here.
+
+472
+00:27:17,960 --> 00:27:19,760
+And now I've taken this apart to show you
+
+473
+00:27:19,800 --> 00:27:21,960
+that it's nothing but a
+bunch of hollow pipes.
+
+474
+00:27:22,960 --> 00:27:23,960
+And, uh,
+
+475
+00:27:24,000 --> 00:27:29,377
+we'll have to put it together again.
+
+476
+00:27:40,960 --> 00:27:41,960
+The first thing I would
+like to demonstrate is
+
+477
+00:27:42,000 --> 00:27:46,960
+that indeed there are standing
+waves in here, in this pipe.
+
+478
+00:27:47,080 --> 00:27:49,615
+I've set the frequency, uh,
+
+479
+00:27:50,640 --> 00:27:53,070
+at corresponding to
+wavelength 10 centimeters,
+
+480
+00:27:53,110 --> 00:27:56,960
+and this thing is 7.2
+centimeters across on the inside,
+
+481
+00:27:57,960 --> 00:27:59,552
+and you figure out that
+that means this is 10
+
+482
+00:27:59,921 --> 00:28:02,960
+and this is 14, so everything's all right.
+
+483
+00:28:04,183 --> 00:28:06,920
+So, we have now out of here
+that there are standing waves.
+
+484
+00:28:06,960 --> 00:28:08,840
+You see, if there's reflection,
+of course, you know,
+
+485
+00:28:08,880 --> 00:28:12,960
+just like in a pipe with sound, so I'm
+referring to section 49 or something.
+
+486
+00:28:14,100 --> 00:28:16,920
+There are standing waves now because
+the waves going down and back.
+
+487
+00:28:16,960 --> 00:28:19,920
+But you don't hear them because I
+happen to have left this at a node.
+
+488
+00:28:19,960 --> 00:28:22,930
+If I crank it to another
+place, there's plenty of juice,
+
+489
+00:28:22,970 --> 00:28:26,920
+and then I crank it further, there's
+another node, plenty of juice, and so on.
+
+490
+00:28:26,960 --> 00:28:31,460
+And you can imagine that you can
+measure with considerable precision how
+
+491
+00:28:31,500 --> 00:28:36,920
+far apart the maximum minima are
+of this, uh, that will measure.
+
+492
+00:28:36,960 --> 00:28:39,878
+In other words, the land in the guide,
+and you could check this formula.
+
+493
+00:28:40,294 --> 00:28:41,900
+I did actually, but it's no use making
+
+494
+00:28:41,940 --> 00:28:44,960
+a quantitative demonstration
+in a lecture like this.
+
+495
+00:28:46,682 --> 00:28:49,920
+Now, let me see if we can demonstrate,
+not that there are standing waves,
+
+496
+00:28:49,960 --> 00:28:52,920
+you see, from the reflection
+on the back end that time.
+
+497
+00:28:52,960 --> 00:28:54,920
+The waves looked like this.
+
+498
+00:28:54,960 --> 00:28:58,920
+They just, there was a node here,
+presumably a node somewhere else,
+
+499
+00:28:58,960 --> 00:29:04,020
+and, uh, fixed nodes, so there was
+no oscillation, and this thing,
+
+500
+00:29:04,060 --> 00:29:05,060
+which sticks in here,
+
+501
+00:29:05,100 --> 00:29:07,930
+is just a little wire that starts to
+feel if there's an electric field,
+
+502
+00:29:07,970 --> 00:29:09,920
+and it rectifies it, and you listen to it.
+
+503
+00:29:09,960 --> 00:29:11,920
+So when you get nothing,
+there's no field there.
+
+504
+00:29:11,960 --> 00:29:14,210
+So you get, in this standing wave pattern,
+
+505
+00:29:14,250 --> 00:29:16,920
+which is just like a standing
+wave in an organ pipe,
+
+506
+00:29:16,960 --> 00:29:19,935
+we get the maximum and minimum.
+
+507
+00:29:21,961 --> 00:29:24,477
+That corresponds to both waves
+going this way and this way.
+
+508
+00:29:25,390 --> 00:29:26,390
+But how about, can we show
+
+509
+00:29:26,430 --> 00:29:29,920
+that that's possible to transmit
+a wave in only one direction?
+
+510
+00:29:29,960 --> 00:29:32,930
+In order to do that, we have
+to put a termination on here,
+
+511
+00:29:32,970 --> 00:29:35,960
+which is like the characteristic
+impedance of a transmission line,
+
+512
+00:29:36,100 --> 00:29:38,500
+which absorbs everything
+and limits no reflection,
+
+513
+00:29:38,540 --> 00:29:40,960
+which would be equivalent
+to an infinite pipe.
+
+514
+00:29:41,847 --> 00:29:43,360
+But we haven't going to
+make an infinite pipe,
+
+515
+00:29:43,400 --> 00:29:46,920
+but people have made a thing
+which absorbs just right,
+
+516
+00:29:46,960 --> 00:29:48,920
+which is a pipe, which doesn't
+look like there's anything in it,
+
+517
+00:29:48,960 --> 00:29:52,870
+but there is a V-shaped piece of
+resisting material that's so designed
+
+518
+00:29:52,910 --> 00:29:56,960
+that any wave that comes on it gets
+completely absorbed and is not reflected.
+
+519
+00:29:57,100 --> 00:29:59,500
+Then if I attach this thing onto here,
+
+520
+00:29:59,540 --> 00:30:02,765
+I should do it carefully with bolts.
+
+521
+00:30:05,960 --> 00:30:06,960
+I can't reach over there.
+
+522
+00:30:07,000 --> 00:30:11,777
+Could you turn up the volume,
+please, on the last knob?
+
+523
+00:30:13,123 --> 00:30:14,920
+Yeah, okay, that's fine.
+
+524
+00:30:14,960 --> 00:30:18,040
+You see the waves are only going one way,
+
+525
+00:30:18,080 --> 00:30:21,920
+and it doesn't make any
+difference where I put this thing.
+
+526
+00:30:21,960 --> 00:30:24,694
+They're the same strength
+all the way along.
+
+527
+00:30:25,100 --> 00:30:26,920
+Because there's no reflected wave,
+and there's a traveling wave,
+
+528
+00:30:26,960 --> 00:30:29,920
+and it passes this place
+no matter where it is.
+
+529
+00:30:29,960 --> 00:30:32,920
+So I've lost the standing waves,
+but I now have a traveling wave.
+
+530
+00:30:32,960 --> 00:30:36,140
+That something is coming out
+the other end is very obvious,
+
+531
+00:30:36,180 --> 00:30:39,920
+because by putting this
+in different places,
+
+532
+00:30:39,960 --> 00:30:42,250
+I get variations in the effect over here,
+
+533
+00:30:42,290 --> 00:30:44,920
+so something's coming
+out and is reflected.
+
+534
+00:30:44,960 --> 00:30:48,960
+Now I'd like to move to another
+frequency, the much lower frequency.
+
+535
+00:30:49,100 --> 00:30:53,920
+As I go down in the frequency,
+the KZ gets smaller,
+
+536
+00:30:53,960 --> 00:30:56,920
+and the wavelength and the
+guide should get longer.
+
+537
+00:30:56,960 --> 00:31:00,960
+So I'm going all the way down to 2100.
+
+538
+00:31:01,100 --> 00:31:03,920
+Instead, that was 3000 megacycles.
+
+539
+00:31:03,960 --> 00:31:06,920
+This is 2100 megacycles.
+
+540
+00:31:06,960 --> 00:31:10,530
+And here's a similar
+
+541
+00:31:10,570 --> 00:31:13,920
+situation with standing waves.
+
+542
+00:31:13,960 --> 00:31:15,920
+There is a variation,
+
+543
+00:31:15,960 --> 00:31:18,960
+but you see this is only one half
+a wavelength from here to here.
+
+544
+00:31:19,100 --> 00:31:24,920
+It's a much longer wave now.
+
+545
+00:31:24,960 --> 00:31:30,940
+Now if I go to 2090,
+
+546
+00:31:30,980 --> 00:31:33,920
+which is only 10 megacycles away,
+
+547
+00:31:33,960 --> 00:31:36,920
+it makes a difference what I do over here.
+
+548
+00:31:36,960 --> 00:31:40,960
+Waves are coming through, and the
+waves are all over the place in here.
+
+549
+00:31:41,100 --> 00:31:44,870
+Now I change it to 2080,
+
+550
+00:31:44,910 --> 00:31:47,270
+which is only 10
+
+551
+00:31:47,310 --> 00:31:52,920
+megacycles different out of 2000.
+
+552
+00:31:52,960 --> 00:31:56,804
+It doesn't make any difference
+what I do over here.
+
+553
+00:31:57,519 --> 00:31:58,920
+Not much juice on this end.
+
+554
+00:31:58,960 --> 00:32:02,960
+But if you listen, you see
+it gets stronger at that end.
+
+555
+00:32:03,100 --> 00:32:07,100
+That's the case of a long exponential,
+
+556
+00:32:07,140 --> 00:32:10,920
+where it's not any longer
+working its way down the guide,
+
+557
+00:32:10,960 --> 00:32:13,920
+but it's dying off like this
+as you go down the guide.
+
+558
+00:32:13,960 --> 00:32:17,920
+But I have it so close to the critical
+frequency, which I presume is near 2085,
+
+559
+00:32:17,960 --> 00:32:22,920
+I calculated from the diameter, which
+was 7.2 centimeters, and got 2080.
+
+560
+00:32:22,960 --> 00:32:24,250
+But I believe that the accuracy in
+
+561
+00:32:24,290 --> 00:32:27,960
+which I measured things
+wasn't so hot, so it's 2085.
+
+562
+00:32:28,100 --> 00:32:32,588
+Now if I go down still further
+to some far frequency down here,
+
+563
+00:32:33,512 --> 00:32:34,920
+then again, of course,
+it's still further down.
+
+564
+00:32:34,960 --> 00:32:37,903
+It's now at 2050, and it
+doesn't make any difference,
+
+565
+00:32:38,199 --> 00:32:39,920
+but the exponential is much more complete.
+
+566
+00:32:39,960 --> 00:32:41,920
+It goes down quicker, you see?
+
+567
+00:32:41,960 --> 00:32:43,920
+And there's nothing left over here.
+
+568
+00:32:43,960 --> 00:32:44,960
+No waves at all.
+
+569
+00:32:45,000 --> 00:32:47,285
+It's dead. Nothing is getting through.
+
+570
+00:32:48,317 --> 00:32:51,920
+So that's just a small change in
+frequency between 2050 and 2100,
+
+571
+00:32:51,960 --> 00:32:53,960
+in which all that happens.
+
+572
+00:32:54,100 --> 00:32:57,120
+So that's a demonstration
+that the mathematics
+
+573
+00:32:57,160 --> 00:33:01,920
+which we represented here
+represents the situation.
+
+574
+00:33:01,960 --> 00:33:07,980
+The most interesting feature that
+I would like to impress upon you is
+
+575
+00:33:08,020 --> 00:33:12,920
+that in a mathematical analysis of a
+wave, when we got an imaginary solution,
+
+576
+00:33:12,960 --> 00:33:14,591
+which ordinarily doesn't mean anything,
+
+577
+00:33:15,677 --> 00:33:18,920
+it's clear that if we were to
+substitute a real exponential in here
+
+578
+00:33:18,960 --> 00:33:21,423
+and again go through the
+equations, it's the same equation.
+
+579
+00:33:22,254 --> 00:33:23,920
+And the imaginary does mean something.
+
+580
+00:33:23,960 --> 00:33:26,930
+That a sine wave turns to an exponential
+
+581
+00:33:26,970 --> 00:33:31,603
+when you go past a place where
+the wave number becomes imaginary.
+
+582
+00:33:32,171 --> 00:33:33,920
+That's the interesting feature.
+
+583
+00:33:33,960 --> 00:33:39,980
+I have a number of
+calculations on this guide
+
+584
+00:33:40,020 --> 00:33:41,020
+that check very nicely with that,
+
+585
+00:33:41,060 --> 00:33:42,839
+but I won't bother with that.
+
+586
+00:33:44,556 --> 00:33:47,920
+There are several interesting
+things about this wave business.
+
+587
+00:33:47,960 --> 00:33:49,920
+In the first place, you
+might be interested,
+
+588
+00:33:49,960 --> 00:33:51,960
+disregarding the distribution sideways
+
+589
+00:33:52,100 --> 00:33:56,907
+and thinking only of the propagation
+of the wave in the z direction.
+
+590
+00:33:57,268 --> 00:34:01,960
+We have a situation in which the speed
+of the wave is not always the same.
+
+591
+00:34:02,100 --> 00:34:07,390
+You remember, perhaps, that the
+velocity of the waves-- well,
+
+592
+00:34:07,430 --> 00:34:13,920
+you can see it over here-- how much space
+distance is equivalent to how much time.
+
+593
+00:34:13,960 --> 00:34:17,040
+It tells you how fast the
+wave nodes will travel,
+
+594
+00:34:17,080 --> 00:34:18,896
+and that's called the phase velocity.
+
+595
+00:34:19,205 --> 00:34:24,722
+And that we once demonstrated was
+k sub z over omega over k sub z.
+
+596
+00:34:25,062 --> 00:34:26,920
+How do I know which way?
+
+597
+00:34:26,960 --> 00:34:28,525
+Well, by the units.
+
+598
+00:34:29,765 --> 00:34:32,920
+That's the ratio of these two
+things that determines the speed.
+
+599
+00:34:32,960 --> 00:34:35,930
+Because this can be
+written equally well as
+
+600
+00:34:35,970 --> 00:34:39,920
+omega times t minus the
+phase velocity times z.
+
+601
+00:34:39,960 --> 00:34:42,709
+And then you see omega
+phase velocity equal kz.
+
+602
+00:34:49,960 --> 00:34:51,920
+Yeah, but it should be
+the other way around here.
+
+603
+00:34:51,960 --> 00:34:52,960
+Yeah, okay.
+
+604
+00:34:53,000 --> 00:34:54,920
+z minus vt.
+
+605
+00:34:54,960 --> 00:34:55,960
+All right.
+
+606
+00:34:56,000 --> 00:34:57,960
+Anyway, this is right.
+
+607
+00:34:58,100 --> 00:35:02,920
+If we look at this formula here
+and calculate it by subtraction,
+
+608
+00:35:02,960 --> 00:35:06,890
+we get-- I'd rather put
+omega over c times c.
+
+609
+00:35:07,587 --> 00:35:10,920
+And then put omega over c in
+the numerator and divide it.
+
+610
+00:35:10,960 --> 00:35:12,920
+Maybe you can believe me anyway
+
+611
+00:35:12,960 --> 00:35:18,960
+that it comes out c pi of omega a squared.
+
+612
+00:35:19,100 --> 00:35:23,749
+And that the speed, therefore,
+
+613
+00:35:24,765 --> 00:35:27,920
+the velocity is greater
+than the speed of light.
+
+614
+00:35:27,960 --> 00:35:29,080
+That's one of those terrible cases
+
+615
+00:35:29,120 --> 00:35:30,920
+where you send things faster
+than the speed of light.
+
+616
+00:35:30,960 --> 00:35:33,661
+But as you know, it's a node which moves.
+
+617
+00:35:34,063 --> 00:35:35,400
+And we discussed this matter in the--
+
+618
+00:35:36,086 --> 00:35:38,898
+of the velocities possibly being
+greater than the speed of light.
+
+619
+00:35:39,506 --> 00:35:42,920
+And we know that in order
+to ask how fast signals go,
+
+620
+00:35:42,960 --> 00:35:44,200
+we have to calculate the velocity at
+
+621
+00:35:44,240 --> 00:35:47,960
+which pulses or modulations
+signals would go down.
+
+622
+00:35:48,100 --> 00:35:50,010
+And that's not the same as v phase,
+
+623
+00:35:50,050 --> 00:35:53,090
+but that the modulations
+are made by interfering a
+
+624
+00:35:53,130 --> 00:35:56,936
+wave of a definite frequency
+with one slightly different.
+
+625
+00:35:57,320 --> 00:36:01,090
+And then we find that it
+doesn't be omega over k,
+
+626
+00:36:01,130 --> 00:36:04,960
+but it's the d omega over dk which counts.
+
+627
+00:36:06,456 --> 00:36:08,920
+So I have to differentiate
+omega with respect to kz.
+
+628
+00:36:08,960 --> 00:36:11,799
+It's much easier to differentiate
+the other way around,
+
+629
+00:36:12,154 --> 00:36:13,677
+the way I have my formulas.
+
+630
+00:36:14,162 --> 00:36:16,920
+So I just differentiate
+kz with respect to omega.
+
+631
+00:36:16,960 --> 00:36:18,920
+I differentiate the square root.
+
+632
+00:36:18,960 --> 00:36:20,920
+Then I get 1 over the square root.
+
+633
+00:36:20,960 --> 00:36:21,960
+No.
+
+634
+00:36:22,000 --> 00:36:23,960
+Oh, yeah. I do, indeed.
+
+635
+00:36:24,000 --> 00:36:25,920
+I get 1 over 1 over the square root.
+
+636
+00:36:25,960 --> 00:36:30,960
+See, the derivative is 1 over the
+square root times omega over c.
+
+637
+00:36:31,100 --> 00:36:34,210
+And if you just figure it comes out,
+
+638
+00:36:34,250 --> 00:36:40,354
+c times the square root of 1
+minus c pi over omega a squared.
+
+639
+00:36:41,456 --> 00:36:43,920
+And that velocity is less
+than the speed of light.
+
+640
+00:36:43,960 --> 00:36:45,685
+Incidentally, the group velocity
+
+641
+00:36:46,333 --> 00:36:47,910
+and the phase velocity are reciprocal to
+
+642
+00:36:47,950 --> 00:36:50,314
+the speed of light like
+that curious point.
+
+643
+00:36:52,886 --> 00:36:54,210
+It's, for those who may remember,
+
+644
+00:36:54,250 --> 00:36:56,940
+what the relationship between wave number
+
+645
+00:36:56,980 --> 00:37:00,654
+and frequency is for a relativistic
+particle in quantum mechanics.
+
+646
+00:37:01,174 --> 00:37:03,190
+You know that the
+frequency squared is equal
+
+647
+00:37:03,230 --> 00:37:05,699
+to the wave number squared
+plus the mass squared.
+
+648
+00:37:06,415 --> 00:37:09,666
+That is to say, energy squared is
+momentum squared plus mass squared.
+
+649
+00:37:10,579 --> 00:37:11,960
+And this is the same kind of formula.
+
+650
+00:37:12,266 --> 00:37:14,811
+And this relationship is the same
+as the one in quantum mechanics.
+
+651
+00:37:16,360 --> 00:37:18,920
+That just shows you
+don't have to learn much.
+
+652
+00:37:18,960 --> 00:37:22,751
+Whatever you learn, you learn
+almost everything indirectly anyhow.
+
+653
+00:37:23,746 --> 00:37:25,930
+You might want to know,
+for a given electric field,
+
+654
+00:37:25,970 --> 00:37:27,764
+how much energy goes down the pipe.
+
+655
+00:37:28,219 --> 00:37:29,594
+And that's easy to figure out.
+
+656
+00:37:30,117 --> 00:37:33,441
+Because we have here,
+the field goes as a sign.
+
+657
+00:37:34,148 --> 00:37:39,010
+So the electric field has a certain
+average energy across the face,
+
+658
+00:37:39,050 --> 00:37:40,920
+which is proportional to
+the square of the field
+
+659
+00:37:40,960 --> 00:37:45,920
+times the epsilon 0
+over 2 times the volume.
+
+660
+00:37:45,960 --> 00:37:46,960
+So there's AB.
+
+661
+00:37:47,000 --> 00:37:51,920
+This is the energy times
+the length of the pipe.
+
+662
+00:37:51,960 --> 00:37:53,500
+This is the energy in a certain length.
+
+663
+00:37:55,177 --> 00:37:57,306
+The half comes from
+the sign being average.
+
+664
+00:37:58,833 --> 00:38:00,920
+It depends on how you
+define the E 0 and so on.
+
+665
+00:38:00,960 --> 00:38:02,070
+But it's something like this.
+
+666
+00:38:03,100 --> 00:38:04,920
+There's also a magnetic
+energy because, of course,
+
+667
+00:38:04,960 --> 00:38:08,920
+there's a magnetic field which you didn't
+bother to find, which is going around.
+
+668
+00:38:08,960 --> 00:38:12,920
+You see, as the electric field
+goes up and down in here,
+
+669
+00:38:12,960 --> 00:38:14,920
+then there's a magnetic field this way.
+
+670
+00:38:14,960 --> 00:38:17,776
+It goes into the board here
+and goes around and comes back.
+
+671
+00:38:19,547 --> 00:38:21,543
+And there's an energy in
+the magnetic field too.
+
+672
+00:38:21,979 --> 00:38:26,920
+And you can prove, I'll let you try, that
+in this case, or in any case, in fact,
+
+673
+00:38:26,960 --> 00:38:29,960
+in a hollow cavity, in a complete
+cavity resonator, for instance,
+
+674
+00:38:30,412 --> 00:38:33,920
+the average magnetic and the
+average electric energy are equal.
+
+675
+00:38:33,960 --> 00:38:36,920
+So this is the energy in a length L.
+
+676
+00:38:36,960 --> 00:38:41,413
+But if the thing travels
+down with a group velocity,
+
+677
+00:38:44,318 --> 00:38:48,920
+then the rate that energy flows
+would be the group velocity
+
+678
+00:38:48,960 --> 00:38:53,960
+because that's the rate at which
+energy flows down the pipe.
+
+679
+00:38:54,100 --> 00:38:58,600
+But we get a better way of deriving
+
+680
+00:38:59,164 --> 00:39:03,535
+the energy to go down the pipe later.
+
+681
+00:39:04,230 --> 00:39:08,920
+Now, the rest of the lecture, I would like
+to talk about a few of the technical uses,
+
+682
+00:39:08,960 --> 00:39:11,370
+more or less, some of
+the ideas and gadgets and
+
+683
+00:39:11,410 --> 00:39:15,960
+so on that have been invented
+in using these wave guides.
+
+684
+00:39:16,476 --> 00:39:20,760
+I have on the table here
+a large number of objects
+
+685
+00:39:20,800 --> 00:39:26,920
+which are used in these wave
+guides for different things.
+
+686
+00:39:26,960 --> 00:39:29,920
+Of course, these high frequencies are
+used, for instance, in radar and so on.
+
+687
+00:39:29,960 --> 00:39:31,920
+A transmitter has to be
+connected to the antenna.
+
+688
+00:39:31,960 --> 00:39:32,960
+And then, of course,
+
+689
+00:39:33,000 --> 00:39:34,390
+they have all the problems making
+
+690
+00:39:34,430 --> 00:39:36,187
+measurements at high
+frequency of different things,
+
+691
+00:39:36,960 --> 00:39:37,960
+getting them under control and so on.
+
+692
+00:39:38,100 --> 00:39:39,823
+There are several devices.
+
+693
+00:39:40,209 --> 00:39:43,920
+There's one simple one here,
+which is nothing but a little pin
+
+694
+00:39:43,960 --> 00:39:46,920
+that sticks into the guide
+whose height you can adjust
+
+695
+00:39:46,960 --> 00:39:47,960
+and whose position you can adjust.
+
+696
+00:39:48,000 --> 00:39:49,000
+The point of this is to
+
+697
+00:39:49,040 --> 00:39:51,920
+produce reflections of various
+controlled reflections.
+
+698
+00:39:51,960 --> 00:39:55,000
+You can control where they started
+from and how strong they are
+
+699
+00:39:55,040 --> 00:39:57,960
+so you have the possibility
+of making reflected waves.
+
+700
+00:39:58,100 --> 00:39:59,630
+These are the controls,
+
+701
+00:39:59,670 --> 00:40:03,684
+the electrical controls that
+replace potentiometers and so on.
+
+702
+00:40:03,970 --> 00:40:07,920
+I only take this off here to waste time
+to show you there's nothing in this thing.
+
+703
+00:40:07,960 --> 00:40:09,920
+It's just a hollow T.
+
+704
+00:40:09,960 --> 00:40:13,920
+So that's a connection
+between two wave guides.
+
+705
+00:40:13,960 --> 00:40:15,920
+And let's see how this
+connection in particular works.
+
+706
+00:40:15,960 --> 00:40:18,080
+These are the narrow
+section as you see it,
+
+707
+00:40:18,120 --> 00:40:21,737
+and then there's another section
+here as you see this way.
+
+708
+00:40:22,276 --> 00:40:25,143
+Now this guide is, say, carrying
+an electric field this way,
+
+709
+00:40:25,994 --> 00:40:27,980
+then as it comes to here,
+
+710
+00:40:28,020 --> 00:40:31,920
+it springs, it bends because of
+the way fields are at the corner,
+
+711
+00:40:31,960 --> 00:40:35,938
+and then springs out so, you
+can figure it out qualitatively,
+
+712
+00:40:36,251 --> 00:40:39,920
+and so you see that there are
+two, it feeds down the two legs.
+
+713
+00:40:39,960 --> 00:40:44,712
+So a guide, an impulse coming up
+here will spread in both directions.
+
+714
+00:40:45,160 --> 00:40:47,374
+Notice that the phases in
+the two legs are opposite,
+
+715
+00:40:49,254 --> 00:40:50,839
+that one is positive and
+the other is negative.
+
+716
+00:40:51,729 --> 00:40:56,911
+Now here's another kind of a connection,
+which would make the phases equal.
+
+717
+00:40:57,205 --> 00:41:02,886
+As the electric fields varying up and down
+in this guide goes down into this region,
+
+718
+00:41:03,285 --> 00:41:05,920
+it starts electric fields varying
+up and down in both directions here.
+
+719
+00:41:05,960 --> 00:41:09,712
+This particular connection has
+both kinds of connection on it,
+
+720
+00:41:10,291 --> 00:41:12,566
+and has then a lot of
+rather peculiar properties.
+
+721
+00:41:13,100 --> 00:41:16,680
+Because, for instance,
+
+722
+00:41:16,720 --> 00:41:20,090
+if we have a wave in the,
+
+723
+00:41:20,130 --> 00:41:23,688
+in this leg going, well,
+
+724
+00:41:24,676 --> 00:41:26,690
+if we had signals coming
+
+725
+00:41:26,730 --> 00:41:30,920
+in from both sides of this,
+
+726
+00:41:30,960 --> 00:41:32,920
+one of these would add,
+
+727
+00:41:32,960 --> 00:41:35,820
+would get a signal proportional
+to the sum of the two waves,
+
+728
+00:41:35,860 --> 00:41:37,210
+and the other will get a signal
+
+729
+00:41:37,250 --> 00:41:39,130
+proportional to the
+difference of the two waves,
+
+730
+00:41:39,170 --> 00:41:40,960
+because of the phase relationship.
+
+731
+00:41:41,100 --> 00:41:43,770
+So there's all kinds
+of interference effects
+
+732
+00:41:43,810 --> 00:41:46,466
+and whatnot that you can
+make with such things.
+
+733
+00:41:47,803 --> 00:41:52,920
+The next object along here, these are
+just hollow and connected as obvious.
+
+734
+00:41:52,960 --> 00:41:56,920
+This offhand doesn't look
+like it's connected at all.
+
+735
+00:41:56,960 --> 00:41:58,920
+It's hollow and you probably can't see it.
+
+736
+00:41:58,960 --> 00:42:02,920
+But inside of here,
+between these two guides,
+
+737
+00:42:02,960 --> 00:42:05,960
+I draw the top guide here
+and this lower guide here.
+
+738
+00:42:06,100 --> 00:42:08,920
+There are some holes.
+
+739
+00:42:08,960 --> 00:42:12,920
+In fact, there are a pair of
+holes, more or less like that,
+
+740
+00:42:12,960 --> 00:42:15,920
+between the two, as you might be
+able to make out, between the two.
+
+741
+00:42:15,960 --> 00:42:17,920
+Now what does that do?
+
+742
+00:42:17,960 --> 00:42:19,920
+That is very interesting.
+
+743
+00:42:19,960 --> 00:42:21,760
+Suppose that we would like,
+
+744
+00:42:21,800 --> 00:42:25,960
+we have a guide and we would like
+to feed it from another guide.
+
+745
+00:42:26,100 --> 00:42:29,390
+For example, here's another guide
+above it that's carrying a wave
+
+746
+00:42:29,430 --> 00:42:31,756
+that could carry a wave
+in either direction.
+
+747
+00:42:32,854 --> 00:42:36,296
+We would like to feed this guide
+in such a way, the way you feed it,
+
+748
+00:42:37,188 --> 00:42:40,360
+you make a hole so that the
+little bit of electric fields
+
+749
+00:42:40,400 --> 00:42:42,600
+that are trying to go
+here generate a field
+
+750
+00:42:42,640 --> 00:42:43,744
+which runs through the
+other guide, a small hole.
+
+751
+00:42:43,960 --> 00:42:44,960
+A small hole.
+
+752
+00:42:45,000 --> 00:42:49,669
+But we would, such a hole would permit
+the thing to propagate in both directions.
+
+753
+00:42:50,175 --> 00:42:52,010
+We would like to feed it in such a way
+
+754
+00:42:52,050 --> 00:42:54,128
+that a wave going in
+this direction here will
+
+755
+00:42:54,816 --> 00:42:57,532
+only produce a wave going
+in that direction there.
+
+756
+00:42:58,995 --> 00:43:00,920
+And that the wave going this
+way will produce one this way.
+
+757
+00:43:00,960 --> 00:43:01,960
+How?
+
+758
+00:43:02,683 --> 00:43:05,920
+You remember when we did
+problems in interference,
+
+759
+00:43:05,960 --> 00:43:10,960
+what happens if we have two dipoles,
+which are a quarter of a wavelength apart.
+
+760
+00:43:11,100 --> 00:43:12,980
+That is a quarter of the time of
+
+761
+00:43:13,020 --> 00:43:16,920
+one oscillation between
+these two and time in space.
+
+762
+00:43:16,960 --> 00:43:19,920
+But also that this one say is 90 degrees.
+
+763
+00:43:19,960 --> 00:43:25,852
+This is earlier and this is
+later by 90 degrees in phase.
+
+764
+00:43:27,235 --> 00:43:28,235
+Then what happens?
+
+765
+00:43:29,165 --> 00:43:33,920
+Then if we look over here and make
+observation, we get the following.
+
+766
+00:43:33,960 --> 00:43:37,960
+That we see this one and we see this
+one, we have to have them interfere.
+
+767
+00:43:38,100 --> 00:43:41,492
+This is oscillating later by 90 degrees.
+
+768
+00:43:42,621 --> 00:43:45,823
+But this one comes to
+us later by 90 degrees.
+
+769
+00:43:45,960 --> 00:43:46,960
+That's just the same.
+
+770
+00:43:47,000 --> 00:43:51,920
+And they're in phase and there's
+plenty of stuff on this side.
+
+771
+00:43:51,960 --> 00:43:53,920
+On the other hand, if we come
+out here on the other side,
+
+772
+00:43:53,960 --> 00:43:56,920
+this is earlier by 90 degrees than this.
+
+773
+00:43:56,960 --> 00:43:58,960
+But it arrives earlier by 90 degrees.
+
+774
+00:43:59,100 --> 00:44:03,670
+So when it arrives, it's 180 degrees
+out of phase of the arrival of the other
+
+775
+00:44:03,710 --> 00:44:05,920
+and there's no signal on this side.
+
+776
+00:44:05,960 --> 00:44:08,240
+Therefore, if we arrange a pair of sources
+
+777
+00:44:08,280 --> 00:44:11,940
+that are 90 degrees apart
+and 90 degrees out of phase,
+
+778
+00:44:11,980 --> 00:44:14,920
+quarter wavelength apart
+and 90 degrees out of phase,
+
+779
+00:44:14,960 --> 00:44:17,960
+then they will propagate the signals
+more in one direction than the other.
+
+780
+00:44:18,100 --> 00:44:21,320
+So all we have to do is
+put two holes in here,
+
+781
+00:44:21,360 --> 00:44:23,318
+which are a quarter of a wavelength apart.
+
+782
+00:44:25,458 --> 00:44:27,930
+Then if a wave is traveling in
+here, going in this direction,
+
+783
+00:44:27,970 --> 00:44:30,550
+the impulses that come out
+of here and the impulses
+
+784
+00:44:30,590 --> 00:44:33,920
+that come out of here are in
+fact 90 degrees delayed in time
+
+785
+00:44:33,960 --> 00:44:36,067
+because of the way this is moving.
+
+786
+00:44:37,688 --> 00:44:41,404
+And so the interference down the
+guide on this side is to reconstruct
+
+787
+00:44:41,916 --> 00:44:43,675
+and on this side is to interfere.
+
+788
+00:44:44,140 --> 00:44:48,715
+And the net result is that if you have
+two holes a quarter of a wavelength apart,
+
+789
+00:44:49,116 --> 00:44:51,920
+a wave going in this direction, it
+comes out in that direction there.
+
+790
+00:44:51,960 --> 00:44:53,222
+So you see that's how it is.
+
+791
+00:44:54,277 --> 00:44:55,920
+Now here they have done just this.
+
+792
+00:44:55,960 --> 00:44:59,840
+These two holes are a quarter
+of a wavelength apart this way
+
+793
+00:44:59,880 --> 00:45:02,920
+and it's a square so
+that they're both ways.
+
+794
+00:45:02,960 --> 00:45:04,960
+That's just a little technical point.
+
+795
+00:45:05,935 --> 00:45:08,798
+As the wave is going down through here,
+
+796
+00:45:09,977 --> 00:45:11,340
+it excites this one
+earlier than it excites
+
+797
+00:45:11,380 --> 00:45:15,341
+that one and then 90 degrees
+apart as required here.
+
+798
+00:45:16,566 --> 00:45:17,860
+But from the point of view,
+
+799
+00:45:17,900 --> 00:45:21,980
+so this one is early and this
+one is late by 90 degrees
+
+800
+00:45:22,020 --> 00:45:23,920
+because if there's a wave going this way.
+
+801
+00:45:23,960 --> 00:45:26,150
+From the point of view of an observer in
+
+802
+00:45:26,190 --> 00:45:29,081
+the lower guide who is
+seeing these two sources,
+
+803
+00:45:30,153 --> 00:45:31,960
+since it's only plane
+wave we're worrying about,
+
+804
+00:45:32,100 --> 00:45:34,030
+you see this one is
+the same situation here
+
+805
+00:45:34,070 --> 00:45:36,920
+because this is a quarter of
+a wavelength apart that way.
+
+806
+00:45:36,960 --> 00:45:38,920
+And so all of the stuff goes here.
+
+807
+00:45:38,960 --> 00:45:43,920
+And so there's a, so that the waves
+that go this way will go down this guide
+
+808
+00:45:43,960 --> 00:45:46,960
+and waves that are coming this
+way will go down that guide.
+
+809
+00:45:47,100 --> 00:45:48,380
+So in a circumstance in
+
+810
+00:45:48,420 --> 00:45:52,980
+which you want to check how much
+reflection there is from some termination
+
+811
+00:45:53,020 --> 00:45:55,537
+and perhaps the reflection is even small.
+
+812
+00:45:55,965 --> 00:45:57,960
+You send the power down here.
+
+813
+00:45:58,100 --> 00:46:00,920
+You listen on this end to find out
+how strong your down signal is.
+
+814
+00:46:00,960 --> 00:46:04,910
+And you listen over here and it measures
+the reflected signal very nicely.
+
+815
+00:46:06,035 --> 00:46:07,920
+That's why they draw these arrows here,
+
+816
+00:46:07,960 --> 00:46:12,129
+which are backwards of the way
+my arrows came out over there.
+
+817
+00:46:13,100 --> 00:46:14,920
+And the holes are the same way.
+
+818
+00:46:14,960 --> 00:46:19,767
+So I obviously got something screwed up.
+
+819
+00:46:23,721 --> 00:46:24,859
+Yeah, I don't know what happened.
+
+820
+00:46:25,529 --> 00:46:27,920
+Well, you have to figure that out.
+
+821
+00:46:27,960 --> 00:46:29,964
+Why these arrows are
+the other way up here.
+
+822
+00:46:31,602 --> 00:46:32,920
+Now I have a few more points.
+
+823
+00:46:32,960 --> 00:46:35,520
+There's a guide connection
+from one guide to
+
+824
+00:46:35,560 --> 00:46:38,920
+another that's unidirectional
+like this one with two holes.
+
+825
+00:46:38,960 --> 00:46:41,920
+But it's just made a little bit
+more elaborate with many holes.
+
+826
+00:46:41,960 --> 00:46:43,920
+The same idea works,
+
+827
+00:46:43,960 --> 00:46:46,890
+only it's a much more
+complete transmission
+
+828
+00:46:46,930 --> 00:46:47,960
+than it would be with two holes.
+
+829
+00:46:48,000 --> 00:46:49,000
+And this is the better one.
+
+830
+00:46:49,040 --> 00:46:50,920
+These guides are smaller than these.
+
+831
+00:46:50,960 --> 00:46:51,960
+These are for 10 centimeter waves.
+
+832
+00:46:52,000 --> 00:46:53,920
+These are for 3 centimeter waves.
+
+833
+00:46:53,960 --> 00:46:57,050
+Over here is something you
+can't see from the distance,
+
+834
+00:46:57,090 --> 00:46:59,960
+but is used for connecting
+two guides together.
+
+835
+00:47:00,100 --> 00:47:02,920
+You say there's nothing to
+connecting two guides together.
+
+836
+00:47:02,960 --> 00:47:06,960
+I just connect them
+like you did over there.
+
+837
+00:47:07,835 --> 00:47:09,960
+Or just put the guide
+against the other guide.
+
+838
+00:47:13,819 --> 00:47:15,930
+Well, the trouble is that
+there are strong currents
+
+839
+00:47:15,970 --> 00:47:18,980
+which are carried in the walls of this
+
+840
+00:47:19,020 --> 00:47:20,920
+in order to cancel the
+magnetic field outside.
+
+841
+00:47:20,960 --> 00:47:24,920
+And if the connection isn't
+very good, there are losses.
+
+842
+00:47:24,960 --> 00:47:26,920
+And if the connection isn't very good,
+
+843
+00:47:26,960 --> 00:47:28,960
+not only are there losses,
+there are partial reflections.
+
+844
+00:47:29,100 --> 00:47:30,920
+And there's all kinds of complications.
+
+845
+00:47:30,960 --> 00:47:32,920
+So you don't want that kind of trouble.
+
+846
+00:47:32,960 --> 00:47:34,920
+So you try to make this better.
+
+847
+00:47:34,960 --> 00:47:35,960
+And here's how you do it.
+
+848
+00:47:37,023 --> 00:47:38,920
+You connect this up here so
+that there's a little cavity.
+
+849
+00:47:38,960 --> 00:47:43,920
+So designed.
+
+850
+00:47:43,960 --> 00:47:46,192
+Let's make it a little bit
+wider so you can see here.
+
+851
+00:47:47,152 --> 00:47:49,930
+Of course, it's a little
+cockeyed in shape,
+
+852
+00:47:49,970 --> 00:47:52,960
+but it would be easier to
+understand if it was straight.
+
+853
+00:47:53,100 --> 00:47:54,730
+And if it's straight, it's made,
+
+854
+00:47:54,770 --> 00:47:57,706
+it's a cavity that's made so
+that this is half a wavelength.
+
+855
+00:47:58,379 --> 00:48:02,245
+Therefore, any oscillation has a node
+here and therefore also a node there.
+
+856
+00:48:03,428 --> 00:48:07,960
+So it makes sure that there's no
+voltage across the ends of this thing.
+
+857
+00:48:08,090 --> 00:48:10,740
+It's a little resonant
+circuit that arranges that
+
+858
+00:48:10,780 --> 00:48:12,920
+when you bring some voltage up to here,
+
+859
+00:48:12,960 --> 00:48:15,920
+instead of having to go
+across, it goes around.
+
+860
+00:48:15,960 --> 00:48:17,920
+That is, it's oscillating anyway.
+
+861
+00:48:17,960 --> 00:48:19,920
+It's got a node here because
+it's got a node there
+
+862
+00:48:19,960 --> 00:48:23,960
+and there's no field across from here
+to here and effectively no reflection.
+
+863
+00:48:24,100 --> 00:48:27,410
+So that this little arrangement
+of a groove around here
+
+864
+00:48:27,450 --> 00:48:30,920
+which is cut just right
+to represent this cavity,
+
+865
+00:48:30,960 --> 00:48:32,603
+which should be on the other side too,
+
+866
+00:48:33,142 --> 00:48:35,809
+which makes a node here and
+makes the connection better.
+
+867
+00:48:37,036 --> 00:48:38,710
+This is an example of an
+
+868
+00:48:39,390 --> 00:48:43,452
+attenuator that's based
+upon that exponential.
+
+869
+00:48:44,995 --> 00:48:47,700
+Now, we have in the first
+actually a coaxial cable
+
+870
+00:48:47,740 --> 00:48:51,371
+which is carrying some power
+and we want to measure how much.
+
+871
+00:48:52,254 --> 00:48:55,060
+So we have a small hole
+here and then a wave guide
+
+872
+00:48:55,100 --> 00:48:57,920
+that is nothing but a hollow
+pipe down from the thing.
+
+873
+00:48:57,960 --> 00:49:00,920
+This is the coaxial connection
+and this is the wave guide down.
+
+874
+00:49:00,960 --> 00:49:03,930
+Inside the wave guide
+is a little wire loop
+
+875
+00:49:03,970 --> 00:49:07,960
+which is connected to some wire down here
+and so on to another coax and comes out.
+
+876
+00:49:08,100 --> 00:49:14,020
+Now, this then measures because of
+the leakage of field through here is
+
+877
+00:49:14,060 --> 00:49:16,920
+a measure of how much junk
+is in the wire, in the coax.
+
+878
+00:49:16,960 --> 00:49:22,980
+But its sensitivity depends upon where
+it is exponentially because of the fact
+
+879
+00:49:23,020 --> 00:49:24,920
+that the propagation in
+this guide is exponential
+
+880
+00:49:24,960 --> 00:49:28,920
+because this guide is too short for
+the frequencies which are being used.
+
+881
+00:49:28,960 --> 00:49:32,310
+And so there's a micrometer
+thread here that you turn
+
+882
+00:49:32,350 --> 00:49:34,960
+that changes the distance from the top
+
+883
+00:49:35,492 --> 00:49:40,948
+and that makes for the attenuation.
+
+884
+00:49:41,976 --> 00:49:46,920
+The last device is a device that lets the
+waves only go one way and not the other.
+
+885
+00:49:46,960 --> 00:49:49,920
+I don't have time to describe
+it fully at the moment.
+
+886
+00:49:49,960 --> 00:49:51,920
+I helped, I did, but I won't.
+
+887
+00:49:51,960 --> 00:49:54,920
+I will leave it for a later moment when
+I'll tell you how that thing works.
+
+888
+00:49:54,960 --> 00:49:59,960
+It's the electromagnetic for wave
+guide analog of one-way glass.
+
+889
+00:50:00,100 --> 00:50:04,028
+Imagine a device that you look through a
+tube one way and you can see through it,
+
+890
+00:50:04,340 --> 00:50:05,786
+turn it the other way, it's black.
+
+891
+00:50:06,251 --> 00:50:09,920
+You design one and we'll tell you
+how this one works afterwards.
+
+892
+00:50:09,960 --> 00:50:11,920
+The reason I don't do that now,
+
+893
+00:50:11,960 --> 00:50:16,426
+there are a couple of points I would
+like to make that are very important.
+
+894
+00:50:17,815 --> 00:50:20,877
+In the first place, we've taken
+a single sine wave across here.
+
+895
+00:50:21,478 --> 00:50:25,970
+But in fact, there is another solution
+in which the field goes up here
+
+896
+00:50:26,010 --> 00:50:28,103
+and down here and has another node in it.
+
+897
+00:50:29,228 --> 00:50:32,920
+Such a thing corresponds to
+using half the amount of A
+
+898
+00:50:32,960 --> 00:50:35,732
+and the critical frequency is much higher.
+
+899
+00:50:36,398 --> 00:50:40,510
+There are other modes for a
+rectangular guide in which the field,
+
+900
+00:50:40,550 --> 00:50:41,920
+say, goes this way.
+
+901
+00:50:41,960 --> 00:50:44,510
+And there are other modes
+and other modes and so on.
+
+902
+00:50:44,993 --> 00:50:47,250
+Now, each of these have a higher critical
+
+903
+00:50:47,290 --> 00:50:49,920
+frequency than the one
+we have been discussing.
+
+904
+00:50:49,960 --> 00:50:53,920
+And therefore, it is possible to
+work this thing at a frequency
+
+905
+00:50:53,960 --> 00:50:57,960
+which is below the critical
+frequency of every other mode,
+
+906
+00:50:58,090 --> 00:50:59,920
+but above the critical
+frequency of the last mode,
+
+907
+00:50:59,960 --> 00:51:02,836
+and that's the way all
+guides are used in practice.
+
+908
+00:51:03,275 --> 00:51:05,300
+So that any disturbance or irregularity
+
+909
+00:51:05,340 --> 00:51:07,920
+that involves the
+production of other modes,
+
+910
+00:51:07,960 --> 00:51:11,950
+these other modes will die off
+and won't carry away energy.
+
+911
+00:51:12,290 --> 00:51:16,130
+If the frequency is raised too high so
+that the other modes are allowed in,
+
+912
+00:51:16,170 --> 00:51:19,510
+so to speak, then of course
+some of them will carry energies
+
+913
+00:51:19,550 --> 00:51:21,760
+and everything and get very complicated.
+
+914
+00:51:22,347 --> 00:51:25,960
+I wanted then to press upon you that.
+
+915
+00:51:26,100 --> 00:51:31,817
+Now, it also turns out that for the
+special case of the rectangular guide,
+
+916
+00:51:32,748 --> 00:51:33,920
+which we've been discussing here,
+
+917
+00:51:33,960 --> 00:51:34,960
+not a circle once on,
+
+918
+00:51:35,000 --> 00:51:39,876
+it's very easy to understand this
+formula from an elementary derivation.
+
+919
+00:51:40,426 --> 00:51:43,920
+I didn't do it that way because I
+wanted to emphasize the exponential,
+
+920
+00:51:43,960 --> 00:51:48,741
+which is the relationship to a sine
+wave when you get beyond critical.
+
+921
+00:51:49,525 --> 00:51:52,960
+But if we can imagine the walls of
+this guide to be perfect mirrors,
+
+922
+00:51:53,100 --> 00:51:54,920
+and to keep things simple,
+
+923
+00:51:54,960 --> 00:51:58,920
+let's extend the vertical direction
+to infinity or disregard it.
+
+924
+00:51:58,960 --> 00:52:00,775
+It doesn't make any difference.
+
+925
+00:52:02,930 --> 00:52:03,960
+Now we can imagine that we have a wave
+
+926
+00:52:04,000 --> 00:52:07,920
+which is represented here by the
+orange lines, the solid lines rather.
+
+927
+00:52:07,960 --> 00:52:11,731
+These are the maxima, the crest,
+and the blue is the trough,
+
+928
+00:52:12,100 --> 00:52:17,666
+which is riding along at some angle
+to this mirror, this metal surface.
+
+929
+00:52:17,963 --> 00:52:21,001
+Then it will become reflected,
+
+930
+00:52:21,814 --> 00:52:26,106
+which is the wave represented by the
+dotted lines with its crests and troughs.
+
+931
+00:52:27,871 --> 00:52:29,853
+So this wave is reflected.
+
+932
+00:52:30,753 --> 00:52:32,140
+But then it meets the bottom
+plate and is reflected up
+
+933
+00:52:32,180 --> 00:52:34,920
+and down and so on and goes
+up and down through the pipe.
+
+934
+00:52:34,960 --> 00:52:37,910
+In order for it to fit in the pipe,
+
+935
+00:52:37,950 --> 00:52:42,874
+however, we have to have
+a condition that, you see,
+
+936
+00:52:43,358 --> 00:52:45,910
+a reflection is occasioned by the fact
+
+937
+00:52:45,950 --> 00:52:48,700
+that one wall of the guide
+is a node, is always zero.
+
+938
+00:52:49,100 --> 00:52:50,310
+The crest of this wave
+
+939
+00:52:50,350 --> 00:52:54,944
+and the trough of the reflected wave
+are always on top of each other.
+
+940
+00:52:55,344 --> 00:52:59,792
+If the same condition must occur at the
+bottom, that we also have a reflection,
+
+941
+00:53:00,052 --> 00:53:03,584
+and so we have to have
+the crest of one wave
+
+942
+00:53:04,126 --> 00:53:06,960
+and the trough of the other
+meet here at the bottom also.
+
+943
+00:53:07,639 --> 00:53:10,948
+Well, you have to do a little geometry
+to see how that thing fits together.
+
+944
+00:53:11,947 --> 00:53:13,930
+And you'll find out, for instance,
+
+945
+00:53:13,970 --> 00:53:18,538
+that this distance is the wavelength
+in the vacuum for such a wave,
+
+946
+00:53:19,170 --> 00:53:20,170
+but it's easy to see
+
+947
+00:53:20,210 --> 00:53:24,550
+that the wavelength in the guide between
+one maximum and another is longer.
+
+948
+00:53:25,045 --> 00:53:28,805
+And that's what the formula says
+that I got somewhere here, that one.
+
+949
+00:53:29,670 --> 00:53:30,670
+And you can, in fact,
+
+950
+00:53:30,710 --> 00:53:34,929
+work out the geometry of the
+thing by drawing such a picture.
+
+951
+00:53:35,225 --> 00:53:37,930
+I would advise you trying to
+do it rather than looking at it
+
+952
+00:53:37,970 --> 00:53:41,816
+because it's really quite confusing
+to look at such a drawing,
+
+953
+00:53:42,117 --> 00:53:45,926
+but it's much easier to figure
+out how it works as you go along.
+
+954
+00:53:47,060 --> 00:53:49,920
+In the remaining two minutes
+is certainly not enough.
+
+955
+00:53:49,960 --> 00:53:52,090
+I'd like to say what's in the black box
+
+956
+00:53:52,130 --> 00:53:54,920
+because otherwise the
+whole thing is mystic.
+
+957
+00:53:54,960 --> 00:53:58,636
+What's in the black box is
+called a Kleistrad oscillator
+
+958
+00:53:58,960 --> 00:54:00,464
+and works in the following way.
+
+959
+00:54:01,520 --> 00:54:06,980
+The particular arrangement of the
+resonators may not be precisely this way,
+
+960
+00:54:07,020 --> 00:54:08,020
+but this is the idea.
+
+961
+00:54:08,060 --> 00:54:12,817
+There's a cavity resonator with
+a pair of grids across here,
+
+962
+00:54:14,259 --> 00:54:17,920
+which produces an oscillating field here,
+
+963
+00:54:17,960 --> 00:54:21,670
+and which you can tap
+in with a loop to drive.
+
+964
+00:54:22,170 --> 00:54:23,920
+Then there's another one over here.
+
+965
+00:54:23,960 --> 00:54:29,920
+The geometry of that is different than
+this, but the idea is exactly the same.
+
+966
+00:54:29,960 --> 00:54:33,887
+And here you can have another loop
+by which you can take power out.
+
+967
+00:54:34,164 --> 00:54:39,886
+Now then, there's a beam of
+electrons of high voltage,
+
+968
+00:54:40,271 --> 00:54:42,920
+which are generated by a filament
+and so on, that go through here.
+
+969
+00:54:42,960 --> 00:54:45,930
+There's a high voltage difference
+between the filament and these things,
+
+970
+00:54:45,970 --> 00:54:47,607
+which goes through here.
+
+971
+00:54:48,100 --> 00:54:50,630
+So that the electrons will go at a
+
+972
+00:54:50,670 --> 00:54:54,413
+uniform velocity until I
+turn a voltage on here.
+
+973
+00:54:55,225 --> 00:54:56,630
+Then as they go through here,
+
+974
+00:54:56,670 --> 00:54:59,920
+there's a field on them, sometimes
+this way, sometimes that way.
+
+975
+00:54:59,960 --> 00:55:01,757
+So the electrons which come
+out of here have a speed
+
+976
+00:55:02,692 --> 00:55:04,920
+which is sometimes a
+little more than usual
+
+977
+00:55:04,960 --> 00:55:06,715
+and sometimes a little less than usual.
+
+978
+00:55:07,474 --> 00:55:09,844
+From here to here, there's
+no field on the electrons.
+
+979
+00:55:11,673 --> 00:55:12,870
+Let's suppose that an
+electron went through
+
+980
+00:55:12,910 --> 00:55:14,920
+that had a speed a little
+bit less than usual.
+
+981
+00:55:14,960 --> 00:55:17,370
+A little bit later, there comes
+an electron through and by
+
+982
+00:55:17,410 --> 00:55:21,920
+that time the field is oscillated and it
+has a speed a little bit more than usual.
+
+983
+00:55:21,960 --> 00:55:24,631
+So the one behind is going to
+catch up with the one in front.
+
+984
+00:55:25,358 --> 00:55:27,539
+So if I make the length
+of this tube right,
+
+985
+00:55:27,986 --> 00:55:31,920
+what I get down here are
+little blobs of bunches,
+
+986
+00:55:31,960 --> 00:55:34,960
+so-called, of electrons
+with spaces in between.
+
+987
+00:55:35,100 --> 00:55:37,920
+So this is a series of charges.
+
+988
+00:55:37,960 --> 00:55:40,920
+And so these charges
+run through this cavity.
+
+989
+00:55:40,960 --> 00:55:43,710
+It's just a series of strong
+electrical field impulses
+
+990
+00:55:43,750 --> 00:55:46,920
+which drives this cavity very powerfully
+and is a tremendous amplification.
+
+991
+00:55:46,960 --> 00:55:51,920
+It takes only a little voltage to get the
+bunches and the bunches make a big output.
+
+992
+00:55:51,960 --> 00:55:54,920
+So here's an input and an
+output and that's an amplifier.
+
+993
+00:55:54,960 --> 00:55:58,901
+By connecting a little bit of
+the output back into the input,
+
+994
+00:55:58,960 --> 00:55:59,960
+of course it oscillates.
+
+995
+00:56:00,000 --> 00:56:03,894
+It generates its own AC at the
+frequency of these cavities.
+
+996
+00:56:04,565 --> 00:56:05,820
+The only difference between that
+
+997
+00:56:05,860 --> 00:56:09,980
+and the particular thing I have
+here is that that's tunable
+
+998
+00:56:10,020 --> 00:56:11,590
+and these cavities don't look very tunable
+
+999
+00:56:11,630 --> 00:56:13,920
+because the frequency is the
+frequency of the cavities.
+
+1000
+00:56:13,960 --> 00:56:18,870
+But what they are instead
+are really coaxial lines.
+
+1001
+00:56:20,120 --> 00:56:23,920
+The cavities are essentially coaxial lines
+with a plunger that can change the length
+
+1002
+00:56:23,960 --> 00:56:28,920
+and in the coaxial lines there's a
+sine wave which makes a resonance.
+
+1003
+00:56:28,960 --> 00:56:29,960
+So that's the only difference.
+
+1004
+00:56:30,000 --> 00:56:32,000
+Thank you very much. Thank you very much.
+
+1005
+00:56:32,040 --> 00:56:33,040
+Thank you very much.
+
+1006
+00:56:33,080 --> 00:56:34,080
+Thank you very much.
+
+1007
+00:56:53,960 --> 00:56:54,960
+It's expensive.
+
+1008
+00:56:55,000 --> 00:56:56,960
+Yeah it is. Two thousand dollars.
+
+1009
+00:56:57,000 --> 00:56:59,500
+It has
+
+1010
+00:56:59,540 --> 00:57:05,680
+twenty nine,
+
+1011
+00:57:05,720 --> 00:57:08,780
+twenty
+
+1012
+00:57:08,820 --> 00:57:12,920
+eight.
+
+1013
+00:57:12,960 --> 00:57:13,960
+Twenty eight.
+
+1014
+00:57:14,000 --> 00:57:15,000
+That's where it changes.
+
+1015
+00:57:15,040 --> 00:57:19,920
+It's really quite sharp.
+
+1016
+00:57:19,960 --> 00:57:24,960
+You see that pointed thing in there?
+
+1017
+00:57:25,100 --> 00:57:27,920
+Exactly what does that do with this stuff?
+
+1018
+00:57:27,960 --> 00:57:28,960
+It has,
+
+1019
+00:57:29,000 --> 00:57:34,920
+it's plastic which is coated
+with carbon, carbonized stuff.
+
+1020
+00:57:34,960 --> 00:57:36,960
+So it's like a resistance.
+
+1021
+00:57:37,100 --> 00:57:38,630
+And as the wave comes down,
+
+1022
+00:57:38,670 --> 00:57:42,920
+the electric field drives up and down
+in here and it absorbs the energy.
+
+1023
+00:57:42,960 --> 00:57:43,960
+It just absorbs.
+
+1024
+00:57:44,000 --> 00:57:45,920
+It's like a resistor.
+
+1025
+00:57:45,960 --> 00:57:48,920
+Only it's geometrically different.
+
+1026
+00:57:48,960 --> 00:57:52,880
+Imagine
+
+1027
+00:57:52,920 --> 00:57:57,400
+that they
+
+1028
+00:57:57,440 --> 00:57:59,660
+were
+
+1029
+00:57:59,700 --> 00:58:05,960
+opposite.
+
+1030
+00:58:07,100 --> 00:58:11,920
+Then the one coming this way, the
+other coming that way, they cancel.
+
+1031
+00:58:11,960 --> 00:58:13,920
+So this is the sum.
+
+1032
+00:58:13,960 --> 00:58:16,920
+If they were opposite, they'd get nothing.
+
+1033
+00:58:16,960 --> 00:58:22,150
+But if you look at this way
+and you have it this way,
+
+1034
+00:58:22,190 --> 00:58:25,920
+then they kind of close
+down and go down the guides.
+
+1035
+00:58:25,960 --> 00:58:26,960
+That's right.
+
+1036
+00:58:27,000 --> 00:58:28,000
+That's the same.
+
+1037
+00:58:28,040 --> 00:58:31,920
+Yeah, I made something wrong.
+
+1038
+00:58:31,960 --> 00:58:32,960
+Now let's see.
+
+1039
+00:58:33,000 --> 00:58:34,000
+There's two holes.
+
+1040
+00:58:34,040 --> 00:58:38,920
+Somebody's looking at that thing.
+
+1041
+00:58:38,960 --> 00:58:39,960
+Let me see.
+
+1042
+00:58:40,000 --> 00:58:43,920
+There's the upper one.
+
+1043
+00:58:43,960 --> 00:58:48,920
+Now let me see.
+
+1044
+00:58:48,960 --> 00:58:50,920
+Where are the holes?
+
+1045
+00:58:50,960 --> 00:58:52,920
+Upper hole here, right?
+
+1046
+00:58:52,960 --> 00:58:53,960
+Lower hole here.
+
+1047
+00:58:54,000 --> 00:58:55,960
+Lower hole here. All right.
+
+1048
+00:58:56,000 --> 00:58:57,920
+Now we're going this way.
+
+1049
+00:58:57,960 --> 00:59:01,920
+So this is early and this is late.
+
+1050
+00:59:01,960 --> 00:59:02,960
+Right?
+
+1051
+00:59:03,000 --> 00:59:04,920
+In the phase.
+
+1052
+00:59:04,960 --> 00:59:05,960
+Yeah.
+
+1053
+00:59:06,000 --> 00:59:09,920
+Well then if you look in this direction,
+
+1054
+00:59:09,960 --> 00:59:14,960
+this being early and this being late,
+these will interfere constructively.
+
+1055
+00:59:15,000 --> 00:59:16,000
+Therefore, it goes this way.
+
+1056
+00:59:16,040 --> 00:59:20,920
+Now you look again at the
+current and it's the other way.
+
+1057
+00:59:20,960 --> 00:59:21,960
+Yeah.
+
+1058
+00:59:29,960 --> 00:59:30,960
+I'm beaten.
+
+1059
+00:59:31,000 --> 00:59:32,920
+I get the wrong way about.
+
+1060
+00:59:32,960 --> 00:59:33,960
+What do you mean?
+
+1061
+00:59:34,000 --> 00:59:35,000
+The arrows go both ways.
+
+1062
+00:59:35,040 --> 00:59:36,920
+I know. No, no.
+
+1063
+00:59:36,960 --> 00:59:37,960
+They don't go this way.
+
+1064
+00:59:38,000 --> 00:59:39,000
+Of course they go both ways.
+
+1065
+00:59:39,040 --> 00:59:41,920
+There's the other way
+for the other one, but.
+
+1066
+00:59:41,960 --> 00:59:42,960
+What happened?
+
+1067
+00:59:43,000 --> 00:59:44,920
+I have drawn the picture, right? I have.
+
+1068
+00:59:44,960 --> 00:59:45,960
+You have a picture.
+
+1069
+00:59:46,000 --> 00:59:47,920
+No, make sure you get. This one is on top.
+
+1070
+00:59:47,960 --> 00:59:48,960
+Yeah, this one's on top.
+
+1071
+00:59:49,000 --> 00:59:50,960
+No, and this is a hole and
+that's a hole. And that's a hole.
+
+1072
+00:59:51,000 --> 00:59:52,000
+All right.
+
+1073
+00:59:52,040 --> 00:59:53,920
+And there which is on top? Oh.
+
+1074
+00:59:53,960 --> 00:59:54,960
+Yes.
+
+1075
+00:59:55,000 --> 00:59:56,960
+And so this is sort of a
+mirror like this. Perfect.
+
+1076
+00:59:57,000 --> 00:59:58,920
+There's an explanation which
+you can't get the error.
+
+1077
+00:59:58,960 --> 01:00:03,480
+These are like two
+
+1078
+01:00:03,520 --> 01:00:08,030
+points of a mirror
+
+1079
+01:00:08,070 --> 01:00:14,110
+because it's equal fade
+
+1080
+01:00:14,150 --> 01:00:16,920
+and that's the way it is.
+
+1081
+01:00:16,960 --> 01:00:17,960
+That's right.
+
+1082
+01:00:18,000 --> 01:00:19,000
+Yeah, you just get the distance.
+
+1083
+01:00:19,100 --> 01:00:21,920
+Yeah, the distance is the
+same, just like for a mirror.
+
+1084
+01:00:21,960 --> 01:00:24,920
+The interference is when the sum
+of the two distance is the same.
+
+1085
+01:00:24,960 --> 01:00:26,920
+God damn it, it got to go this way.
+
+1086
+01:00:26,960 --> 01:00:31,230
+So in spite of the arrows, you know
+what you're probably supposed to do,
+
+1087
+01:00:31,270 --> 01:00:36,920
+you see, is to hold it this way
+and look at the arrows through.
+
+1088
+01:00:36,960 --> 01:00:40,920
+No, maybe the arrows don't
+mean the way power goes.
+
+1089
+01:00:40,960 --> 01:00:42,920
+Maybe the arrows mean
+the way power doesn't go.
+
+1090
+01:00:42,960 --> 01:00:45,920
+It might be that the arrows are
+the way that power doesn't go.
+
+1091
+01:00:45,960 --> 01:00:46,960
+Okay.
+
+1092
+01:00:47,000 --> 01:00:48,960
+I'm sorry, gentlemen. I don't
+understand that device at the moment.
+
+1093
+01:00:49,000 --> 01:00:52,920
+I am predicting that it works
+the opposite way around.
+
+1094
+01:00:52,960 --> 01:00:58,920
+I left that out because I had
+too many, too much things.
+
+1095
+01:00:58,960 --> 01:00:59,960
+Can you hook it up to that and test it?
+
+1096
+01:01:00,000 --> 01:01:01,000
+Have you seen this?
+
+1097
+01:01:01,070 --> 01:01:02,920
+No, because it's a three, yes, I did.
+
+1098
+01:01:02,960 --> 01:01:05,920
+It's a three centimeters
+and it's a 10 centimeters.
+
+1099
+01:01:05,960 --> 01:01:06,960
+Could I look at that?
+
+1100
+01:01:07,000 --> 01:01:08,920
+Sure. Hmm?
+
+1101
+01:01:08,960 --> 01:01:09,960
+Same length as...
+
+1102
+01:01:10,000 --> 01:01:11,960
+No, but it's such a small guy.
+It's for three centimeters.
+
+1103
+01:01:12,000 --> 01:01:13,000
+Talking about that.
+
+1104
+01:01:13,040 --> 01:01:14,920
+Oh, yes, we can connect it.
+
+1105
+01:01:14,960 --> 01:01:17,920
+Hey, Kay, why don't we connect
+it and see what happens?
+
+1106
+01:01:17,960 --> 01:01:21,960
+Oh, by the time we get finished, we have
+to take the detector and move it to the...
+
+1107
+01:01:22,090 --> 01:01:23,920
+But you told me you get
+flixens coming out of here.
+
+1108
+01:01:23,960 --> 01:01:24,960
+You got to put the solider on here.
+
+1109
+01:01:25,000 --> 01:01:26,920
+Yeah, we have to put
+the other one on here.
+
+1110
+01:01:26,960 --> 01:01:27,960
+Yeah.
+
+1111
+01:01:28,000 --> 01:01:29,920
+But anyhow.
+
+1112
+01:01:29,960 --> 01:01:30,960
+But that's incredible.
+
+1113
+01:01:31,000 --> 01:01:32,920
+Comes up there.
+
+1114
+01:01:32,960 --> 01:01:33,960
+Got it wrong.
+
+1115
+01:01:34,000 --> 01:01:35,000
+All right.
+
+1116
+01:01:35,040 --> 01:01:36,920
+You're in electrical and
+you're in electronics.
+
+1117
+01:01:36,960 --> 01:01:37,960
+You ought to be able to figure it out.
+
+1118
+01:01:38,000 --> 01:01:40,920
+Which mode is this
+supposed to be operating?
+
+1119
+01:01:40,960 --> 01:01:42,960
+Looking for me or the boss?
+
+1120
+01:01:43,000 --> 01:01:44,000
+No, no, no.
+
+1121
+01:01:44,040 --> 01:01:45,920
+Because the field could
+be reversed across 180...
+
+1122
+01:01:45,960 --> 01:01:46,960
+You could get another
+180 degrees out of this.
+
+1123
+01:01:47,000 --> 01:01:48,920
+If you're not careful.
+
+1124
+01:01:48,960 --> 01:01:50,920
+Yeah, only if you're not careful.
+
+1125
+01:01:50,960 --> 01:01:52,920
+If you're careful, you
+get the wrong answer.
+
+1126
+01:01:52,960 --> 01:01:55,920
+Wait, is it magnetic or
+electric coupling into the hole?
+
+1127
+01:01:55,960 --> 01:01:56,960
+Does it make any difference?
+
+1128
+01:01:57,000 --> 01:01:58,000
+Sure.
+
+1129
+01:01:58,040 --> 01:02:00,920
+Whatever happens in one hole is the same
+as at the other hole, provided it isn't...
+
+1130
+01:02:00,960 --> 01:02:02,920
+No, because it's on the other
+side and the magnetic...
+
+1131
+01:02:02,960 --> 01:02:03,960
+Ahhhh.
+
+1132
+01:02:04,000 --> 01:02:05,920
+It's high on the other side.
+
+1133
+01:02:05,960 --> 01:02:06,960
+Yeah, but it's...
+
+1134
+01:02:07,000 --> 01:02:08,960
+Ahhhh. Ohhhh.
+
+1135
+01:02:09,000 --> 01:02:10,000
+No.
+
+1136
+01:02:10,040 --> 01:02:11,920
+No, but it may convert magnet or electric.
+
+1137
+01:02:11,960 --> 01:02:12,960
+Oh, that's right.
+
+1138
+01:02:13,000 --> 01:02:14,920
+Oh, then you're clever
+if you do that. Yeah.
+
+1139
+01:02:14,960 --> 01:02:15,960
+Alright.
+
+1140
+01:02:16,000 --> 01:02:17,050
+Magnetically, you can write
+a meter through the hole,
+
+1141
+01:02:17,090 --> 01:02:19,920
+there is electric fuel in the other side.
+
+1142
+01:02:19,960 --> 01:02:20,960
+Excuse me.
+
+1143
+01:02:21,000 --> 01:02:25,920
+Most of that stuff you can
+remember without writing it down.
+
+1144
+01:02:25,960 --> 01:02:28,920
+I can't usually think of any.
+
+1145
+01:02:28,960 --> 01:02:30,920
+I mean like this sentence.
+
+1146
+01:02:30,960 --> 01:02:31,960
+Yeah.
+
+1147
+01:02:32,000 --> 01:02:34,920
+Yeah, I mean it's a waste
+of time to write it.
+
+1148
+01:02:34,960 --> 01:02:35,960
+No, I'm...
+
+1149
+01:02:36,000 --> 01:02:37,960
+The reason you wrote it... I know.
+
+1150
+01:02:38,000 --> 01:02:39,960
+When I first wrote it, I
+didn't have all this stuff.
+
+1151
+01:02:40,010 --> 01:02:41,920
+I decided not to put that in the summary.
+
+1152
+01:02:41,960 --> 01:02:42,960
+And so I had nothing to say.
+
+1153
+01:02:43,000 --> 01:02:44,000
+So I wrote all that.
+
+1154
+01:02:44,040 --> 01:02:46,960
+Then I realized what I
+was just something to say.
+
+1155
+01:02:47,000 --> 01:02:48,000
+"It's not just plastic.
+
+1156
+01:02:48,040 --> 01:02:53,960
+It has a carbon layer on it that
+is like a carbon resistance.
+
+1157
+01:02:54,100 --> 01:02:59,920
+and the electric fuel drives through
+there and it makes resistance.
+
+1158
+01:02:59,960 --> 01:03:03,020
+It makes carbon." "5-4-T-5-4."
+it gets carbonized.
+
+1159
+01:03:03,060 --> 01:03:07,180
+It has a carbon layer on it that
+is like a carbon resistance.
+
+1160
+01:03:07,220 --> 01:03:12,120
+And the electric field,
+guys, it makes resistance.
+
+1161
+01:03:12,160 --> 01:03:13,520
+It makes carbon.
+

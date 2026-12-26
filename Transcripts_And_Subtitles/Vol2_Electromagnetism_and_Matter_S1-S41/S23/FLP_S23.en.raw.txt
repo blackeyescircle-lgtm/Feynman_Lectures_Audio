@@ -1,0 +1,1035 @@
+ Lecture S23, January 14, 1963.
+ All set?
+ Lecture S23, January 14, 1963, Cavity Resonators.
+ Lecture S23, January 14, 1963, Cavity Resonators.
+ Lecture S23, January 14, 1963, Cavity Resonators.
+ Lecture S23, January 14, 1963, Cavity Resonators.
+ Alternating current circuits in the approximation that we had ideal lumped elements.
+ The main point of today's lecture is to discuss the question of the ideal lumped elements
+ and how it could be that with the real physical elements that are built,
+ it's possible to make a circuit work.
+ If we have a relatively low frequency, we'll see the ideal lumped elements can be still carried along.
+ But as the frequency goes higher and higher, the idealization gets worse and worse.
+ And that's the main subject of today's lecture.
+ So to begin with, we'll discuss an inductance, which is a coil.
+ So, which has a pair of terminals, and we've already noticed that the voltage across it is equal to I omega L.
+ The impedance is I omega L, or the voltage is L di dt.
+ On the other hand, we assume that the wires had no resistance, but the wires do have a resistance.
+ So that there is inductance in this coil, but also resistance.
+ Now, effectively, you may imitate the true physical coil by an inductance in series with the resistance.
+ You say, yeah, but why not?
+ It's better, isn't it?
+ That it's part of the inductance, then a little bit of resistance, then part of the inductance, then a little bit of the resistance.
+ Because in the actual wire, as we go down along the wire, the resistance develops, so to speak.
+ You get more and more resistance.
+ You use more and more wires as you go down the turns.
+ But at the same time, you get more and more inductance.
+ In other words, the resistance and the inductance are physically in space in the same place.
+ Nevertheless, as you know from the laws of impedance, if you add an inductance and a resistance and inductance and a resistance and so on in series,
+ you merely have an equivalence that the total impedance, which would be the sum of all the little inductances and all the little resistances,
+ is the same as one great inductance plus one great resistance.
+ And electrically speaking, that's the same as this, an ideal inductance in series with an ideal resistance.
+ In other words, in spite of the fact that the resistance and the inductance are mixed up in space,
+ because even if I tried to split them up and made a more complicated circuit,
+ which is a better approximation to the thing, electrically this is the same as that.
+ So that's the reason why we can keep on working with ideal elements.
+ If we have a physical inductance, which is not ideal,
+ we imitate it not by two ideal elements in series, say a resistance and an inductance.
+ As we go up in frequency, some things begin to happen.
+ We have also to worry about a capacitance.
+ Because there is charge developed on these wires, there's a voltage difference from here to here,
+ there's charges developed on the wires, there's a field difference.
+ And these two wires are near each other, so it's something like a little condenser across here,
+ between every pair of turns, approximately.
+ And so we can improve the circuit by imagining a condenser somewhere, roughly.
+ The problem of how the capacity is distributed among the inductance is somewhat more complicated as the frequency goes up.
+ But let's suppose that we stay at a pretty low frequency,
+ then we can imitate all the capacity between the windings by one capacitance across here,
+ or perhaps across there.
+ The more accurate you wish to represent the actual impedance of a physical inductance,
+ the more ideal elements you'll have to put together in an artificial model of it.
+ But by taking a physical object, you can imitate it by ideal objects to some approximation,
+ and then we can go on from there to analyze the entire circuit.
+ You see, we already noticed that any system of ideal elements connected together in any manner whatsoever,
+ including a bunch of sources of EMF generators, ideal generators, and so on,
+ would, as far as one particular pair of terminals is concerned, have this property.
+ That if you put a voltage here and had a current here,
+ you could solve the whole sequence of what goes on in here by writing large numbers of equations down.
+ Now, all of the equations are linear and there's many variables.
+ There's not only the current here, but we have to guess at how much current is in this particular leg and so on.
+ We have a whole series of linear equations, but we can eliminate the variables one by one,
+ use one linear equation to get rid of one variable and substitute in the other one and so on.
+ And when you get all the way finished with the whole business, you're going to get a relationship between V and I.
+ But it has to be a linear relationship on the character of the equation.
+ And so you see that in any circuit whatever, this is the only linear relationship between V and I,
+ a constant plus a straight line relationship.
+ Of course, these are all impedance things.
+ They all depend on frequency.
+ So that any box of gunk at seen only from the outside terminals is equivalent to a generator
+ and an impedance in series.
+ That is, we have a generator E and an impedance, no, Z of omega,
+ which is some complicated function of omega that depends upon what's in the box.
+ So that any system at all is equivalent to some Z of omega.
+ And if you don't know what's in the box, you could, of course, measure the impedance Z of omega.
+ So you see, ideally, from this point of view, this inductance, if it could be put in a box,
+ and all we need to think about are the voltages and current at the terminals,
+ will necessarily be equivalent, since there's no source of EMF in this case, to some--
+ I got a sign wrong somewhere--
+ to some impedance Z, which for low frequencies may go as a resistance plus I omega L,
+ the resistance inductance we expect.
+ As we get the higher frequencies, this begins to fail because of the effects of the cross capacitance and so on.
+ But it's only an approximation to the true Z of omega.
+ And when we build an object which we want to be an inductance, we try to make the Z omega in the range of frequencies that we want to operate at nearly equal to I omega L as possible.
+ Also, there's another point.
+ In drawing such a circuit as this, we disregarded something, and that's important in circuit theory.
+ And that is a thing like the mutual inductance between two inductances.
+ Suppose that I built a coil like this with no cant and have another coil somewhere else in the circuit.
+ Then inadvertently, or maybe inadvertently depending on how I was trying to do, I have a mutual inductance between the two coils so that when there's a current in one part of the circuit, there's a voltage generated in the other part of the circuit.
+ What do I do with that?
+ That's easy to take into account in all our equations.
+ We have these generators.
+ So if there's an EMF being generated in some circuit from some other circuit, we imagine that there's a generator with some voltage on one of the legs.
+ But there's a control equation.
+ That is, there's an equation which says that that voltage that's generated is equal to the mutual inductance times the current in the other circuit dot times I omega.
+ It's the d/dt.
+ So we have a rule that connects the voltage that's generated with the current somewhere else in the circuit.
+ And as long as that equation is linear, this result is still true.
+ So even if parts of the circuits are mutually inductive, it's still the same thing.
+ In addition to mutual inductance, there's mutual capacitance.
+ Let me illustrate how that works.
+ Suppose that you have a pair of plates that represent the condenser.
+ That's open a little like this.
+ For instance, that may be the grid, the filament and plate in a radio tube.
+ And then there are some other plates, which I'll draw over here, maybe inside or somewhere nearby, that belong to another circuit, say two grids.
+ Now, if you put a positive voltage on here and a negative one here trying to build up electric field, the electric field in here will induce charges or minus and plus here.
+ And thus produce a voltage across the other capacitance.
+ So just like there's mutual inductance, there's mutual capacitance.
+ Incidentally, mutual capacitance is easy to imitate electrically.
+ You can imitate this whole system by an equivalent circuit with a condenser, ideal condenser between the four, every which way between the four lines.
+ But at any rate, you have the similar kind of problem.
+ You can either imitate it with a set of condensers, ideal individual condensers, this mutual capacitance, or you can make some kind of a theory of generated voltages the same way as over here.
+ In addition to, most circuits have radio tubes and transistors.
+ And what do they do?
+ Well, if not operated in a certain condition, they are no longer have a linear relationship.
+ In general, they do not have a linear relationship between the currents and voltages on the various plates of a radio tube or on the various terminals of a transistor.
+ On the other hand, under certain circumstances, in fact, under the circumstances in which they are used the most, but not necessarily, but in a large number of circumstances,
+ they can be used in conditions in which the voltages that are generated are controlled.
+ Say the voltage, the currents for the plate to the plate are controlled by a grid voltage in a radio tube, for example.
+ And we may be working under a circumstance in which this control is a linear relationship.
+ In that case, we would have other generators which represent the output generators of the radio tube or the transistor,
+ and other control equations which connect, let's say, the plate voltage on the radio tube with the current,
+ or rather the other way around, usually the plate current with the grid voltage of the radio tube, and so on.
+ So that there will be another set of linear equations, and no matter what we put in, provided everything is interconnected linearly,
+ the net result of the whole thing is every black box with two terminals is equivalent to some impedance and some voltage.
+ The remarkable thing about the radio tube and transistor circuits that's different than circuits that are made in any other without such devices,
+ is that the real part of Z, the dissipation part, the resistive part, can be made negative.
+ Remember that the real part of Z represents the loss of energy.
+ But if we have things like radio tubes and transistors which are supplied with energy, plate voltages and so on to keep them running,
+ well there can be in the circuit where you get rid of all the equations, a net tendency to put power out.
+ And so it's possible to design a circuit with negative resistance.
+ Such a circuit has this property, that if you're connected to a load with positive losses, positive resistance,
+ exactly equal to its negative resistance, then there'll be no losses at all.
+ And then the oscillation starter will maintain itself.
+ So a circuit with negative resistance becomes an oscillator, generates electromagnetic oscillations.
+ However, the, oh, in practice, some attempt is made to idealize the elements.
+ For example, if you have a coil which you're using for an inductance somewhere in the circuit,
+ and you have another coil somewhere else, and you want not to have a mutual inductance in the two,
+ you put a can around the coil.
+ So that if it's working at high frequencies, the magnetic fields that are trying to penetrate the can
+ will just make any currents which will stop them from going through.
+ And the systems will become isolated.
+ Or various condensers and so on can be isolated from other ones by putting cans around.
+ And that's the reason for all those boxes and cans in a radio set that every, the tubes are separated from the others
+ so that they don't have mutual capacitances and so on that you're not interested in.
+ So that's generally the way medium frequency or circuits are built.
+ But now I would like to discuss a situation in which we go to much higher frequency.
+ And we'd like to discuss the question of what happens to one of these elements as we go to higher and higher frequency.
+ For example, the inductance with which I began has these capacitances across here.
+ Now notice something important that I should have mentioned long ago.
+ That the impedance of an inductance goes proportional to the frequency.
+ And that means that at very low frequencies an inductance is a short circuit, naturally.
+ In fact, you might wonder how any voltage whatever could be generated by a heavy coil of wire.
+ Solid turns because it's a short circuit.
+ You can see the copper connected one end to the other.
+ That's thinking DC.
+ Of course, to change the voltage requires, to change the current requires the voltage.
+ So it works only when there's a finite frequency.
+ In addition to that, a condenser, which has an impedance one over C, IC omega, is at low frequencies, an open circuit.
+ It's a no connection between one wire and the other.
+ Well, how does it conduct at a higher frequency?
+ Conduct this way.
+ You push positive charge on, it pulls positive negative charge.
+ You dump the positive charge off and put negative on, it pulls positive charge.
+ So as you change this charge on the one hand, plus, minus, plus, minus, it yanks and delivers positive and negative charge down the other wire, just as if it were connected.
+ But at zero frequency, it just charges up and stays there, no current flow.
+ So at zero frequency, the impedance is infinite, open circuit.
+ And at high frequencies, the condenser becomes a short circuit, practically.
+ If you get higher and higher frequencies, the condenser becomes a short circuit, and the impedance becomes almost an open circuit.
+ It's the exact opposite of what happens at low frequencies.
+ I mean, the inductance becomes an open circuit.
+ Now let's look again at the inductance.
+ We have little capacitances across the inductance here, between the turns.
+ At very high frequency, this represents a kind of a short circuit between the turns, because the impedance of a capacitance is relatively low at high frequencies.
+ Further, in order to go around the turn, that produces inductance.
+ And the impedance of that is going up.
+ So as you increase the frequency, instead of the current bothering to go all the way around the turns, it just sort of just enters here and jumps across the various turns and doesn't bother to go around the wires, which you have carefully built to make it chase itself around and around.
+ It doesn't bother.
+ It just charges up the first wire and pulls some charge onto the second and runs across the top or something, and comes out the other end.
+ And although you have carefully designed this coil by turning wires on a lathe and making it very carefully, the electricity at high frequencies doesn't pay any attention to it at all.
+ It just goes some completely other way.
+ If the subject had been one of popular interest, this would have been called the high frequency barrier or something, the transonic barrier.
+ And the same kind of thing happens in all fields.
+ In aerodynamics, when you get things moving faster than the speed of sound, those objects which you designed, assuming that the speed is less than the speed of sound, don't work.
+ It doesn't mean there's a great barrier there.
+ It just means it has to be redesigned in other principles.
+ So this inductance, which we designed as a coil, isn't going to work as a good inductance, but work as some other kind of a thing at very high frequencies.
+ We can no longer trust these instruments, and we have to redesign everything.
+ Now in order to investigate that, I'm going to discuss in detail the behavior of a condenser, an ideal condenser, I mean a geometrically ideal condenser, as the frequency gets larger and larger.
+ And so we'll see the slow transition.
+ So I could do it with an, I ought to do it with an inductance because that's what I've been talking about.
+ But the geometry of a coil is so much more complicated than a pair of plates that I don't want to do that.
+ So I consider the following gadget, which consists of two circular plates, whose outer radius say is A or something.
+ And connected by a pair of wires separated by a certain height and so on.
+ It looks like that.
+ You've seen it before.
+ It's a condenser.
+ A DC.
+ We have positive charge here and negative charge here.
+ An electric field which goes constant all the way along, all up here and down.
+ Now let's suppose instead of DC, we put AC on, of low frequency.
+ We'll find out later what's low and what's hot.
+ But we'll say of low frequency.
+ That is, we connect this to a generator, say 60 cycles.
+ So it dumps the positive charge off and it puts the negative charge on.
+ And while that happens, the electric field disappears as a charge.
+ Then when the negative charge comes on, the electric field stands the other way.
+ And it sloshes back and forth slowly.
+ Okay?
+ In each position, the electric field is uniform except for end effects which we're going to disregard.
+ If the electric field will be equal to some constant, let's call it E0.
+ Let's say E0 is the electric field in the dead center here for a minute.
+ And it varies as E0, E to the i, omega t, real part of and so on.
+ If the frequency is low enough, that's the way we would expect.
+ We expect the electric field to be constant over the entire object but to oscillate up and down.
+ Now is that all that can happen as the frequency goes up?
+ No way, no.
+ Because as the electric field is going up and down, there's a flux of electric field through any ring.
+ And the flux of electric field, as you know, a rate of change of electric field acts in a manner similar to a way a current acts in producing a magnetic field.
+ There's a theorem in the laws of Maxwell's term in the equations which says that when there's a varying electric field, as there is here, there's got to be a line integral of the magnetic field.
+ The integral of a magnetic field around the closed ring, a circle, integral multiplied by c square, is equal to the rate of change with time of the integral of the electric flux over the area in here, where there are no currents.
+ So how much magnetic field is there?
+ That's not very hard.
+ Suppose that we go out to a radius r.
+ We suppose that the magnetic field looking down on this condenser, that the magnetic field goes around in a circle.
+ Well then 2 pi r times the magnetic field, times c square for the units, is the line integral of the magnetic field around.
+ And the flux of the electric field is simply the electric field multiplied by pi r square, the area of the circle.
+ Because everywhere inside it's constant, the field.
+ And the result is that.
+ But uh oh, I have to differentiate with respect to time.
+ I need the rate of change of the electric field.
+ So the derivative with respect to time produces i omega.
+ That's nice for frequencies alike.
+ You can differentiate e to the i omega t with respect to time.
+ So lo, I have a formula for the magnetic field.
+ That the magnetic field is equal to i omega r over 2 c square times the electric field in magnitude times e to the i omega t.
+ In other words, the magnetic field that I've drawn here oscillates.
+ It goes around and it changes its strength in the periodicity of the oscillation.
+ So we have a magnetic field like that.
+ Incidentally, it's stronger as you go further up.
+ So it should be more lines further up.
+ So here's a magnetic field going.
+ What difference does that make?
+ When we have a magnetic field, we have energy in the magnetic field and we have a behavior like an inductance.
+ When we have a current generating a magnetic field, that's just like an inductance.
+ So the magnetic field in here makes this condenser begin to act as the frequency goes up.
+ Incidentally, the bigger the frequency, the more the magnetic field.
+ See, the more important it is.
+ Because it depends on rates of change.
+ And the magnetic field that's in there begins to act like an inductance.
+ So the condenser begins to have an aspect something like an inductance.
+ And the formula for the impedance of this object, which is i omega c, is not right.
+ There is an addition to that other terms, which are the beginnings of inductance.
+ It's not right as the frequency gets high enough.
+ Actually, the inductance is negative.
+ Because, just to be absolutely careful about this, before we connected the things with wires.
+ When we connected them with wires, there was magnetic field going around the wires.
+ When we have a condenser, the magnetic field is weaker than it is from the wires.
+ Because the wires have all the current, which generates the magnetic field in a thin column and makes much more field.
+ Then, it's as though the current got spread here.
+ So the magnetic field, in fact, is relaxed a little bit.
+ Comparing this condenser to a straight piece of wire going right through the middle,
+ instead of a condenser, it would be less inductance.
+ It's less inductance than a piece of wire of the same length as the height between the plate.
+ So it depends on which.
+ See, once you begin to get into these things, you've got to worry about the field all over the place.
+ But anyhow, it has an effect that it isn't a pure inductance.
+ Well, now let's go up in frequency and continue to analyze this more carefully.
+ We have a magnetic field that goes slush, slush, down and back, down and back.
+ Well, we said the electric field was uniform.
+ But that it cannot be.
+ Because when you have a magnetic field here, which is varying in and out,
+ there must be a line integral of the electric field on account of Faraday's Law.
+ So because of the moving magnetic field, the electric field can't be the same here and here,
+ or there'd be no line integral.
+ The electric field here must be different than here, so that there'll be a line,
+ so that the line integral of the electric field can equal the flux of the magnetic field.
+ And so I would like to figure out the correction to the magnetic, to the electric field.
+ Let us call this approximation, this constant formula here, the first approximation to the electric field.
+ And this, let's say, is the first approximation to the magnetic field.
+ Now I'm going to calculate a correction.
+ That is to say, I'm going to write the electric field as the first approximation plus a second correction, and so on.
+ By E2, I don't mean correct to the second order, but the correction.
+ So it's easy to figure out what the correction is.
+ So we imagine that we have a kind of superposition.
+ First, we have the constant electric field.
+ Then we discover that we have to add another field, a field that's generated by the flux of magnetism.
+ What must that field be?
+ Let's suppose that that field at the origin is zero by definition.
+ That's the way you define E naught.
+ And then we would like the value of this second order field out here at a radius r.
+ Let us look at the line integral.
+ We have the theorem that the line integral of the electric field must equal the flux of the magnetic field.
+ What's the line integral of the electric field?
+ It's E2 here, and then across here is zero, and come down here.
+ That's the circuit I'm going to take, I mean the loop.
+ So we have E2 times the height of the plates.
+ That's all for the line integral of E.
+ But this must be rate of change of the flux of B.
+ Let me get that straightened out.
+ It's the rate of change with time.
+ Well, everything's E to the I omega t.
+ So the rate of change is I omega, huh?
+ Okay.
+ Times the flux of B.
+ The flux of B would be the integral of B times the area of this, which is dr times the height h, which is constant.
+ So, in fact, let's just get the h out of here.
+ The h doesn't make any difference.
+ Hmm?
+ The answer can't depend on, it doesn't depend on the height of the condenser.
+ So, when I integrate B dr, it's easy to integrate r dr.
+ I get r squared over two, and another I omega.
+ So I get minus omega square r square over two, four, four, two and another two, is four c square, times E0, E to the I omega t, is the first correction, the second correction to the original E.
+ Or, more completely, the E now is the original E at the origin, but it depends on position in the condenser.
+ One is the first approximation, and now I have discovered a correction, which I write like this.
+ One quarter of omega r squared.
+ I use that the strength of the electric field in the condenser is not uniform, but if I make a plot of it, it's constant here, but it falls off.
+ Parabolically, as I go out.
+ See, the condenser is getting slightly complicated.
+ And, in order to calculate the impedance of this thing correctly, I have to take into account that variation.
+ I'm not interested in going part way.
+ I want to go the whole way.
+ I want to see how far I can go to get the thing right at a very high frequency.
+ Well, am I not finished?
+ No, I am not finished, because I have this corrected electric field varying up and down here.
+ That means that the electric field that's here that's going up and down is not the same as it was before.
+ Right?
+ So that the b that I figured before was wrong.
+ But, because of superposition, I'll get the correction to the b by figuring out what the correction e does.
+ See, I've already figured out what this e does.
+ It makes this b.
+ But, now I'm going to try to figure out what this e does to make a second b.
+ You can say this can go on all night, but remember the lecture's over in an hour.
+ So, have patience we'll do again, and now we have to compute the next one.
+ Right?
+ Now, let's see what we have to do again.
+ We have this theorem here, which I can write this way.
+ In order to do this, I'll erase some lines, because I want to get confused, although you may already be confused.
+ I'm not, because I've prepared this several times.
+ There's e2, which varies with radius.
+ It varies as the square of the radius, and is oscillating.
+ It's varying, however.
+ It's not the same.
+ It's stronger as you go out.
+ It's the correction.
+ In fact, it's negative, so I should put the picture down, but I'll let the mathematics take care of the signs.
+ Actually, I got it wrong the first time.
+ And I know it's negative, because I know.
+ That's all.
+ So, I got it right.
+ Now, we have to compute the magnetic field.
+ And I'm going to take a loop, which I have to look down on.
+ You know?
+ In which, looking down on the picture, I take the integral of the magnetic field around the circle, like this.
+ And this becomes, then, c square times 2 pi r b.
+ The second b, or any other b, is equal to i omega on account of the d/dt.
+ Now, the integral of e over the area.
+ Oh!
+ Well, that's just the integral of e, which may depend upon r now, you see.
+ Times 2 pi r dr.
+ I hope.
+ 2 pi r dr.
+ Because that's the area of the-- that I have to integrate the e.
+ You see, the e is different at different radii.
+ So, it's a little more complicated than it was before, where I just multiplied the area by e.
+ I've got to integrate this time.
+ Incidentally, the 2 pi can be canceled on both sides.
+ Laugh again.
+ Now, here is one equation that-- we have this equation for b2, or b5, or whatever we're going
+ to get.
+ And here's the other equation that gives the e to b.
+ Anyhow, I have only to integrate e with respect to r dr.
+ All right.
+ E goes as r square.
+ I put r square in here.
+ So, I've got to integrate r cube.
+ That's easy.
+ That's r fourth over 4.
+ So, I get r fourth over 4.
+ But, I have to divide by r.
+ So, the b, number 2, comes out equal to another i omega, a minus sign from what was there before,
+ an omega square over c square that was there, and a 4 that was there, multiplied by r cube over 4,
+ as I've just indicated, from integrating r squared times r dr and so on.
+ And, uh, then I forgot e naught, e to the i omega t seems getting quite complicated.
+ All right.
+ That's the next correction to b.
+ But, if b is not the same b as I thought it was before, then I've incorrectly computed e2.
+ I have to make another correction, because I have this extra magnetic field, b2, which is in here.
+ That is, this corrected b is going around.
+ What's going back and forth here is not just b1, but it involves also b2.
+ And, although b2 is going to generate an electric field.
+ So, we've got to thoroughly understand.
+ We have to compute the third electric field, which is the result of the flux of b2.
+ But, I've written the equation here, so it's going to be very easy to do.
+ I'll just change it.
+ e3 is the line integral, is the integral of b2 with respect to r times i omega.
+ So, I got b2.
+ I integrate it again.
+ Integral of r cube is r fourth over 4.
+ Multiply by i omega and divide by c square somewhere.
+ Here, I forgot to divide by that c square.
+ Okay.
+ And, the result is that e3 is equal to another i omega times this thing.
+ And, it gets to be positive then.
+ Omega fourth over c fourth times r fourth times a lot of numbers.
+ First, there's two fours here.
+ And, then, another four because of the r fourth over four.
+ Then, I get finished.
+ And, then, e naught e to the i omega t.
+ And, so, I get over here another term, which is omega r over c squared times a 64th.
+ Omega r.
+ Yeah, yeah, yeah.
+ Four, yeah.
+ Four.
+ And, so, that this curve, which I thought was a parabola, is slightly less than a parabola
+ or something, you know.
+ And, so, on and on.
+ Now, I'm going to calculate b3.
+ Now, look.
+ I did it at home.
+ Do you mind?
+ You, too, can do it.
+ I'm not going to do it anymore.
+ I got b2.
+ I do b3.
+ I integrated this with this equation.
+ And, just let me get started with it.
+ It's r times r fourth is r fifth.
+ Dr, when I integrate r, r sixth over six.
+ And, that's where sixes come from.
+ And, it turns out that I figure out the next term is r over c to the sixth.
+ And, I finally got the trick.
+ Six squared, four squared, two squared.
+ And, if you'll let me write this other one here as four squared, two squared.
+ Two squared.
+ And, the other one is two squared.
+ Then, there won't be any trouble remembering what they are.
+ After you get a few terms, you can figure out where the numbers come from and what they
+ really are.
+ And, so, we have a long series for the electric field.
+ In fact, this, uh, we can write the electric field.
+ Never mind the terms now.
+ We've got the whole thing.
+ Because, it's complete.
+ All the terms.
+ You keep on going.
+ Six, eight, so on.
+ So, if I'll define for a moment a special function, which we'll call j naught of x.
+ As equal to one minus x squared over two squared.
+ Plus x fourth over two squared, four squared.
+ Minus x sixth over two squared, four squared, six squared.
+ And, so on.
+ I have some function that depends upon a variable x.
+ Then, the electric field inside this thing will be the electric field at the center oscillating.
+ But, multiplied by a function, which I've given by that series and which we've carefully worked out.
+ Which we call j naught.
+ We call it j naught for the following reason.
+ That, naturally, this isn't the first time that anybody ever worked out the oscillations in the cylinder of something.
+ And, it turns out that any problem of waves with cylindrical symmetry always produces the same damn function.
+ This function is to a cylinder like a sine wave is to a straight line or to a square.
+ So, it's a very important function.
+ And, it's been invented before.
+ In fact, the first, the guy who got his name on it was Bessel.
+ And, this is called Bessel's function.
+ The naught here means this, that Bessel invented several functions.
+ And, this is the first of them.
+ If you want more precision, I'd just make a remark in case you're interested in what could be j1 and j2.
+ But, we'll come back to this in the next semester.
+ We have taken a situation in which the waves, the electric field is the same in all directions.
+ Cylindrically symmetrical.
+ There are other solutions in which the electric field is up in this direction and down in this direction.
+ In which there's a nodal, one nodal plane in angle.
+ And, that belongs, to that belongs the radial function j1.
+ And, that'll come out for such a problem.
+ And, if you have two nodal planes.
+ So, there's up here, down here, up, down here, up here.
+ Then, you'll need j2.
+ And, that's what they mean.
+ That's all.
+ And, naught means there's no nodes across the face.
+ That's all.
+ But, never mind that.
+ That's notation.
+ Now, but, staying with the level of our own calculations.
+ And, never mind the history.
+ It's just a good idea to call a thing by the name that other people called it.
+ I've rewritten the j0 here.
+ The same j0.
+ It's the same thing.
+ It's just another way to write it.
+ And, then, it's interesting.
+ It's something like a sine series, except they've got squares of factorials in the denominator.
+ And, I tried to figure out what it looked like.
+ So, here are the three, the one, two, three, four terms counting the one that I worked out.
+ Now, I wanted to see what would happen in the condenser at high frequency.
+ Or, if I went far out, if the condenser were very large.
+ So, I looked at the function.
+ In other words, I made a, tried to make a plot of this parabola, which is corrected and so on.
+ And, I soon discover that it looks like it's going to zero, which is rather interesting.
+ And, to make sure that it goes negative, I calculated some points out of it.
+ First, I took the x that made these cancel.
+ But, that didn't quite make it negative, because this is still bigger than that.
+ So, I jacked up the x some more to two and a half.
+ And, I put the numbers in as far as I went.
+ And, the thing is negative.
+ It's true that there's another positive term coming next.
+ But, I guess that the order in a smaller than the four and the daunting is definitely negative.
+ So, then, noticing that this was about a fifth of the way between.
+ The zero should be a fifth of the way between, more or less.
+ I tried 2.4.
+ And, to the accuracy involved here, I found, indeed, it was a zero.
+ In other words, it goes through the first time zero at 2.405.
+ Well, 2.4.
+ But, this function is well known.
+ And, I found a book.
+ And, it has 2.405.
+ The reason I do it out by hand is to show you that you, too, could have discovered all these things.
+ Rather than to borrow them from some book, you see.
+ So, once you configure 2.4, you realize that you configure 2.405, too, if you weren't so lazy, by taking a large number of terms.
+ And, somebody did it, so we might as well borrow his number.
+ Incidentally, for your interest, this thing oscillates, continues to oscillate like this.
+ But, we will worry about that right now.
+ That's very interesting.
+ That means that the condenser is big enough, and you're trying to put AC on it, that the field in this region is this way, and that region is that way, and there's no field here.
+ Rather amusing, complicated thing.
+ Of course, there are end effects, and there's radiation of waves out the ends, and there's all kinds of other trouble.
+ But, that is the terrible mess that a condenser gets into.
+ If the condensed frequency is very, very high, and the condenser is a finite size, then the electric field goes up and down, up and down, up and down, all over the place.
+ And, the whole thing actually behaves, with a lot of magnetic energy and everything, behaves completely differently.
+ So, a condenser becomes something nutty, when the frequency gets higher.
+ What can we do, if we can't figure, work with a condenser, or an inductance, or anything?
+ What we must do, is to not go only with lump, and just try to design something like it would work, if it were DC, and expect it to work at high frequencies.
+ But, instead, we can no longer confine the fields to definite regions, hoping that it stays in the inductance, or that the electric field has no magnetic field, everything is clean inside the condenser.
+ Instead of that, we must make full use of the complete set of equations, to completely describe the field in space.
+ And then we can tell what something can happen.
+ We have the right laws, we just have to redesign our resonant circuits.
+ If a resonant circuit, instead of being this thing, where these are idealized, it's going to look different at high frequencies.
+ It won't resonate right at high frequencies.
+ Now, let's show you, this object we just pointed out, had capacity and inductance.
+ Is it possible that already it's a resonant circuit?
+ Because it has inductance from its own magnetic field.
+ And I show you that there's a clever way of showing that it does.
+ Look, in this picture here, there was a place, which I draw a height here, in which the electric field was zero, was zero.
+ Now, suppose I put a metal sheet there, where the electric field is zero.
+ It doesn't make any difference, huh?
+ So I short-circuit my condenser by putting a can inside.
+ Of course, I can throw away, I don't need these extra wings anymore.
+ So I have a cylindrical can of just the right diameter for the frequency that I want.
+ And I get a solution of Maxwell's equations, which will live perpetually, neglecting resistances.
+ There's a slight loss due to resistances.
+ And the solution looks like this, that the electric field goes up and down, but it varies in space as the first arch of the vessel function.
+ Elegant, huh?
+ We're talking about the first arch of the vessel function.
+ And this then, this is the behavior of the electric field.
+ The magnetic field, there's a series for the magnetic field too, but we won't worry about it now.
+ The magnetic field goes down here and out here.
+ It goes around.
+ If you look down on the picture, the magnetic field is going around like this.
+ See, while the electric field goes ching-ching, the magnetic field goes like this.
+ And how does it maintain itself?
+ The moving electric field maintains the magnetic field by the equation of Maxwell.
+ And how can the electric field stay here?
+ Because the electric field here is zero.
+ But this is possible because the moving magnetic field, the changing magnetic field here, means that you need a line integral of E.
+ And so it maintains the E here.
+ So the magnetic field is like the inductive aspect of the thing.
+ And the electric field is somewhat similar to the condensive aspect of the thing.
+ But the whole pair of things together forms an inductance and condenser kind of system.
+ In other words, a resonant circuit.
+ This object will resonate in the same way when tickled by electric voltages as this idealized object, condenser and inductance.
+ And I'd like to demonstrate that that's the case.
+ But how do I tickle this?
+ In other words, it's a closed can.
+ I can't get at it.
+ Well, I'll just open the can a little bit and make small ears.
+ Now here is a better picture of the can with the oscillating electric field and the blue lines representing the magnetic field.
+ Now if we take a very high frequency circuit and connect it to a wire which sticks in here and goes around a little loop and comes right back here and is soldered down.
+ What a short circuit.
+ See, high frequency is very different than low frequency.
+ What will happen?
+ This little loop, as the current goes in and out from the supply over here, will try to make a little magnetic field in that direction.
+ But that little magnetic field in that direction is just of the type we need.
+ So we're trying to push that magnetic field around, back and forth.
+ Well, if you get it wrong, if you push, you see when you put AC on here, you push the magnetic field this way, that way, this way, that way.
+ But this can has a natural frequency at which the magnetic field just sloshes back and forth in a natural fashion.
+ It'll slurp back and forth at a frequency such that omega A, if A is the radius of the thing, over C is equal to 2.405.
+ This determines the frequency of normal sloshing of this can.
+ Now if I change the--if I get the frequency of this wrong, it's like trying to push a kid on a swing with the wrong frequency.
+ But if I get it just right, it goes real strong, you know?
+ It's a resonant system.
+ It doesn't go to infinity because the magnetic field--what about the magnetic field?
+ How can the magnetic field suddenly go from something very strong to zero over here?
+ It doesn't look the same.
+ This is a field going in.
+ This is zero.
+ Zero.
+ How does it go from a big magnetic field to zero?
+ The answer is that there are very strong currents in here.
+ How are there currents?
+ Well, they've got to be positive charges here on one part of the cycle.
+ Then when the electric field turns around, they've got to be negative.
+ And so the charges go swing, swing, swing.
+ See, this is the connecting circuit, which used to be, in the old days, a long wire, which went around, went through an inductance and whatnot, has now been shortened, condensed, shortened, shortened, shortened until it's just a short circuit across here.
+ See?
+ So that's the return circuit.
+ That's what those plates are here.
+ Now, so that's how the magnetic field is maintained.
+ But the main point is that there are currents here.
+ You can show that at high frequencies, the currents don't penetrate a perfect conductor.
+ If the conductivity is not perfect, it penetrates only slightly into the can.
+ So if we make it good, we can silver plate the inside of the can and keep the resistance low.
+ But nevertheless, there's some losses.
+ And the circuit has a finite Q value, but very high.
+ Now, we have here another ear on the other side, which is fed through a detector and an audio system so you can hear when you pick something up on that ear.
+ Now, you're not going to pick anything appreciable up on that ear when you have the wrong frequency because it doesn't slop.
+ But when you hit the right frequency, the whole thing goes slurch, slurch, slurch.
+ And the moving magnetic field through here makes an EMF, which drives the other circuit.
+ So what we have here is this.
+ We have the cavity resonator, so-called, which is nothing but a cylindrical can, which has this connection with the little tiny ears as indicated.
+ Inside, can't see it, but it's there.
+ I looked.
+ That's what the holes are for, so I can see.
+ Then over here is the detector, which is connected.
+ I mean, first is the little loop and then a crystal detector and an audio system.
+ Then we have a modulation here so you can hear when the signal gets through.
+ At the present moment, in fact, everything has been turned on and nothing is being picked up because we're at the wrong frequency.
+ But as I change the frequency by turning this mystic knob, this is a supply of high frequencies of which I can vary the frequency.
+ As I turn the frequency, I come to some frequency at which it gets plenty of pickup.
+ And then if I go over higher than that frequency, I get nothing.
+ In other words, I have found a resonant frequency as advertised.
+ And if you calculate the frequency from the formula Omega A over C equals 2,405 with 2A equals 3 inches, which is what this is supposed to be.
+ A is one and a half inches.
+ You get 30, 3,010 megacycles.
+ But if I look on this thing where I get the frequency maximum, I get 3,050 megacycles.
+ Well, maybe the A isn't exactly right.
+ Or maybe it's on account of those holes.
+ After all, if you calculate the field without the holes, the fields with the holes are slightly different.
+ In fact, you can show that the holes should make the resonance at a little bit lower frequency.
+ We are actually at a little bit higher frequency, so that ain't it.
+ It also could be that the gauge on here isn't accurate.
+ But this is close enough.
+ But now something terrible happens.
+ Oh, if I go higher, I find another one.
+ Let's discuss that.
+ What does that mean I go higher?
+ I don't change the dimensions of the can, but I increase the frequency.
+ As I increase the frequency, you say, "Oh, I see, I see."
+ As it increases the frequency for a given size can,
+ the wave, instead of going in here that way to zero, begins to get tighter
+ because it's a function of omega r.
+ And as omega rises, then you see more of the function.
+ And as it goes up in frequency, lo and behold, you will get the next time this vessel function goes through zero.
+ That's at 552, which is more than twice as much as 2405.
+ And therefore, the frequency should be more than twice as much as the original frequency.
+ In other words, it should be more than 6,000 cycles.
+ But actually, it happens at 3200.
+ So something's the matter.
+ And what's the matter is that we haven't considered all of the possible modes.
+ In this analysis of the condenser, I've only considered a mode of possible oscillation
+ in which it's up and down this way with the field going round.
+ But after all, look at this thing.
+ Just look at this thing.
+ It's just a can.
+ It doesn't know that it's supposed to be round this way and flat that way.
+ It isn't so smart as that.
+ Isn't it possible that it thinks that this is the top plate and that this is the bottom plate?
+ And it tries to make an oscillation a little more complicated.
+ The electric field isn't this way, but the electric field must be normal to the conducting surface.
+ Any tangential component would make infinite currents.
+ So an electric field does the same thing as it does here, but that way.
+ And the magnetic field goes around.
+ So looking at it in a regular orientation, the thing looks like this.
+ Let me demonstrate to you, if you calculate this frequency,
+ you'd expect it not to be much different than this,
+ because the dimensions of this thing are more or less like a cube.
+ Surely, if it were a cube instead of a cylinder, it would be the same frequency both ways.
+ And so there's distortions.
+ But qualitatively speaking, we should expect that this thing has about the same frequency as this.
+ In order to actually find the frequency of this, we have to solve the wave equation in a cylinder.
+ There are different boundary conditions and so on, but we're not going to solve it.
+ We've done one. That's enough work for today.
+ But it has been solved by others and has been found out that it should be 3,300 megacycles,
+ but probably because the ears are in there and other things, it's shifted in this cylinder.
+ I would like to show you that that is, in fact, the correct mode in the following way.
+ That's why we have the holes in here.
+ Actually, not really.
+ We had the holes in here because the guy who gave us, Mr. Gould, who gave us the cavity resin,
+ they needed it for something else and he made holes in it.
+ But anyhow, if I lower a wire into there, through the hole in this mode, it'll interact very strongly with the field
+ because the electric field will drag charges down the wire and it'll make, it's like an antenna.
+ It's like connecting the thing in and it'll radiate power and if I hold it in my hand, it'll lose power.
+ It'll increase the Q of this and make the resonance disappear or the strength go way down.
+ In addition to that, because it does interact with the field in an appreciable manner,
+ it will change also the frequency somewhat so it'll get weaker and go down.
+ But if I keep the tuning fixed, you'll see as soon as I put a wire down the hole, it disappears, the resonance.
+ What about if I put the wire down the hole here?
+ If I put the wire down the hole here, the electric field is at right angles to the wire and doesn't drag the charge up and down.
+ And therefore, there should be no effect.
+ So let's see, if the first mode is one which, that's the first one again, one which if I stick a wire down the hole, it goes away.
+ Dead.
+ That means there's an electric field this way near the hole.
+ Now I go to the next mode and hope, things are never perfect, but I hope that if I put a wire down a hole, it doesn't make so much effect.
+ It has some effect, but nowhere near the effect it had in the other mode.
+ If you can hear me over that though, I got a clever trick.
+ I have a wire which goes this way and I'm going to put that in.
+ Now when I put that in, I should get an effect, but I don't get any, but I get it if I turn it.
+ Why?
+ Oh, because the electric field in this mode is in some particular direction.
+ When I went through the hole and put my wire in this way, it didn't have any effect.
+ But when I turn the wire that way, then the electric field could drive the charges.
+ So I've demonstrated by turning that wire that we have a mode, at least believably this mode.
+ If I tune up, I can get another mode at higher frequencies.
+ Let's go from the below and you can hear one after the other.
+ Let me get below that now.
+ That's the first one.
+ Then the 32 something is another one.
+ Then it goes down quiet for a while.
+ And there's another one at 37.6.
+ At 38.20 theoretically, if there were no holes and everything were perfect, there should be another mode.
+ And this one's still more complicated.
+ This is something like this mode, except the electric field doesn't bother to go all the way across.
+ It goes to the walls instead.
+ Look, the electric field has one sign here and the opposite sign there.
+ It's not the same direction.
+ See here, it's the same direction, top and bottom.
+ But here, it's down here and up there.
+ And there's a node in the electric field across the middle plane.
+ It's a higher frequency.
+ As you can now believe, as you go up higher and higher in frequency, there are more and more modes.
+ This is the analog of, of course, in a sound, in a tube or a pipe in sound.
+ There's a definite resonant frequencies.
+ But there are many different modes.
+ We've already discussed in the vibration of a drum head, the square drum head, that there were many frequencies at which it could vibrate.
+ The whole drum could come up and go down.
+ Or this side could go up and that side down with a node in it at a higher frequency and so on and so on.
+ And so it turns out that electrically, these things can oscillate at all different, higher and higher frequencies with more and more complicated arrangements for the electric and magnetic field.
+ They can all be calculated by solving the Maxwell's equations.
+ That is the wave equation for the electric field.
+ The wave equation for the electric field is that the Laplace in the electric field is the second derivative of the electric field with respect to time.
+ But if it's oscillating, that'll be omega squared over C squared.
+ The divergence of E is zero.
+ And the tangential component of E at the surface of the can is zero.
+ Welles equations are not ordinarily so easy to solve, but we solved them in this particular case.
+ In the remaining moments, I'd like to describe an intermediate kind of condition to show you a kind of transition between a circuit and a cavity resonator.
+ Actually, all of them are cavity resonators.
+ This thing that I'm going to draw is, in fact, a cavity resonator, but it's a funny design.
+ It's re-entrant, you see.
+ This, I draw in two dimensions, but you must imagine that the whole thing is spun around this axis, so it's a cylindrical thing.
+ And the inside is where everything is going to be.
+ Now, here we have the original plates of the condenser in the old-fashioned way.
+ What I have done is this.
+ I take a condenser.
+ Now, when I make any inductance, I take a single coil and connect it around.
+ See?
+ That's a condenser with a coil.
+ That's a resonant circuit.
+ Well, let's put another coil in, run another coil, and so on, completing that so it's a can.
+ So this is the return circuit, and this thing has an inductance.
+ So in this particular circumstance, most of the electric field is between the plates, and most of the magnetic field is located in this hole, in this can.
+ So this is a place where we've got the electric field and magnetic field more, better separated than in the other case.
+ And this is also a cavity resonator, of course, but it's a lower frequency than it would be if I move this out.
+ So you see the connections.
+ You start with a condenser connected to a coil.
+ You improve it for high frequency by making the coil of only one turn.
+ Then you make that turn go all the way around.
+ That gives this kind of a box.
+ Then as the frequency increases, you separate these further and further, and all you've got is a can.
+ Why must the cavity resonator be a cylindrical can?
+ Of course, it doesn't have to be.
+ Any kind of a shape, whatever, has resonant frequencies.
+ And so I have brought one other technically developed cavity resonator to show you what it looks like.
+ But don't forget that this is just as good a cavity resonator if it was silver-plated on the inside as this.
+ Just a different shape.
+ It has its own modes.
+ The electric field may be this way or that way or turning around and so on in there as well as the other.
+ Thank you very much.
+ Applause.
+ Applause.
+ Applause.
+ No, we have all that in.
+ We've solved the exact equations.
+ We've solved both equations.
+ Curl E equal B and the other one.
+ The reason why the field oscillates, as you could almost imagine, is due to the fact that it doesn't know out here what it's doing in here.
+ It hasn't had time for the charges to work their way out.
+ This includes the finite velocity of everything.
+ Just like the finite velocity of everything.
+ Just like the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's not the finite velocity of everything.
+ It's what makes the resonators.
+ You know, the wavelength fits into the box.
+ You can derive it from those two if you want.
+ Isn't that equation?
+ That has to be x squared over 4.
+ That's what I wrote, isn't it?
+ What the hell did I do wrong?
+ I did something wrong.
+ Oh, I know what I did wrong.
+ Here.
+ Wait a minute.
+ Just...
+ No, something's the matter.
+ Hold everything.
+ Hold everything.
+ I thought I knew it, so I didn't even write it down.
+ Yeah, yeah.
+ You're right.
+ It's all wrong.
+ It's like this.
+ That's the finite square.
+ Yeah.
+ No.
+ Four.
+ Four.
+ I'm sorry.
+ That was a mistake.
+ Yeah.
+ Would you repeat this thing right here?
+ Which thing?
+ Right where?
+ Right here?
+ I'm sorry.
+ This model here that you edited.
+ Well, I just say, this is a can.
+ At the outside, I'm not sure.
+ I'm not sure.
+ I'm not sure.
+ I'm not sure.
+ I'm not sure.
+ I'm not sure.
+ I'm not sure.
+ You're not sure.
+ I'm not sure.
+ Okay.
+ The outside, I'm not interested in.
+ And this is a condenser, isn't it?
+ These are very close together.
+ And then this can represents the return circuit that used to be the inductance.
+ Now what happens is that you put positive charges and negative charges on here.
+ When they discharge, the currents go around through here.
+ There are currents up and down in this leg.
+ So this is like a big conductor and there's a magnetic field back and forth.
+ But the magnetic field is mostly here.
+ There is a little field here, but the base energy is there.
+ So here is a situation where the electric field and the magnetic field are nearly separated.
+ And you can separately see, to a good approximation, the capacitance and the inductance.
+ In this circuit, you had them completely separated.
+ The field is electric fields here and the magnetic field is there.
+ And this is the inductance and that's the capacitance.
+ Now as I increase this and the field leaks in, the capacity inductance get all mixed up, but the thing works anyway.
+ And I was just trying to illustrate an intermediate stage between the two.
+ I forgot to mention what the thing is for.
+ If you need a strong electric field for some purpose that's oscillating, like a beam, for example, in an accelerator or something going through,
+ then here you have a strong electric field between those plates.
+ Yeah, but if you wanted a low frequency, you'd build it like this.
+ Low frequency, yeah.
+ Yeah, for intermediate, right, right.
+ The second signal that we get seems to be a little bit stronger than the first one.
+ No, I can't figure out what determines the strength.
+ Oh, good.
+ That's too complicated.
+ That depends on how much the losses are and how good the couplings, these are at exciting the modes.
+ Yeah.
+ I think you're saying you have to turn at a particular angle.
+ Right.
+ Right.
+ Turn it on.
+ Second, second.
+ Second from the lowest.
+ Yeah, that one.
+ That one there?
+ No, that's not the right.
+ No, that's the first.
+ Oh, yeah.
+ Okay.
+ It's exciting this way instead of this way because of the way these are built.
+ Yeah.
+ The little loop in there.
+ Yeah, the little loops.
+ Is that a loop in there like this?
+ That's right.
+ No, like this.
+ Okay.
+ That's right, like this.
+ That's right, like this.
+ If it were like this, I'm sure there would be a very strong one this way, maybe at a slightly
+ different frequency because it's not perfectly symmetrical on account of loops.
+ If it were perfectly symmetrical, there would be a double mode, one this way and then that
+ way.
+ But I believe that one is not being excited.
+ I'm not sure.
+ It puzzles me slightly because it's very hard to get the loops perfect.
+ And if they were just a little bit cocked, you'd think you'd excite the other mode.
+ The reason you excite this one is that this loop does have an electric voltage on it and makes
+ electric field that way and excites that one.
+ So that that electric field is in this direction, but that's the luck of the way it's excited in
+ some other way of it.
+ There would be another mode this way, but I can't find it.
+ I don't generate it apparently.
+ When they're using these things for measuring the speed of light, how do they take into account
+ the exciter?
+ Well, they have to make one.
+ You don't believe it, huh?
+ I don't believe it either.
+ They have to figure it in or else they have to make it so that it's a very, very high cue
+ so the exciter is as small as it possibly can.
+ Actually, they check everything by doing more than one mode of the same box.
+ You see that the big problem is to get the dimensions exactly right.
+ And the original problem, they measured the speed of light once with this thing very, very carefully.
+ And this is what happened.
+ They had figured everything out exactly.
+ And they figured out the frequency assuming aligning with silver, which it was.
+ But it turns out that plated silver and bulk silver have a slightly different resistance.
+ And they had to plate this and they measured the resistance with bulk silver.
+ And therefore, because of the slightly different resistance, they got a very slightly different frequency.
+ When you're calculating to millions, you have to be very careful.
+ What's the matter?
+ You cheated.
+ I did not.
+ This one has.
+ See how many places it goes.
+ It's not that other mode.
+ It isn't?
+ Maybe I might.
+ What's the matter?
+ No, you're on the right one.
+ Let's see.
+ You think I cheated, eh?
+ They're not right angles.
+ They're not right angles.
+ They're not.
+ Wait a minute.
+ There's one up there.
+ What's the matter with that?
+ I know I did.
+ If you put it too far in, you make more modes and complicate everything.
+ How do we know what we're doing to it when we're putting it that far in?
+ I don't know.
+ I mean, it gets to be too big an influence, so I cheated.
+ I think that I are on the right mode.
+ Just put it on the edge.
+ I don't know.
+ I don't know.
+ I don't know.
+ I mean, it's very difficult to be sure, but I thought that was what it was, so I...
+ I don't know.
+ I don't know.
+ I mean, it gets to be too big an influence, so I cheated.
+ I think that I are on the right mode.
+ Just put it on the edge.
+ I don't know.
+ I mean, it's very difficult to be sure, but I thought that was what it was, so I...
+ So I...
+ There may be that excite...
+ It's complicated.
+ That's a degenerate mode, and God knows you might excite the other one backwards through
+ the coupling through here or something.
+ Get the other, you know.
+ And when you put it that far in, you move the frequency, and maybe you get the other
+ frequency.
+ I don't know.
+ I mean, it gets to be too big an influence, so I cheated.
+ I think that I are on the right mode.
+ Just put it on the edge.
+ I don't know.
+ I mean, it's very difficult to be sure, but I thought that was what it was, so I...
+ So I...
+ There may be that excite...
+ It's complicated.
+ That's a degenerate mode, and God knows you might excite the other one backwards through the coupling through
+ the frequency, and maybe you get the other mode at the frequency you're tuned for...
+ You know, this is the technique for measuring the field.
+ What?
+ You put a little...
+ You mean this very thing?
+ No, you put...
+ It's very near light.
+ You put a little spherical metal button on a silk cord, drag it through, and measure the change
+ in transmission as a function of where you are, and you measure the electric field.
+ I see.
+ Well, I didn't think of this until it was out here, and they were arguing about which mode was
+ which.
+ So I said, "What the hell?"
+ This thing was just lying here.
+ It was just a stick lying here for some reason or other.
+ I don't know what.
+ And so I stuck it into the cavity just for the hell of it, and it disappeared.
+ The other mode.
+ I said, "That's interesting.
+ Now let's see."
+ All of a sudden, I had another experiment.
+ I said, "I'm sorry."
+ I said, "I'm sorry."
+ I said, "I'm sorry."
+ I said, "I'm sorry."
+ I said, "I'm sorry."
+ I said, "I'm sorry."
+ I said, "I'm sorry."
+ I said, "I'm sorry."
+ I said, "I'm sorry."
+ I said, "I'm sorry."
+ I said, "I'm sorry."
+ I said, "I'm sorry."
+ I said, "I'm sorry."
+ I said, "I'm sorry."

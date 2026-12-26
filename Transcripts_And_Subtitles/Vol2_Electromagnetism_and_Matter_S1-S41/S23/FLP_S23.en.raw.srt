@@ -1,0 +1,4140 @@
+1
+00:00:00,000 --> 00:00:06,000
+ Lecture S23, January 14, 1963.
+
+2
+00:00:06,000 --> 00:00:09,000
+ All set?
+
+3
+00:00:09,000 --> 00:00:14,000
+ Lecture S23, January 14, 1963, Cavity Resonators.
+
+4
+00:00:14,000 --> 00:00:20,000
+ Lecture S23, January 14, 1963, Cavity Resonators.
+
+5
+00:00:20,000 --> 00:00:25,000
+ Lecture S23, January 14, 1963, Cavity Resonators.
+
+6
+00:00:25,000 --> 00:00:29,000
+ Lecture S23, January 14, 1963, Cavity Resonators.
+
+7
+00:00:29,000 --> 00:00:39,000
+ Alternating current circuits in the approximation that we had ideal lumped elements.
+
+8
+00:00:39,000 --> 00:00:48,000
+ The main point of today's lecture is to discuss the question of the ideal lumped elements
+
+9
+00:00:48,000 --> 00:00:52,000
+ and how it could be that with the real physical elements that are built,
+
+10
+00:00:52,000 --> 00:00:56,000
+ it's possible to make a circuit work.
+
+11
+00:00:56,000 --> 00:01:04,000
+ If we have a relatively low frequency, we'll see the ideal lumped elements can be still carried along.
+
+12
+00:01:04,000 --> 00:01:10,000
+ But as the frequency goes higher and higher, the idealization gets worse and worse.
+
+13
+00:01:10,000 --> 00:01:14,000
+ And that's the main subject of today's lecture.
+
+14
+00:01:14,000 --> 00:01:18,000
+ So to begin with, we'll discuss an inductance, which is a coil.
+
+15
+00:01:22,000 --> 00:01:30,000
+ So, which has a pair of terminals, and we've already noticed that the voltage across it is equal to I omega L.
+
+16
+00:01:30,000 --> 00:01:34,000
+ The impedance is I omega L, or the voltage is L di dt.
+
+17
+00:01:34,000 --> 00:01:39,000
+ On the other hand, we assume that the wires had no resistance, but the wires do have a resistance.
+
+18
+00:01:39,000 --> 00:01:44,000
+ So that there is inductance in this coil, but also resistance.
+
+19
+00:01:44,000 --> 00:01:56,000
+ Now, effectively, you may imitate the true physical coil by an inductance in series with the resistance.
+
+20
+00:01:56,000 --> 00:01:58,000
+ You say, yeah, but why not?
+
+21
+00:01:58,000 --> 00:01:59,000
+ It's better, isn't it?
+
+22
+00:01:59,000 --> 00:02:04,000
+ That it's part of the inductance, then a little bit of resistance, then part of the inductance, then a little bit of the resistance.
+
+23
+00:02:04,000 --> 00:02:11,000
+ Because in the actual wire, as we go down along the wire, the resistance develops, so to speak.
+
+24
+00:02:11,000 --> 00:02:12,000
+ You get more and more resistance.
+
+25
+00:02:12,000 --> 00:02:15,000
+ You use more and more wires as you go down the turns.
+
+26
+00:02:15,000 --> 00:02:17,000
+ But at the same time, you get more and more inductance.
+
+27
+00:02:17,000 --> 00:02:23,000
+ In other words, the resistance and the inductance are physically in space in the same place.
+
+28
+00:02:23,000 --> 00:02:31,000
+ Nevertheless, as you know from the laws of impedance, if you add an inductance and a resistance and inductance and a resistance and so on in series,
+
+29
+00:02:31,000 --> 00:02:40,000
+ you merely have an equivalence that the total impedance, which would be the sum of all the little inductances and all the little resistances,
+
+30
+00:02:40,000 --> 00:02:43,000
+ is the same as one great inductance plus one great resistance.
+
+31
+00:02:43,000 --> 00:02:50,000
+ And electrically speaking, that's the same as this, an ideal inductance in series with an ideal resistance.
+
+32
+00:02:50,000 --> 00:02:55,000
+ In other words, in spite of the fact that the resistance and the inductance are mixed up in space,
+
+33
+00:02:55,000 --> 00:03:00,000
+ because even if I tried to split them up and made a more complicated circuit,
+
+34
+00:03:00,000 --> 00:03:05,000
+ which is a better approximation to the thing, electrically this is the same as that.
+
+35
+00:03:05,000 --> 00:03:11,000
+ So that's the reason why we can keep on working with ideal elements.
+
+36
+00:03:11,000 --> 00:03:14,000
+ If we have a physical inductance, which is not ideal,
+
+37
+00:03:14,000 --> 00:03:20,000
+ we imitate it not by two ideal elements in series, say a resistance and an inductance.
+
+38
+00:03:20,000 --> 00:03:26,000
+ As we go up in frequency, some things begin to happen.
+
+39
+00:03:26,000 --> 00:03:29,000
+ We have also to worry about a capacitance.
+
+40
+00:03:29,000 --> 00:03:33,000
+ Because there is charge developed on these wires, there's a voltage difference from here to here,
+
+41
+00:03:33,000 --> 00:03:37,000
+ there's charges developed on the wires, there's a field difference.
+
+42
+00:03:37,000 --> 00:03:43,000
+ And these two wires are near each other, so it's something like a little condenser across here,
+
+43
+00:03:43,000 --> 00:03:46,000
+ between every pair of turns, approximately.
+
+44
+00:03:46,000 --> 00:03:54,000
+ And so we can improve the circuit by imagining a condenser somewhere, roughly.
+
+45
+00:03:54,000 --> 00:04:03,000
+ The problem of how the capacity is distributed among the inductance is somewhat more complicated as the frequency goes up.
+
+46
+00:04:03,000 --> 00:04:07,000
+ But let's suppose that we stay at a pretty low frequency,
+
+47
+00:04:07,000 --> 00:04:12,000
+ then we can imitate all the capacity between the windings by one capacitance across here,
+
+48
+00:04:12,000 --> 00:04:14,000
+ or perhaps across there.
+
+49
+00:04:14,000 --> 00:04:18,000
+ The more accurate you wish to represent the actual impedance of a physical inductance,
+
+50
+00:04:18,000 --> 00:04:23,000
+ the more ideal elements you'll have to put together in an artificial model of it.
+
+51
+00:04:23,000 --> 00:04:31,000
+ But by taking a physical object, you can imitate it by ideal objects to some approximation,
+
+52
+00:04:31,000 --> 00:04:35,000
+ and then we can go on from there to analyze the entire circuit.
+
+53
+00:04:38,000 --> 00:04:44,000
+ You see, we already noticed that any system of ideal elements connected together in any manner whatsoever,
+
+54
+00:04:44,000 --> 00:04:51,000
+ including a bunch of sources of EMF generators, ideal generators, and so on,
+
+55
+00:04:51,000 --> 00:04:57,000
+ would, as far as one particular pair of terminals is concerned, have this property.
+
+56
+00:04:57,000 --> 00:05:01,000
+ That if you put a voltage here and had a current here,
+
+57
+00:05:01,000 --> 00:05:07,000
+ you could solve the whole sequence of what goes on in here by writing large numbers of equations down.
+
+58
+00:05:07,000 --> 00:05:11,000
+ Now, all of the equations are linear and there's many variables.
+
+59
+00:05:11,000 --> 00:05:16,000
+ There's not only the current here, but we have to guess at how much current is in this particular leg and so on.
+
+60
+00:05:16,000 --> 00:05:21,000
+ We have a whole series of linear equations, but we can eliminate the variables one by one,
+
+61
+00:05:21,000 --> 00:05:25,000
+ use one linear equation to get rid of one variable and substitute in the other one and so on.
+
+62
+00:05:25,000 --> 00:05:32,000
+ And when you get all the way finished with the whole business, you're going to get a relationship between V and I.
+
+63
+00:05:32,000 --> 00:05:36,000
+ But it has to be a linear relationship on the character of the equation.
+
+64
+00:05:36,000 --> 00:05:43,000
+ And so you see that in any circuit whatever, this is the only linear relationship between V and I,
+
+65
+00:05:43,000 --> 00:05:46,000
+ a constant plus a straight line relationship.
+
+66
+00:05:46,000 --> 00:05:48,000
+ Of course, these are all impedance things.
+
+67
+00:05:48,000 --> 00:05:50,000
+ They all depend on frequency.
+
+68
+00:05:50,000 --> 00:06:00,000
+ So that any box of gunk at seen only from the outside terminals is equivalent to a generator
+
+69
+00:06:00,000 --> 00:06:03,000
+ and an impedance in series.
+
+70
+00:06:03,000 --> 00:06:10,000
+ That is, we have a generator E and an impedance, no, Z of omega,
+
+71
+00:06:10,000 --> 00:06:16,000
+ which is some complicated function of omega that depends upon what's in the box.
+
+72
+00:06:16,000 --> 00:06:20,000
+ So that any system at all is equivalent to some Z of omega.
+
+73
+00:06:20,000 --> 00:06:25,000
+ And if you don't know what's in the box, you could, of course, measure the impedance Z of omega.
+
+74
+00:06:25,000 --> 00:06:34,000
+ So you see, ideally, from this point of view, this inductance, if it could be put in a box,
+
+75
+00:06:34,000 --> 00:06:38,000
+ and all we need to think about are the voltages and current at the terminals,
+
+76
+00:06:38,000 --> 00:06:44,000
+ will necessarily be equivalent, since there's no source of EMF in this case, to some--
+
+77
+00:06:44,000 --> 00:06:46,000
+ I got a sign wrong somewhere--
+
+78
+00:06:46,000 --> 00:06:57,000
+ to some impedance Z, which for low frequencies may go as a resistance plus I omega L,
+
+79
+00:06:57,000 --> 00:06:59,000
+ the resistance inductance we expect.
+
+80
+00:06:59,000 --> 00:07:05,000
+ As we get the higher frequencies, this begins to fail because of the effects of the cross capacitance and so on.
+
+81
+00:07:05,000 --> 00:07:08,000
+ But it's only an approximation to the true Z of omega.
+
+82
+00:07:08,000 --> 00:07:22,000
+ And when we build an object which we want to be an inductance, we try to make the Z omega in the range of frequencies that we want to operate at nearly equal to I omega L as possible.
+
+83
+00:07:22,000 --> 00:07:24,000
+ Also, there's another point.
+
+84
+00:07:24,000 --> 00:07:29,000
+ In drawing such a circuit as this, we disregarded something, and that's important in circuit theory.
+
+85
+00:07:29,000 --> 00:07:33,000
+ And that is a thing like the mutual inductance between two inductances.
+
+86
+00:07:33,000 --> 00:07:39,000
+ Suppose that I built a coil like this with no cant and have another coil somewhere else in the circuit.
+
+87
+00:07:39,000 --> 00:07:52,000
+ Then inadvertently, or maybe inadvertently depending on how I was trying to do, I have a mutual inductance between the two coils so that when there's a current in one part of the circuit, there's a voltage generated in the other part of the circuit.
+
+88
+00:07:52,000 --> 00:07:54,000
+ What do I do with that?
+
+89
+00:07:54,000 --> 00:07:56,000
+ That's easy to take into account in all our equations.
+
+90
+00:07:56,000 --> 00:07:58,000
+ We have these generators.
+
+91
+00:07:58,000 --> 00:08:06,000
+ So if there's an EMF being generated in some circuit from some other circuit, we imagine that there's a generator with some voltage on one of the legs.
+
+92
+00:08:06,000 --> 00:08:08,000
+ But there's a control equation.
+
+93
+00:08:08,000 --> 00:08:17,000
+ That is, there's an equation which says that that voltage that's generated is equal to the mutual inductance times the current in the other circuit dot times I omega.
+
+94
+00:08:17,000 --> 00:08:20,000
+ It's the d/dt.
+
+95
+00:08:20,000 --> 00:08:27,000
+ So we have a rule that connects the voltage that's generated with the current somewhere else in the circuit.
+
+96
+00:08:27,000 --> 00:08:31,000
+ And as long as that equation is linear, this result is still true.
+
+97
+00:08:31,000 --> 00:08:36,000
+ So even if parts of the circuits are mutually inductive, it's still the same thing.
+
+98
+00:08:36,000 --> 00:08:39,000
+ In addition to mutual inductance, there's mutual capacitance.
+
+99
+00:08:39,000 --> 00:08:42,000
+ Let me illustrate how that works.
+
+100
+00:08:42,000 --> 00:08:46,000
+ Suppose that you have a pair of plates that represent the condenser.
+
+101
+00:08:46,000 --> 00:08:48,000
+ That's open a little like this.
+
+102
+00:08:48,000 --> 00:08:52,000
+ For instance, that may be the grid, the filament and plate in a radio tube.
+
+103
+00:08:52,000 --> 00:09:00,000
+ And then there are some other plates, which I'll draw over here, maybe inside or somewhere nearby, that belong to another circuit, say two grids.
+
+104
+00:09:00,000 --> 00:09:10,000
+ Now, if you put a positive voltage on here and a negative one here trying to build up electric field, the electric field in here will induce charges or minus and plus here.
+
+105
+00:09:10,000 --> 00:09:13,000
+ And thus produce a voltage across the other capacitance.
+
+106
+00:09:13,000 --> 00:09:16,000
+ So just like there's mutual inductance, there's mutual capacitance.
+
+107
+00:09:16,000 --> 00:09:20,000
+ Incidentally, mutual capacitance is easy to imitate electrically.
+
+108
+00:09:20,000 --> 00:09:32,000
+ You can imitate this whole system by an equivalent circuit with a condenser, ideal condenser between the four, every which way between the four lines.
+
+109
+00:09:32,000 --> 00:09:38,000
+ But at any rate, you have the similar kind of problem.
+
+110
+00:09:38,000 --> 00:09:50,000
+ You can either imitate it with a set of condensers, ideal individual condensers, this mutual capacitance, or you can make some kind of a theory of generated voltages the same way as over here.
+
+111
+00:09:50,000 --> 00:09:54,000
+ In addition to, most circuits have radio tubes and transistors.
+
+112
+00:09:54,000 --> 00:09:56,000
+ And what do they do?
+
+113
+00:09:56,000 --> 00:10:04,000
+ Well, if not operated in a certain condition, they are no longer have a linear relationship.
+
+114
+00:10:04,000 --> 00:10:13,000
+ In general, they do not have a linear relationship between the currents and voltages on the various plates of a radio tube or on the various terminals of a transistor.
+
+115
+00:10:13,000 --> 00:10:22,000
+ On the other hand, under certain circumstances, in fact, under the circumstances in which they are used the most, but not necessarily, but in a large number of circumstances,
+
+116
+00:10:22,000 --> 00:10:29,000
+ they can be used in conditions in which the voltages that are generated are controlled.
+
+117
+00:10:29,000 --> 00:10:36,000
+ Say the voltage, the currents for the plate to the plate are controlled by a grid voltage in a radio tube, for example.
+
+118
+00:10:36,000 --> 00:10:42,000
+ And we may be working under a circumstance in which this control is a linear relationship.
+
+119
+00:10:42,000 --> 00:10:48,000
+ In that case, we would have other generators which represent the output generators of the radio tube or the transistor,
+
+120
+00:10:48,000 --> 00:10:55,000
+ and other control equations which connect, let's say, the plate voltage on the radio tube with the current,
+
+121
+00:10:55,000 --> 00:11:03,000
+ or rather the other way around, usually the plate current with the grid voltage of the radio tube, and so on.
+
+122
+00:11:03,000 --> 00:11:09,000
+ So that there will be another set of linear equations, and no matter what we put in, provided everything is interconnected linearly,
+
+123
+00:11:09,000 --> 00:11:16,000
+ the net result of the whole thing is every black box with two terminals is equivalent to some impedance and some voltage.
+
+124
+00:11:16,000 --> 00:11:24,000
+ The remarkable thing about the radio tube and transistor circuits that's different than circuits that are made in any other without such devices,
+
+125
+00:11:24,000 --> 00:11:31,000
+ is that the real part of Z, the dissipation part, the resistive part, can be made negative.
+
+126
+00:11:31,000 --> 00:11:35,000
+ Remember that the real part of Z represents the loss of energy.
+
+127
+00:11:35,000 --> 00:11:43,000
+ But if we have things like radio tubes and transistors which are supplied with energy, plate voltages and so on to keep them running,
+
+128
+00:11:43,000 --> 00:11:49,000
+ well there can be in the circuit where you get rid of all the equations, a net tendency to put power out.
+
+129
+00:11:49,000 --> 00:11:53,000
+ And so it's possible to design a circuit with negative resistance.
+
+130
+00:11:53,000 --> 00:12:00,000
+ Such a circuit has this property, that if you're connected to a load with positive losses, positive resistance,
+
+131
+00:12:00,000 --> 00:12:04,000
+ exactly equal to its negative resistance, then there'll be no losses at all.
+
+132
+00:12:04,000 --> 00:12:07,000
+ And then the oscillation starter will maintain itself.
+
+133
+00:12:07,000 --> 00:12:14,000
+ So a circuit with negative resistance becomes an oscillator, generates electromagnetic oscillations.
+
+134
+00:12:14,000 --> 00:12:26,000
+ However, the, oh, in practice, some attempt is made to idealize the elements.
+
+135
+00:12:26,000 --> 00:12:31,000
+ For example, if you have a coil which you're using for an inductance somewhere in the circuit,
+
+136
+00:12:31,000 --> 00:12:37,000
+ and you have another coil somewhere else, and you want not to have a mutual inductance in the two,
+
+137
+00:12:37,000 --> 00:12:40,000
+ you put a can around the coil.
+
+138
+00:12:40,000 --> 00:12:46,000
+ So that if it's working at high frequencies, the magnetic fields that are trying to penetrate the can
+
+139
+00:12:46,000 --> 00:12:49,000
+ will just make any currents which will stop them from going through.
+
+140
+00:12:49,000 --> 00:12:51,000
+ And the systems will become isolated.
+
+141
+00:12:51,000 --> 00:12:57,000
+ Or various condensers and so on can be isolated from other ones by putting cans around.
+
+142
+00:12:57,000 --> 00:13:03,000
+ And that's the reason for all those boxes and cans in a radio set that every, the tubes are separated from the others
+
+143
+00:13:03,000 --> 00:13:07,000
+ so that they don't have mutual capacitances and so on that you're not interested in.
+
+144
+00:13:07,000 --> 00:13:13,000
+ So that's generally the way medium frequency or circuits are built.
+
+145
+00:13:13,000 --> 00:13:23,000
+ But now I would like to discuss a situation in which we go to much higher frequency.
+
+146
+00:13:23,000 --> 00:13:29,000
+ And we'd like to discuss the question of what happens to one of these elements as we go to higher and higher frequency.
+
+147
+00:13:29,000 --> 00:13:34,000
+ For example, the inductance with which I began has these capacitances across here.
+
+148
+00:13:34,000 --> 00:13:38,000
+ Now notice something important that I should have mentioned long ago.
+
+149
+00:13:38,000 --> 00:13:42,000
+ That the impedance of an inductance goes proportional to the frequency.
+
+150
+00:13:42,000 --> 00:13:46,000
+ And that means that at very low frequencies an inductance is a short circuit, naturally.
+
+151
+00:13:46,000 --> 00:13:52,000
+ In fact, you might wonder how any voltage whatever could be generated by a heavy coil of wire.
+
+152
+00:13:52,000 --> 00:13:55,000
+ Solid turns because it's a short circuit.
+
+153
+00:13:55,000 --> 00:13:57,000
+ You can see the copper connected one end to the other.
+
+154
+00:13:57,000 --> 00:13:59,000
+ That's thinking DC.
+
+155
+00:13:59,000 --> 00:14:04,000
+ Of course, to change the voltage requires, to change the current requires the voltage.
+
+156
+00:14:04,000 --> 00:14:07,000
+ So it works only when there's a finite frequency.
+
+157
+00:14:07,000 --> 00:14:16,000
+ In addition to that, a condenser, which has an impedance one over C, IC omega, is at low frequencies, an open circuit.
+
+158
+00:14:16,000 --> 00:14:19,000
+ It's a no connection between one wire and the other.
+
+159
+00:14:19,000 --> 00:14:21,000
+ Well, how does it conduct at a higher frequency?
+
+160
+00:14:21,000 --> 00:14:22,000
+ Conduct this way.
+
+161
+00:14:22,000 --> 00:14:25,000
+ You push positive charge on, it pulls positive negative charge.
+
+162
+00:14:25,000 --> 00:14:28,000
+ You dump the positive charge off and put negative on, it pulls positive charge.
+
+163
+00:14:28,000 --> 00:14:38,000
+ So as you change this charge on the one hand, plus, minus, plus, minus, it yanks and delivers positive and negative charge down the other wire, just as if it were connected.
+
+164
+00:14:38,000 --> 00:14:42,000
+ But at zero frequency, it just charges up and stays there, no current flow.
+
+165
+00:14:42,000 --> 00:14:45,000
+ So at zero frequency, the impedance is infinite, open circuit.
+
+166
+00:14:45,000 --> 00:14:49,000
+ And at high frequencies, the condenser becomes a short circuit, practically.
+
+167
+00:14:49,000 --> 00:14:56,000
+ If you get higher and higher frequencies, the condenser becomes a short circuit, and the impedance becomes almost an open circuit.
+
+168
+00:14:56,000 --> 00:14:59,000
+ It's the exact opposite of what happens at low frequencies.
+
+169
+00:14:59,000 --> 00:15:04,000
+ I mean, the inductance becomes an open circuit.
+
+170
+00:15:04,000 --> 00:15:06,000
+ Now let's look again at the inductance.
+
+171
+00:15:06,000 --> 00:15:12,000
+ We have little capacitances across the inductance here, between the turns.
+
+172
+00:15:12,000 --> 00:15:22,000
+ At very high frequency, this represents a kind of a short circuit between the turns, because the impedance of a capacitance is relatively low at high frequencies.
+
+173
+00:15:22,000 --> 00:15:26,000
+ Further, in order to go around the turn, that produces inductance.
+
+174
+00:15:26,000 --> 00:15:28,000
+ And the impedance of that is going up.
+
+175
+00:15:28,000 --> 00:15:42,000
+ So as you increase the frequency, instead of the current bothering to go all the way around the turns, it just sort of just enters here and jumps across the various turns and doesn't bother to go around the wires, which you have carefully built to make it chase itself around and around.
+
+176
+00:15:42,000 --> 00:15:43,000
+ It doesn't bother.
+
+177
+00:15:43,000 --> 00:15:50,000
+ It just charges up the first wire and pulls some charge onto the second and runs across the top or something, and comes out the other end.
+
+178
+00:15:50,000 --> 00:16:00,000
+ And although you have carefully designed this coil by turning wires on a lathe and making it very carefully, the electricity at high frequencies doesn't pay any attention to it at all.
+
+179
+00:16:00,000 --> 00:16:03,000
+ It just goes some completely other way.
+
+180
+00:16:03,000 --> 00:16:13,000
+ If the subject had been one of popular interest, this would have been called the high frequency barrier or something, the transonic barrier.
+
+181
+00:16:13,000 --> 00:16:16,000
+ And the same kind of thing happens in all fields.
+
+182
+00:16:16,000 --> 00:16:26,000
+ In aerodynamics, when you get things moving faster than the speed of sound, those objects which you designed, assuming that the speed is less than the speed of sound, don't work.
+
+183
+00:16:26,000 --> 00:16:28,000
+ It doesn't mean there's a great barrier there.
+
+184
+00:16:28,000 --> 00:16:32,000
+ It just means it has to be redesigned in other principles.
+
+185
+00:16:32,000 --> 00:16:41,000
+ So this inductance, which we designed as a coil, isn't going to work as a good inductance, but work as some other kind of a thing at very high frequencies.
+
+186
+00:16:41,000 --> 00:16:48,000
+ We can no longer trust these instruments, and we have to redesign everything.
+
+187
+00:16:48,000 --> 00:17:03,000
+ Now in order to investigate that, I'm going to discuss in detail the behavior of a condenser, an ideal condenser, I mean a geometrically ideal condenser, as the frequency gets larger and larger.
+
+188
+00:17:03,000 --> 00:17:06,000
+ And so we'll see the slow transition.
+
+189
+00:17:06,000 --> 00:17:11,000
+ So I could do it with an, I ought to do it with an inductance because that's what I've been talking about.
+
+190
+00:17:11,000 --> 00:17:17,000
+ But the geometry of a coil is so much more complicated than a pair of plates that I don't want to do that.
+
+191
+00:17:17,000 --> 00:17:28,000
+ So I consider the following gadget, which consists of two circular plates, whose outer radius say is A or something.
+
+192
+00:17:28,000 --> 00:17:33,000
+ And connected by a pair of wires separated by a certain height and so on.
+
+193
+00:17:33,000 --> 00:17:34,000
+ It looks like that.
+
+194
+00:17:34,000 --> 00:17:35,000
+ You've seen it before.
+
+195
+00:17:35,000 --> 00:17:36,000
+ It's a condenser.
+
+196
+00:17:36,000 --> 00:17:37,000
+ A DC.
+
+197
+00:17:37,000 --> 00:17:42,000
+ We have positive charge here and negative charge here.
+
+198
+00:17:42,000 --> 00:17:48,000
+ An electric field which goes constant all the way along, all up here and down.
+
+199
+00:17:48,000 --> 00:17:53,000
+ Now let's suppose instead of DC, we put AC on, of low frequency.
+
+200
+00:17:53,000 --> 00:17:56,000
+ We'll find out later what's low and what's hot.
+
+201
+00:17:56,000 --> 00:17:58,000
+ But we'll say of low frequency.
+
+202
+00:17:58,000 --> 00:18:01,000
+ That is, we connect this to a generator, say 60 cycles.
+
+203
+00:18:01,000 --> 00:18:05,000
+ So it dumps the positive charge off and it puts the negative charge on.
+
+204
+00:18:05,000 --> 00:18:08,000
+ And while that happens, the electric field disappears as a charge.
+
+205
+00:18:08,000 --> 00:18:12,000
+ Then when the negative charge comes on, the electric field stands the other way.
+
+206
+00:18:12,000 --> 00:18:15,000
+ And it sloshes back and forth slowly.
+
+207
+00:18:15,000 --> 00:18:16,000
+ Okay?
+
+208
+00:18:16,000 --> 00:18:27,000
+ In each position, the electric field is uniform except for end effects which we're going to disregard.
+
+209
+00:18:27,000 --> 00:18:32,000
+ If the electric field will be equal to some constant, let's call it E0.
+
+210
+00:18:32,000 --> 00:18:37,000
+ Let's say E0 is the electric field in the dead center here for a minute.
+
+211
+00:18:37,000 --> 00:18:42,000
+ And it varies as E0, E to the i, omega t, real part of and so on.
+
+212
+00:18:42,000 --> 00:18:45,000
+ If the frequency is low enough, that's the way we would expect.
+
+213
+00:18:45,000 --> 00:18:52,000
+ We expect the electric field to be constant over the entire object but to oscillate up and down.
+
+214
+00:18:54,000 --> 00:18:57,000
+ Now is that all that can happen as the frequency goes up?
+
+215
+00:18:57,000 --> 00:18:58,000
+ No way, no.
+
+216
+00:18:58,000 --> 00:19:08,000
+ Because as the electric field is going up and down, there's a flux of electric field through any ring.
+
+217
+00:19:09,000 --> 00:19:17,000
+ And the flux of electric field, as you know, a rate of change of electric field acts in a manner similar to a way a current acts in producing a magnetic field.
+
+218
+00:19:17,000 --> 00:19:28,000
+ There's a theorem in the laws of Maxwell's term in the equations which says that when there's a varying electric field, as there is here, there's got to be a line integral of the magnetic field.
+
+219
+00:19:28,000 --> 00:19:44,000
+ The integral of a magnetic field around the closed ring, a circle, integral multiplied by c square, is equal to the rate of change with time of the integral of the electric flux over the area in here, where there are no currents.
+
+220
+00:19:44,000 --> 00:19:49,000
+ So how much magnetic field is there?
+
+221
+00:19:49,000 --> 00:19:50,000
+ That's not very hard.
+
+222
+00:19:50,000 --> 00:19:52,000
+ Suppose that we go out to a radius r.
+
+223
+00:19:52,000 --> 00:19:59,000
+ We suppose that the magnetic field looking down on this condenser, that the magnetic field goes around in a circle.
+
+224
+00:19:59,000 --> 00:20:09,000
+ Well then 2 pi r times the magnetic field, times c square for the units, is the line integral of the magnetic field around.
+
+225
+00:20:09,000 --> 00:20:24,000
+ And the flux of the electric field is simply the electric field multiplied by pi r square, the area of the circle.
+
+226
+00:20:24,000 --> 00:20:27,000
+ Because everywhere inside it's constant, the field.
+
+227
+00:20:27,000 --> 00:20:28,000
+ And the result is that.
+
+228
+00:20:28,000 --> 00:20:30,000
+ But uh oh, I have to differentiate with respect to time.
+
+229
+00:20:30,000 --> 00:20:32,000
+ I need the rate of change of the electric field.
+
+230
+00:20:32,000 --> 00:20:36,000
+ So the derivative with respect to time produces i omega.
+
+231
+00:20:36,000 --> 00:20:38,000
+ That's nice for frequencies alike.
+
+232
+00:20:38,000 --> 00:20:41,000
+ You can differentiate e to the i omega t with respect to time.
+
+233
+00:20:41,000 --> 00:20:44,000
+ So lo, I have a formula for the magnetic field.
+
+234
+00:20:44,000 --> 00:20:54,000
+ That the magnetic field is equal to i omega r over 2 c square times the electric field in magnitude times e to the i omega t.
+
+235
+00:20:54,000 --> 00:21:00,000
+ In other words, the magnetic field that I've drawn here oscillates.
+
+236
+00:21:00,000 --> 00:21:05,000
+ It goes around and it changes its strength in the periodicity of the oscillation.
+
+237
+00:21:05,000 --> 00:21:07,000
+ So we have a magnetic field like that.
+
+238
+00:21:07,000 --> 00:21:09,000
+ Incidentally, it's stronger as you go further up.
+
+239
+00:21:09,000 --> 00:21:12,000
+ So it should be more lines further up.
+
+240
+00:21:12,000 --> 00:21:15,000
+ So here's a magnetic field going.
+
+241
+00:21:15,000 --> 00:21:17,000
+ What difference does that make?
+
+242
+00:21:17,000 --> 00:21:23,000
+ When we have a magnetic field, we have energy in the magnetic field and we have a behavior like an inductance.
+
+243
+00:21:23,000 --> 00:21:27,000
+ When we have a current generating a magnetic field, that's just like an inductance.
+
+244
+00:21:27,000 --> 00:21:33,000
+ So the magnetic field in here makes this condenser begin to act as the frequency goes up.
+
+245
+00:21:33,000 --> 00:21:36,000
+ Incidentally, the bigger the frequency, the more the magnetic field.
+
+246
+00:21:36,000 --> 00:21:38,000
+ See, the more important it is.
+
+247
+00:21:38,000 --> 00:21:40,000
+ Because it depends on rates of change.
+
+248
+00:21:40,000 --> 00:21:45,000
+ And the magnetic field that's in there begins to act like an inductance.
+
+249
+00:21:45,000 --> 00:21:48,000
+ So the condenser begins to have an aspect something like an inductance.
+
+250
+00:21:48,000 --> 00:21:55,000
+ And the formula for the impedance of this object, which is i omega c, is not right.
+
+251
+00:21:55,000 --> 00:22:01,000
+ There is an addition to that other terms, which are the beginnings of inductance.
+
+252
+00:22:01,000 --> 00:22:05,000
+ It's not right as the frequency gets high enough.
+
+253
+00:22:05,000 --> 00:22:08,000
+ Actually, the inductance is negative.
+
+254
+00:22:08,000 --> 00:22:15,000
+ Because, just to be absolutely careful about this, before we connected the things with wires.
+
+255
+00:22:15,000 --> 00:22:19,000
+ When we connected them with wires, there was magnetic field going around the wires.
+
+256
+00:22:19,000 --> 00:22:25,000
+ When we have a condenser, the magnetic field is weaker than it is from the wires.
+
+257
+00:22:25,000 --> 00:22:31,000
+ Because the wires have all the current, which generates the magnetic field in a thin column and makes much more field.
+
+258
+00:22:31,000 --> 00:22:34,000
+ Then, it's as though the current got spread here.
+
+259
+00:22:34,000 --> 00:22:37,000
+ So the magnetic field, in fact, is relaxed a little bit.
+
+260
+00:22:37,000 --> 00:22:42,000
+ Comparing this condenser to a straight piece of wire going right through the middle,
+
+261
+00:22:42,000 --> 00:22:45,000
+ instead of a condenser, it would be less inductance.
+
+262
+00:22:45,000 --> 00:22:51,000
+ It's less inductance than a piece of wire of the same length as the height between the plate.
+
+263
+00:22:51,000 --> 00:22:54,000
+ So it depends on which.
+
+264
+00:22:54,000 --> 00:22:59,000
+ See, once you begin to get into these things, you've got to worry about the field all over the place.
+
+265
+00:22:59,000 --> 00:23:04,000
+ But anyhow, it has an effect that it isn't a pure inductance.
+
+266
+00:23:04,000 --> 00:23:10,000
+ Well, now let's go up in frequency and continue to analyze this more carefully.
+
+267
+00:23:10,000 --> 00:23:16,000
+ We have a magnetic field that goes slush, slush, down and back, down and back.
+
+268
+00:23:16,000 --> 00:23:22,000
+ Well, we said the electric field was uniform.
+
+269
+00:23:22,000 --> 00:23:24,000
+ But that it cannot be.
+
+270
+00:23:24,000 --> 00:23:29,000
+ Because when you have a magnetic field here, which is varying in and out,
+
+271
+00:23:29,000 --> 00:23:33,000
+ there must be a line integral of the electric field on account of Faraday's Law.
+
+272
+00:23:33,000 --> 00:23:39,000
+ So because of the moving magnetic field, the electric field can't be the same here and here,
+
+273
+00:23:39,000 --> 00:23:41,000
+ or there'd be no line integral.
+
+274
+00:23:41,000 --> 00:23:44,000
+ The electric field here must be different than here, so that there'll be a line,
+
+275
+00:23:44,000 --> 00:23:49,000
+ so that the line integral of the electric field can equal the flux of the magnetic field.
+
+276
+00:23:49,000 --> 00:23:55,000
+ And so I would like to figure out the correction to the magnetic, to the electric field.
+
+277
+00:23:55,000 --> 00:24:01,000
+ Let us call this approximation, this constant formula here, the first approximation to the electric field.
+
+278
+00:24:01,000 --> 00:24:04,000
+ And this, let's say, is the first approximation to the magnetic field.
+
+279
+00:24:04,000 --> 00:24:07,000
+ Now I'm going to calculate a correction.
+
+280
+00:24:07,000 --> 00:24:13,000
+ That is to say, I'm going to write the electric field as the first approximation plus a second correction, and so on.
+
+281
+00:24:13,000 --> 00:24:18,000
+ By E2, I don't mean correct to the second order, but the correction.
+
+282
+00:24:18,000 --> 00:24:21,000
+ So it's easy to figure out what the correction is.
+
+283
+00:24:21,000 --> 00:24:23,000
+ So we imagine that we have a kind of superposition.
+
+284
+00:24:23,000 --> 00:24:26,000
+ First, we have the constant electric field.
+
+285
+00:24:26,000 --> 00:24:32,000
+ Then we discover that we have to add another field, a field that's generated by the flux of magnetism.
+
+286
+00:24:32,000 --> 00:24:34,000
+ What must that field be?
+
+287
+00:24:34,000 --> 00:24:37,000
+ Let's suppose that that field at the origin is zero by definition.
+
+288
+00:24:37,000 --> 00:24:40,000
+ That's the way you define E naught.
+
+289
+00:24:40,000 --> 00:24:45,000
+ And then we would like the value of this second order field out here at a radius r.
+
+290
+00:24:45,000 --> 00:24:49,000
+ Let us look at the line integral.
+
+291
+00:24:49,000 --> 00:24:55,000
+ We have the theorem that the line integral of the electric field must equal the flux of the magnetic field.
+
+292
+00:24:55,000 --> 00:24:57,000
+ What's the line integral of the electric field?
+
+293
+00:24:57,000 --> 00:25:02,000
+ It's E2 here, and then across here is zero, and come down here.
+
+294
+00:25:02,000 --> 00:25:05,000
+ That's the circuit I'm going to take, I mean the loop.
+
+295
+00:25:05,000 --> 00:25:09,000
+ So we have E2 times the height of the plates.
+
+296
+00:25:09,000 --> 00:25:12,000
+ That's all for the line integral of E.
+
+297
+00:25:12,000 --> 00:25:20,000
+ But this must be rate of change of the flux of B.
+
+298
+00:25:20,000 --> 00:25:22,000
+ Let me get that straightened out.
+
+299
+00:25:22,000 --> 00:25:24,000
+ It's the rate of change with time.
+
+300
+00:25:24,000 --> 00:25:26,000
+ Well, everything's E to the I omega t.
+
+301
+00:25:26,000 --> 00:25:29,000
+ So the rate of change is I omega, huh?
+
+302
+00:25:29,000 --> 00:25:30,000
+ Okay.
+
+303
+00:25:30,000 --> 00:25:32,000
+ Times the flux of B.
+
+304
+00:25:32,000 --> 00:25:44,000
+ The flux of B would be the integral of B times the area of this, which is dr times the height h, which is constant.
+
+305
+00:25:44,000 --> 00:25:46,000
+ So, in fact, let's just get the h out of here.
+
+306
+00:25:46,000 --> 00:25:48,000
+ The h doesn't make any difference.
+
+307
+00:25:48,000 --> 00:25:49,000
+ Hmm?
+
+308
+00:25:49,000 --> 00:25:57,000
+ The answer can't depend on, it doesn't depend on the height of the condenser.
+
+309
+00:25:57,000 --> 00:26:02,000
+ So, when I integrate B dr, it's easy to integrate r dr.
+
+310
+00:26:02,000 --> 00:26:05,000
+ I get r squared over two, and another I omega.
+
+311
+00:26:05,000 --> 00:26:23,000
+ So I get minus omega square r square over two, four, four, two and another two, is four c square, times E0, E to the I omega t, is the first correction, the second correction to the original E.
+
+312
+00:26:23,000 --> 00:26:34,000
+ Or, more completely, the E now is the original E at the origin, but it depends on position in the condenser.
+
+313
+00:26:34,000 --> 00:26:40,000
+ One is the first approximation, and now I have discovered a correction, which I write like this.
+
+314
+00:26:40,000 --> 00:26:44,000
+ One quarter of omega r squared.
+
+315
+00:26:44,000 --> 00:26:52,000
+ I use that the strength of the electric field in the condenser is not uniform, but if I make a plot of it, it's constant here, but it falls off.
+
+316
+00:26:52,000 --> 00:26:55,000
+ Parabolically, as I go out.
+
+317
+00:26:55,000 --> 00:26:57,000
+ See, the condenser is getting slightly complicated.
+
+318
+00:26:57,000 --> 00:27:06,000
+ And, in order to calculate the impedance of this thing correctly, I have to take into account that variation.
+
+319
+00:27:06,000 --> 00:27:10,000
+ I'm not interested in going part way.
+
+320
+00:27:10,000 --> 00:27:11,000
+ I want to go the whole way.
+
+321
+00:27:11,000 --> 00:27:15,000
+ I want to see how far I can go to get the thing right at a very high frequency.
+
+322
+00:27:15,000 --> 00:27:16,000
+ Well, am I not finished?
+
+323
+00:27:16,000 --> 00:27:25,000
+ No, I am not finished, because I have this corrected electric field varying up and down here.
+
+324
+00:27:25,000 --> 00:27:30,000
+ That means that the electric field that's here that's going up and down is not the same as it was before.
+
+325
+00:27:30,000 --> 00:27:31,000
+ Right?
+
+326
+00:27:31,000 --> 00:27:34,000
+ So that the b that I figured before was wrong.
+
+327
+00:27:34,000 --> 00:27:41,000
+ But, because of superposition, I'll get the correction to the b by figuring out what the correction e does.
+
+328
+00:27:41,000 --> 00:27:43,000
+ See, I've already figured out what this e does.
+
+329
+00:27:43,000 --> 00:27:44,000
+ It makes this b.
+
+330
+00:27:44,000 --> 00:27:52,000
+ But, now I'm going to try to figure out what this e does to make a second b.
+
+331
+00:27:52,000 --> 00:27:57,000
+ You can say this can go on all night, but remember the lecture's over in an hour.
+
+332
+00:27:57,000 --> 00:28:01,000
+ So, have patience we'll do again, and now we have to compute the next one.
+
+333
+00:28:01,000 --> 00:28:02,000
+ Right?
+
+334
+00:28:02,000 --> 00:28:04,000
+ Now, let's see what we have to do again.
+
+335
+00:28:04,000 --> 00:28:09,000
+ We have this theorem here, which I can write this way.
+
+336
+00:28:09,000 --> 00:28:16,000
+ In order to do this, I'll erase some lines, because I want to get confused, although you may already be confused.
+
+337
+00:28:16,000 --> 00:28:19,000
+ I'm not, because I've prepared this several times.
+
+338
+00:28:19,000 --> 00:28:23,000
+ There's e2, which varies with radius.
+
+339
+00:28:23,000 --> 00:28:28,000
+ It varies as the square of the radius, and is oscillating.
+
+340
+00:28:28,000 --> 00:28:29,000
+ It's varying, however.
+
+341
+00:28:29,000 --> 00:28:30,000
+ It's not the same.
+
+342
+00:28:30,000 --> 00:28:31,000
+ It's stronger as you go out.
+
+343
+00:28:31,000 --> 00:28:32,000
+ It's the correction.
+
+344
+00:28:32,000 --> 00:28:37,000
+ In fact, it's negative, so I should put the picture down, but I'll let the mathematics take care of the signs.
+
+345
+00:28:37,000 --> 00:28:40,000
+ Actually, I got it wrong the first time.
+
+346
+00:28:40,000 --> 00:28:43,000
+ And I know it's negative, because I know.
+
+347
+00:28:43,000 --> 00:28:44,000
+ That's all.
+
+348
+00:28:44,000 --> 00:28:45,000
+ So, I got it right.
+
+349
+00:28:45,000 --> 00:28:47,000
+ Now, we have to compute the magnetic field.
+
+350
+00:28:47,000 --> 00:28:51,000
+ And I'm going to take a loop, which I have to look down on.
+
+351
+00:28:51,000 --> 00:28:52,000
+ You know?
+
+352
+00:28:52,000 --> 00:28:57,000
+ In which, looking down on the picture, I take the integral of the magnetic field around the circle, like this.
+
+353
+00:28:57,000 --> 00:29:03,000
+ And this becomes, then, c square times 2 pi r b.
+
+354
+00:29:03,000 --> 00:29:10,000
+ The second b, or any other b, is equal to i omega on account of the d/dt.
+
+355
+00:29:10,000 --> 00:29:13,000
+ Now, the integral of e over the area.
+
+356
+00:29:13,000 --> 00:29:14,000
+ Oh!
+
+357
+00:29:14,000 --> 00:29:19,000
+ Well, that's just the integral of e, which may depend upon r now, you see.
+
+358
+00:29:19,000 --> 00:29:23,000
+ Times 2 pi r dr.
+
+359
+00:29:23,000 --> 00:29:25,000
+ I hope.
+
+360
+00:29:25,000 --> 00:29:28,000
+ 2 pi r dr.
+
+361
+00:29:28,000 --> 00:29:31,000
+ Because that's the area of the-- that I have to integrate the e.
+
+362
+00:29:31,000 --> 00:29:33,000
+ You see, the e is different at different radii.
+
+363
+00:29:33,000 --> 00:29:37,000
+ So, it's a little more complicated than it was before, where I just multiplied the area by e.
+
+364
+00:29:37,000 --> 00:29:39,000
+ I've got to integrate this time.
+
+365
+00:29:39,000 --> 00:29:42,000
+ Incidentally, the 2 pi can be canceled on both sides.
+
+366
+00:29:42,000 --> 00:29:43,000
+ Laugh again.
+
+367
+00:29:43,000 --> 00:29:49,000
+ Now, here is one equation that-- we have this equation for b2, or b5, or whatever we're going
+
+368
+00:29:49,000 --> 00:29:50,000
+ to get.
+
+369
+00:29:50,000 --> 00:29:53,000
+ And here's the other equation that gives the e to b.
+
+370
+00:29:53,000 --> 00:29:58,000
+ Anyhow, I have only to integrate e with respect to r dr.
+
+371
+00:29:58,000 --> 00:29:59,000
+ All right.
+
+372
+00:29:59,000 --> 00:30:02,000
+ E goes as r square.
+
+373
+00:30:02,000 --> 00:30:04,000
+ I put r square in here.
+
+374
+00:30:04,000 --> 00:30:07,000
+ So, I've got to integrate r cube.
+
+375
+00:30:07,000 --> 00:30:08,000
+ That's easy.
+
+376
+00:30:08,000 --> 00:30:11,000
+ That's r fourth over 4.
+
+377
+00:30:11,000 --> 00:30:14,000
+ So, I get r fourth over 4.
+
+378
+00:30:14,000 --> 00:30:18,000
+ But, I have to divide by r.
+
+379
+00:30:18,000 --> 00:30:29,000
+ So, the b, number 2, comes out equal to another i omega, a minus sign from what was there before,
+
+380
+00:30:29,000 --> 00:30:39,000
+ an omega square over c square that was there, and a 4 that was there, multiplied by r cube over 4,
+
+381
+00:30:39,000 --> 00:30:45,000
+ as I've just indicated, from integrating r squared times r dr and so on.
+
+382
+00:30:45,000 --> 00:30:50,000
+ And, uh, then I forgot e naught, e to the i omega t seems getting quite complicated.
+
+383
+00:30:50,000 --> 00:30:51,000
+ All right.
+
+384
+00:30:51,000 --> 00:30:53,000
+ That's the next correction to b.
+
+385
+00:30:53,000 --> 00:31:01,000
+ But, if b is not the same b as I thought it was before, then I've incorrectly computed e2.
+
+386
+00:31:01,000 --> 00:31:07,000
+ I have to make another correction, because I have this extra magnetic field, b2, which is in here.
+
+387
+00:31:07,000 --> 00:31:11,000
+ That is, this corrected b is going around.
+
+388
+00:31:11,000 --> 00:31:16,000
+ What's going back and forth here is not just b1, but it involves also b2.
+
+389
+00:31:16,000 --> 00:31:22,000
+ And, although b2 is going to generate an electric field.
+
+390
+00:31:22,000 --> 00:31:25,000
+ So, we've got to thoroughly understand.
+
+391
+00:31:25,000 --> 00:31:31,000
+ We have to compute the third electric field, which is the result of the flux of b2.
+
+392
+00:31:31,000 --> 00:31:35,000
+ But, I've written the equation here, so it's going to be very easy to do.
+
+393
+00:31:35,000 --> 00:31:37,000
+ I'll just change it.
+
+394
+00:31:37,000 --> 00:31:43,000
+ e3 is the line integral, is the integral of b2 with respect to r times i omega.
+
+395
+00:31:43,000 --> 00:31:44,000
+ So, I got b2.
+
+396
+00:31:44,000 --> 00:31:46,000
+ I integrate it again.
+
+397
+00:31:46,000 --> 00:31:50,000
+ Integral of r cube is r fourth over 4.
+
+398
+00:31:50,000 --> 00:31:56,000
+ Multiply by i omega and divide by c square somewhere.
+
+399
+00:31:56,000 --> 00:31:59,000
+ Here, I forgot to divide by that c square.
+
+400
+00:31:59,000 --> 00:32:00,000
+ Okay.
+
+401
+00:32:00,000 --> 00:32:07,000
+ And, the result is that e3 is equal to another i omega times this thing.
+
+402
+00:32:07,000 --> 00:32:10,000
+ And, it gets to be positive then.
+
+403
+00:32:10,000 --> 00:32:18,000
+ Omega fourth over c fourth times r fourth times a lot of numbers.
+
+404
+00:32:18,000 --> 00:32:20,000
+ First, there's two fours here.
+
+405
+00:32:20,000 --> 00:32:26,000
+ And, then, another four because of the r fourth over four.
+
+406
+00:32:26,000 --> 00:32:27,000
+ Then, I get finished.
+
+407
+00:32:27,000 --> 00:32:30,000
+ And, then, e naught e to the i omega t.
+
+408
+00:32:30,000 --> 00:32:43,000
+ And, so, I get over here another term, which is omega r over c squared times a 64th.
+
+409
+00:32:43,000 --> 00:32:44,000
+ Omega r.
+
+410
+00:32:44,000 --> 00:32:45,000
+ Yeah, yeah, yeah.
+
+411
+00:32:45,000 --> 00:32:46,000
+ Four, yeah.
+
+412
+00:32:46,000 --> 00:32:47,000
+ Four.
+
+413
+00:32:47,000 --> 00:32:52,000
+ And, so, that this curve, which I thought was a parabola, is slightly less than a parabola
+
+414
+00:32:52,000 --> 00:32:54,000
+ or something, you know.
+
+415
+00:32:54,000 --> 00:32:57,000
+ And, so, on and on.
+
+416
+00:32:57,000 --> 00:33:00,000
+ Now, I'm going to calculate b3.
+
+417
+00:33:00,000 --> 00:33:01,000
+ Now, look.
+
+418
+00:33:01,000 --> 00:33:02,000
+ I did it at home.
+
+419
+00:33:02,000 --> 00:33:03,000
+ Do you mind?
+
+420
+00:33:03,000 --> 00:33:05,000
+ You, too, can do it.
+
+421
+00:33:05,000 --> 00:33:06,000
+ I'm not going to do it anymore.
+
+422
+00:33:06,000 --> 00:33:07,000
+ I got b2.
+
+423
+00:33:07,000 --> 00:33:08,000
+ I do b3.
+
+424
+00:33:08,000 --> 00:33:10,000
+ I integrated this with this equation.
+
+425
+00:33:10,000 --> 00:33:13,000
+ And, just let me get started with it.
+
+426
+00:33:13,000 --> 00:33:15,000
+ It's r times r fourth is r fifth.
+
+427
+00:33:15,000 --> 00:33:19,000
+ Dr, when I integrate r, r sixth over six.
+
+428
+00:33:19,000 --> 00:33:21,000
+ And, that's where sixes come from.
+
+429
+00:33:21,000 --> 00:33:27,000
+ And, it turns out that I figure out the next term is r over c to the sixth.
+
+430
+00:33:27,000 --> 00:33:29,000
+ And, I finally got the trick.
+
+431
+00:33:29,000 --> 00:33:32,000
+ Six squared, four squared, two squared.
+
+432
+00:33:32,000 --> 00:33:35,000
+ And, if you'll let me write this other one here as four squared, two squared.
+
+433
+00:33:35,000 --> 00:33:36,000
+ Two squared.
+
+434
+00:33:36,000 --> 00:33:37,000
+ And, the other one is two squared.
+
+435
+00:33:37,000 --> 00:33:41,000
+ Then, there won't be any trouble remembering what they are.
+
+436
+00:33:41,000 --> 00:33:46,000
+ After you get a few terms, you can figure out where the numbers come from and what they
+
+437
+00:33:46,000 --> 00:33:47,000
+ really are.
+
+438
+00:33:47,000 --> 00:33:52,000
+ And, so, we have a long series for the electric field.
+
+439
+00:33:52,000 --> 00:33:57,000
+ In fact, this, uh, we can write the electric field.
+
+440
+00:33:57,000 --> 00:33:58,000
+ Never mind the terms now.
+
+441
+00:33:58,000 --> 00:33:59,000
+ We've got the whole thing.
+
+442
+00:33:59,000 --> 00:34:00,000
+ Because, it's complete.
+
+443
+00:34:00,000 --> 00:34:01,000
+ All the terms.
+
+444
+00:34:01,000 --> 00:34:02,000
+ You keep on going.
+
+445
+00:34:02,000 --> 00:34:03,000
+ Six, eight, so on.
+
+446
+00:34:03,000 --> 00:34:10,000
+ So, if I'll define for a moment a special function, which we'll call j naught of x.
+
+447
+00:34:10,000 --> 00:34:15,000
+ As equal to one minus x squared over two squared.
+
+448
+00:34:15,000 --> 00:34:19,000
+ Plus x fourth over two squared, four squared.
+
+449
+00:34:19,000 --> 00:34:23,000
+ Minus x sixth over two squared, four squared, six squared.
+
+450
+00:34:23,000 --> 00:34:24,000
+ And, so on.
+
+451
+00:34:24,000 --> 00:34:27,000
+ I have some function that depends upon a variable x.
+
+452
+00:34:27,000 --> 00:34:32,000
+ Then, the electric field inside this thing will be the electric field at the center oscillating.
+
+453
+00:34:32,000 --> 00:34:37,000
+ But, multiplied by a function, which I've given by that series and which we've carefully worked out.
+
+454
+00:34:37,000 --> 00:34:39,000
+ Which we call j naught.
+
+455
+00:34:39,000 --> 00:34:41,000
+ We call it j naught for the following reason.
+
+456
+00:34:41,000 --> 00:34:47,000
+ That, naturally, this isn't the first time that anybody ever worked out the oscillations in the cylinder of something.
+
+457
+00:34:47,000 --> 00:34:56,000
+ And, it turns out that any problem of waves with cylindrical symmetry always produces the same damn function.
+
+458
+00:34:56,000 --> 00:35:03,000
+ This function is to a cylinder like a sine wave is to a straight line or to a square.
+
+459
+00:35:03,000 --> 00:35:05,000
+ So, it's a very important function.
+
+460
+00:35:05,000 --> 00:35:07,000
+ And, it's been invented before.
+
+461
+00:35:07,000 --> 00:35:10,000
+ In fact, the first, the guy who got his name on it was Bessel.
+
+462
+00:35:10,000 --> 00:35:13,000
+ And, this is called Bessel's function.
+
+463
+00:35:13,000 --> 00:35:17,000
+ The naught here means this, that Bessel invented several functions.
+
+464
+00:35:17,000 --> 00:35:20,000
+ And, this is the first of them.
+
+465
+00:35:22,000 --> 00:35:28,000
+ If you want more precision, I'd just make a remark in case you're interested in what could be j1 and j2.
+
+466
+00:35:28,000 --> 00:35:32,000
+ But, we'll come back to this in the next semester.
+
+467
+00:35:32,000 --> 00:35:38,000
+ We have taken a situation in which the waves, the electric field is the same in all directions.
+
+468
+00:35:38,000 --> 00:35:40,000
+ Cylindrically symmetrical.
+
+469
+00:35:40,000 --> 00:35:45,000
+ There are other solutions in which the electric field is up in this direction and down in this direction.
+
+470
+00:35:45,000 --> 00:35:49,000
+ In which there's a nodal, one nodal plane in angle.
+
+471
+00:35:49,000 --> 00:35:53,000
+ And, that belongs, to that belongs the radial function j1.
+
+472
+00:35:53,000 --> 00:35:55,000
+ And, that'll come out for such a problem.
+
+473
+00:35:55,000 --> 00:35:57,000
+ And, if you have two nodal planes.
+
+474
+00:35:57,000 --> 00:36:00,000
+ So, there's up here, down here, up, down here, up here.
+
+475
+00:36:00,000 --> 00:36:01,000
+ Then, you'll need j2.
+
+476
+00:36:01,000 --> 00:36:02,000
+ And, that's what they mean.
+
+477
+00:36:02,000 --> 00:36:03,000
+ That's all.
+
+478
+00:36:03,000 --> 00:36:06,000
+ And, naught means there's no nodes across the face.
+
+479
+00:36:06,000 --> 00:36:07,000
+ That's all.
+
+480
+00:36:07,000 --> 00:36:08,000
+ But, never mind that.
+
+481
+00:36:08,000 --> 00:36:09,000
+ That's notation.
+
+482
+00:36:09,000 --> 00:36:12,000
+ Now, but, staying with the level of our own calculations.
+
+483
+00:36:12,000 --> 00:36:14,000
+ And, never mind the history.
+
+484
+00:36:14,000 --> 00:36:17,000
+ It's just a good idea to call a thing by the name that other people called it.
+
+485
+00:36:17,000 --> 00:36:19,000
+ I've rewritten the j0 here.
+
+486
+00:36:19,000 --> 00:36:20,000
+ The same j0.
+
+487
+00:36:20,000 --> 00:36:21,000
+ It's the same thing.
+
+488
+00:36:21,000 --> 00:36:24,000
+ It's just another way to write it.
+
+489
+00:36:24,000 --> 00:36:27,000
+ And, then, it's interesting.
+
+490
+00:36:27,000 --> 00:36:32,000
+ It's something like a sine series, except they've got squares of factorials in the denominator.
+
+491
+00:36:32,000 --> 00:36:35,000
+ And, I tried to figure out what it looked like.
+
+492
+00:36:35,000 --> 00:36:42,000
+ So, here are the three, the one, two, three, four terms counting the one that I worked out.
+
+493
+00:36:42,000 --> 00:36:46,000
+ Now, I wanted to see what would happen in the condenser at high frequency.
+
+494
+00:36:46,000 --> 00:36:50,000
+ Or, if I went far out, if the condenser were very large.
+
+495
+00:36:50,000 --> 00:36:52,000
+ So, I looked at the function.
+
+496
+00:36:52,000 --> 00:36:57,000
+ In other words, I made a, tried to make a plot of this parabola, which is corrected and so on.
+
+497
+00:36:57,000 --> 00:37:01,000
+ And, I soon discover that it looks like it's going to zero, which is rather interesting.
+
+498
+00:37:01,000 --> 00:37:06,000
+ And, to make sure that it goes negative, I calculated some points out of it.
+
+499
+00:37:06,000 --> 00:37:10,000
+ First, I took the x that made these cancel.
+
+500
+00:37:10,000 --> 00:37:14,000
+ But, that didn't quite make it negative, because this is still bigger than that.
+
+501
+00:37:14,000 --> 00:37:17,000
+ So, I jacked up the x some more to two and a half.
+
+502
+00:37:17,000 --> 00:37:20,000
+ And, I put the numbers in as far as I went.
+
+503
+00:37:20,000 --> 00:37:21,000
+ And, the thing is negative.
+
+504
+00:37:21,000 --> 00:37:24,000
+ It's true that there's another positive term coming next.
+
+505
+00:37:24,000 --> 00:37:29,000
+ But, I guess that the order in a smaller than the four and the daunting is definitely negative.
+
+506
+00:37:29,000 --> 00:37:34,000
+ So, then, noticing that this was about a fifth of the way between.
+
+507
+00:37:34,000 --> 00:37:38,000
+ The zero should be a fifth of the way between, more or less.
+
+508
+00:37:38,000 --> 00:37:39,000
+ I tried 2.4.
+
+509
+00:37:39,000 --> 00:37:43,000
+ And, to the accuracy involved here, I found, indeed, it was a zero.
+
+510
+00:37:43,000 --> 00:37:47,000
+ In other words, it goes through the first time zero at 2.405.
+
+511
+00:37:47,000 --> 00:37:48,000
+ Well, 2.4.
+
+512
+00:37:48,000 --> 00:37:51,000
+ But, this function is well known.
+
+513
+00:37:51,000 --> 00:37:52,000
+ And, I found a book.
+
+514
+00:37:52,000 --> 00:37:54,000
+ And, it has 2.405.
+
+515
+00:37:54,000 --> 00:37:59,000
+ The reason I do it out by hand is to show you that you, too, could have discovered all these things.
+
+516
+00:37:59,000 --> 00:38:02,000
+ Rather than to borrow them from some book, you see.
+
+517
+00:38:02,000 --> 00:38:09,000
+ So, once you configure 2.4, you realize that you configure 2.405, too, if you weren't so lazy, by taking a large number of terms.
+
+518
+00:38:09,000 --> 00:38:13,000
+ And, somebody did it, so we might as well borrow his number.
+
+519
+00:38:13,000 --> 00:38:17,000
+ Incidentally, for your interest, this thing oscillates, continues to oscillate like this.
+
+520
+00:38:17,000 --> 00:38:21,000
+ But, we will worry about that right now.
+
+521
+00:38:21,000 --> 00:38:22,000
+ That's very interesting.
+
+522
+00:38:22,000 --> 00:38:30,000
+ That means that the condenser is big enough, and you're trying to put AC on it, that the field in this region is this way, and that region is that way, and there's no field here.
+
+523
+00:38:30,000 --> 00:38:33,000
+ Rather amusing, complicated thing.
+
+524
+00:38:33,000 --> 00:38:41,000
+ Of course, there are end effects, and there's radiation of waves out the ends, and there's all kinds of other trouble.
+
+525
+00:38:41,000 --> 00:38:44,000
+ But, that is the terrible mess that a condenser gets into.
+
+526
+00:38:44,000 --> 00:38:54,000
+ If the condensed frequency is very, very high, and the condenser is a finite size, then the electric field goes up and down, up and down, up and down, all over the place.
+
+527
+00:38:54,000 --> 00:38:58,000
+ And, the whole thing actually behaves, with a lot of magnetic energy and everything, behaves completely differently.
+
+528
+00:38:58,000 --> 00:39:04,000
+ So, a condenser becomes something nutty, when the frequency gets higher.
+
+529
+00:39:04,000 --> 00:39:09,000
+ What can we do, if we can't figure, work with a condenser, or an inductance, or anything?
+
+530
+00:39:09,000 --> 00:39:20,000
+ What we must do, is to not go only with lump, and just try to design something like it would work, if it were DC, and expect it to work at high frequencies.
+
+531
+00:39:20,000 --> 00:39:31,000
+ But, instead, we can no longer confine the fields to definite regions, hoping that it stays in the inductance, or that the electric field has no magnetic field, everything is clean inside the condenser.
+
+532
+00:39:31,000 --> 00:39:37,000
+ Instead of that, we must make full use of the complete set of equations, to completely describe the field in space.
+
+533
+00:39:37,000 --> 00:39:39,000
+ And then we can tell what something can happen.
+
+534
+00:39:39,000 --> 00:39:43,000
+ We have the right laws, we just have to redesign our resonant circuits.
+
+535
+00:39:43,000 --> 00:39:51,000
+ If a resonant circuit, instead of being this thing, where these are idealized, it's going to look different at high frequencies.
+
+536
+00:39:51,000 --> 00:39:53,000
+ It won't resonate right at high frequencies.
+
+537
+00:39:53,000 --> 00:40:00,000
+ Now, let's show you, this object we just pointed out, had capacity and inductance.
+
+538
+00:40:00,000 --> 00:40:03,000
+ Is it possible that already it's a resonant circuit?
+
+539
+00:40:03,000 --> 00:40:08,000
+ Because it has inductance from its own magnetic field.
+
+540
+00:40:08,000 --> 00:40:12,000
+ And I show you that there's a clever way of showing that it does.
+
+541
+00:40:12,000 --> 00:40:21,000
+ Look, in this picture here, there was a place, which I draw a height here, in which the electric field was zero, was zero.
+
+542
+00:40:21,000 --> 00:40:25,000
+ Now, suppose I put a metal sheet there, where the electric field is zero.
+
+543
+00:40:25,000 --> 00:40:28,000
+ It doesn't make any difference, huh?
+
+544
+00:40:28,000 --> 00:40:33,000
+ So I short-circuit my condenser by putting a can inside.
+
+545
+00:40:33,000 --> 00:40:37,000
+ Of course, I can throw away, I don't need these extra wings anymore.
+
+546
+00:40:37,000 --> 00:40:44,000
+ So I have a cylindrical can of just the right diameter for the frequency that I want.
+
+547
+00:40:44,000 --> 00:40:51,000
+ And I get a solution of Maxwell's equations, which will live perpetually, neglecting resistances.
+
+548
+00:40:51,000 --> 00:40:53,000
+ There's a slight loss due to resistances.
+
+549
+00:40:53,000 --> 00:41:02,000
+ And the solution looks like this, that the electric field goes up and down, but it varies in space as the first arch of the vessel function.
+
+550
+00:41:02,000 --> 00:41:03,000
+ Elegant, huh?
+
+551
+00:41:03,000 --> 00:41:06,000
+ We're talking about the first arch of the vessel function.
+
+552
+00:41:06,000 --> 00:41:11,000
+ And this then, this is the behavior of the electric field.
+
+553
+00:41:11,000 --> 00:41:16,000
+ The magnetic field, there's a series for the magnetic field too, but we won't worry about it now.
+
+554
+00:41:16,000 --> 00:41:20,000
+ The magnetic field goes down here and out here.
+
+555
+00:41:20,000 --> 00:41:21,000
+ It goes around.
+
+556
+00:41:21,000 --> 00:41:25,000
+ If you look down on the picture, the magnetic field is going around like this.
+
+557
+00:41:28,000 --> 00:41:32,000
+ See, while the electric field goes ching-ching, the magnetic field goes like this.
+
+558
+00:41:32,000 --> 00:41:34,000
+ And how does it maintain itself?
+
+559
+00:41:34,000 --> 00:41:41,000
+ The moving electric field maintains the magnetic field by the equation of Maxwell.
+
+560
+00:41:41,000 --> 00:41:43,000
+ And how can the electric field stay here?
+
+561
+00:41:43,000 --> 00:41:45,000
+ Because the electric field here is zero.
+
+562
+00:41:45,000 --> 00:41:52,000
+ But this is possible because the moving magnetic field, the changing magnetic field here, means that you need a line integral of E.
+
+563
+00:41:52,000 --> 00:41:54,000
+ And so it maintains the E here.
+
+564
+00:41:54,000 --> 00:41:57,000
+ So the magnetic field is like the inductive aspect of the thing.
+
+565
+00:41:57,000 --> 00:42:01,000
+ And the electric field is somewhat similar to the condensive aspect of the thing.
+
+566
+00:42:01,000 --> 00:42:06,000
+ But the whole pair of things together forms an inductance and condenser kind of system.
+
+567
+00:42:06,000 --> 00:42:10,000
+ In other words, a resonant circuit.
+
+568
+00:42:10,000 --> 00:42:19,000
+ This object will resonate in the same way when tickled by electric voltages as this idealized object, condenser and inductance.
+
+569
+00:42:19,000 --> 00:42:22,000
+ And I'd like to demonstrate that that's the case.
+
+570
+00:42:22,000 --> 00:42:25,000
+ But how do I tickle this?
+
+571
+00:42:25,000 --> 00:42:27,000
+ In other words, it's a closed can.
+
+572
+00:42:27,000 --> 00:42:29,000
+ I can't get at it.
+
+573
+00:42:29,000 --> 00:42:33,000
+ Well, I'll just open the can a little bit and make small ears.
+
+574
+00:42:33,000 --> 00:42:40,000
+ Now here is a better picture of the can with the oscillating electric field and the blue lines representing the magnetic field.
+
+575
+00:42:40,000 --> 00:42:48,000
+ Now if we take a very high frequency circuit and connect it to a wire which sticks in here and goes around a little loop and comes right back here and is soldered down.
+
+576
+00:42:48,000 --> 00:42:49,000
+ What a short circuit.
+
+577
+00:42:49,000 --> 00:42:53,000
+ See, high frequency is very different than low frequency.
+
+578
+00:42:53,000 --> 00:42:54,000
+ What will happen?
+
+579
+00:42:54,000 --> 00:43:03,000
+ This little loop, as the current goes in and out from the supply over here, will try to make a little magnetic field in that direction.
+
+580
+00:43:03,000 --> 00:43:07,000
+ But that little magnetic field in that direction is just of the type we need.
+
+581
+00:43:07,000 --> 00:43:11,000
+ So we're trying to push that magnetic field around, back and forth.
+
+582
+00:43:11,000 --> 00:43:18,000
+ Well, if you get it wrong, if you push, you see when you put AC on here, you push the magnetic field this way, that way, this way, that way.
+
+583
+00:43:18,000 --> 00:43:24,000
+ But this can has a natural frequency at which the magnetic field just sloshes back and forth in a natural fashion.
+
+584
+00:43:24,000 --> 00:43:35,000
+ It'll slurp back and forth at a frequency such that omega A, if A is the radius of the thing, over C is equal to 2.405.
+
+585
+00:43:35,000 --> 00:43:40,000
+ This determines the frequency of normal sloshing of this can.
+
+586
+00:43:40,000 --> 00:43:47,000
+ Now if I change the--if I get the frequency of this wrong, it's like trying to push a kid on a swing with the wrong frequency.
+
+587
+00:43:47,000 --> 00:43:50,000
+ But if I get it just right, it goes real strong, you know?
+
+588
+00:43:50,000 --> 00:43:53,000
+ It's a resonant system.
+
+589
+00:43:53,000 --> 00:43:59,000
+ It doesn't go to infinity because the magnetic field--what about the magnetic field?
+
+590
+00:43:59,000 --> 00:44:03,000
+ How can the magnetic field suddenly go from something very strong to zero over here?
+
+591
+00:44:03,000 --> 00:44:04,000
+ It doesn't look the same.
+
+592
+00:44:04,000 --> 00:44:05,000
+ This is a field going in.
+
+593
+00:44:05,000 --> 00:44:08,000
+ This is zero.
+
+594
+00:44:08,000 --> 00:44:09,000
+ Zero.
+
+595
+00:44:09,000 --> 00:44:12,000
+ How does it go from a big magnetic field to zero?
+
+596
+00:44:12,000 --> 00:44:15,000
+ The answer is that there are very strong currents in here.
+
+597
+00:44:15,000 --> 00:44:17,000
+ How are there currents?
+
+598
+00:44:17,000 --> 00:44:20,000
+ Well, they've got to be positive charges here on one part of the cycle.
+
+599
+00:44:20,000 --> 00:44:23,000
+ Then when the electric field turns around, they've got to be negative.
+
+600
+00:44:23,000 --> 00:44:26,000
+ And so the charges go swing, swing, swing.
+
+601
+00:44:26,000 --> 00:44:40,000
+ See, this is the connecting circuit, which used to be, in the old days, a long wire, which went around, went through an inductance and whatnot, has now been shortened, condensed, shortened, shortened, shortened until it's just a short circuit across here.
+
+602
+00:44:40,000 --> 00:44:41,000
+ See?
+
+603
+00:44:41,000 --> 00:44:43,000
+ So that's the return circuit.
+
+604
+00:44:43,000 --> 00:44:46,000
+ That's what those plates are here.
+
+605
+00:44:46,000 --> 00:44:50,000
+ Now, so that's how the magnetic field is maintained.
+
+606
+00:44:50,000 --> 00:44:53,000
+ But the main point is that there are currents here.
+
+607
+00:44:53,000 --> 00:44:58,000
+ You can show that at high frequencies, the currents don't penetrate a perfect conductor.
+
+608
+00:44:58,000 --> 00:45:03,000
+ If the conductivity is not perfect, it penetrates only slightly into the can.
+
+609
+00:45:03,000 --> 00:45:09,000
+ So if we make it good, we can silver plate the inside of the can and keep the resistance low.
+
+610
+00:45:09,000 --> 00:45:11,000
+ But nevertheless, there's some losses.
+
+611
+00:45:11,000 --> 00:45:15,000
+ And the circuit has a finite Q value, but very high.
+
+612
+00:45:15,000 --> 00:45:26,000
+ Now, we have here another ear on the other side, which is fed through a detector and an audio system so you can hear when you pick something up on that ear.
+
+613
+00:45:26,000 --> 00:45:32,000
+ Now, you're not going to pick anything appreciable up on that ear when you have the wrong frequency because it doesn't slop.
+
+614
+00:45:32,000 --> 00:45:36,000
+ But when you hit the right frequency, the whole thing goes slurch, slurch, slurch.
+
+615
+00:45:36,000 --> 00:45:41,000
+ And the moving magnetic field through here makes an EMF, which drives the other circuit.
+
+616
+00:45:41,000 --> 00:45:43,000
+ So what we have here is this.
+
+617
+00:45:43,000 --> 00:45:53,000
+ We have the cavity resonator, so-called, which is nothing but a cylindrical can, which has this connection with the little tiny ears as indicated.
+
+618
+00:45:53,000 --> 00:45:55,000
+ Inside, can't see it, but it's there.
+
+619
+00:45:55,000 --> 00:45:56,000
+ I looked.
+
+620
+00:45:56,000 --> 00:45:59,000
+ That's what the holes are for, so I can see.
+
+621
+00:45:59,000 --> 00:46:03,000
+ Then over here is the detector, which is connected.
+
+622
+00:46:03,000 --> 00:46:07,000
+ I mean, first is the little loop and then a crystal detector and an audio system.
+
+623
+00:46:07,000 --> 00:46:11,000
+ Then we have a modulation here so you can hear when the signal gets through.
+
+624
+00:46:11,000 --> 00:46:17,000
+ At the present moment, in fact, everything has been turned on and nothing is being picked up because we're at the wrong frequency.
+
+625
+00:46:17,000 --> 00:46:25,000
+ But as I change the frequency by turning this mystic knob, this is a supply of high frequencies of which I can vary the frequency.
+
+626
+00:46:25,000 --> 00:46:31,000
+ As I turn the frequency, I come to some frequency at which it gets plenty of pickup.
+
+627
+00:46:31,000 --> 00:46:34,000
+ And then if I go over higher than that frequency, I get nothing.
+
+628
+00:46:34,000 --> 00:46:39,000
+ In other words, I have found a resonant frequency as advertised.
+
+629
+00:46:39,000 --> 00:46:49,000
+ And if you calculate the frequency from the formula Omega A over C equals 2,405 with 2A equals 3 inches, which is what this is supposed to be.
+
+630
+00:46:49,000 --> 00:46:50,000
+ A is one and a half inches.
+
+631
+00:46:50,000 --> 00:46:53,000
+ You get 30, 3,010 megacycles.
+
+632
+00:46:53,000 --> 00:46:59,000
+ But if I look on this thing where I get the frequency maximum, I get 3,050 megacycles.
+
+633
+00:46:59,000 --> 00:47:02,000
+ Well, maybe the A isn't exactly right.
+
+634
+00:47:02,000 --> 00:47:05,000
+ Or maybe it's on account of those holes.
+
+635
+00:47:05,000 --> 00:47:09,000
+ After all, if you calculate the field without the holes, the fields with the holes are slightly different.
+
+636
+00:47:09,000 --> 00:47:15,000
+ In fact, you can show that the holes should make the resonance at a little bit lower frequency.
+
+637
+00:47:15,000 --> 00:47:18,000
+ We are actually at a little bit higher frequency, so that ain't it.
+
+638
+00:47:18,000 --> 00:47:24,000
+ It also could be that the gauge on here isn't accurate.
+
+639
+00:47:24,000 --> 00:47:27,000
+ But this is close enough.
+
+640
+00:47:27,000 --> 00:47:29,000
+ But now something terrible happens.
+
+641
+00:47:29,000 --> 00:47:35,000
+ Oh, if I go higher, I find another one.
+
+642
+00:47:35,000 --> 00:47:38,000
+ Let's discuss that.
+
+643
+00:47:38,000 --> 00:47:41,000
+ What does that mean I go higher?
+
+644
+00:47:41,000 --> 00:47:44,000
+ I don't change the dimensions of the can, but I increase the frequency.
+
+645
+00:47:44,000 --> 00:47:49,000
+ As I increase the frequency, you say, "Oh, I see, I see."
+
+646
+00:47:49,000 --> 00:47:52,000
+ As it increases the frequency for a given size can,
+
+647
+00:47:52,000 --> 00:47:57,000
+ the wave, instead of going in here that way to zero, begins to get tighter
+
+648
+00:47:57,000 --> 00:48:00,000
+ because it's a function of omega r.
+
+649
+00:48:00,000 --> 00:48:03,000
+ And as omega rises, then you see more of the function.
+
+650
+00:48:03,000 --> 00:48:10,000
+ And as it goes up in frequency, lo and behold, you will get the next time this vessel function goes through zero.
+
+651
+00:48:10,000 --> 00:48:16,000
+ That's at 552, which is more than twice as much as 2405.
+
+652
+00:48:16,000 --> 00:48:21,000
+ And therefore, the frequency should be more than twice as much as the original frequency.
+
+653
+00:48:21,000 --> 00:48:24,000
+ In other words, it should be more than 6,000 cycles.
+
+654
+00:48:24,000 --> 00:48:28,000
+ But actually, it happens at 3200.
+
+655
+00:48:28,000 --> 00:48:31,000
+ So something's the matter.
+
+656
+00:48:31,000 --> 00:48:35,000
+ And what's the matter is that we haven't considered all of the possible modes.
+
+657
+00:48:35,000 --> 00:48:40,000
+ In this analysis of the condenser, I've only considered a mode of possible oscillation
+
+658
+00:48:40,000 --> 00:48:43,000
+ in which it's up and down this way with the field going round.
+
+659
+00:48:43,000 --> 00:48:45,000
+ But after all, look at this thing.
+
+660
+00:48:45,000 --> 00:48:46,000
+ Just look at this thing.
+
+661
+00:48:46,000 --> 00:48:49,000
+ It's just a can.
+
+662
+00:48:49,000 --> 00:48:54,000
+ It doesn't know that it's supposed to be round this way and flat that way.
+
+663
+00:48:54,000 --> 00:48:56,000
+ It isn't so smart as that.
+
+664
+00:48:56,000 --> 00:49:02,000
+ Isn't it possible that it thinks that this is the top plate and that this is the bottom plate?
+
+665
+00:49:02,000 --> 00:49:05,000
+ And it tries to make an oscillation a little more complicated.
+
+666
+00:49:05,000 --> 00:49:10,000
+ The electric field isn't this way, but the electric field must be normal to the conducting surface.
+
+667
+00:49:10,000 --> 00:49:13,000
+ Any tangential component would make infinite currents.
+
+668
+00:49:13,000 --> 00:49:17,000
+ So an electric field does the same thing as it does here, but that way.
+
+669
+00:49:17,000 --> 00:49:19,000
+ And the magnetic field goes around.
+
+670
+00:49:19,000 --> 00:49:22,000
+ So looking at it in a regular orientation, the thing looks like this.
+
+671
+00:49:22,000 --> 00:49:25,000
+ Let me demonstrate to you, if you calculate this frequency,
+
+672
+00:49:25,000 --> 00:49:27,000
+ you'd expect it not to be much different than this,
+
+673
+00:49:27,000 --> 00:49:30,000
+ because the dimensions of this thing are more or less like a cube.
+
+674
+00:49:30,000 --> 00:49:35,000
+ Surely, if it were a cube instead of a cylinder, it would be the same frequency both ways.
+
+675
+00:49:35,000 --> 00:49:36,000
+ And so there's distortions.
+
+676
+00:49:36,000 --> 00:49:42,000
+ But qualitatively speaking, we should expect that this thing has about the same frequency as this.
+
+677
+00:49:42,000 --> 00:49:48,000
+ In order to actually find the frequency of this, we have to solve the wave equation in a cylinder.
+
+678
+00:49:48,000 --> 00:49:51,000
+ There are different boundary conditions and so on, but we're not going to solve it.
+
+679
+00:49:51,000 --> 00:49:53,000
+ We've done one. That's enough work for today.
+
+680
+00:49:53,000 --> 00:49:59,000
+ But it has been solved by others and has been found out that it should be 3,300 megacycles,
+
+681
+00:49:59,000 --> 00:50:05,000
+ but probably because the ears are in there and other things, it's shifted in this cylinder.
+
+682
+00:50:05,000 --> 00:50:11,000
+ I would like to show you that that is, in fact, the correct mode in the following way.
+
+683
+00:50:11,000 --> 00:50:13,000
+ That's why we have the holes in here.
+
+684
+00:50:13,000 --> 00:50:14,000
+ Actually, not really.
+
+685
+00:50:14,000 --> 00:50:19,000
+ We had the holes in here because the guy who gave us, Mr. Gould, who gave us the cavity resin,
+
+686
+00:50:19,000 --> 00:50:22,000
+ they needed it for something else and he made holes in it.
+
+687
+00:50:22,000 --> 00:50:31,000
+ But anyhow, if I lower a wire into there, through the hole in this mode, it'll interact very strongly with the field
+
+688
+00:50:31,000 --> 00:50:37,000
+ because the electric field will drag charges down the wire and it'll make, it's like an antenna.
+
+689
+00:50:37,000 --> 00:50:42,000
+ It's like connecting the thing in and it'll radiate power and if I hold it in my hand, it'll lose power.
+
+690
+00:50:42,000 --> 00:50:48,000
+ It'll increase the Q of this and make the resonance disappear or the strength go way down.
+
+691
+00:50:48,000 --> 00:50:53,000
+ In addition to that, because it does interact with the field in an appreciable manner,
+
+692
+00:50:53,000 --> 00:50:57,000
+ it will change also the frequency somewhat so it'll get weaker and go down.
+
+693
+00:50:57,000 --> 00:51:03,000
+ But if I keep the tuning fixed, you'll see as soon as I put a wire down the hole, it disappears, the resonance.
+
+694
+00:51:03,000 --> 00:51:07,000
+ What about if I put the wire down the hole here?
+
+695
+00:51:07,000 --> 00:51:13,000
+ If I put the wire down the hole here, the electric field is at right angles to the wire and doesn't drag the charge up and down.
+
+696
+00:51:13,000 --> 00:51:16,000
+ And therefore, there should be no effect.
+
+697
+00:51:16,000 --> 00:51:29,000
+ So let's see, if the first mode is one which, that's the first one again, one which if I stick a wire down the hole, it goes away.
+
+698
+00:51:29,000 --> 00:51:31,000
+ Dead.
+
+699
+00:51:31,000 --> 00:51:35,000
+ That means there's an electric field this way near the hole.
+
+700
+00:51:35,000 --> 00:51:43,000
+ Now I go to the next mode and hope, things are never perfect, but I hope that if I put a wire down a hole, it doesn't make so much effect.
+
+701
+00:51:43,000 --> 00:51:48,000
+ It has some effect, but nowhere near the effect it had in the other mode.
+
+702
+00:51:48,000 --> 00:51:52,000
+ If you can hear me over that though, I got a clever trick.
+
+703
+00:51:52,000 --> 00:51:55,000
+ I have a wire which goes this way and I'm going to put that in.
+
+704
+00:51:55,000 --> 00:52:03,000
+ Now when I put that in, I should get an effect, but I don't get any, but I get it if I turn it.
+
+705
+00:52:03,000 --> 00:52:04,000
+ Why?
+
+706
+00:52:04,000 --> 00:52:14,000
+ Oh, because the electric field in this mode is in some particular direction.
+
+707
+00:52:14,000 --> 00:52:20,000
+ When I went through the hole and put my wire in this way, it didn't have any effect.
+
+708
+00:52:20,000 --> 00:52:24,000
+ But when I turn the wire that way, then the electric field could drive the charges.
+
+709
+00:52:24,000 --> 00:52:32,000
+ So I've demonstrated by turning that wire that we have a mode, at least believably this mode.
+
+710
+00:52:32,000 --> 00:52:37,000
+ If I tune up, I can get another mode at higher frequencies.
+
+711
+00:52:37,000 --> 00:52:39,000
+ Let's go from the below and you can hear one after the other.
+
+712
+00:52:39,000 --> 00:52:41,000
+ Let me get below that now.
+
+713
+00:52:41,000 --> 00:52:42,000
+ That's the first one.
+
+714
+00:52:42,000 --> 00:52:44,000
+ Then the 32 something is another one.
+
+715
+00:52:44,000 --> 00:52:49,000
+ Then it goes down quiet for a while.
+
+716
+00:52:49,000 --> 00:52:52,000
+ And there's another one at 37.6.
+
+717
+00:52:52,000 --> 00:52:58,000
+ At 38.20 theoretically, if there were no holes and everything were perfect, there should be another mode.
+
+718
+00:52:58,000 --> 00:53:00,000
+ And this one's still more complicated.
+
+719
+00:53:00,000 --> 00:53:06,000
+ This is something like this mode, except the electric field doesn't bother to go all the way across.
+
+720
+00:53:06,000 --> 00:53:08,000
+ It goes to the walls instead.
+
+721
+00:53:08,000 --> 00:53:17,000
+ Look, the electric field has one sign here and the opposite sign there.
+
+722
+00:53:17,000 --> 00:53:18,000
+ It's not the same direction.
+
+723
+00:53:18,000 --> 00:53:21,000
+ See here, it's the same direction, top and bottom.
+
+724
+00:53:21,000 --> 00:53:23,000
+ But here, it's down here and up there.
+
+725
+00:53:23,000 --> 00:53:26,000
+ And there's a node in the electric field across the middle plane.
+
+726
+00:53:26,000 --> 00:53:28,000
+ It's a higher frequency.
+
+727
+00:53:28,000 --> 00:53:34,000
+ As you can now believe, as you go up higher and higher in frequency, there are more and more modes.
+
+728
+00:53:34,000 --> 00:53:40,000
+ This is the analog of, of course, in a sound, in a tube or a pipe in sound.
+
+729
+00:53:40,000 --> 00:53:44,000
+ There's a definite resonant frequencies.
+
+730
+00:53:44,000 --> 00:53:46,000
+ But there are many different modes.
+
+731
+00:53:46,000 --> 00:53:53,000
+ We've already discussed in the vibration of a drum head, the square drum head, that there were many frequencies at which it could vibrate.
+
+732
+00:53:53,000 --> 00:53:55,000
+ The whole drum could come up and go down.
+
+733
+00:53:55,000 --> 00:54:00,000
+ Or this side could go up and that side down with a node in it at a higher frequency and so on and so on.
+
+734
+00:54:00,000 --> 00:54:10,000
+ And so it turns out that electrically, these things can oscillate at all different, higher and higher frequencies with more and more complicated arrangements for the electric and magnetic field.
+
+735
+00:54:10,000 --> 00:54:14,000
+ They can all be calculated by solving the Maxwell's equations.
+
+736
+00:54:14,000 --> 00:54:17,000
+ That is the wave equation for the electric field.
+
+737
+00:54:17,000 --> 00:54:27,000
+ The wave equation for the electric field is that the Laplace in the electric field is the second derivative of the electric field with respect to time.
+
+738
+00:54:27,000 --> 00:54:31,000
+ But if it's oscillating, that'll be omega squared over C squared.
+
+739
+00:54:31,000 --> 00:54:33,000
+ The divergence of E is zero.
+
+740
+00:54:33,000 --> 00:54:37,000
+ And the tangential component of E at the surface of the can is zero.
+
+741
+00:54:37,000 --> 00:54:43,000
+ Welles equations are not ordinarily so easy to solve, but we solved them in this particular case.
+
+742
+00:54:45,000 --> 00:54:54,000
+ In the remaining moments, I'd like to describe an intermediate kind of condition to show you a kind of transition between a circuit and a cavity resonator.
+
+743
+00:54:55,000 --> 00:54:57,000
+ Actually, all of them are cavity resonators.
+
+744
+00:54:57,000 --> 00:55:04,000
+ This thing that I'm going to draw is, in fact, a cavity resonator, but it's a funny design.
+
+745
+00:55:04,000 --> 00:55:06,000
+ It's re-entrant, you see.
+
+746
+00:55:06,000 --> 00:55:14,000
+ This, I draw in two dimensions, but you must imagine that the whole thing is spun around this axis, so it's a cylindrical thing.
+
+747
+00:55:14,000 --> 00:55:19,000
+ And the inside is where everything is going to be.
+
+748
+00:55:19,000 --> 00:55:24,000
+ Now, here we have the original plates of the condenser in the old-fashioned way.
+
+749
+00:55:24,000 --> 00:55:26,000
+ What I have done is this.
+
+750
+00:55:26,000 --> 00:55:27,000
+ I take a condenser.
+
+751
+00:55:27,000 --> 00:55:30,000
+ Now, when I make any inductance, I take a single coil and connect it around.
+
+752
+00:55:30,000 --> 00:55:31,000
+ See?
+
+753
+00:55:31,000 --> 00:55:33,000
+ That's a condenser with a coil.
+
+754
+00:55:33,000 --> 00:55:34,000
+ That's a resonant circuit.
+
+755
+00:55:34,000 --> 00:55:40,000
+ Well, let's put another coil in, run another coil, and so on, completing that so it's a can.
+
+756
+00:55:40,000 --> 00:55:45,000
+ So this is the return circuit, and this thing has an inductance.
+
+757
+00:55:45,000 --> 00:55:54,000
+ So in this particular circumstance, most of the electric field is between the plates, and most of the magnetic field is located in this hole, in this can.
+
+758
+00:55:54,000 --> 00:56:00,000
+ So this is a place where we've got the electric field and magnetic field more, better separated than in the other case.
+
+759
+00:56:00,000 --> 00:56:07,000
+ And this is also a cavity resonator, of course, but it's a lower frequency than it would be if I move this out.
+
+760
+00:56:07,000 --> 00:56:08,000
+ So you see the connections.
+
+761
+00:56:08,000 --> 00:56:11,000
+ You start with a condenser connected to a coil.
+
+762
+00:56:11,000 --> 00:56:16,000
+ You improve it for high frequency by making the coil of only one turn.
+
+763
+00:56:16,000 --> 00:56:18,000
+ Then you make that turn go all the way around.
+
+764
+00:56:18,000 --> 00:56:20,000
+ That gives this kind of a box.
+
+765
+00:56:20,000 --> 00:56:26,000
+ Then as the frequency increases, you separate these further and further, and all you've got is a can.
+
+766
+00:56:26,000 --> 00:56:29,000
+ Why must the cavity resonator be a cylindrical can?
+
+767
+00:56:29,000 --> 00:56:30,000
+ Of course, it doesn't have to be.
+
+768
+00:56:30,000 --> 00:56:34,000
+ Any kind of a shape, whatever, has resonant frequencies.
+
+769
+00:56:34,000 --> 00:56:40,000
+ And so I have brought one other technically developed cavity resonator to show you what it looks like.
+
+770
+00:56:40,000 --> 00:56:45,000
+ But don't forget that this is just as good a cavity resonator if it was silver-plated on the inside as this.
+
+771
+00:56:45,000 --> 00:56:47,000
+ Just a different shape.
+
+772
+00:56:47,000 --> 00:56:48,000
+ It has its own modes.
+
+773
+00:56:48,000 --> 00:56:53,000
+ The electric field may be this way or that way or turning around and so on in there as well as the other.
+
+774
+00:56:53,000 --> 00:56:54,000
+ Thank you very much.
+
+775
+00:56:54,000 --> 00:56:55,000
+ Applause.
+
+776
+00:56:55,000 --> 00:56:56,000
+ Applause.
+
+777
+00:56:56,000 --> 00:56:57,000
+ Applause.
+
+778
+00:56:57,000 --> 00:57:00,000
+ No, we have all that in.
+
+779
+00:57:00,000 --> 00:57:02,000
+ We've solved the exact equations.
+
+780
+00:57:02,000 --> 00:57:03,000
+ We've solved both equations.
+
+781
+00:57:03,000 --> 00:57:04,000
+ Curl E equal B and the other one.
+
+782
+00:57:04,000 --> 00:57:09,000
+ The reason why the field oscillates, as you could almost imagine, is due to the fact that it doesn't know out here what it's doing in here.
+
+783
+00:57:09,000 --> 00:57:10,000
+ It hasn't had time for the charges to work their way out.
+
+784
+00:57:10,000 --> 00:57:11,000
+ This includes the finite velocity of everything.
+
+785
+00:57:11,000 --> 00:57:12,000
+ Just like the finite velocity of everything.
+
+786
+00:57:12,000 --> 00:57:13,000
+ Just like the finite velocity of everything.
+
+787
+00:57:13,000 --> 00:57:14,000
+ It's not the finite velocity of everything.
+
+788
+00:57:14,000 --> 00:57:15,000
+ It's not the finite velocity of everything.
+
+789
+00:57:15,000 --> 00:57:16,000
+ It's not the finite velocity of everything.
+
+790
+00:57:16,000 --> 00:57:17,000
+ It's not the finite velocity of everything.
+
+791
+00:57:17,000 --> 00:57:18,000
+ It's not the finite velocity of everything.
+
+792
+00:57:18,000 --> 00:57:19,000
+ It's not the finite velocity of everything.
+
+793
+00:57:19,000 --> 00:57:20,000
+ It's not the finite velocity of everything.
+
+794
+00:57:20,000 --> 00:57:21,000
+ It's not the finite velocity of everything.
+
+795
+00:57:21,000 --> 00:57:22,000
+ It's not the finite velocity of everything.
+
+796
+00:57:22,000 --> 00:57:23,000
+ It's not the finite velocity of everything.
+
+797
+00:57:23,000 --> 00:57:24,000
+ It's not the finite velocity of everything.
+
+798
+00:57:24,000 --> 00:57:25,000
+ It's not the finite velocity of everything.
+
+799
+00:57:25,000 --> 00:57:26,000
+ It's not the finite velocity of everything.
+
+800
+00:57:26,000 --> 00:57:27,000
+ It's not the finite velocity of everything.
+
+801
+00:57:27,000 --> 00:57:28,000
+ It's not the finite velocity of everything.
+
+802
+00:57:28,000 --> 00:57:29,000
+ It's not the finite velocity of everything.
+
+803
+00:57:29,000 --> 00:57:30,000
+ It's not the finite velocity of everything.
+
+804
+00:57:30,000 --> 00:57:31,000
+ It's not the finite velocity of everything.
+
+805
+00:57:31,000 --> 00:57:32,000
+ It's not the finite velocity of everything.
+
+806
+00:57:32,000 --> 00:57:33,000
+ It's not the finite velocity of everything.
+
+807
+00:57:33,000 --> 00:57:34,000
+ It's not the finite velocity of everything.
+
+808
+00:57:34,000 --> 00:57:35,000
+ It's not the finite velocity of everything.
+
+809
+00:57:35,000 --> 00:57:36,000
+ It's not the finite velocity of everything.
+
+810
+00:57:36,000 --> 00:57:37,000
+ It's not the finite velocity of everything.
+
+811
+00:57:37,000 --> 00:57:38,000
+ It's not the finite velocity of everything.
+
+812
+00:57:38,000 --> 00:57:39,000
+ It's not the finite velocity of everything.
+
+813
+00:57:39,000 --> 00:57:40,000
+ It's not the finite velocity of everything.
+
+814
+00:57:40,000 --> 00:57:41,000
+ It's not the finite velocity of everything.
+
+815
+00:57:41,000 --> 00:57:42,000
+ It's not the finite velocity of everything.
+
+816
+00:57:42,000 --> 00:57:43,000
+ It's not the finite velocity of everything.
+
+817
+00:57:43,000 --> 00:57:44,000
+ It's not the finite velocity of everything.
+
+818
+00:57:44,000 --> 00:57:45,000
+ It's not the finite velocity of everything.
+
+819
+00:57:45,000 --> 00:57:46,000
+ It's not the finite velocity of everything.
+
+820
+00:57:46,000 --> 00:57:47,000
+ It's what makes the resonators.
+
+821
+00:57:47,000 --> 00:57:48,000
+ You know, the wavelength fits into the box.
+
+822
+00:57:58,000 --> 00:57:59,000
+ You can derive it from those two if you want.
+
+823
+00:57:59,000 --> 00:58:00,000
+ Isn't that equation?
+
+824
+00:58:00,000 --> 00:58:01,000
+ That has to be x squared over 4.
+
+825
+00:58:01,000 --> 00:58:05,000
+ That's what I wrote, isn't it?
+
+826
+00:58:05,000 --> 00:58:11,000
+ What the hell did I do wrong?
+
+827
+00:58:11,000 --> 00:58:12,000
+ I did something wrong.
+
+828
+00:58:12,000 --> 00:58:14,000
+ Oh, I know what I did wrong.
+
+829
+00:58:14,000 --> 00:58:15,000
+ Here.
+
+830
+00:58:15,000 --> 00:58:17,000
+ Wait a minute.
+
+831
+00:58:17,000 --> 00:58:18,000
+ Just...
+
+832
+00:58:18,000 --> 00:58:20,000
+ No, something's the matter.
+
+833
+00:58:20,000 --> 00:58:23,000
+ Hold everything.
+
+834
+00:58:23,000 --> 00:58:24,000
+ Hold everything.
+
+835
+00:58:24,000 --> 00:58:27,000
+ I thought I knew it, so I didn't even write it down.
+
+836
+00:58:27,000 --> 00:58:28,000
+ Yeah, yeah.
+
+837
+00:58:28,000 --> 00:58:29,000
+ You're right.
+
+838
+00:58:29,000 --> 00:58:30,000
+ It's all wrong.
+
+839
+00:58:30,000 --> 00:58:31,000
+ It's like this.
+
+840
+00:58:31,000 --> 00:58:32,000
+ That's the finite square.
+
+841
+00:58:32,000 --> 00:58:33,000
+ Yeah.
+
+842
+00:58:33,000 --> 00:58:34,000
+ No.
+
+843
+00:58:34,000 --> 00:58:35,000
+ Four.
+
+844
+00:58:35,000 --> 00:58:36,000
+ Four.
+
+845
+00:58:36,000 --> 00:58:37,000
+ I'm sorry.
+
+846
+00:58:37,000 --> 00:58:38,000
+ That was a mistake.
+
+847
+00:58:38,000 --> 00:58:39,000
+ Yeah.
+
+848
+00:58:39,000 --> 00:58:40,000
+ Would you repeat this thing right here?
+
+849
+00:58:40,000 --> 00:58:41,000
+ Which thing?
+
+850
+00:58:41,000 --> 00:58:42,000
+ Right where?
+
+851
+00:58:42,000 --> 00:58:43,000
+ Right here?
+
+852
+00:58:43,000 --> 00:58:44,000
+ I'm sorry.
+
+853
+00:58:44,000 --> 00:58:45,000
+ This model here that you edited.
+
+854
+00:58:45,000 --> 00:58:46,000
+ Well, I just say, this is a can.
+
+855
+00:58:46,000 --> 00:58:47,000
+ At the outside, I'm not sure.
+
+856
+00:58:47,000 --> 00:58:48,000
+ I'm not sure.
+
+857
+00:58:48,000 --> 00:58:49,000
+ I'm not sure.
+
+858
+00:58:49,000 --> 00:58:50,000
+ I'm not sure.
+
+859
+00:58:50,000 --> 00:58:51,000
+ I'm not sure.
+
+860
+00:58:51,000 --> 00:58:52,000
+ I'm not sure.
+
+861
+00:58:52,000 --> 00:58:53,000
+ I'm not sure.
+
+862
+00:58:53,000 --> 00:58:54,000
+ You're not sure.
+
+863
+00:58:54,000 --> 00:58:55,000
+ I'm not sure.
+
+864
+00:58:55,000 --> 00:58:56,000
+ Okay.
+
+865
+00:58:56,000 --> 00:58:58,000
+ The outside, I'm not interested in.
+
+866
+00:58:58,000 --> 00:59:00,000
+ And this is a condenser, isn't it?
+
+867
+00:59:00,000 --> 00:59:02,000
+ These are very close together.
+
+868
+00:59:02,000 --> 00:59:07,000
+ And then this can represents the return circuit that used to be the inductance.
+
+869
+00:59:07,000 --> 00:59:11,000
+ Now what happens is that you put positive charges and negative charges on here.
+
+870
+00:59:11,000 --> 00:59:13,000
+ When they discharge, the currents go around through here.
+
+871
+00:59:13,000 --> 00:59:17,000
+ There are currents up and down in this leg.
+
+872
+00:59:17,000 --> 00:59:22,000
+ So this is like a big conductor and there's a magnetic field back and forth.
+
+873
+00:59:22,000 --> 00:59:24,000
+ But the magnetic field is mostly here.
+
+874
+00:59:24,000 --> 00:59:28,000
+ There is a little field here, but the base energy is there.
+
+875
+00:59:28,000 --> 00:59:32,000
+ So here is a situation where the electric field and the magnetic field are nearly separated.
+
+876
+00:59:32,000 --> 00:59:37,000
+ And you can separately see, to a good approximation, the capacitance and the inductance.
+
+877
+00:59:37,000 --> 00:59:41,000
+ In this circuit, you had them completely separated.
+
+878
+00:59:41,000 --> 00:59:43,000
+ The field is electric fields here and the magnetic field is there.
+
+879
+00:59:43,000 --> 00:59:45,000
+ And this is the inductance and that's the capacitance.
+
+880
+00:59:45,000 --> 00:59:51,000
+ Now as I increase this and the field leaks in, the capacity inductance get all mixed up, but the thing works anyway.
+
+881
+00:59:51,000 --> 00:59:55,000
+ And I was just trying to illustrate an intermediate stage between the two.
+
+882
+00:59:55,000 --> 00:59:57,000
+ I forgot to mention what the thing is for.
+
+883
+00:59:57,000 --> 01:00:06,000
+ If you need a strong electric field for some purpose that's oscillating, like a beam, for example, in an accelerator or something going through,
+
+884
+01:00:06,000 --> 01:00:09,000
+ then here you have a strong electric field between those plates.
+
+885
+01:00:13,000 --> 01:00:16,000
+ Yeah, but if you wanted a low frequency, you'd build it like this.
+
+886
+01:00:16,000 --> 01:00:17,000
+ Low frequency, yeah.
+
+887
+01:00:17,000 --> 01:00:20,000
+ Yeah, for intermediate, right, right.
+
+888
+01:00:20,000 --> 01:00:24,000
+ The second signal that we get seems to be a little bit stronger than the first one.
+
+889
+01:00:24,000 --> 01:00:28,000
+ No, I can't figure out what determines the strength.
+
+890
+01:00:28,000 --> 01:00:29,000
+ Oh, good.
+
+891
+01:00:29,000 --> 01:00:30,000
+ That's too complicated.
+
+892
+01:00:30,000 --> 01:00:38,000
+ That depends on how much the losses are and how good the couplings, these are at exciting the modes.
+
+893
+01:00:38,000 --> 01:00:39,000
+ Yeah.
+
+894
+01:00:39,000 --> 01:00:42,000
+ I think you're saying you have to turn at a particular angle.
+
+895
+01:00:42,000 --> 01:00:43,000
+ Right.
+
+896
+01:00:43,000 --> 01:00:44,000
+ Right.
+
+897
+01:00:44,000 --> 01:00:46,000
+ Turn it on.
+
+898
+01:00:46,000 --> 01:00:47,000
+ Second, second.
+
+899
+01:00:47,000 --> 01:00:48,000
+ Second from the lowest.
+
+900
+01:00:48,000 --> 01:00:49,000
+ Yeah, that one.
+
+901
+01:00:49,000 --> 01:00:50,000
+ That one there?
+
+902
+01:00:50,000 --> 01:00:51,000
+ No, that's not the right.
+
+903
+01:00:51,000 --> 01:00:52,000
+ No, that's the first.
+
+904
+01:00:52,000 --> 01:00:53,000
+ Oh, yeah.
+
+905
+01:00:53,000 --> 01:00:54,000
+ Okay.
+
+906
+01:00:54,000 --> 01:00:54,000
+ It's exciting this way instead of this way because of the way these are built.
+
+907
+01:00:54,000 --> 01:00:55,000
+ Yeah.
+
+908
+01:00:55,000 --> 01:00:56,000
+ The little loop in there.
+
+909
+01:00:56,000 --> 01:00:57,000
+ Yeah, the little loops.
+
+910
+01:00:57,000 --> 01:00:58,000
+ Is that a loop in there like this?
+
+911
+01:00:58,000 --> 01:00:59,000
+ That's right.
+
+912
+01:00:59,000 --> 01:01:00,000
+ No, like this.
+
+913
+01:01:00,000 --> 01:01:01,000
+ Okay.
+
+914
+01:01:01,000 --> 01:01:02,000
+ That's right, like this.
+
+915
+01:01:02,000 --> 01:01:03,000
+ That's right, like this.
+
+916
+01:01:03,000 --> 01:01:16,000
+ If it were like this, I'm sure there would be a very strong one this way, maybe at a slightly
+
+917
+01:01:16,000 --> 01:01:19,000
+ different frequency because it's not perfectly symmetrical on account of loops.
+
+918
+01:01:19,000 --> 01:01:26,000
+ If it were perfectly symmetrical, there would be a double mode, one this way and then that
+
+919
+01:01:26,000 --> 01:01:27,000
+ way.
+
+920
+01:01:27,000 --> 01:01:28,000
+ But I believe that one is not being excited.
+
+921
+01:01:28,000 --> 01:01:29,000
+ I'm not sure.
+
+922
+01:01:29,000 --> 01:01:32,000
+ It puzzles me slightly because it's very hard to get the loops perfect.
+
+923
+01:01:32,000 --> 01:01:36,000
+ And if they were just a little bit cocked, you'd think you'd excite the other mode.
+
+924
+01:01:36,000 --> 01:01:41,000
+ The reason you excite this one is that this loop does have an electric voltage on it and makes
+
+925
+01:01:41,000 --> 01:01:45,000
+ electric field that way and excites that one.
+
+926
+01:01:45,000 --> 01:01:50,000
+ So that that electric field is in this direction, but that's the luck of the way it's excited in
+
+927
+01:01:50,000 --> 01:01:51,000
+ some other way of it.
+
+928
+01:01:51,000 --> 01:01:54,000
+ There would be another mode this way, but I can't find it.
+
+929
+01:01:54,000 --> 01:01:57,000
+ I don't generate it apparently.
+
+930
+01:01:57,000 --> 01:02:10,000
+ When they're using these things for measuring the speed of light, how do they take into account
+
+931
+01:02:10,000 --> 01:02:11,000
+ the exciter?
+
+932
+01:02:11,000 --> 01:02:12,000
+ Well, they have to make one.
+
+933
+01:02:12,000 --> 01:02:13,000
+ You don't believe it, huh?
+
+934
+01:02:13,000 --> 01:02:15,000
+ I don't believe it either.
+
+935
+01:02:15,000 --> 01:02:20,000
+ They have to figure it in or else they have to make it so that it's a very, very high cue
+
+936
+01:02:20,000 --> 01:02:24,000
+ so the exciter is as small as it possibly can.
+
+937
+01:02:24,000 --> 01:02:28,000
+ Actually, they check everything by doing more than one mode of the same box.
+
+938
+01:02:28,000 --> 01:02:33,000
+ You see that the big problem is to get the dimensions exactly right.
+
+939
+01:02:33,000 --> 01:02:38,000
+ And the original problem, they measured the speed of light once with this thing very, very carefully.
+
+940
+01:02:38,000 --> 01:02:39,000
+ And this is what happened.
+
+941
+01:02:39,000 --> 01:02:42,000
+ They had figured everything out exactly.
+
+942
+01:02:42,000 --> 01:02:47,000
+ And they figured out the frequency assuming aligning with silver, which it was.
+
+943
+01:02:47,000 --> 01:02:51,000
+ But it turns out that plated silver and bulk silver have a slightly different resistance.
+
+944
+01:02:51,000 --> 01:02:55,000
+ And they had to plate this and they measured the resistance with bulk silver.
+
+945
+01:02:55,000 --> 01:03:00,000
+ And therefore, because of the slightly different resistance, they got a very slightly different frequency.
+
+946
+01:03:00,000 --> 01:03:04,000
+ When you're calculating to millions, you have to be very careful.
+
+947
+01:03:04,000 --> 01:03:05,000
+ What's the matter?
+
+948
+01:03:05,000 --> 01:03:06,000
+ You cheated.
+
+949
+01:03:06,000 --> 01:03:07,000
+ I did not.
+
+950
+01:03:07,000 --> 01:03:07,000
+ This one has.
+
+951
+01:03:07,000 --> 01:03:08,000
+ See how many places it goes.
+
+952
+01:03:08,000 --> 01:03:09,000
+ It's not that other mode.
+
+953
+01:03:09,000 --> 01:03:10,000
+ It isn't?
+
+954
+01:03:10,000 --> 01:03:11,000
+ Maybe I might.
+
+955
+01:03:11,000 --> 01:03:12,000
+ What's the matter?
+
+956
+01:03:12,000 --> 01:03:13,000
+ No, you're on the right one.
+
+957
+01:03:13,000 --> 01:03:14,000
+ Let's see.
+
+958
+01:03:14,000 --> 01:03:15,000
+ You think I cheated, eh?
+
+959
+01:03:15,000 --> 01:03:16,000
+ They're not right angles.
+
+960
+01:03:16,000 --> 01:03:17,000
+ They're not right angles.
+
+961
+01:03:17,000 --> 01:03:18,000
+ They're not.
+
+962
+01:03:18,000 --> 01:03:19,000
+ Wait a minute.
+
+963
+01:03:19,000 --> 01:03:20,000
+ There's one up there.
+
+964
+01:03:20,000 --> 01:03:21,000
+ What's the matter with that?
+
+965
+01:03:21,000 --> 01:03:22,000
+ I know I did.
+
+966
+01:03:22,000 --> 01:03:23,000
+ If you put it too far in, you make more modes and complicate everything.
+
+967
+01:03:23,000 --> 01:03:26,000
+ How do we know what we're doing to it when we're putting it that far in?
+
+968
+01:03:26,000 --> 01:03:27,000
+ I don't know.
+
+969
+01:03:27,000 --> 01:03:27,000
+ I mean, it gets to be too big an influence, so I cheated.
+
+970
+01:03:27,000 --> 01:03:28,000
+ I think that I are on the right mode.
+
+971
+01:03:28,000 --> 01:03:29,000
+ Just put it on the edge.
+
+972
+01:03:29,000 --> 01:03:30,000
+ I don't know.
+
+973
+01:03:30,000 --> 01:03:31,000
+ I don't know.
+
+974
+01:03:31,000 --> 01:03:32,000
+ I don't know.
+
+975
+01:03:32,000 --> 01:03:36,000
+ I mean, it's very difficult to be sure, but I thought that was what it was, so I...
+
+976
+01:03:36,000 --> 01:03:37,000
+ I don't know.
+
+977
+01:03:37,000 --> 01:03:38,000
+ I don't know.
+
+978
+01:03:38,000 --> 01:03:39,000
+ I mean, it gets to be too big an influence, so I cheated.
+
+979
+01:03:39,000 --> 01:03:40,000
+ I think that I are on the right mode.
+
+980
+01:03:40,000 --> 01:03:41,000
+ Just put it on the edge.
+
+981
+01:03:41,000 --> 01:03:42,000
+ I don't know.
+
+982
+01:03:42,000 --> 01:03:46,000
+ I mean, it's very difficult to be sure, but I thought that was what it was, so I...
+
+983
+01:03:46,000 --> 01:03:47,000
+ So I...
+
+984
+01:03:47,000 --> 01:03:48,000
+ There may be that excite...
+
+985
+01:03:48,000 --> 01:03:49,000
+ It's complicated.
+
+986
+01:03:49,000 --> 01:03:53,000
+ That's a degenerate mode, and God knows you might excite the other one backwards through
+
+987
+01:03:53,000 --> 01:03:54,000
+ the coupling through here or something.
+
+988
+01:03:54,000 --> 01:03:55,000
+ Get the other, you know.
+
+989
+01:03:55,000 --> 01:03:58,000
+ And when you put it that far in, you move the frequency, and maybe you get the other
+
+990
+01:03:58,000 --> 01:03:59,000
+ frequency.
+
+991
+01:03:59,000 --> 01:04:00,000
+ I don't know.
+
+992
+01:04:00,000 --> 01:04:02,000
+ I mean, it gets to be too big an influence, so I cheated.
+
+993
+01:04:02,000 --> 01:04:04,000
+ I think that I are on the right mode.
+
+994
+01:04:04,000 --> 01:04:05,000
+ Just put it on the edge.
+
+995
+01:04:05,000 --> 01:04:06,000
+ I don't know.
+
+996
+01:04:06,000 --> 01:04:09,000
+ I mean, it's very difficult to be sure, but I thought that was what it was, so I...
+
+997
+01:04:09,000 --> 01:04:10,000
+ So I...
+
+998
+01:04:10,000 --> 01:04:11,000
+ There may be that excite...
+
+999
+01:04:11,000 --> 01:04:12,000
+ It's complicated.
+
+1000
+01:04:12,000 --> 01:04:15,000
+ That's a degenerate mode, and God knows you might excite the other one backwards through the coupling through
+
+1001
+01:04:15,000 --> 01:04:18,000
+ the frequency, and maybe you get the other mode at the frequency you're tuned for...
+
+1002
+01:04:18,000 --> 01:04:21,000
+ You know, this is the technique for measuring the field.
+
+1003
+01:04:21,000 --> 01:04:22,000
+ What?
+
+1004
+01:04:22,000 --> 01:04:23,000
+ You put a little...
+
+1005
+01:04:23,000 --> 01:04:24,000
+ You mean this very thing?
+
+1006
+01:04:24,000 --> 01:04:25,000
+ No, you put...
+
+1007
+01:04:25,000 --> 01:04:26,000
+ It's very near light.
+
+1008
+01:04:26,000 --> 01:04:30,000
+ You put a little spherical metal button on a silk cord, drag it through, and measure the change
+
+1009
+01:04:30,000 --> 01:04:33,000
+ in transmission as a function of where you are, and you measure the electric field.
+
+1010
+01:04:33,000 --> 01:04:35,000
+ I see.
+
+1011
+01:04:35,000 --> 01:04:40,000
+ Well, I didn't think of this until it was out here, and they were arguing about which mode was
+
+1012
+01:04:40,000 --> 01:04:41,000
+ which.
+
+1013
+01:04:41,000 --> 01:04:42,000
+ So I said, "What the hell?"
+
+1014
+01:04:42,000 --> 01:04:43,000
+ This thing was just lying here.
+
+1015
+01:04:43,000 --> 01:04:45,000
+ It was just a stick lying here for some reason or other.
+
+1016
+01:04:45,000 --> 01:04:47,000
+ I don't know what.
+
+1017
+01:04:47,000 --> 01:04:52,000
+ And so I stuck it into the cavity just for the hell of it, and it disappeared.
+
+1018
+01:04:52,000 --> 01:04:53,000
+ The other mode.
+
+1019
+01:04:53,000 --> 01:04:54,000
+ I said, "That's interesting.
+
+1020
+01:04:54,000 --> 01:04:55,000
+ Now let's see."
+
+1021
+01:04:55,000 --> 01:04:58,000
+ All of a sudden, I had another experiment.
+
+1022
+01:04:58,000 --> 01:04:59,000
+ I said, "I'm sorry."
+
+1023
+01:04:59,000 --> 01:05:00,000
+ I said, "I'm sorry."
+
+1024
+01:05:00,000 --> 01:05:01,000
+ I said, "I'm sorry."
+
+1025
+01:05:01,000 --> 01:05:02,000
+ I said, "I'm sorry."
+
+1026
+01:05:02,000 --> 01:05:03,000
+ I said, "I'm sorry."
+
+1027
+01:05:03,000 --> 01:05:04,000
+ I said, "I'm sorry."
+
+1028
+01:05:04,000 --> 01:05:05,000
+ I said, "I'm sorry."
+
+1029
+01:05:05,000 --> 01:05:06,000
+ I said, "I'm sorry."
+
+1030
+01:05:06,000 --> 01:05:07,000
+ I said, "I'm sorry."
+
+1031
+01:05:07,000 --> 01:05:08,000
+ I said, "I'm sorry."
+
+1032
+01:05:08,000 --> 01:05:09,000
+ I said, "I'm sorry."
+
+1033
+01:05:09,000 --> 01:05:10,000
+ I said, "I'm sorry."
+
+1034
+01:05:10,000 --> 01:05:11,000
+ I said, "I'm sorry."
+
+1035
+01:05:11,000 --> 01:05:12,000
+ I said, "I'm sorry."
+
