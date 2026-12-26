@@ -1,0 +1,551 @@
+//called by Stylechanger
+function initBraces()
+{
+    var brace_spans = $(".curly_brace");
+    brace_spans.each (function(){
+        var brace_span = $(this);
+        var h = brace_span.parent().height();
+        brace_span.height(h);
+        brace_span.siblings('.v_centered').height(h); //is this really needed?
+    });
+}
+
+//called in MathJax configuration object
+function EqnumPrefix()
+{
+    var filepath = window.location.pathname;
+    var filename = filepath.substr(filepath.lastIndexOf("/")+1);
+    var chapname = filename.match(/\d+/);
+
+    return String(Number(chapname[0])) + ".";
+}
+
+var isTouchDevice = ('ontouchstart' in window) || (navigator.maxTouchPoints>0) || (navigator.msMaxTouchPoints > 0);
+$(document).ready(function()
+{
+    if (isTouchDevice) $('body').addClass('mobile');
+});
+
+/* Preference Storage CLASS */
+Preference = function(key,values,defaultvalue)
+{
+    $.each(values, function(index, value) {
+        values[index] = String(value)
+    });
+    
+    this.key = key;
+    this.values = values;
+    this.defaultvalue = defaultvalue;
+    
+    var thepreference = this;
+    $(document).ready(function() {
+        var pref = thepreference.get();
+        thepreference.changeVal(pref);
+        thepreference.changeUI(pref);
+    });
+}
+
+Preference.prototype.get = function()
+{
+    var value;
+    try { value = localStorage[this.key] } catch(e) {}
+    if (this.values.indexOf(value)<0) value = this.defaultvalue;
+    return parseInt(value);
+}
+
+Preference.prototype.set = function(newvalue)
+{
+    try { localStorage[this.key] = String(newvalue) } catch(e) {}
+}
+
+Preference.prototype.changeVal = function(n)
+{
+    this.set(n);
+}
+
+//Preference.prototype.changeUI = function(n) {} //virtual: must be defined in subclass
+
+Preference.prototype.changeSafe = function(n)
+{
+    var thepreference = this;
+    $(document).ready (function() {
+        if (typeof MathJax == 'undefined')
+        {
+            thepreference.changeVal(n);
+            try { Popup.reregisterPopups(); } catch(e) {}
+            thepreference.changeUI(n);
+        }
+        else
+        {
+            MathJax.Hub.Queue(function () {
+                thepreference.changeVal(n);
+                try { Popup.reregisterPopups(); } catch(e) {}
+                thepreference.changeUI(n);
+            });
+        }
+    });
+}
+
+/* Font Style Selector */
+
+function StylePreference(key,values,defaultvalue)
+{
+    Preference.call(this,key,values,defaultvalue); // Call  parent constructor
+}
+//make StylePreference prototype that inherits from Preference prototype
+StylePreference.prototype = Object.create(Preference.prototype);
+// Set the "constructor" property to refer to StylePreference
+StylePreference.prototype.constructor = StylePreference;
+
+StylePreference.prototype.changeVal = function(n)
+{
+    Preference.prototype.changeVal.call(this,n); //call parent method
+ 
+    var fontsize = 16+(n-1)*4;
+    if (theWidthPreference.get()==1)
+         $('div.document').css('font-size',fontsize+'px');
+    else
+    {
+        var padding = $('div.content').width() - fontsize*36;
+        $('div.document').css({
+            'font-size': fontsize+'px',
+            'padding-left': padding<=0 ? '' : padding/2+'px'
+        });
+    }
+}
+
+StylePreference.prototype.changeUI = function(n)
+{
+    $('#smallA').removeClass('inactivefont').addClass('activefont');
+    $('#mediumA').removeClass('activefont').addClass('inactivefont');
+    $('#bigA').removeClass('activefont').addClass('inactivefont');
+   
+    switch(n)
+    {
+        case 2:
+            $('#smallA').removeClass('activefont').addClass('inactivefont');
+            $('#mediumA').removeClass('inactivefont').addClass('activefont');
+            $('#bigA').removeClass('activefont').addClass('inactivefont');
+           break;
+           
+        case 3:
+            $('#smallA').removeClass('activefont').addClass('inactivefont');
+            $('#mediumA').removeClass('activefont').addClass('inactivefont');
+            $('#bigA').removeClass('inactivefont').addClass('activefont');
+           break;
+    }
+    theWidthPreference.resizeHandler();
+}
+
+StylePreference.prototype.changeSafe = function(n)
+{
+    Preference.prototype.changeSafe.call(this,n); //call parent method
+    $(document).ready ( function() {
+        if (typeof MathJax != 'undefined')
+            MathJax.Hub.Queue(function () {
+                initBraces();
+            });
+    });
+}
+
+var theStylePreference = new StylePreference("FLP-style-preference",[1,2,3],1);
+
+/* Platform Style Selector */
+
+function PlatformPreference(key,values,defaultvalue)
+{
+    Preference.call(this,key,values,defaultvalue); // Call  parent constructor
+    this.slidingMenuOpen = false;
+}
+//make PlatformPreference prototype that inherits from Preference prototype
+PlatformPreference.prototype = Object.create(Preference.prototype);
+// Set the "constructor" property to refer to PlatformPreference
+PlatformPreference.prototype.constructor = PlatformPreference;
+
+PlatformPreference.prototype.changeVal = function(n)
+{
+    Preference.prototype.changeVal.call(this,n); //call parent method
+
+    if (n==1)
+        $('body').removeClass('floating').addClass('sliding');
+    else
+        $('body').removeClass('sliding').addClass('floating');
+}
+
+PlatformPreference.prototype.slidingMenuToggle = function()
+{
+    $("div.floating-menu").css( this.slidingMenuOpen ?
+        {'width':'1.1em', 'transition-timing-function':'linear, step-start','-webkit-transition-timing-function':'linear, step-start' }
+          :
+        {'transition-property':'width','-webkit-transition-property':'width','width':'12em', 'transition-timing-function':'linear, step-end','-webkit-transition-timing-function':'linear, step-end' }
+    ).toggleClass('closed');
+    this.slidingMenuOpen = !this.slidingMenuOpen;
+    
+    if (typeof Menupop !== "undefined")
+        Menupop.concealMenuPopups();
+}
+
+PlatformPreference.prototype.slidingMenuCloseImmediate = function()
+{
+    $("div.floating-menu").css({'transition-property':'none','-webkit-transition-property':'none','width':'1.1em'}).addClass('closed');
+    this.slidingMenuOpen = false;
+}
+
+PlatformPreference.prototype.changeUI = function(n)
+{
+    switch(n)
+    {
+        case 1:
+            $("div.floating-menu").on('click',{thispopup:this},function(e) {
+                if ($(e.originalEvent.srcElement).hasClass('floating-menu'))
+                    e.data.thispopup.slidingMenuToggle();
+            }).addClass('closed');
+            
+            $("#MobileLink").attr({
+                  'src': "img/float45.png",
+                'title': "use floating nav panel"
+            });
+            
+            document.getElementById("BuyLink").src = "img/buy20.png";
+            document.getElementById("InfoLink").src = "img/info20.png";
+            document.getElementById("ContactLink").src = "img/contact20.png";
+
+            document.getElementById("TwitLink").src = "img/twit20.png";
+            document.getElementById("FBLink").src = "img/fb20.png";
+            document.getElementById("MailLink").src = "img/email20.png";
+
+            document.getElementById("DesktopLink").src = (theWidthPreference.get()==1) ? "img/fixed45.png" : "img/stretch45.png";
+            document.getElementById("DarkModeLink").src = (theDarkModePreference.get()==1) ? "img/darkmode45.png" : "img/lightmode45.png";
+            document.getElementById("HelpLink").src = "img/help45.png";
+
+            $("#AudioLink").attr('src',"img/audio45.png");
+            $("#TocLink").attr('src',"img/toc45.png");
+            $("#SummaryLink").attr('src',"img/summary22.png");
+            break;
+           
+        case 2:
+            $("div.floating-menu").off('click').removeClass('closed');
+            
+            $("div.floating-menu").attr('style','');
+            this.slidingMenuOpen = false;
+
+            $("#MobileLink").attr({
+                  'src': "img/slide36.png",
+                'title': "use sliding nav panel"
+            });
+            
+            document.getElementById("BuyLink").src = "img/buy16.png";
+            document.getElementById("InfoLink").src = "img/info16.png";
+            document.getElementById("ContactLink").src = "img/contact16.png";
+
+            document.getElementById("TwitLink").src = "img/twit16.png";
+            document.getElementById("FBLink").src = "img/fb16.png";
+            document.getElementById("MailLink").src = "img/email16.png";
+
+            document.getElementById("DesktopLink").src = (theWidthPreference.get()==1) ? "img/fixed36.png" : "img/stretch36.png";
+            document.getElementById("DarkModeLink").src = (theDarkModePreference.get()==1) ? "img/darkmode36.png" : "img/lightmode36.png";
+            document.getElementById("HelpLink").src = "img/help36.png";
+
+            $("#AudioLink").attr('src',"img/audio36.png");
+            $("#TocLink").attr('src',"img/toc36.png");
+            $("#SummaryLink").attr('src',"img/summary20.png");
+            break;
+    }
+    theWidthPreference.resizeHandler();
+}
+
+PlatformPreference.prototype.changeSafe = function()
+{
+    var n = this.get()==1 ? 2:1;
+    Preference.prototype.changeSafe.call(this,n); //call parent method
+}
+
+var thePlatformPreference = new PlatformPreference("FLP-platform-preference",[1,2], isTouchDevice ? 1:2);
+
+/*  Text Width Style Selector */
+
+function WidthPreference(key,values,defaultvalue)
+{
+    Preference.call(this,key,values,defaultvalue); // Call  parent constructor
+    
+    this.resizeTimer=false;
+    var thepref = this;
+    $(document).ready(function()
+    {
+        thepref.changeUI();
+        
+        $(window).on('resize', function() {
+            clearTimeout(thepref.resizeTimer);
+            thepref.resizeTimer = setTimeout(thepref.resizeHandler, 200);
+        });
+        
+        $('#jsloadingdiv').css('display','none');
+        $('div.main').css('visibility','visible');
+    });
+}
+        
+//make WidthPreference prototype that inherits from Preference prototype
+WidthPreference.prototype = Object.create(Preference.prototype);
+// Set the "constructor" property to refer to WidthPreference
+WidthPreference.prototype.constructor = WidthPreference;
+
+WidthPreference.prototype.changeVal = function(n)
+{
+    Preference.prototype.changeVal.call(this,n); //call parent method
+    
+    if (n==1)
+        $('div.document').css({
+                   'width' : '',
+               'max-width' : '',
+            'padding-left' : ''
+        });
+    else
+    {
+        var padding = $('div.content').width() - (16+(theStylePreference.get()-1)*4)*36;
+        $('div.document').css({
+                    'width': padding<=0 ? '' : '36em',
+               'max-width' : '36em',
+            'padding-left' : padding<=0 ? '' : padding/2+'px'
+        });
+    }
+    if (typeof foldEqs != 'undefined') foldEqs();
+};
+
+WidthPreference.prototype.changeUI = function(n)
+{
+    if (n==undefined) n = this.get();
+    var em = 16+(theStylePreference.get()-1)*4;
+    var docwidth = $('div.document').width();
+    var contentwidth = $('div.content').width();
+    
+    if(contentwidth<=24*em)
+        $('div.content').addClass('left');
+    else
+        $('div.content').removeClass('left');
+    
+    if ((n==1 && docwidth<38*em) || (n==2 && (contentwidth - docwidth)<2*em))
+    {
+        $('#TextWidthControl').addClass('narrow').removeAttr('href');
+        $("#DesktopLink").attr({
+            'src': (thePlatformPreference.get()==1) ? "img/narrow45.png" : "img/narrow36.png",
+            'title':"narrow text"
+         });
+    }
+    else
+    {
+        $('#TextWidthControl').removeClass('narrow').attr('href','javascript:theWidthPreference.changeSafe()');
+        switch(n)
+        {
+            case 1:
+                $("#DesktopLink").attr({
+                    'src': (thePlatformPreference.get()==1) ? "img/fixed45.png" : "img/fixed36.png",
+                    'title':"limit text width"
+                });
+                break;
+               
+            case 2:
+                $("#DesktopLink").attr({
+                    'src': (thePlatformPreference.get()==1) ? "img/stretch45.png" : "img/stretch36.png",
+                    'title':"maximize text width"
+                });
+                break;
+        }
+    }
+}
+
+WidthPreference.prototype.changeSafe = function()
+{
+    var n = this.get()==1 ? 2:1;
+    Preference.prototype.changeSafe.call(this,n); //call parent method
+}
+
+WidthPreference.prototype.resizeHandler = function()
+{
+    clearTimeout(theWidthPreference.resizeTimer);
+    
+    if (typeof Popup != 'undefined') Popup.concealRenderedPopups();
+
+    theWidthPreference.changeUI();
+    
+    if (theWidthPreference.get()!=1)
+    {
+        var maxdocwidth = parseFloat($('div.document').css('max-width'));
+        var contentwidth = $('div.content').width();
+        var dontpad = isNaN(maxdocwidth) || maxdocwidth>=contentwidth;
+        
+        $('div.document').css({
+            'padding-left': dontpad ? '' : (contentwidth-maxdocwidth)/2+'px',
+                   'width': dontpad ? '' : '36em'
+        });
+    }
+    if (typeof foldEqs != 'undefined') foldEqs();
+}
+
+var theWidthPreference = new WidthPreference((window.location.pathname.indexOf('toc')>=0) ? "FLP-toc-width-preference":"FLP-width-preference",[1,2], 2);
+
+/* DarkMode Style Selector */
+
+function DarkModePreference(key,values,defaultvalue)
+{
+    Preference.call(this,key,values,defaultvalue); // Call  parent constructor
+}
+//make DarkModePreference prototype that inherits from Preference prototype
+DarkModePreference.prototype = Object.create(Preference.prototype);
+// Set the "constructor" property to refer to DarkModePreference
+DarkModePreference.prototype.constructor = DarkModePreference;
+
+DarkModePreference.prototype.changeVal = function(n)
+{
+    Preference.prototype.changeVal.call(this,n); //call parent method
+    
+    //kludge to fix Chrome bug that prevents switch working first time
+    document.getElementById('darkmode-style').disabled = false;
+    document.getElementById('darkmode-style').disabled = true;
+    document.getElementById('darkmode-style').disabled = (n==1);
+}
+
+DarkModePreference.prototype.changeUI = function(n)
+{
+    switch(n)
+    {
+        case 1:
+            $("#DarkModeLink").attr({
+                'src': (thePlatformPreference.get()==1) ? "img/darkmode45.png" : "img/darkmode36.png",
+                'title':"dark mode"
+            });
+            break;
+
+        case 2:
+            $("#DarkModeLink").attr({
+                'src': (thePlatformPreference.get()==1) ? "img/lightmode45.png" : "img/lightmode36.png",
+                'title':"light mode"
+            });
+            break;
+    }
+ }
+
+DarkModePreference.prototype.changeSafe = function()
+{
+    var n = this.get()==1 ? 2:1;
+    Preference.prototype.changeSafe.call(this,n); //call parent method
+}
+
+var theDarkModePreference = new DarkModePreference("FLP-darkmode-preference",[1,2], 1);
+
+function emailCurrentPage()
+{
+    window.open("mailto:?subject="+document.title+"&body="+"Check out the HTML edition of The Feynman Lectures on Physics, free for all to view at https://www.feynmanlectures.caltech.edu. I’m reading this page right now: "+escape(window.location.href)+".","_blank");
+}
+function openChapter(offset)
+{
+   //offest is expected to be +1 or -1, or 0
+   var lastChapter =[52,42,22,4]; //last chapter number of each volume
+   var volstrings =["I","II","III","TIPS"];
+   
+   var filepath = window.location.pathname;
+   var filename = filepath.substr(filepath.lastIndexOf("/")+1);
+   var volname = filename.match(/I+|TIPS/);
+   var vol = volname[0].length-1; //0-based volume index
+   var chapname = filename.match(/\d+/);
+   
+   //remove hash
+   history.pushState("", document.title, window.location.pathname + window.location.search);
+
+   if (chapname==null)
+   {
+       if (offset==0)
+           window.location.pathname = filepath.replace(filename, "index.html");
+       else
+       {
+          var v = ((vol + offset % 4) + 4) % 4;
+          window.location.pathname = filepath.replace(filename, volstrings[v] + "_toc.html");
+       }
+   }
+   else if (offset==0)
+        window.location.pathname = filepath.replace(filename,volname + "_toc.html");
+   else
+   {
+        var chap = chapname[0];
+        var n = Number(chap)+offset;   //new chapter number
+
+        //Note: front matter chapter numbers go from 89 to 92
+        switch (n)
+        {
+            case 0:
+                n = 92;
+                break;
+            case lastChapter[vol]+1:
+                n = 89;
+                break;
+            case 88:
+                n = lastChapter[vol];
+                break;
+            case 93:
+                n = 1;
+                break;
+        }
+        var newChap = "0"+String(n);  //pad left with "0" in case n is a single-digit number
+        
+        newChap = newChap.substr(newChap.length-2); //all chapter numbers have exactly 2 digits
+        window.location.assign(filepath.replace(chap,newChap));
+   }
+}
+
+function AnimateMathjaxMessage() {
+    var display = thePlatformPreference.get()==1 ? 'table' : 'inherit'
+
+    $("#MathJaxMessage").css(
+        {
+            'display' : display,
+            'visibility':'visible',
+            'animation': 'color_change 1s alternate infinite',
+            '-webkit-animation': 'color_change 1s alternate infinite',
+            '-ms-animation': 'color_change 1s alternate infinite',
+            '-o-animation': 'color_change 1s alternate infinite'
+        }
+    );
+    MathJax.Hub.Queue(function () {
+        $("#MathJaxMessage").css(
+        {
+            'display' : display,
+            'visibility':'hidden',
+            'animation': 'none',
+            '-webkit-animation': 'none',
+            '-ms-animation': 'none',
+            '-o-animation': 'none'
+        });
+        $('div.floating-menu .paused').removeClass('paused');
+    });
+}
+
+$(document).ready(function()
+{
+    if (typeof MathJax != 'undefined')
+    {
+        AnimateMathjaxMessage();
+        
+        var filepath = window.location.pathname;
+        var filename = filepath.substr(filepath.lastIndexOf("/")+1);
+        var chapnum = Number(filename.match(/\d+/)[0]);
+        $("#SummaryControl").attr('href','#Ch'+ chapnum + '-NEWSUM')
+        $("#TocControl").attr('href','#Ch'+ chapnum + '-toc');
+        $("#AudioControl").attr('href','#Ch'+ chapnum + '-audio');
+     }
+    else
+    {
+        $('div.floating-menu').addClass('nomathjax');
+        $('div.floating-menu .paused').removeClass('paused');
+        
+        $("#SummaryLink").remove();
+        $("#TocLink").remove();
+        $("#AudioLink").remove();
+    }
+    $("#HelpControl").attr('href','NavPanel-help');
+});
+
+//defer loading images
+$(window).on("load", function() {
+    $("img[data-src]").each(function() {
+        $(this).attr('src',$(this).attr('data-src')).removeAttr('data-src')
+      })
+})

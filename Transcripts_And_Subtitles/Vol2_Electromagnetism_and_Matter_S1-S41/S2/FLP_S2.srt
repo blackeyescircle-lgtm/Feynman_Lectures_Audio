@@ -1,0 +1,6216 @@
+﻿1
+00:00:02,020 --> 00:00:09,020
+讲座
+Lecture
+
+2
+00:00:14,920 --> 00:00:15,920
+S2，
+S2,
+
+3
+00:00:15,960 --> 00:00:17,060
+1962年10月1日
+October 1st, 1962
+
+4
+00:00:17,100 --> 00:00:19,280
+矢量场的微分学
+Differential Calculus of Vector Fields
+
+5
+00:00:19,320 --> 00:00:23,000
+讲座 S2，1962年10月1日
+Lecture S2, October 1st, 1962
+
+6
+00:00:23,040 --> 00:00:26,340
+矢量场的微分学
+Differential Calculus of Vector Fields
+
+7
+00:00:26,380 --> 00:00:29,960
+讲座 S2，1962年10月1日
+Lecture S2, October 1st, 1962
+
+8
+00:00:30,000 --> 00:00:33,080
+矢量场的微分学
+Differential Calculus of Vector Fields
+
+9
+00:00:33,120 --> 00:00:35,318
+正如上次强调的，
+As emphasized
+
+10
+00:00:38,633 --> 00:00:41,805
+要熟练掌握多种视角。
+last time,
+
+11
+00:00:42,232 --> 00:00:44,282
+（从不同角度看待问题）
+at a facility in several points of view.
+
+12
+00:00:45,552 --> 00:00:48,070
+原因在于任何真实情况，
+The reason is that in any real situation,
+
+13
+00:00:48,110 --> 00:00:51,120
+分析起来都相当复杂，比如，
+the situation is fairly
+complicated to analyze, say,
+
+14
+00:00:51,160 --> 00:00:54,300
+举个例子，它可能太复杂了，
+in one example, it may be too complicated
+
+15
+00:00:54,340 --> 00:00:57,573
+没法直接通过解微分方程来分析。
+to analyze directly by solving
+the differential equations.
+
+16
+00:00:58,819 --> 00:01:00,740
+但你依然能很好地把握
+But you can still get a very good idea of
+
+17
+00:01:00,780 --> 00:01:03,023
+系统将会表现出怎样的行为，
+what the behavior of the
+system is going to be
+
+18
+00:01:03,336 --> 00:01:05,832
+只要你对不同情况下
+if you have some feel for the
+
+19
+00:01:06,487 --> 00:01:09,114
+解的特征有所直觉。
+character of the solutions
+under different circumstances.
+
+20
+00:01:11,879 --> 00:01:15,840
+诸如场线之类的概念，
+Ideas such as the field lines,
+
+21
+00:01:15,880 --> 00:01:19,440
+诸如集总电容器和电阻器，
+ideas such as lumped
+convencers and resistors,
+
+22
+00:01:19,480 --> 00:01:22,570
+或者说电容器、电阻器和电感器，
+or rather capacitors,
+resistors, and inductors,
+
+23
+00:01:22,610 --> 00:01:24,600
+等等概念，都非常有用。
+and so forth, are very useful ones.
+
+24
+00:01:24,640 --> 00:01:28,792
+这前两个学期，我们要花全部时间
+And it's going to take up all of
+our time, this first two terms,
+
+25
+00:01:29,176 --> 00:01:30,464
+来研究这些东西，好让
+to study these things so
+
+26
+00:01:30,886 --> 00:01:32,760
+我们对电磁学情境下
+that we get a feel as to watch
+
+27
+00:01:32,800 --> 00:01:36,172
+不同情况会发生什么有直觉认识。
+it happen under different circumstances
+in electromagnetic situations.
+
+28
+00:01:36,921 --> 00:01:38,940
+我们不可能在所有情况下
+It is not possible to solve the
+
+29
+00:01:38,980 --> 00:01:43,140
+都精确地求解麦克斯韦方程组。
+Maxwell equations in all
+the circumstances exactly.
+
+30
+00:01:43,180 --> 00:01:47,050
+而另一方面，
+And on the other hand,
+
+31
+00:01:47,090 --> 00:01:51,930
+在讲授电磁学这门课时，
+in presenting the subject of
+electricity and magnetism,
+
+32
+00:01:51,970 --> 00:01:56,820
+那些半物理模型，比如场线等等，
+none of the semi-physical models,
+such as field lines and so forth,
+
+33
+00:01:56,860 --> 00:02:02,155
+都不够充分、不够准确、不够简明，
+are really adequate,
+inaccurate, precise, and simple,
+
+34
+00:02:02,673 --> 00:02:05,740
+只有一种抽象方式能表达这些定律，
+except the one abstract way
+of representing the laws,
+
+35
+00:02:05,780 --> 00:02:07,434
+那就是通过微分方程。
+and that is by the differential equations.
+
+36
+00:02:08,053 --> 00:02:11,510
+因此，微分方程的优势在于
+They have the advantage,
+therefore, of being fundamental,
+
+37
+00:02:11,550 --> 00:02:15,660
+它是根本的、就我们所知是精确的。
+exact, as far as we
+know, and very precise.
+
+38
+00:02:15,700 --> 00:02:19,260
+而且一旦学会了微分方程，
+And there's nothing else to learn in
+the sense of something to unlearn.
+
+39
+00:02:19,300 --> 00:02:21,495
+就不需要再推翻重学别的了。
+If you've learned the
+differential equations.
+
+40
+00:02:21,800 --> 00:02:22,800
+但另一方面，
+On the other hand,
+
+41
+00:02:22,840 --> 00:02:24,090
+你没法一眼就看出
+you will not be able to understand
+
+42
+00:02:24,130 --> 00:02:26,560
+在不同情况下应该会发生什么。
+right away what should happen
+in different circumstances.
+
+43
+00:02:26,600 --> 00:02:28,294
+你必须去解这个方程。
+You'll have to solve the equation.
+
+44
+00:02:28,561 --> 00:02:31,580
+但了解解的特征会好得多。
+But it's much better to know something
+about the character of the solutions.
+
+45
+00:02:31,620 --> 00:02:35,047
+因此，我们也必须学习场线
+And therefore, we must also
+study the ideas of field lines
+
+46
+00:02:35,455 --> 00:02:39,620
+以及其他帮助理解方程的概念。
+and other concepts which are made
+to help to understand the equations.
+
+47
+00:02:39,660 --> 00:02:42,265
+这就是数学与物理的区别。
+That's the difference between
+the mathematics and physics.
+
+48
+00:02:42,648 --> 00:02:46,715
+数学家，或极具数学头脑的人，
+Mathematicians, or people who
+have a very mathematical mind,
+
+49
+00:02:47,244 --> 00:02:51,293
+在学物理时常会误入歧途，
+因为他们不学物理本身。
+are often led astray in studying physics
+because they don't study the physics.
+
+50
+00:02:51,757 --> 00:02:56,080
+他们会说：“看，麦克斯韦方程组
+就是电动力学的全部了。
+They say, "Look, the Maxwell equations
+are all there is to electrodynamics.
+
+51
+00:02:56,120 --> 00:02:57,530
+连物理学家都承认这一点，
+It's emitted by the physicist.
+
+52
+00:02:57,570 --> 00:03:02,320
+再没别的东西了。”所以既然方程，
+Nothing else is contained." So
+anyway, since the equations, well,
+
+53
+00:03:02,360 --> 00:03:05,520
+嗯，看起来挺复杂，
+但说到底只是数学方程。
+they look fairly complicated, but after
+all, they're only mathematical equations.
+
+54
+00:03:05,560 --> 00:03:08,160
+只要我把它们从里到外在数学上搞透，
+And if I understand them
+mathematically inside out,
+
+55
+00:03:08,200 --> 00:03:10,086
+我就能把物理也从里到外搞透。
+I'll understand the physics inside out.
+
+56
+00:03:11,089 --> 00:03:13,280
+结果证明这行不通。
+It turns out to be a failure.
+
+57
+00:03:13,320 --> 00:03:16,610
+这样学物理的数学家，还有很多别人，
+Mathematicians who study physics
+this way, and there are many other,
+
+58
+00:03:16,650 --> 00:03:21,600
+对物理毫无贡献，甚至对数学也是。
+make no contribution to physics or
+very little, in fact, to mathematics.
+
+59
+00:03:21,640 --> 00:03:25,920
+原因就在于，
+And the reason is
+
+60
+00:03:25,960 --> 00:03:30,170
+真实世界中的实际物理情境
+that the actual physical
+situations in the real world are
+
+61
+00:03:30,210 --> 00:03:32,640
+是如此复杂，以至于必须对这些方程
+so complicated that it's necessary to have
+
+62
+00:03:32,680 --> 00:03:35,760
+有更广泛、更深入的理解。
+a much broader understanding
+of the equations.
+
+63
+00:03:35,800 --> 00:03:38,160
+一个人必须真正理解方程。
+One must understand the equations.
+
+64
+00:03:38,200 --> 00:03:40,690
+这指的不是数学意义上的理解，
+And that means, not in
+a mathematical sense,
+
+65
+00:03:40,730 --> 00:03:43,267
+而是狄拉克所定义的那种理解。
+but understand in a
+definition given by Dirac.
+
+66
+00:03:43,599 --> 00:03:45,964
+他说：“如果我不用真的去解方程，
+He said, "I understand
+what an equation means.
+
+67
+00:03:46,711 --> 00:03:48,480
+就能想出办法判断出
+If I have a way of figuring out the
+
+68
+00:03:48,520 --> 00:03:51,780
+解的特征，那我就理解这个方程了。”
+characteristics of the solution
+without actually solving them." So
+
+69
+00:03:52,810 --> 00:03:54,950
+所以如果我们有办法在不实际解方程
+if we have a way of knowing what should
+
+70
+00:03:54,990 --> 00:03:57,951
+的情况下就知道给定条件下会发生什么，
+happen in a given circumstance without
+actually solving the equations,
+
+71
+00:03:58,314 --> 00:04:01,040
+那我们就理解了这些条件下的方程。
+then we understand the equations
+under these circumstances.
+
+72
+00:04:01,080 --> 00:04:05,120
+因此物理理解是一种完全非数学、
+不精确、不严密的东西，
+So a physical understanding is a
+completely un-mathematical, imprecise,
+
+73
+00:04:05,160 --> 00:04:09,160
+但对物理学家来说却是绝对必要的。
+and inexact thing, but of absolute
+necessity for a physicist.
+
+74
+00:04:11,524 --> 00:04:14,640
+通常这种课的讲法是，
+Ordinarily, the course like this
+is given by slowly developing
+
+75
+00:04:14,680 --> 00:04:18,590
+先从库仑定律等简单情况入手，
+physical ideas by starting with
+simple situations like Coulomb's law
+
+76
+00:04:18,630 --> 00:04:22,010
+再逐步过渡到越来越复杂的情况，
+慢慢建立物理概念。
+and going up into more and
+more complicated situations.
+
+77
+00:04:22,050 --> 00:04:25,723
+这要求你不断忘掉之前学过的东西，
+This requires that you continuously
+forget things that you learned before,
+
+78
+00:04:26,425 --> 00:04:29,500
+比如“电场是电势的梯度”。
+such for example, that the electric
+field is the gradient of a potential.
+
+79
+00:04:29,540 --> 00:04:32,960
+这在一段时间内是对的，后来又不适用了。
+It's true for a while
+and then it disappears.
+
+80
+00:04:33,000 --> 00:04:35,760
+而我更喜欢反过来讲。
+And I prefer instead the reverse.
+
+81
+00:04:35,800 --> 00:04:40,320
+先直接给出完整的定律，然后再倒推，
+It's the first to take the complete
+laws and then to go backwards
+
+82
+00:04:40,360 --> 00:04:44,180
+从中取出简单情况，来建立
+and take simple situations from
+them to develop the physical ideas
+
+83
+00:04:44,220 --> 00:04:45,220
+与之相伴的物理图像。
+that go with it.
+
+84
+00:04:45,412 --> 00:04:46,412
+这就是我们打算采取的讲法。
+And that's what we're going to do.
+
+85
+00:04:48,280 --> 00:04:51,089
+这也完全违背历史发展顺序，
+This is also completely against history
+
+86
+00:04:51,477 --> 00:04:54,960
+常有人抱怨物理课应该
+and it's often complained about
+physics costs there should be
+
+87
+00:04:55,000 --> 00:04:58,080
+按照获取这些知识的实验顺序来讲。
+in terms of the experiments by
+which the information was obtained.
+
+88
+00:04:58,120 --> 00:05:02,720
+当然，实验确实有其历史脉络。
+And of course, experiments
+require a certain history.
+
+89
+00:05:02,760 --> 00:05:04,880
+你先做一个实验，得到一条信息。
+You first do one experiment, you
+get one piece of information.
+
+90
+00:05:04,920 --> 00:05:07,150
+再做另一个实验，得到另一条信息。
+You do another experiment, you
+get another piece of information.
+
+91
+00:05:07,190 --> 00:05:10,362
+把终极结论在一开始就全盘托出，
+And by presenting all the information
+at the end, at the beginning,
+
+92
+00:05:11,123 --> 00:05:14,480
+确实无法让你体会这门学科是如何发展的。
+I don't not give you a feel for
+how the subject was developed.
+
+93
+00:05:14,520 --> 00:05:17,690
+因为物理学这门学科
+Because of our subject of physics has been
+
+94
+00:05:17,730 --> 00:05:21,100
+是由许多极富才华的人发展了200年的，
+developing for 200 years by
+some very ingenious people,
+
+95
+00:05:21,140 --> 00:05:24,400
+而我们必须在有限的时间内学完它。
+and it's necessary to learn all
+this physics in a limited time.
+
+96
+00:05:24,440 --> 00:05:26,400
+抱歉，我们总得有所取舍。
+I'm sorry, but we have to lose something.
+
+97
+00:05:26,440 --> 00:05:28,120
+在这些讲座中，我们往往会舍弃的
+And one thing that we have a tendency to
+
+98
+00:05:28,160 --> 00:05:31,683
+就是历史上的实验发展过程。
+lose in these lectures is the
+historical experimental development.
+
+99
+00:05:32,120 --> 00:05:37,680
+希望在实验课上能弥补一部分缺失。
+It is hoped that in the laboratories
+some of this error is removed.
+
+100
+00:05:37,720 --> 00:05:41,396
+如果你有兴趣，也可以去读《大英百科全书》，
+Another possibility, if you're interested,
+is to read the Encyclopedia Britannica,
+
+101
+00:05:41,697 --> 00:05:45,560
+里面有许多关于这类主题的精彩文章，
+which has excellent articles
+on many subjects of this kind,
+
+102
+00:05:46,280 --> 00:05:51,860
+或者去读其他电磁学史或教科书。
+or other histories or other textbooks
+in electricity and magnetism.
+
+103
+00:05:51,900 --> 00:05:56,180
+总之，如果你想了解更多，总能找到资料。
+Anyway, if you want to know some
+more, you can always find it out.
+
+104
+00:05:56,220 --> 00:05:59,920
+因此，今天我将从电磁理论中
+Therefore, today I'm going
+to begin with the abstract
+
+105
+00:05:59,960 --> 00:06:03,026
+抽象的数学那一端讲起。
+mathematical end of the theory
+of electricity and magnetism.
+
+106
+00:06:03,343 --> 00:06:07,342
+最终目的是解释麦克斯韦方程组的含义。
+The ultimate idea is to explain the
+meaning of the Maxwell equations.
+
+107
+00:06:08,915 --> 00:06:10,320
+为此，我们发现
+And in doing so, we find
+
+108
+00:06:10,360 --> 00:06:11,840
+这些方程是用一种非常奇特的符号写的，
+that we're written in a very peculiar
+
+109
+00:06:11,880 --> 00:06:14,540
+里面有倒三角形之类的，
+notation with upside
+down triangles and so on,
+
+110
+00:06:14,955 --> 00:06:16,440
+我得先解释一下那是什么。
+and I have to explain what that is.
+
+111
+00:06:18,014 --> 00:06:21,290
+所以我就先完全不管麦克斯韦方程组，
+And so I disregard completely
+the Maxwell equations
+
+112
+00:06:21,330 --> 00:06:25,200
+先来讨论矢量场的数学。
+and start to discuss the
+mathematics of vector fields.
+
+113
+00:06:25,240 --> 00:06:27,600
+这将会非常重要，
+This will be of very great importance,
+
+114
+00:06:27,640 --> 00:06:32,080
+不仅对麦克斯韦方程组，
+对各种物理情境都一样。
+not only for the Maxwell equations, but
+for all kinds of physical circumstances.
+
+115
+00:06:32,120 --> 00:06:34,640
+你会一次又一次地遇到同样的东西、
+You'll find the same
+things, the same writing,
+
+116
+00:06:34,680 --> 00:06:36,675
+同样的写法、同样的符号，
+the same notation again and again,
+
+117
+00:06:37,167 --> 00:06:39,520
+就像普通微积分中的微分
+just like the ordinary
+differential calculus is
+
+118
+00:06:39,560 --> 00:06:44,880
+在各种物理中都如此重要，积分也是。
+so important in all kinds of physics
+and integral calculus likewise.
+
+119
+00:06:44,920 --> 00:06:48,924
+所以矢量的微分显然是一件大事。
+So the differentiation and of vectors
+is obviously an important matter.
+
+120
+00:06:49,770 --> 00:06:52,370
+现在我就转向这个主题。
+So I now turn to this subject.
+
+121
+00:06:52,410 --> 00:06:59,030
+我在一块黑板上写下了几条矢量理论的事实，
+I've written on one board here a few
+facts from the theory of vectors,
+
+122
+00:06:59,070 --> 00:07:01,514
+包括矢量代数和偏导数，
+the algebra of vectors
+and partial derivatives,
+
+123
+00:07:01,871 --> 00:07:04,000
+我假定你们已经知道了，不必再讲。
+which I presume are known,
+and I won't have to.
+
+124
+00:07:04,040 --> 00:07:05,390
+我就直接拿来用了。
+I just use them right off of here.
+
+125
+00:07:05,702 --> 00:07:07,120
+要是不懂，你们自己回去补。
+You go back and learn
+them if you don't know.
+
+126
+00:07:07,160 --> 00:07:10,560
+好，那么问题是什么呢？
+Now, what's the problem?
+
+127
+00:07:10,600 --> 00:07:14,160
+我们要讨论的第一个是最简单的场，
+The first thing we're going to discuss
+is the simplest possible field,
+
+128
+00:07:14,200 --> 00:07:16,000
+叫做标量场。
+which is called a scalar field.
+
+129
+00:07:16,040 --> 00:07:21,440
+你记得，所谓“场”，
+就是依赖于空间位置的数值。
+By a field, you remember, we mean a number
+which depends upon positions in space.
+
+130
+00:07:21,480 --> 00:07:25,532
+当然，这个数值也可能随时间变化，
+Of course, the number
+may change in time also,
+
+131
+00:07:25,788 --> 00:07:27,520
+但我们现在先不管时间变化。
+but that matter we don't
+have to worry about now.
+
+132
+00:07:27,560 --> 00:07:29,659
+我们只讨论它在某一给定瞬间的样子。
+We'll talk about what it
+looks like at a given instant.
+
+133
+00:07:30,093 --> 00:07:33,560
+假设我们拿一块固体材料，
+Suppose we take a solid block of material
+
+134
+00:07:33,600 --> 00:07:35,980
+一端加热，另一端冷却，
+which has been heated at one
+end and cooled at the other one,
+
+135
+00:07:36,020 --> 00:07:38,570
+还有人拿锤子敲打它之类的，
+and someone's hit it
+with a hammer and so on.
+
+136
+00:07:38,610 --> 00:07:41,520
+于是内部不同地方产生了各种热量，
+So there are various heats generated
+inside in different places,
+
+137
+00:07:41,560 --> 00:07:46,761
+物体的温度也就以复杂的方式
+随位置逐点变化。
+and so the temperature of the body varies
+from point to point in a complicated way.
+
+138
+00:07:47,389 --> 00:07:49,420
+那么温度就是 x、y、z 的函数，
+Then the temperature will
+be a function of x, y,
+
+139
+00:07:49,460 --> 00:07:53,280
+也就是三维坐标系中空间位置的函数。
+and z, the position in space
+in a three-dimensional system.
+
+140
+00:07:53,320 --> 00:07:55,140
+这里有一个位置，空间中的一个点，
+So here's a position, a point in space,
+
+141
+00:07:55,180 --> 00:07:57,600
+随着我四处移动，温度也在变化。
+and the temperature
+varies as I move around.
+
+142
+00:07:57,640 --> 00:08:00,160
+这里热一点，那里凉一点。
+Hotter here, cooler there.
+
+143
+00:08:00,200 --> 00:08:02,520
+所以我们说的标量场就是这样：
+So what we mean by a scalar field is this,
+
+144
+00:08:02,560 --> 00:08:05,560
+“场”仅仅指随空间位置变化的东西，
+by a field, merely something
+that varies in position in space,
+
+145
+00:08:06,360 --> 00:08:08,160
+而“标量场”是指
+and by a scalar field that the thing
+
+146
+00:08:08,200 --> 00:08:11,850
+随空间位置变化的那个量是个标量，
+which is varying in position
+in space is a scalar,
+
+147
+00:08:11,890 --> 00:08:13,400
+温度就是我们的一个例子。
+and we have an example of the temperature.
+
+148
+00:08:15,966 --> 00:08:18,842
+现在我们有另一个概念，叫矢量场，
+Now we have another idea,
+which is a vector field,
+
+149
+00:08:19,926 --> 00:08:24,560
+我举个例子，这个概念其实很简单。
+and I'll give an example of such a
+thing, and the idea is very simple.
+
+150
+00:08:24,600 --> 00:08:29,200
+它是某个矢量，
+不过在不同地方是不同的矢量。
+It's some vector, a vector, however,
+which is different in different places.
+
+151
+00:08:29,240 --> 00:08:33,760
+举个例子，你有一个旋转的物体，
+As an example, you have a rotating body,
+
+152
+00:08:33,800 --> 00:08:37,010
+那么在给定瞬间，物体上任意一点
+then the velocity is
+at any point of a piece
+
+153
+00:08:37,050 --> 00:08:42,080
+（比如一粒灰尘）的速度是个矢量，
+但它是位置的函数。
+of dirt in the body at a given instant is
+a vector, but it's a function of position.
+
+154
+00:08:42,120 --> 00:08:44,600
+如果我把灰尘放到别处，
+它的速度就不同了。
+If I took the dirt somewhere else,
+it's going at a different speed.
+
+155
+00:08:45,720 --> 00:08:47,680
+我要举另一个矢量的例子，
+I'm going to take another
+example of a vector
+
+156
+00:08:47,720 --> 00:08:51,760
+就用刚才那块有温度分布的物体，
+here for our particular example
+with a block with temperature,
+
+157
+00:08:51,800 --> 00:08:53,440
+那就是物体中的热流。
+and that's the heat flow in the block.
+
+158
+00:08:53,480 --> 00:08:56,750
+如果这块物体在这里，
+If the block is here and
+the temperature, say,
+
+159
+00:08:56,790 --> 00:08:58,800
+比如说这一端温度高，那一端温度低，
+is high at this end and low at this end,
+
+160
+00:08:58,840 --> 00:09:02,480
+一冷一热，就会有热流产生。
+cold and hot, then there'll
+be some flow of heat.
+
+161
+00:09:02,520 --> 00:09:06,040
+热量会穿过物体流动，我想测量这个流。
+The heat will run across the block,
+and I want to measure the flow.
+
+162
+00:09:09,118 --> 00:09:12,280
+有些地方热量往这边流，
+有些地方往那边流。
+In certain places, the heat's flowing
+one way, in certain places another way.
+
+163
+00:09:12,840 --> 00:09:15,800
+所以热流的方向是有方向性的。
+So it's a directional thing,
+the direction of the heat flow.
+
+164
+00:09:16,520 --> 00:09:20,940
+因此热流矢量的第一个方面就是它的方向，
+So the first aspect of the vector heat
+flow is going to be its direction,
+
+165
+00:09:20,980 --> 00:09:23,640
+它的方向就是热量流动的方向。
+and its direction is in the
+direction of the flow of the heat.
+
+166
+00:09:25,385 --> 00:09:30,000
+它的大小则衡量有多少热量在流动，
+流得有多快。
+And its magnitude will measure how much
+heat is flowing, how fast it's flowing.
+
+167
+00:09:30,040 --> 00:09:32,310
+但我们得把它定义得更精确些，
+But we have to make it more precise,
+
+168
+00:09:32,350 --> 00:09:35,280
+我们要说单位面积上流过多少热量。
+we talk about how much
+is flowing per unit area.
+
+169
+00:09:35,320 --> 00:09:39,520
+如果我们在这里取一个
+垂直于流动方向的无穷小面积，
+If we take an infinitesimal area here at
+right angles to the direction of flow,
+
+170
+00:09:39,560 --> 00:09:44,640
+问每秒有多少能量穿过这个面积，
+and ask how much energy passes
+through that area per second,
+
+171
+00:09:44,680 --> 00:09:47,360
+这就是矢量 H 的长度（大小）。
+that's the vector length of the vector H.
+
+172
+00:09:47,400 --> 00:09:51,360
+所以它的方向等于流动方向。
+So the direction is equal
+to the direction of flow.
+
+173
+00:09:51,400 --> 00:09:54,640
+这只是矢量的一个例子，
+This is only an example of a vector.
+
+174
+00:09:54,680 --> 00:09:56,640
+并不是我们一般分析的一部分。
+It's not part of our general analysis.
+
+175
+00:09:56,680 --> 00:09:59,040
+只是为了给出一个矢量的例子。
+It's just to give an example of a vector.
+
+176
+00:09:59,080 --> 00:10:02,320
+它的方向是流动的方向，
+Its direction is the direction of flow,
+
+177
+00:10:02,360 --> 00:10:06,900
+它的大小等于热流，
+and its magnitude is
+equal to the heat flow,
+
+178
+00:10:06,940 --> 00:10:08,030
+或者说能量流，
+or the energy flow,
+
+179
+00:10:08,070 --> 00:10:09,266
+也就是穿过单位面积的
+the heat flow
+
+180
+00:10:11,083 --> 00:10:15,170
+热流——
+through a unit area,
+
+181
+00:10:15,210 --> 00:10:17,767
+嗯，穿过一个无穷小面积的热流，
+well, through an infinitesimal area,
+
+182
+00:10:20,479 --> 00:10:23,320
+再除以那个面积。
+divided by that area.
+
+183
+00:10:24,647 --> 00:10:30,200
+也就是每秒穿过这里的能量，
+每秒流过这里的热量。
+The heat, the flow per second, the heat
+that passes per second through here.
+
+184
+00:10:32,200 --> 00:10:35,400
+同一个矢量也可以通过分量来定义。
+The same vector can be defined in
+another way by looking at the components.
+
+185
+00:10:37,688 --> 00:10:40,640
+x 分量——嗯，等等，
+The X component, well, wait,
+
+186
+00:10:40,680 --> 00:10:43,950
+我们先试着算出会有多少热量
+let's try to find out how much
+heat would flow through an area
+
+187
+00:10:43,990 --> 00:10:47,680
+穿过一个并不垂直于流动方向的面积。
+which was not at right angles
+to the direction of the floor.
+
+188
+00:10:47,720 --> 00:10:51,349
+假设热量沿矢量 H 所示的方向流动。
+Suppose that the heat is flowing in
+some direction indicated by a vector H.
+
+189
+00:10:51,786 --> 00:10:56,078
+我们知道穿过垂直于矢量的单位面积的量，
+We know that the amount that flows through
+a unit area at right angles to the vector,
+
+190
+00:10:57,111 --> 00:11:01,360
+穿过这个面积的量是每秒 H 乘以面积。
+the amount that flows through this
+area is H per second times the area.
+
+191
+00:11:01,400 --> 00:11:06,800
+但如果换一种方式来看，
+我们会说流过了多少呢？
+But how much would we say flows if we
+took a different way of looking at it?
+
+192
+00:11:06,840 --> 00:11:09,719
+假设我们有一个面，像这样倾斜某个角度。
+Suppose we had an area, a
+surface, this way at some angle.
+
+193
+00:11:10,400 --> 00:11:13,752
+穿过那个面的单位面积热流是多少？
+How much would flow per unit
+area through that surface?
+
+194
+00:11:14,614 --> 00:11:15,940
+很容易看出，穿过原来那个面的所有热量
+It's easy to see that all the heat
+
+195
+00:11:15,980 --> 00:11:19,625
+都同样穿过这个面，
+that flows through the original
+thing flows through this,
+
+196
+00:11:21,209 --> 00:11:24,960
+穿过这里，所以同样的热量
+穿过了更大的面积。
+flows through here, so that this
+heat flows through a bigger area.
+
+197
+00:11:25,000 --> 00:11:26,640
+于是单位面积上就变少了。
+It's less per unit area.
+
+198
+00:11:26,680 --> 00:11:30,330
+现在反过来看这个问题。
+Now the way of looking at it is reverse.
+
+199
+00:11:30,370 --> 00:11:33,679
+如果你取这个斜面的单位面积，
+If you took a unit area of this surface,
+
+200
+00:11:34,434 --> 00:11:36,320
+你会看到，流过那里的热量
+you see that that doesn't
+cause that the heat
+
+201
+00:11:36,360 --> 00:11:40,320
+只相当于流过垂直方向上更小的面积，
+that flows through there flows
+through less of an area at
+
+202
+00:11:40,360 --> 00:11:45,200
+小了两个面之间夹角的余弦倍。
+right angles by the cosine of the
+angle between the two surfaces.
+
+203
+00:11:45,240 --> 00:11:48,878
+因此，当热流沿这个方向时，
+穿过任意一个面的热量，
+And therefore, the amount of heat
+which flows through arbitrary surface,
+
+204
+00:11:50,496 --> 00:11:52,337
+就是 H 乘以
+when the heat flow is in this direction,
+
+205
+00:11:53,015 --> 00:11:55,730
+H 与垂直于该面的方向之间
+is H times the cosine
+of the angle between H
+
+206
+00:11:55,770 --> 00:11:58,160
+夹角的余弦。
+and a direction at right
+angles to the surface.
+
+207
+00:11:58,200 --> 00:12:04,640
+我们将始终用 n 表示
+垂直于表面的单位长度矢量。
+We will always use N for a vector of
+unit length at right angles to surfaces.
+
+208
+00:12:04,680 --> 00:12:06,080
+我们称之为法矢量。
+We'll call the normal vector.
+
+209
+00:12:06,120 --> 00:12:08,060
+然后我们就有了一个结论。
+And then we have a theme.
+
+210
+00:12:08,100 --> 00:12:10,300
+结论是这样的：H 点乘 n，
+The thing here is this, that H dot N,
+
+211
+00:12:10,340 --> 00:12:16,440
+也就是 H 在 n 方向上的分量，
+等于每秒穿过单位面积的流量，
+or the component of H in a direction
+of N, is equal to the flow per unit
+
+212
+00:12:18,440 --> 00:12:20,720
+即每秒每单位面积的流量，
+area per second
+
+213
+00:12:20,760 --> 00:12:26,840
+穿过一个
+through a surface
+
+214
+00:12:29,045 --> 00:12:32,104
+垂直于法矢量 n 的面，
+或者说法矢量为 n 的面。
+perpendicular to the normal end
+or a surface who has a normal end.
+
+215
+00:12:33,064 --> 00:12:35,320
+好，这就是热流矢量的特征。
+Well, that's the characteristics
+of the heat flow vector.
+
+216
+00:12:35,696 --> 00:12:39,893
+我只是想演示一个空间中矢量的例子。
+I just wanted to illustrate an
+example of a vector in space.
+
+217
+00:12:41,071 --> 00:12:45,360
+现在核心问题来了，如下所述。
+And now comes the central
+problem, which is the following.
+
+218
+00:12:45,400 --> 00:12:51,600
+如果我们想描述这些量随时间变化的方式，
+那很容易。
+If we would like to describe the way
+these things vary in time, that's easy.
+
+219
+00:12:51,640 --> 00:12:53,600
+我们可以对时间求导。
+We can differentiate with respect to time.
+
+220
+00:12:53,640 --> 00:12:58,510
+但如果我们想描述某一点的温度
+But if we want to describe the
+relationship of the way the temperature
+
+221
+00:12:58,550 --> 00:13:01,290
+与附近另一点的温度之间的关系，
+is in one place to the way the
+temperature is in a nearby place,
+
+222
+00:13:01,330 --> 00:13:03,210
+换句话说，我们开始思考
+in other words, we
+start to think about the
+
+223
+00:13:03,250 --> 00:13:08,430
+如何把温度对位置求导的问题，
+problem of differentiating the
+temperature with respect to position,
+
+224
+00:13:08,470 --> 00:13:10,960
+因为不同地方的温度不一样。
+because it differs in different places.
+
+225
+00:13:11,000 --> 00:13:16,480
+所以我们从分析温度对位置的导数开始。
+So we start by analyzing the derivative of
+the temperature with respect to position.
+
+226
+00:13:16,520 --> 00:13:19,850
+但我们可以把温度对 x 求导，
+But we can differentiate the
+temperature with respect to x,
+
+227
+00:13:19,890 --> 00:13:22,914
+或者对 y 求导，等等。
+or we could differentiate the
+temperature with respect to y and so on.
+
+228
+00:13:25,160 --> 00:13:29,200
+现在你们知道，物理定律要想有用，
+Now, you know that in order
+for physical laws to be useful,
+
+229
+00:13:29,240 --> 00:13:30,800
+它们必须具有这样的性质，或者说，
+they must have the property, or, well,
+
+230
+00:13:30,840 --> 00:13:33,410
+我们知道物理定律通常具有这样的性质：
+we know that the physical
+laws often have the property
+
+231
+00:13:33,450 --> 00:13:36,640
+它们不依赖于坐标系的取向，
+that they do not depend upon the
+orientation of the coordinate system,
+
+232
+00:13:36,680 --> 00:13:40,620
+因此它们应该写成这样一种形式：
+and therefore they should
+be written in some form in
+
+233
+00:13:40,660 --> 00:13:43,400
+要么两边都是标量，要么两边都是矢量。
+which either both sides are
+scalars or both sides of vectors.
+
+234
+00:13:44,144 --> 00:13:47,850
+现在，当我求导时，比如我求 T 对 x 的导数，
+Now, when I differentiate, say, I take
+the derivative of t with respect to x,
+
+235
+00:13:48,252 --> 00:13:51,949
+很自然的问题是：它是标量、矢量，
+还是什么？
+the natural question is, is that a
+scalar or a vector, or what is it?
+
+236
+00:13:52,481 --> 00:13:55,440
+嗯，你很容易看出，
+它既不是标量也不是矢量，
+Well, it's neither a scalar nor a
+vector, as you can easily appreciate,
+
+237
+00:13:55,480 --> 00:13:58,800
+因为如果我换一个新的坐标轴并对 x 求导，
+because if I took a new axis and it
+differentiated with respect to x,
+
+238
+00:13:58,840 --> 00:14:01,360
+结果肯定和旧轴上的不一样。
+it would be certainly
+different than on the new axis.
+
+239
+00:14:01,400 --> 00:14:05,080
+事实上，用我自己的坐标轴，
+我有三种可能的导数。
+In fact, I have three possible
+derivatives right here with my own axes.
+
+240
+00:14:06,840 --> 00:14:11,314
+然后你会说，啊，三种，有三种导数，
+And you say, ah, three, so there
+are three kinds of derivatives,
+
+241
+00:14:11,810 --> 00:14:13,800
+而且三个数总是构成一个矢量。
+and always three numbers forms a vector.
+
+242
+00:14:14,723 --> 00:14:16,680
+所以它们一定是一个矢量的分量。
+So these must be the
+components of a vector.
+
+243
+00:14:23,000 --> 00:14:29,260
+对于 x、y、z，∂T/∂x 是 x 分量，
+Where x, y, and z are the
+d/dt x is the x component,
+
+244
+00:14:29,300 --> 00:14:32,840
+∂T/∂y 是 y 分量，∂T/∂z 是 z 分量。
+d/dt y is the y component,
+d/dt dz is the z component.
+
+245
+00:14:33,885 --> 00:14:36,240
+不过，并不是随便三个数都能构成矢量。
+Now, it's not generally true that
+any three numbers form a vector.
+
+246
+00:14:36,280 --> 00:14:39,680
+只有当我旋转坐标系时，
+It's only true if, when I
+rotate the coordinate system,
+
+247
+00:14:39,720 --> 00:14:44,920
+矢量的分量之间也按正确的方式随之旋转，
+这才成立。
+the components of the vector rotate
+among themselves in the correct way.
+
+248
+00:14:45,720 --> 00:14:48,800
+因此有必要分析一下，
+So it's necessary to analyze
+how these things would change
+
+249
+00:14:48,840 --> 00:14:51,160
+如果我旋转坐标系，这些量会如何变化。
+if I rotate the coordinate system.
+
+250
+00:14:51,931 --> 00:14:54,160
+为了免得你们担心太久，
+In order to prevent you
+from worrying too long,
+
+251
+00:14:54,200 --> 00:14:56,000
+答案是：对，对，它确实是个矢量，好吧？
+the answer is, yeah, yeah,
+it's a vector, all right?
+
+252
+00:14:56,040 --> 00:14:57,040
+这非常简单。
+It's very simple.
+
+253
+00:14:57,320 --> 00:14:59,510
+所以就算我接下来证明它们
+So if you now go to sleep
+while I demonstrate,
+
+254
+00:14:59,550 --> 00:15:01,520
+确实按正确方式旋转时你睡着了，
+in fact, that they rotate
+in the right manner,
+
+255
+00:15:01,560 --> 00:15:04,600
+也不用担心，你只要记住这一点就行了。
+you don't have to worry about it, you
+just have to remember it, that's all.
+
+256
+00:15:05,160 --> 00:15:06,560
+它们确实构成一个矢量，行吗？
+They form a vector, all right?
+
+257
+00:15:06,600 --> 00:15:08,320
+这些微商（导数）在旋转坐标系时
+The differentials do rotate
+
+258
+00:15:08,360 --> 00:15:11,160
+确实按正确的方式旋转。
+when they rotate the coordinate
+system in the right way.
+
+259
+00:15:11,960 --> 00:15:13,720
+现在，我有好几种方法来证明它。
+Now, I have several ways to show it.
+
+260
+00:15:18,807 --> 00:15:20,560
+第一种方法如下：
+The first way is the following:
+
+261
+00:15:20,600 --> 00:15:27,000
+如果我们提出一个与坐标系无关的问题，
+if we ask an independent of
+coordinate system question,
+
+262
+00:15:28,126 --> 00:15:29,760
+我们就能从中得到一些信息。
+we should get some information.
+
+263
+00:15:29,800 --> 00:15:31,780
+假设我取两个点，
+Suppose that I take two points
+
+264
+00:15:31,820 --> 00:15:36,720
+它们彼此相隔一点小距离，点 1 和点 2，
+which separate it from each other by some
+little interval, point one and point two,
+
+265
+00:15:36,760 --> 00:15:39,760
+它们在 x 方向上位置相差 Δx，
+and they differ in position
+by x in the amount delta x,
+
+266
+00:15:39,800 --> 00:15:42,990
+在 y 方向上相差 Δy，
+by y in the amount delta z, by y,
+
+267
+00:15:43,030 --> 00:15:46,680
+在 z 方向上相差 Δz。
+and in the other direction
+by the amount delta z.
+
+268
+00:15:48,301 --> 00:15:51,317
+然后我取这两点温度的差值。
+And I take the difference of the
+temperature at those two points.
+
+269
+00:15:51,787 --> 00:15:53,970
+现在，对于这两个点，无论谁来测量，
+Now, that difference for
+those two points is going
+
+270
+00:15:54,010 --> 00:15:55,760
+这个温度差都将是相同的，
+to be the same no matter who measures it,
+
+271
+00:15:55,800 --> 00:15:57,280
+只要它们是相同的两个点。
+provided those are the same two points.
+
+272
+00:15:57,320 --> 00:16:00,480
+意思是，如果你换个坐标系，
+还是用这两个相同的点，
+I mean, if you take a new coordinate
+system and use the same two points,
+
+273
+00:16:00,520 --> 00:16:01,920
+你会得到完全一样的答案。
+you're going to get the same answer.
+
+274
+00:16:01,960 --> 00:16:04,870
+所以，这两点之间的温度差
+So the difference of
+temperature is certainly the
+
+275
+00:16:04,910 --> 00:16:07,640
+无论你用什么坐标系
+肯定都是一样的。
+same no matter what
+coordinate system you use.
+
+276
+00:16:08,927 --> 00:16:10,480
+那么，温度差就是
+No, the difference in temperature is the
+
+277
+00:16:10,520 --> 00:16:13,440
+在位置 x + Δx、
+temperature at the
+position x plus delta x,
+
+278
+00:16:13,480 --> 00:16:16,200
+y + Δy 和 z + Δz 处的温度，
+y plus delta y, and z plus delta z,
+
+279
+00:16:17,320 --> 00:16:20,040
+减去在位置 x, y, z 处的温度。
+take away the temperature
+at the position x, y, z.
+
+280
+00:16:21,804 --> 00:16:25,520
+这是我们所能要求的
+最一般的导数形式。
+And it's the most general characteristic
+kind of derivative that we can ask for.
+
+281
+00:16:25,560 --> 00:16:27,400
+它是沿任意怪异方向的导数，
+It's a derivative in a crazy direction,
+
+282
+00:16:28,396 --> 00:16:31,240
+具体方向取决于
+Δx、Δy 和 Δz 的比例。
+depending on the proportions of
+delta x, delta y, and delta z.
+
+283
+00:16:32,760 --> 00:16:36,240
+不过按照偏微分的那套一般规则，
+But if the general proposition of
+the partial differentiation business,
+
+284
+00:16:36,280 --> 00:16:41,730
+我假设大家都已经知道了，
+这东西——其实这就是个定义。
+which I'm assuming that we know, that this
+thing-- in fact, this is a definition.
+
+285
+00:16:41,770 --> 00:16:42,770
+好吧，这得看情况。
+Well, it depends.
+
+286
+00:16:42,810 --> 00:16:44,280
+定义事物的方法有很多种。
+There's many ways of defining things.
+
+287
+00:16:44,920 --> 00:16:47,200
+但这确实是定义导数的一种方式。
+But this is one way of
+defining the derivatives.
+
+288
+00:16:47,240 --> 00:16:50,520
+当然是在极限情况下，
+当 ΔT、Δx、Δy
+In the limiting case when
+delta t, delta x, delta y,
+
+289
+00:16:50,560 --> 00:16:54,920
+和 Δz 都是无穷小的时候，
+或者说取一阶近似，怎么方便怎么来。
+and delta z are infinitesimal, of course,
+or in first order, whichever works well.
+
+290
+00:16:54,960 --> 00:16:55,960
+好了。
+All right.
+
+291
+00:16:56,000 --> 00:16:57,000
+它就等于这个。
+It's equal to this.
+
+292
+00:17:02,388 --> 00:17:07,915
+现在，Δx、Δy 和 Δz
+是一个矢量的分量。
+Now, the delta x, delta y, and delta
+z are the components of a vector.
+
+293
+00:17:08,185 --> 00:17:11,360
+如果你考虑位置的矢量差，
+If you consider the vector
+difference in position,
+
+294
+00:17:11,400 --> 00:17:14,520
+设 Δr 是从这里到那里的矢量。
+let delta r be the vector
+between here and here.
+
+295
+00:17:15,480 --> 00:17:18,520
+当然，它的分量就是
+Δx、Δy 和 Δz。
+Of course, it's components of
+delta x, delta y, and delta z.
+
+296
+00:17:20,200 --> 00:17:23,600
+现在，我这里有这样一种组合，
+我有一个 x 分量、
+Now, I have here the kind of
+combination, but I have an x component,
+
+297
+00:17:23,640 --> 00:17:28,760
+一个 y 分量、一个 z 分量，
+分别乘上三个数，合起来是个标量。
+a y component, a z component, times three
+numbers, which all together make a scalar.
+
+298
+00:17:30,455 --> 00:17:32,360
+从矢量分析的理论中你们知道，
+You know from the theory
+of vector analysis
+
+299
+00:17:33,640 --> 00:17:36,880
+如果你拿一个矢量和另一个矢量
+that if you take a
+vector and another vector
+
+300
+00:17:36,920 --> 00:17:39,920
+像这样相乘，并取这种组合，
+and multiply them together like
+this and take that combination,
+
+301
+00:17:39,960 --> 00:17:41,240
+你确实会得到一个标量。
+you do produce a scalar.
+
+302
+00:17:42,040 --> 00:17:47,160
+而且可以证明，
+如果你通过这种组合得到了标量，
+It's possible to demonstrate this,
+that if you did produce a scalar
+
+303
+00:17:48,404 --> 00:17:52,600
+而其中已知 b 是一个矢量，
+by such a combination in which
+b was known to be a vector,
+
+304
+00:17:53,758 --> 00:17:58,640
+那么那三个数 a 就必须是个矢量，
+这既漂亮又自然。
+then the three numbers a must be a
+vector, which is nice and natural.
+
+305
+00:17:58,680 --> 00:18:01,120
+那我们就假设已经
+用某种方法证明了这一点。
+So let's suppose we've
+proved that some way.
+
+306
+00:18:01,160 --> 00:18:03,640
+于是我们得出结论：
+这三个数构成一个矢量。
+Then we conclude that these
+three numbers are a vector.
+
+307
+00:18:04,624 --> 00:18:06,760
+好了，我们需要给这个
+了不起的矢量起个记号。
+Well, we need a notation
+for this glorious vector.
+
+308
+00:18:07,703 --> 00:18:10,600
+所以我写下大家都在用的记号。
+And so I write down what the
+notation is that everyone has used.
+
+309
+00:18:11,589 --> 00:18:16,360
+他们用一个倒三角形乘以 T
+来表示这个矢量。
+They make upside down triangle
+times t to represent that vector.
+
+310
+00:18:18,808 --> 00:18:23,600
+这东西有时叫作
+微分算子 del (∇)，
+This thing is called, sometimes
+this thing is called del,
+
+311
+00:18:23,640 --> 00:18:25,600
+所以有时你会说它是 del T，
+so sometimes you'd say it's del t,
+
+312
+00:18:25,640 --> 00:18:31,640
+但人们也把这种特定组合
+叫做 grad T，即 T 的梯度。
+but people call this particular
+combination also grad t or gradient of t.
+
+313
+00:18:32,549 --> 00:18:37,200
+它是一个矢量，分量为
+∂T/∂x、∂T/∂y、∂T/∂z。
+It's a vector whose components
+are dt dx, dt dy, dt dz.
+
+314
+00:18:37,240 --> 00:18:39,040
+于是我们就有了一个通用公式，
+比方说，
+So we have a general
+formula, for instance,
+
+315
+00:18:39,080 --> 00:18:41,800
+两个无穷近的点之间的 T 的差值
+that the difference of t
+of two infinitesimal points
+
+316
+00:18:42,665 --> 00:18:45,120
+等于 T 的梯度的分量——
+is equal to the component of gradient t,
+
+317
+00:18:45,160 --> 00:18:48,200
+我是说 T 的梯度点乘距离差。
+I mean at the gradient t dot
+the difference in distance.
+
+318
+00:18:49,000 --> 00:18:50,560
+这本身也是一个定义。
+And that's a definition also.
+
+319
+00:18:50,600 --> 00:18:54,520
+这是一个不变性定义，
+它表明 T 的梯度必定是个矢量。
+That's an invariant definition that
+shows that gradient t must be a vector.
+
+320
+00:18:57,983 --> 00:19:00,480
+现在我想更深入地分析这个矢量，
+Now I'd like to go a little
+further in analyzing this vector
+
+321
+00:19:00,520 --> 00:19:01,760
+因为它相当重要。
+because it's rather important.
+
+322
+00:19:01,800 --> 00:19:06,080
+因此我再给出
+我愿意称之为另一个证明的方法。
+And so I give what I would
+like to call another proof.
+
+323
+00:19:06,120 --> 00:19:07,680
+不过如果你非常仔细地琢磨一下，
+But if you look into it very carefully,
+
+324
+00:19:07,720 --> 00:19:10,280
+你会发现这其实是同一个证明，
+只是换了种形式而已。
+you'll see it's exactly the
+same proof, but in another form.
+
+325
+00:19:13,282 --> 00:19:19,840
+假设我来考虑，
+我想证明我刚才讲的这个 T 的梯度
+Suppose I consider, I would like
+to show that this gradient t thing
+
+326
+00:19:19,880 --> 00:19:23,040
+就是 ∂T/∂x、∂T/∂y 和 ∂T/∂z。
+that I've talked about
+is dt dx dt dy and dt dz.
+
+327
+00:19:23,080 --> 00:19:24,840
+我要用更直接得多的方法来证明，
+I'm going to show much
+more straightforwardly,
+
+328
+00:19:25,480 --> 00:19:28,700
+如果我在另一个坐标系里
+计算 ∂T/∂x'、
+that if I calculate dt dx prime,
+
+329
+00:19:28,740 --> 00:19:32,760
+∂T/∂y' 和 ∂T/∂z'，
+dt dy prime, and dt dz prime
+in another coordinate system,
+
+330
+00:19:33,643 --> 00:19:37,120
+它们和原来的这几个分量之间
+相差某种线性组合，
+that they differ from these by
+a certain linear combination,
+
+331
+00:19:37,160 --> 00:19:39,480
+而这恰好就是矢量应有的线性组合。
+which is the right linear
+combination for a vector.
+
+332
+00:19:40,583 --> 00:19:41,809
+这就是我这次想做的事。
+So that's what I want to do this time.
+
+333
+00:19:42,208 --> 00:19:45,760
+我有个坐标系 x 和 y，
+还有另一个斜着转了个角度的坐标系，
+So I have a coordinate system x and y,
+and I have another crazy one at an angle,
+
+334
+00:19:45,800 --> 00:19:48,720
+x' 和 y'，我就不去操心 z 了。
+x prime, y prime, and I'm
+not going to worry about z.
+
+335
+00:19:48,760 --> 00:19:51,840
+你们回家可以自己做三维的情况，
+You can go home and do the
+case with three dimensions,
+
+336
+00:19:51,880 --> 00:19:54,520
+但只要看懂了二维怎么运作，
+思路就一清二楚了。
+but the idea is clear once
+you see how it works in two.
+
+337
+00:19:55,843 --> 00:19:57,680
+比方说，我们可能有这样的关系：
+For instance, we may have the relationship
+
+338
+00:19:57,720 --> 00:20:01,800
+x' = x cos θ + y sin θ，
+that x prime equals x cosine
+theta plus y sine theta,
+
+339
+00:20:02,913 --> 00:20:08,590
+而 y' = -x sin θ
+and that y prime equals
+minus x sine theta,
+
+340
+00:20:08,630 --> 00:20:11,080
+加上 y cos θ。
+and y cosine theta.
+
+341
+00:20:11,640 --> 00:20:14,280
+顺便一提，这就意味着 x 等于
+That incidentally implies
+that x is equal to
+
+342
+00:20:14,320 --> 00:20:17,708
+x' cos θ - y' sin θ，
+x prime cosine theta minus y sine theta,
+
+343
+00:20:17,997 --> 00:20:21,366
+而 y 等于 y'——
+and that y is equal to y prime,
+
+344
+00:20:21,695 --> 00:20:26,760
+不对，是 x' sin θ + y' cos θ。
+no, x prime sine theta
+plus y cosine theta.
+
+345
+00:20:28,880 --> 00:20:29,880
+撇号，撇号，都得带撇号。
+Prime, prime, prime.
+
+346
+00:20:29,920 --> 00:20:31,320
+瞧，这只是刚才那组式子的反变换。
+See, that's just the backwards of this.
+
+347
+00:20:32,600 --> 00:20:34,440
+我现在干的事本身没那么重要。
+This is not very important what I'm doing.
+
+348
+00:20:34,480 --> 00:20:35,480
+我只是在证明一个结论。
+I'm just proving something.
+
+349
+00:20:37,640 --> 00:20:38,640
+好了，现在，
+So now,
+
+350
+00:20:41,758 --> 00:20:47,250
+在给定的一点，坐标是 x 和 y，
+我同时还有另一对坐标，
+at a given point here, which is x and y,
+I also have another pair of coordinates,
+
+351
+00:20:47,290 --> 00:20:50,600
+x' 和 y'，它们通过这两组式子之一
+与 x 和 y 关联起来。
+x prime, y prime, which are related to
+x and y in one of these two manners.
+
+352
+00:20:52,600 --> 00:20:55,440
+顺便提醒你们一下，
+一个东西是不是矢量，
+I will remind you, by the way,
+that a thing is or is not a vector,
+
+353
+00:20:55,480 --> 00:20:59,459
+取决于你能不能找到 ax、ax'，
+depending upon whether you
+can find a x, a x primes,
+
+354
+00:21:00,132 --> 00:21:01,440
+使得比方说 ax
+or that a x, for example,
+
+355
+00:21:01,480 --> 00:21:07,040
+等于 ax' cos θ - ay' sin θ，
+is a x prime times cosine theta
+minus a y prime sine theta,
+
+356
+00:21:07,080 --> 00:21:09,760
+依此类推，跟上面这些式子完全类似。
+and so on, analogous to these.
+
+357
+00:21:09,800 --> 00:21:14,000
+如果满足相同的变换规律，
+那这些东西的变换就和线段一样，
+If it's the same transformation, then
+these things transform the same as a line,
+
+358
+00:21:14,040 --> 00:21:16,880
+就能用箭头表示，它就是个矢量。
+and it can be represented by
+an arrow, and it's a vector.
+
+359
+00:21:16,920 --> 00:21:21,120
+所以我的任务就是证明 ∂T/∂x
+So why problem is to show that dt dx,
+
+360
+00:21:21,160 --> 00:21:23,440
+在用 ∂T/∂x'
+when expressed in terms of dt dx prime
+
+361
+00:21:23,480 --> 00:21:28,240
+和 ∂T/∂y' 来表示时，
+也服从这种组合关系。
+and dt dy prime, obeys this combination.
+
+362
+00:21:28,280 --> 00:21:29,320
+就这么回事，就这么简单。
+That's all, that's all.
+
+363
+00:21:30,526 --> 00:21:32,080
+所以，我得把它算出来。
+So, I have to figure it out.
+
+364
+00:21:32,120 --> 00:21:33,120
+仅此而已。
+That's all.
+
+365
+00:21:35,560 --> 00:21:38,920
+那我来看看，
+当一个人试着计算 ∂T/∂x 时会发生什么。
+So, I see what happens when the
+guy tries to calculate dt dx.
+
+366
+00:21:41,228 --> 00:21:45,880
+他在 x 处取一点，
+又在 x + dx 处取另一点。
+He takes a point here at x, and he
+takes another point here at x plus dx.
+
+367
+00:21:46,840 --> 00:21:51,240
+于是 ∂T/∂x 就是这两处 T 的差——
+And dt dx is the difference
+between the t at x, at this minus,
+
+368
+00:21:54,600 --> 00:21:57,320
+我是说，差值是 Δx 乘以 ∂T/∂x。
+that's what I mean by delta x times dt dx.
+
+369
+00:21:58,200 --> 00:22:00,280
+但假设这是由另一个人来算的。
+But suppose it's calculated
+by the other man.
+
+370
+00:22:02,100 --> 00:22:04,720
+另一个人会发现不仅 x' 变了，
+The other man doesn't find
+that only x prime is changed,
+
+371
+00:22:04,760 --> 00:22:06,680
+y' 也跟着变了。
+but that y prime is changed also.
+
+372
+00:22:07,240 --> 00:22:13,800
+你看，另一个人会为这个
+做如下的计算。
+You see, the other man would
+calculate the following for this.
+
+373
+00:22:14,548 --> 00:22:17,760
+他会算出在 (x', y') 处的 T。
+He would calculate t
+at x prime and y prime.
+
+374
+00:22:17,800 --> 00:22:18,800
+就是这个点。
+That's this point.
+
+375
+00:22:19,906 --> 00:22:23,080
+但他得把它从属于新点的 x' 处
+的 T 值里减去。
+But he'd have to take that away from
+the x prime that belongs to this.
+
+376
+00:22:24,197 --> 00:22:26,720
+如果我把对应于 x + Δx 和 y 的点
+代入这个 x' 的方程，
+If I substitute in this
+equation for the x prime
+
+377
+00:22:26,760 --> 00:22:29,400
+也就是把 x + Δx 代进去，
+that belongs to x plus delta x and y,
+
+378
+00:22:30,761 --> 00:22:32,520
+我把 x + Δx 放进这里面。
+I would put x plus delta x in here.
+
+379
+00:22:33,368 --> 00:22:38,280
+你瞧，我就得到原来的 x'
+正好加上 Δx cos θ。
+And you see, I get the old x prime
+just plus delta x times cosine theta.
+
+380
+00:22:40,024 --> 00:22:44,240
+而原来的 y' 呢，因为我只改变了 x，
+And the old y prime,
+I'm only changing the x,
+
+381
+00:22:44,280 --> 00:22:46,920
+你看，就减去 Δx sin θ。
+you see, minus delta x times sine theta.
+
+382
+00:22:50,520 --> 00:22:55,280
+现在，我们得到了
+这一点和那一点的 T 之差，
+Now, we have the difference between the
+t at this point and the t at that point,
+
+383
+00:22:55,320 --> 00:22:58,974
+按照这边的偏微分理论，它等于
+which is by the theory of the
+partial differentiations over here,
+
+384
+00:22:59,644 --> 00:23:04,455
+∂/∂x'——因为这才是这里的自变量——
+d dx, d dx prime, because that's
+the variable that goes in here,
+
+385
+00:23:05,602 --> 00:23:10,360
+作用在 T 上，再乘以 Δx cos θ，
+of t multiplied by delta x cosine theta
+
+386
+00:23:12,624 --> 00:23:16,222
+加上 ∂T/∂y' 乘以
+and dt dy prime multiplied
+
+387
+00:23:17,234 --> 00:23:19,640
+负 Δx sin θ。
+by minus delta x sine theta.
+
+388
+00:23:22,240 --> 00:23:23,240
+这就是我们的方程。
+So here's our equation.
+
+389
+00:23:23,280 --> 00:23:25,850
+它表明 ∂T/∂x 等于
+It says that the t dx is equal to
+
+390
+00:23:25,890 --> 00:23:29,930
+∂T/∂x' cos θ——我把 Δx 消掉了——
+the t dx prime cosine theta--
+I'm canceling delta x--
+
+391
+00:23:29,970 --> 00:23:32,658
+减去 ∂T/∂y' sin θ，
+minus the t dy prime sine theta,
+
+392
+00:23:32,920 --> 00:23:34,650
+这恰恰就是矢量分量
+所满足的关系，对吧？
+which is just precisely the relationship
+
+393
+00:23:34,690 --> 00:23:36,560
+总而言之，它就是个矢量。
+that components of a
+vector have, all right?
+
+394
+00:23:36,600 --> 00:23:38,570
+仅此而已。
+Anyway, it's a vector.
+
+395
+00:23:38,610 --> 00:23:39,880
+现在，我要做一件极其有趣、
+That's all.
+
+396
+00:23:47,160 --> 00:23:53,280
+极其巧妙，而且正是让数学
+变得如此美妙的事情。
+And now, I'm going to do something
+that's extremely amusing,
+
+397
+00:23:53,320 --> 00:23:57,800
+证明它是矢量的这套论证，
+其实根本不依赖于我在对谁求导。
+ingenious, and the characteristic
+that makes mathematics beautiful.
+
+398
+00:24:01,080 --> 00:24:05,800
+它告诉我的其实是，无论我对什么求导，
+The argument that this is a vector didn't
+depend upon what I was differentiating.
+
+399
+00:24:07,427 --> 00:24:09,760
+只要我写 ∂/∂x = ∂/∂x' cos θ
+What it told me is that no
+matter what I differentiate,
+
+400
+00:24:09,800 --> 00:24:13,840
+- sin θ ∂/∂y'，依此类推——
+if I write d dx equals d dx prime cosine
+
+401
+00:24:13,880 --> 00:24:18,320
+其他方程也一样，
+我没写 ∂/∂y 等另外两个式子，
+theta minus sine theta
+d dy prime, and so on--
+
+402
+00:24:18,360 --> 00:24:21,760
+但它们算出来也完全正确——
+the other equations, I didn't do the
+other two, which is d dy and so on,
+
+403
+00:24:21,800 --> 00:24:22,800
+无论它对什么求导，
+这组方程永远成立。
+but they come out right--
+
+404
+00:24:24,390 --> 00:24:27,400
+只要这成立，
+我们就干脆不写出它要对谁求导。
+that this set of equations will be
+true no matter what it differentiates.
+
+405
+00:24:28,280 --> 00:24:31,160
+我们让这些东西像金斯说的那样，
+“饥肠辘辘地等着对什么求导”，
+As long as that's true, we don't
+write down what it differentiates.
+
+406
+00:24:31,640 --> 00:24:34,720
+但让它一直保持饥饿。
+We let these things be
+written in the way Gene says,
+
+407
+00:24:34,760 --> 00:24:38,440
+我们把它看作一种运算或算子，
+hungry for something to
+differentiate, but remaining hungry.
+
+408
+00:24:39,406 --> 00:24:41,800
+其中一个是算子 ∂/∂x，
+And we consider it as an
+operation or an operator,
+
+409
+00:24:43,055 --> 00:24:45,120
+另一个是算子 ∂/∂y，再一个是 ∂/∂z。
+which one of the operators is d dx,
+
+410
+00:24:45,160 --> 00:24:47,960
+所以如果我们设想这样一个算子——
+一个新概念：
+another operator is d dy,
+another operator is d dz.
+
+411
+00:24:49,279 --> 00:24:52,880
+矢量算子，或者说有三个分量的算子。
+So if we imagine the following
+operation-- operator, a new idea,
+
+412
+00:24:52,920 --> 00:24:56,960
+当你转动坐标系时，
+一个算子就变成了另外三个算子。
+a vector operator, or an
+operator with three components.
+
+413
+00:24:57,000 --> 00:24:59,520
+三分量算子——它的三个分量分别是：
+An operator becomes three
+other operators when you--
+
+414
+00:24:59,560 --> 00:25:01,160
+x 分量是 ∂/∂x，
+when you turn the coordinate system.
+
+415
+00:25:02,565 --> 00:25:06,880
+y 分量是 ∂/∂y，z 分量是 ∂/∂z。
+Three component operator--
+the three components are the
+
+416
+00:25:06,920 --> 00:25:09,400
+在任何其他坐标系下，
+它们都像矢量一样旋转。
+x component of this operator is d dx,
+
+417
+00:25:10,120 --> 00:25:13,800
+所以我可以在它头顶画个箭头，
+套用关于箭头的标准规则，
+the y component of the operator is
+d dy, and the z component is d dz.
+
+418
+00:25:14,280 --> 00:25:17,360
+也就是当你旋转坐标系时，
+In any other coordinate system,
+they rotate like a vector.
+
+419
+00:25:17,400 --> 00:25:21,760
+你旋转它的分量的方式，
+跟它是个普通矢量一模一样，
+So I can represent it with an arrow on the
+top with the standard rules about arrows,
+
+420
+00:25:21,800 --> 00:25:23,680
+尽管它实际上是个算子。
+that when you rotate
+the coordinate system,
+
+421
+00:25:23,720 --> 00:25:27,260
+于是我们把梯度从 T 中抽象了出来。
+you rotate the components in
+precisely the same manner as
+
+422
+00:25:27,300 --> 00:25:30,960
+这就是那个绝妙的主意。
+if it was an ordinary vector
+instead of being an operator.
+
+423
+00:25:31,000 --> 00:25:33,400
+只要理解了它只是被抽象出来的，
+海量正确的方程
+So we abstract the
+gradient away from the t.
+
+424
+00:25:35,180 --> 00:25:36,720
+就能立刻写出来。
+That's the brilliant idea.
+
+425
+00:25:36,760 --> 00:25:40,640
+我来解释一下这是怎么回事。
+And with this brilliant idea understood,
+that it's just abstracted away,
+
+426
+00:25:40,680 --> 00:25:44,360
+首先，这东西是个算子，
+an enormous amount of correct equations
+can be immediately written down.
+
+427
+00:25:45,160 --> 00:25:47,000
+而且它跟那些偏导数一样饥渴。
+And I'll explain how that works.
+
+428
+00:25:49,490 --> 00:25:52,580
+所以光它自己待在那儿没有任何意义。
+First of all, the thing--
+this thing is an operator,
+
+429
+00:25:52,620 --> 00:25:54,120
+它有时叫微分算子 del (∇)，
+一般写的时候不带箭头，
+and this is just as hungry as these.
+
+430
+00:25:54,760 --> 00:25:57,190
+纯粹是为了省时间，
+And so the thing all by
+itself doesn't mean anything.
+
+431
+00:25:57,601 --> 00:26:01,560
+因为 del (∇) 没有别的意思。
+It's sometimes called del, and in
+general, it's written without the arrow,
+
+432
+00:26:02,374 --> 00:26:04,740
+它永远是个矢量，
+所以你用不着费心去记这一点。
+merely for technical reasons to save time,
+
+433
+00:26:04,780 --> 00:26:06,769
+不过因为你们是头一回学，
+我们还是每次都把箭头画上，
+because there's no other
+meaning of the del.
+
+434
+00:26:07,066 --> 00:26:09,840
+好让你们分清哪些是矢量，哪些不是。
+It's always a vector, and so you
+don't bother to remember that.
+
+435
+00:26:09,880 --> 00:26:13,840
+现在，它光靠自己没任何意义，
+But since this is your first time
+in, we'll always put the arrow on,
+
+436
+00:26:13,880 --> 00:26:16,680
+但如果我用它乘以一个标量，
+比方说 T 是个标量，
+just so you can keep track of what's
+going to be vectors and what's not.
+
+437
+00:26:17,800 --> 00:26:19,768
+你总能把矢量乘以标量——
+注意，这还是没有意义，
+Now, it by itself doesn't mean anything,
+
+438
+00:26:20,171 --> 00:26:24,560
+因为翻过来写就是 T ∂/∂x，
+这根本没意义。
+but if I multiply it by a
+scalar, say t is a scalar,
+
+439
+00:26:24,600 --> 00:26:28,320
+它依然只是个算子之类的东西。
+you can always multiply a vector by a
+scalar, it still doesn't mean anything,
+
+440
+00:26:28,360 --> 00:26:31,548
+不过，按照矢量代数，
+我们可以写成这样，
+because if I translate it, it would
+be tddx, which doesn't mean anything.
+
+441
+00:26:31,891 --> 00:26:33,080
+也可以乘在另一边。
+It's still an operator or something.
+
+442
+00:26:34,035 --> 00:26:37,040
+在普通代数里，
+这两个量当然是相等的。
+However, with the algebra
+of vectors, we could have a,
+
+443
+00:26:37,080 --> 00:26:40,120
+但关于算子这套玩意儿，
+我们得记住一件事，
+a would be a vector, but we could
+also multiply on the other side.
+
+444
+00:26:41,530 --> 00:26:45,240
+它跟普通矢量规则有那么一点点不同，
+And so in ordinary algebra, this quantity
+and this quantity are equal, of course.
+
+445
+00:26:46,352 --> 00:26:49,360
+就是你得把顺序摆对，
+这样式子才说得通。
+But we have to remember one thing
+about this operator business that's
+
+446
+00:26:49,400 --> 00:26:52,683
+换句话说，这样写毫无意义，
+just a little bit different than the
+ordinary rules with the vectors is
+
+447
+00:26:52,992 --> 00:26:56,000
+但这样写就有意义了，
+而且它就等于我们想要的东西。
+that you want to get the order
+right, so that the thing makes sense.
+
+448
+00:26:56,040 --> 00:26:57,990
+如果是纯代数，它们本该相等，
+所以这就是你要的那个形式。
+In other words, this
+doesn't make any sense,
+
+449
+00:26:58,030 --> 00:27:00,720
+这只是个约定。
+but this makes sense, and it's equal.
+
+450
+00:27:00,760 --> 00:27:02,640
+我们这儿碰上了两个约定的冲突。
+If it were algebra, it would be equal,
+
+451
+00:27:02,680 --> 00:27:04,920
+一个是我们在写导数的时候，
+so this is what it is,
+what you'll want it to be.
+
+452
+00:27:05,440 --> 00:27:06,440
+总是把被求导的东西放在右边，
+It's just a convention.
+
+453
+00:27:06,480 --> 00:27:08,600
+所以我们总得费点劲
+把顺序按正确的次序写好。
+We've got a confusion of two conventions.
+
+454
+00:27:09,160 --> 00:27:11,840
+但除了这点小麻烦之外，
+没有任何问题。
+One is the convention that we,
+when we write a derivative,
+
+455
+00:27:11,880 --> 00:27:14,480
+事实上，我觉得这太烦人了，
+we always put what we
+differentiate to the right,
+
+456
+00:27:14,520 --> 00:27:18,400
+所以经常画个小箭头
+来指明到底要对谁求导，挺方便的。
+and so we have a certain strain always
+to write the things in the correct order.
+
+457
+00:27:18,440 --> 00:27:21,420
+当然，等你发表论文的时候，
+But aside from that minor
+matter, there's no troubles.
+
+458
+00:27:21,460 --> 00:27:23,760
+你再把顺序重新排好，让它规规矩矩，
+In fact, I find that
+that's such an annoyance
+
+459
+00:27:23,800 --> 00:27:25,340
+然后只写出最终的规范方程。
+that it's very convenient often to give an
+
+460
+00:27:25,380 --> 00:27:27,560
+不过先别管这个顺序问题了。
+arrow to tell what it's
+supposed to differentiate.
+
+461
+00:27:28,120 --> 00:27:29,709
+我们明白，矢量乘以标量，
+得到的还是矢量。
+Of course, when you publish your paper,
+
+462
+00:27:30,111 --> 00:27:32,283
+现在它不再是个饥肠辘辘的算子了，
+you rearrange the order
+so it does it right,
+
+463
+00:27:32,568 --> 00:27:34,840
+而是个心满意足的算子，
+也是一个实实在在的物理矢量。
+and then just write the
+final equation style.
+
+464
+00:27:36,520 --> 00:27:38,490
+而且它有明确的物理意义，
+因为我们已经讨论过它的意义了。
+But never mind this problem of order.
+
+465
+00:27:38,530 --> 00:27:42,667
+它代表 T 的变化率。
+We understand that if we multiply a
+vector by a scalar, we get a vector.
+
+466
+00:27:42,941 --> 00:27:44,980
+意思是，如果 T 随空间位置变化，
+And this is no longer a hungry operator,
+
+467
+00:27:45,020 --> 00:27:48,245
+它在 x 方向的分量就是
+当你沿 x 方向移动时 T 变化多快。
+but a completely satisfied
+operator, and is a physical vector.
+
+468
+00:27:48,690 --> 00:27:52,800
+顺便问一句，
+grad T 的方向是什么？
+And has a definite sense, because we've
+already discussed the sense of it.
+
+469
+00:27:52,840 --> 00:27:55,200
+既然在任何方向上 T 的变化——
+黑板擦掉了所以看不见——
+It represents the rate of change of t.
+
+470
+00:27:55,240 --> 00:27:59,880
+但在任何方向上 T 的变化
+It represents this, that if t
+is changing from point to point,
+
+471
+00:28:01,523 --> 00:28:04,320
+就是梯度在那个方向上的分量。
+the component of this in the x
+direction is how far t changes
+
+472
+00:28:04,360 --> 00:28:05,640
+你记得，沿着给定方向乘以 Δ，
+就得到变化量。
+when you move in the x direction.
+
+473
+00:28:06,373 --> 00:28:08,640
+既然沿任何方向移动时 T 的变化率
+And what is the direction
+of grad t, incidentally?
+
+474
+00:28:08,680 --> 00:28:14,610
+就是 grad T 在那个方向上的分量，
+In as much as the change in t
+in any direction--it's missing
+
+475
+00:28:14,650 --> 00:28:17,120
+那当然，如果我们就沿着
+grad T 自己的方向移动，
+because it's erased--but
+the change in t in any
+
+476
+00:28:17,160 --> 00:28:22,810
+就能得到最大的分量。
+direction is the component of
+the gradient in that direction.
+
+477
+00:28:22,850 --> 00:28:25,991
+所以 T 的梯度的方向，
+就是 T 变化最快的方向。
+You remember, if we multiply by delta
+on a given direction, we got the change.
+
+478
+00:28:26,523 --> 00:28:29,916
+换句话说，如果这是空间中的一点，
+Since the rate of change of t,
+if you move in any direction,
+
+479
+00:28:30,294 --> 00:28:32,600
+你环顾四周，找找在给定的距离上，
+is the component of grad
+t in that direction,
+
+480
+00:28:34,576 --> 00:28:38,320
+哪里——在给定圆周或给定距离上——
+of course, if we get exactly in
+the direction of grad t itself,
+
+481
+00:28:38,360 --> 00:28:41,240
+哪里的 T 离中心值差得最远、
+we get the maximum component.
+
+482
+00:28:42,303 --> 00:28:45,960
+最高——那这个方向就是
+矢量 grad T 的方向。
+So the direction of gradient t is the
+direction in which t changes fastest.
+
+483
+00:28:46,680 --> 00:28:48,880
+而它的分量就代表那三个导数。
+In other words, if this
+is a point in space,
+
+484
+00:28:48,920 --> 00:28:50,720
+这些都挺有意思的，但现在来看看
+把算子从矢量中抽象出来的这套做法
+and you look around yourself to the place
+
+485
+00:28:50,760 --> 00:28:53,610
+能不能自动为我们变出
+其他有物理意义的东西。
+where the--in a given
+circ--a given distance,
+
+486
+00:28:53,650 --> 00:28:55,858
+其他东西。
+where the t is the
+furthest away from this,
+
+487
+00:28:56,489 --> 00:29:00,400
+我不该把那个擦掉的。
+the--higher--then this is the
+direction of the vector of grad t.
+
+488
+00:29:00,440 --> 00:29:04,520
+那个非常关键。
+And its components represent
+the three derivatives.
+
+489
+00:29:06,452 --> 00:29:09,960
+嗯，把它跟标量结合很容易。
+That's all entertaining enough, but now
+let's see if this business of abstracting
+
+490
+00:29:10,862 --> 00:29:12,650
+咱们试试把它跟矢量结合起来。
+the operator away from the vector will
+
+491
+00:29:12,690 --> 00:29:15,480
+我们讨论过一种特殊的矢量，
+也就是流量矢量。
+automatically produce for us
+physical sense other things.
+
+492
+00:29:15,920 --> 00:29:16,920
+还有成千上万其他的矢量，
+空间中的电场，呃，
+For other things.
+
+493
+00:29:16,960 --> 00:29:18,060
+旋转物体内部各处的速度，
+I shouldn't have erased that.
+
+494
+00:29:18,100 --> 00:29:19,160
+晃动的水箱里各处水流的速度，
+That's very important.
+
+495
+00:29:23,160 --> 00:29:25,800
+诸如此类，数不胜数。
+Well, it's easy enough to
+combine it with a scalar.
+
+496
+00:29:26,680 --> 00:29:27,920
+现在，这代表任意一个矢量。
+Let's try combining it with a vector.
+
+497
+00:29:27,960 --> 00:29:31,040
+而这个，就是我们的算子。
+We discussed a particular
+vector, which is a flow vector.
+
+498
+00:29:31,080 --> 00:29:34,320
+我们怎样才能把这两者结合起来，
+There's a thousand other vectors,
+the electric field in space, uh,
+
+499
+00:29:34,360 --> 00:29:38,530
+造出要么是矢量、
+要么是标量的东西呢？
+the velocity of a rotating object, uh,
+in different places inside the object,
+
+500
+00:29:38,570 --> 00:29:42,420
+就像我们在代数里做的那样，
+uh, the speed of water flow inside
+of a tank that's slursing around,
+
+501
+00:29:42,460 --> 00:29:43,570
+我们可以把两个矢量结合起来
+生成一个标量。
+and so on and so on.
+
+502
+00:29:43,610 --> 00:29:45,480
+所以我们在两者之间加个点，
+就能结合生成一个标量。
+Now, this is of any vector at all.
+
+503
+00:29:47,351 --> 00:29:49,360
+但还是老问题，
+其中一种写法没意义。
+Now, this is also our operation.
+
+504
+00:29:49,400 --> 00:29:53,310
+另一种写法有意义，因为按约定，
+How can we combine the two,
+
+505
+00:29:53,350 --> 00:29:56,600
+求导算子必须出现在
+被求导的量前面。
+so as to make things which
+are either vectors or scalars?
+
+506
+00:29:58,520 --> 00:30:00,720
+因此，考虑下面这个点积，
+两个矢量之间的点积。
+In the same manner as
+we do in the algebra,
+
+507
+00:30:00,760 --> 00:30:04,553
+它必定是个标量。
+we can combine two vectors
+to produce a scalar.
+
+508
+00:30:04,947 --> 00:30:09,080
+可这到底是什么意思呢？
+So we can combine these two quantities to
+produce a scalar by putting a dot between.
+
+509
+00:30:09,977 --> 00:30:11,770
+嗯，它的意思是这样的。
+But again, one of them doesn't make sense.
+
+510
+00:30:11,810 --> 00:30:13,260
+如果 a 点乘 b 是个标量，
+我们知道在分量形式下，
+The other one does because it,
+
+511
+00:30:13,300 --> 00:30:16,000
+它就是 a 的 x 分量乘以 h 的 x 分量。
+of the convention that the
+differentiations must appear
+
+512
+00:30:16,040 --> 00:30:18,040
+也就是梯度的 x 分量乘以
+in front of the thing
+that it differentiates.
+
+513
+00:30:18,600 --> 00:30:24,230
+h 的 x 分量加上 y 分量，依此类推。
+And so consider, therefore, the following
+dot product, dot between two vectors.
+
+514
+00:30:24,270 --> 00:30:25,400
+但梯度的 x 分量是什么呢？
+That must be a scalar.
+
+515
+00:30:26,776 --> 00:30:28,040
+它就是算子 ∂/∂x。
+And what in the devil would it mean?
+
+516
+00:30:30,290 --> 00:30:31,480
+所以这东西就是
+∂hx/∂x + ∂hy/∂y + ∂hz/∂z。
+Well, it means the following.
+
+517
+00:30:31,520 --> 00:30:34,880
+而这个组合
+If a dot b is a scalar, we
+know that in component form,
+
+518
+00:30:34,920 --> 00:30:38,800
+在坐标变换下是不变的。
+it's the x component of a
+times the x component of h.
+
+519
+00:30:38,840 --> 00:30:41,080
+它在任何坐标系里都一样。
+You know, the x component
+of the grad times the
+
+520
+00:30:41,120 --> 00:30:43,920
+它表面上看起来不一样。
+x component of h plus the
+y component, and so on.
+
+521
+00:30:43,960 --> 00:30:46,240
+∂hx'/∂x' + ∂hy'/∂y' 等等。
+But what is this x
+component of the gradient?
+
+522
+00:30:46,280 --> 00:30:48,240
+看起来不像等于刚才那个，
+但其实就等于那个。
+It's the operation d dx.
+
+523
+00:30:48,280 --> 00:30:55,000
+我怎么知道的？
+So this thing is dh x dx
+plus dh y dy plus dh z dz.
+
+524
+00:31:00,048 --> 00:31:01,324
+我刚才证明了 ∂/∂x 带着余弦变换，
+And this combination of things
+
+525
+00:31:01,940 --> 00:31:05,360
+而你们知道 h 也带着余弦变换。
+is invariant under
+coordinate transformations.
+
+526
+00:31:05,400 --> 00:31:07,120
+所以如果你把两者相乘，
+It's the same in every coordinate system.
+
+527
+00:31:07,160 --> 00:31:09,360
+所有的余弦和正弦之类的
+It doesn't look the same.
+
+528
+00:31:09,400 --> 00:31:13,600
+就会像代数里一样组合在一起，
+从而正如我们在代数情况中
+dh x prime, dx prime, dhy
+prime, dy prime, and so on.
+
+529
+00:31:13,640 --> 00:31:16,400
+证明的那样，得到一个标量——
+这是因为有个关键条件。
+It doesn't look like it's equal
+to that, but it is equal to that.
+
+530
+00:31:16,440 --> 00:31:17,440
+那就是出现在 h 前面的那些余弦，
+How do I know?
+
+531
+00:31:18,498 --> 00:31:22,880
+哪怕本来在 ∂/∂x 后面，
+也能提到 ∂/∂x 前面，
+I just proved that these d
+dx's transform with the cosine,
+
+532
+00:31:22,920 --> 00:31:26,470
+因为它们都是常数。
+and you know that the h is
+transformed with the cosines.
+
+533
+00:31:27,606 --> 00:31:29,150
+这一点非常关键。
+So if you multiply the two together,
+
+534
+00:31:29,190 --> 00:31:31,210
+所有的余弦和正弦函数等等
+all the cosines and sines and
+
+535
+00:31:31,250 --> 00:31:36,280
+都会像代数中那样组合起来，从而产生
+so on will combine in the same way as
+they would algebraically and thus produce,
+
+536
+00:31:36,320 --> 00:31:41,000
+就像我们在代数情形中证明的那样，
+得到一个标量，原因在于某一点。
+as we proved in the algebraic case,
+a scalar because of something.
+
+537
+00:31:41,040 --> 00:31:45,480
+那就是出现在这里的 h 前面的余弦函数
+And that is that the cosines which
+appear in front of the h's here
+
+538
+00:31:46,259 --> 00:31:47,910
+以及在 d/dx 后面的，可以提到
+and behind the d dx's can come out
+
+539
+00:31:47,950 --> 00:31:50,864
+d/dx 的前面，因为它们都是常数。
+in front of the d dx's
+because they're constants.
+
+540
+00:31:51,352 --> 00:31:52,352
+这是一个很重要的要点。
+That's an important point.
+
+541
+00:31:53,616 --> 00:31:54,790
+所以代数形式完全一样，
+So therefore the algebra
+is exactly the same,
+
+542
+00:31:54,830 --> 00:31:56,914
+我们就证明了这是一个标量。
+and we've proved that this is a scalar.
+
+543
+00:31:58,484 --> 00:32:00,770
+你看，我们在数学和物理中
+面临的问题是，
+See, our problem is in
+the math and the physics.
+
+544
+00:32:00,810 --> 00:32:03,623
+当我们想对物理量求导时，
+To find out when we want
+to differentiate things,
+
+545
+00:32:03,927 --> 00:32:06,510
+我们绝不会找到像这样的方程：
+we'll never find an equation
+that looks like this:
+
+546
+00:32:06,550 --> 00:32:10,500
+dh/dx 对 y 求导等于热量 q，
+d h dx with respect to y is
+equal to the heat is equal to q
+
+547
+00:32:10,540 --> 00:32:12,550
+或者类似这样的物理方程，
+or some kind of a physical
+equation like this,
+
+548
+00:32:12,590 --> 00:32:15,700
+因为如果别人换个坐标系，
+because if someone else uses
+a different coordinate system,
+
+549
+00:32:15,740 --> 00:32:18,720
+而 q 在两个坐标系中
+是同一个标量，
+and if q is a scalar quantity
+that's the same in both,
+
+550
+00:32:18,760 --> 00:32:19,920
+这玩意儿就毫无意义了。
+this thing won't mean anything.
+
+551
+00:32:19,960 --> 00:32:22,000
+换个坐标系它就变了。
+It'll be different in a different system.
+
+552
+00:32:22,040 --> 00:32:24,640
+所以我们的问题其实是找出
+什么样的导数组合
+So our problem is really to
+find out what combination
+
+553
+00:32:24,680 --> 00:32:29,280
+具有重要的物理意义和几何意义。
+of derivatives has physically important
+sense, a geometrically important sense.
+
+554
+00:32:29,320 --> 00:32:30,320
+这就是其中之一。
+And here's one.
+
+555
+00:32:30,646 --> 00:32:33,040
+这个组合在每个坐标系里都一样。
+This combination is the same
+in every coordinate system.
+
+556
+00:32:33,080 --> 00:32:38,170
+因此这个特定的组合
+在物理中非常重要，
+This particular combination, therefore,
+is an important one in physics,
+
+557
+00:32:38,210 --> 00:32:40,870
+它无处不在，被称为散度。
+appears all the time, and
+is called the divergence.
+
+558
+00:32:40,910 --> 00:32:43,990
+好吧，这有点遗憾，
+或者也许并不遗憾。
+Well, it's unfortunate, or
+maybe it's not unfortunate.
+
+559
+00:32:44,030 --> 00:32:45,134
+某种程度上还挺方便的。
+It's handy in a way.
+
+560
+00:32:45,200 --> 00:32:46,200
+其实没必要非得这样。
+It's not necessary.
+
+561
+00:32:46,240 --> 00:32:49,130
+可以管它叫 del 点乘 h，
+很多人确实这么叫。
+One could call this del
+dot h, and many people do.
+
+562
+00:32:49,170 --> 00:32:51,320
+它也叫做散度。
+It's also called the divergence.
+
+563
+00:32:51,360 --> 00:32:54,720
+所以如果不介意的话，
+我们也得学几个配套的术语。
+So if you don't mind, we have to learn
+a few words to go with the things, too.
+
+564
+00:32:54,760 --> 00:32:57,720
+这种东西叫做梯度。
+This kind of a thing
+is called the gradient.
+
+565
+00:32:58,377 --> 00:33:01,040
+这叫做矢量 A 的散度。
+This is called the
+divergence of a vector A.
+
+566
+00:33:01,080 --> 00:33:07,560
+既然它在所有坐标系中都一样，
+Since it has the same in all coordinates,
+
+567
+00:33:07,600 --> 00:33:10,140
+既然它在所有坐标系里都相同，
+since this is the same in
+all coordinate systems,
+
+568
+00:33:10,180 --> 00:33:12,640
+它就必然有某种有趣的物理定义，
+it must have some interesting physical
+
+569
+00:33:12,680 --> 00:33:16,728
+而且这个定义不依赖于坐标系。
+definition that's independent
+of the coordinate system.
+
+570
+00:33:17,131 --> 00:33:19,000
+就像我定义矢量梯度时那样，
+Just like I defined the vector gradient
+
+571
+00:33:19,040 --> 00:33:21,330
+不借助坐标系，而是说它就是
+without the coordinate
+system by saying it's
+
+572
+00:33:21,370 --> 00:33:25,440
+T 变化最快的方向上的变化率。
+the rate of change of t in the
+direction in which t changes fastest.
+
+573
+00:33:25,480 --> 00:33:29,640
+那是不依赖坐标的绝对定义。
+That's an absolute definition
+without coordinates.
+
+574
+00:33:30,280 --> 00:33:33,440
+之后我得给你们找一个定义，
+And I will have to find
+for you later a definition,
+
+575
+00:33:33,480 --> 00:33:35,765
+一个关于它的物理定义。
+a physical definition of what this is.
+
+576
+00:33:36,120 --> 00:33:38,480
+但眼下，我们先从形式上来看，
+But in the meantime, we
+just look at it formally
+
+577
+00:33:38,520 --> 00:33:42,640
+继续这个凑公式的奇妙游戏，
+假设
+and continue with this amazing game
+of cooking things up by supposing
+
+578
+00:33:42,680 --> 00:33:45,360
+这是一个矢量，那个也是。
+that this is a vector and that this is 2.
+
+579
+00:33:45,400 --> 00:33:47,840
+那么，把这两个东西组合起来
+Well, the obvious other
+combination of these two things
+
+580
+00:33:47,880 --> 00:33:52,100
+用来结合两个矢量的
+另一种显而易见的方式，
+that we can form in order to combine two
+
+581
+00:33:52,140 --> 00:33:56,240
+就是把它们做叉乘。
+vectors is to combine
+two as the cross product.
+
+582
+00:33:56,280 --> 00:33:57,640
+这样就得到一个矢量。
+And this produces a vector.
+
+583
+00:33:58,760 --> 00:34:00,730
+果不其然，它确实是个矢量。
+And sure enough, it's a vector, all right.
+
+584
+00:34:00,770 --> 00:34:03,760
+但它在某种意义上代表什么？
+But what does it mean in a sense?
+
+585
+00:34:03,800 --> 00:34:04,800
+我该怎么定义它呢？
+How do I define it?
+
+586
+00:34:05,320 --> 00:34:08,000
+我可以告诉你它的三个分量
+来定义它。
+I can define it by telling you
+what the three components are.
+
+587
+00:34:08,040 --> 00:34:13,870
+h 的旋度，或者说 del 叉乘 h，
+有这么几个分量。
+The curl of h, or this rather,
+this del cross h has components.
+
+588
+00:34:13,910 --> 00:34:19,280
+它的 z 分量等于
+The z component is equal to d dx of
+
+589
+00:34:19,320 --> 00:34:24,000
+d/dx(h_y) 减去 d/dy(h_x)。
+h sub y minus d dy of h sub x.
+
+590
+00:34:24,040 --> 00:34:25,400
+那么，这是怎么来的呢？
+Now, where does that come from?
+
+591
+00:34:26,920 --> 00:34:27,920
+它来源于此。
+It comes from this.
+
+592
+00:34:27,960 --> 00:34:31,920
+任意两个矢量叉乘的 z 分量是
+The z component of the cross
+product of any two vectors is
+
+593
+00:34:31,960 --> 00:34:35,009
+a_x b_y 减去 a_y b_x。
+a sub x b sub y minus a sub y b sub x.
+
+594
+00:34:35,474 --> 00:34:37,660
+所以我要分两步来得到它，
+So the two stages in which I
+would obtain this would be,
+
+595
+00:34:37,700 --> 00:34:39,930
+我会说，好，这就是个矢量。
+I'd say, all right, this is just a vector.
+
+596
+00:34:39,970 --> 00:34:42,720
+然后它就像那边的 a 一样。
+Then it would says like the a over there.
+
+597
+00:34:42,760 --> 00:34:47,120
+式子里写着 a_x 乘 b，
+这里的 b 就是 h，
+And it says a sub x times b,
+b is the h in this formula,
+
+598
+00:34:47,160 --> 00:34:50,440
+b_y 减去 a_y b_x。
+b sub y minus a sub y b sub x.
+
+599
+00:34:52,417 --> 00:34:54,740
+现在我只需记住，这其实并不是
+And now I just remember
+that this isn't really,
+
+600
+00:34:54,780 --> 00:34:59,520
+真正意义上的代数矢量，
+而是一个伟大的矢量算符。
+honest to goodness, an algebraic vector,
+but it's a grand vector operator.
+
+601
+00:34:59,560 --> 00:35:02,390
+梯度的 x 分量是 d/dx，
+That the x component of
+the gradient is d dx,
+
+602
+00:35:02,430 --> 00:35:07,180
+y 分量是 d/dy，z 分量是 d/dz。
+that the y component is d dy,
+and that the z component is d dz.
+
+603
+00:35:07,220 --> 00:35:10,880
+于是只要遵循代数规则，
+不用学任何新东西，
+And so by following the algebraic
+rules, learning nothing new.
+
+604
+00:35:10,920 --> 00:35:15,760
+换句话说，我就得到了
+del 叉乘 h 的正确公式。
+In other words, I get the correct
+formula for this combination del cross h.
+
+605
+00:35:15,800 --> 00:35:19,560
+这个组合恰好叫做 a 的旋度。
+This combination happens
+to be called the curl of a.
+
+606
+00:35:20,650 --> 00:35:21,650
+至于这些名称的由来
+The reason for the names
+
+607
+00:35:21,690 --> 00:35:26,320
+以及这个组合的物理意义，
+我们稍后再讨论。
+and the physical meaning of the
+combination will be discussed later.
+
+608
+00:35:26,360 --> 00:35:30,160
+当然，用同样的方法，
+我们也能求出 y 分量。
+Of course, in the same manner,
+we can find the y component.
+
+609
+00:35:30,200 --> 00:35:36,160
+a 叉乘 b 的 y 分量
+像这样从 yz 开始。
+The y component of a cross
+b starts like this, yz.
+
+610
+00:35:36,200 --> 00:35:42,210
+就是 d/dz 分量乘 hx，
+减去 d/dx 分量乘 hz，
+It says d dz component times
+hx minus hx component times hz,
+
+611
+00:35:42,250 --> 00:35:48,480
+因此就是 d/dz(hx) 减去 d/dx(hz)。
+and therefore is d dz
+of hx minus d dx of hz.
+
+612
+00:35:48,520 --> 00:35:53,160
+这个组合就是一个分量，
+即某个矢量的 y 分量，
+And this combination is a component,
+the y component of a vector,
+
+613
+00:35:53,200 --> 00:35:55,640
+它会像矢量一样变换，以此类推。
+and will transform as a vector, and so on.
+
+614
+00:35:56,676 --> 00:35:58,000
+事情就是这样搞定的。
+So that's how it's done.
+
+615
+00:35:58,040 --> 00:36:04,520
+你只需把它们拼在一起就行，
+原因正如前面所说。
+You merely put the things together,
+and it works for the reason outlined.
+
+616
+00:36:07,297 --> 00:36:11,360
+于是对矢量求一阶导，
+我们有了这两种组合。
+So we have these two combinations
+of first derivatives on a vector.
+
+617
+00:36:11,400 --> 00:36:14,691
+对标量，我们唯一能构造的就是梯度。
+On a scalar, the only thing
+we can make is the gradient.
+
+618
+00:36:14,949 --> 00:36:16,990
+对矢量，我们能构造出两种东西。
+On a vector we have
+two things we can make.
+
+619
+00:36:17,458 --> 00:36:19,320
+就这么简单。
+That's all there is to it.
+
+620
+00:36:21,460 --> 00:36:22,460
+我只需说明一点。
+I have only to tell.
+
+621
+00:36:22,500 --> 00:36:24,220
+我是说，现在我们就能预料到，
+I mean, that's when we can expect now,
+
+622
+00:36:24,260 --> 00:36:28,560
+在这个层面上，物理学的基本方程
+at this level, that the
+fundamental equations of physics,
+
+623
+00:36:28,600 --> 00:36:29,843
+只要不涉及具体坐标系，
+which when they're not
+referring to coordinate systems,
+
+624
+00:36:30,189 --> 00:36:35,440
+就只会包含散度、旋度和梯度的组合。
+will involve only combinations of
+divergences and curls and gradients.
+
+625
+00:36:35,480 --> 00:36:39,410
+作为例子，我写下了这组方程，
+And I've written as an
+example the equations,
+
+626
+00:36:39,450 --> 00:36:41,690
+只是为了给你们看看它们长什么样，
+just to show you what they look like,
+
+627
+00:36:41,730 --> 00:36:46,850
+这就是麦克斯韦方程组，
+我们这一整年都要研究它。
+the Maxwell equations of Maxwell, which
+we're going to study all during this year.
+
+628
+00:36:46,890 --> 00:36:51,520
+但你们看，它们确实如我所言，
+里面有一个散度。
+But you see that they are of the form
+advertised, that there's a divergence.
+
+629
+00:36:51,560 --> 00:36:53,920
+有个公式告诉你 E 的散度是什么。
+There's a formula that tells
+you what the divergence of e is.
+
+630
+00:36:53,960 --> 00:36:56,640
+它等于 ρ 除以 ε₀。
+It's equal to rho over epsilon zero.
+
+631
+00:36:56,680 --> 00:36:58,800
+ρ 是单位体积的电荷量。
+Rho is the charge per unit volume.
+
+632
+00:36:58,840 --> 00:37:03,320
+在这些方程中，我们没有
+把电子当成点电荷，
+In these equations, we've assumed not
+that the electrons are point charges,
+
+633
+00:37:04,202 --> 00:37:05,990
+而是假设我们处于很大的尺度上，
+but that we're on such a large scale,
+
+634
+00:37:06,030 --> 00:37:09,360
+从而可以用平均电荷密度来描述。
+that we can describe the
+average density of the charge.
+
+635
+00:37:09,400 --> 00:37:12,900
+或者如果你愿意，想描述电子的话，
+Or if you wish, if you
+want to describe electrons,
+
+636
+00:37:12,940 --> 00:37:16,360
+我们可以假设电子在极小的球体内
+具有一定密度，
+we'll suppose electrons have a
+density over a very small sphere,
+
+637
+00:37:16,400 --> 00:37:18,620
+然后取无穷小球体的极限，
+and we take the limit of
+infinitesimal spheres,
+
+638
+00:37:18,660 --> 00:37:20,740
+这样就真的存在电荷密度了。
+so that there really is a charge density.
+
+639
+00:37:21,801 --> 00:37:27,004
+当电子移动时，就会产生电荷流动，
+也就是电流。
+When the electrons move, there's a flow
+of electricity or a current, current flow.
+
+640
+00:37:27,300 --> 00:37:29,740
+然后还有一个关于散度、
+And then there's a formula
+for the divergence,
+
+641
+00:37:29,780 --> 00:37:32,320
+关于 E 和 B 的旋度等等的公式，
+彼此相互关联。
+for the curl and so on, of
+e and b, all interrelated.
+
+642
+00:37:32,360 --> 00:37:36,360
+所以你看，物理方程只涉及
+这几个符号。
+So you see the physics equation
+involved just these, this, this symbol.
+
+643
+00:37:36,400 --> 00:37:40,652
+如果你想的话，可以把这些方程
+全都翻译成分量形式，
+And you can translate all those
+equations into components if you wish to,
+
+644
+00:37:41,047 --> 00:37:43,368
+好弄清楚它们在分量上是什么意思。
+to find out what they mean in components.
+
+645
+00:37:48,987 --> 00:37:53,800
+好，我再举一个用矢量记号
+写出物理定律的例子。
+Well, let me give another example of a
+law of physics written in vector notation.
+
+646
+00:37:55,129 --> 00:37:57,510
+这一定律不算极其精确，但确实成立，
+This law is not a precise
+one, but it is true,
+
+647
+00:37:57,550 --> 00:38:00,360
+对于许多金属或其他很多
+that for many metals or
+a lot of other substances
+
+648
+00:38:01,590 --> 00:38:04,960
+导热的物质，以下规律是成立的。
+that conduct heat, the following is so.
+
+649
+00:38:05,000 --> 00:38:09,470
+如果材料是均匀的，
+你取两个表面，
+That if you take a unit, that the material
+is uniform, and you take two surfaces,
+
+650
+00:38:09,510 --> 00:38:11,933
+把其中一个加热到温度 T1，
+and you heat one to temperature T1,
+
+651
+00:38:12,200 --> 00:38:14,670
+另一个保持在另一温度 T2。
+and the other to temperature
+T2, that's different.
+
+652
+00:38:14,710 --> 00:38:19,680
+假设 T2 比 T1 低，
+那么热量就会从这里流过。
+Let's say T2 is cooler than T1,
+then heat will flow through here.
+
+653
+00:38:19,720 --> 00:38:21,680
+而流过的热量
+And the heat
+
+654
+00:38:21,720 --> 00:38:28,220
+等于，
+that flows is equal to,
+
+655
+00:38:28,260 --> 00:38:30,674
+今年我们有新粉笔了，
+this year we have new chalk,
+
+656
+00:38:31,082 --> 00:38:33,840
+等于面积……是正比于面积。
+is equal to the area, is
+proportional to the area.
+
+657
+00:38:33,880 --> 00:38:36,649
+当然，极板的面积越大，
+Of course, the bigger
+the area of the plates,
+
+658
+00:38:37,138 --> 00:38:41,600
+流过的热量就越多，
+面积乘以温差。
+the more the flows, the area
+times, the temperature difference.
+
+659
+00:38:41,640 --> 00:38:46,040
+不，还不止，还要除以两板间的距离。
+No, not quite, divided by the
+distance between the plates.
+
+660
+00:38:49,998 --> 00:38:51,600
+如果两板靠得更近，
+If the plates are closer together,
+
+661
+00:38:51,640 --> 00:38:53,520
+且两板之间有五度的温差，
+and you have five
+degrees across two plates
+
+662
+00:38:53,560 --> 00:38:55,288
+隔这么远时，热就容易流过去。
+that are this far apart, it flows easy.
+
+663
+00:38:55,845 --> 00:38:58,430
+如果隔这么近，热量就会
+按比例流得更多，
+If it's this far apart, it
+more heat flows in proportion,
+
+664
+00:38:58,900 --> 00:39:00,080
+与距离成反比，
+inversely as the distance,
+
+665
+00:39:00,120 --> 00:39:02,480
+正比于温差除以距离。
+more as the difference in
+temperature over the distance.
+
+666
+00:39:02,520 --> 00:39:04,606
+所以这就是热流定律，
+So this is the law of the heat flow,
+
+667
+00:39:05,074 --> 00:39:10,160
+或者说单位面积的热流量
+等于这个比值。
+or the heat that flows per unit
+area, is equal to this difference.
+
+668
+00:39:10,200 --> 00:39:14,250
+那么在更一般的情况下会怎样呢，
+Now what will happen in a
+more general circumstance,
+
+669
+00:39:14,290 --> 00:39:19,230
+比如我们有一块物体，
+各处温度都不相同。
+in which we have a block, a block which
+has temperature variations all over it.
+
+670
+00:39:19,270 --> 00:39:23,720
+温度处处在变，热量朝四面八方流动。
+The temperature is varying all over, and
+the heat's flowing in all directions.
+
+671
+00:39:24,658 --> 00:39:28,400
+如果我在热流垂直方向
+取一个无穷小面积，
+If I take an infinitesimal area
+right across the heat flow here,
+
+672
+00:39:28,440 --> 00:39:33,100
+如果这块物体由某种物质构成，
+抱歉，刚才有个地方写错了。
+and if this block is made of a
+substance, I'm sorry, there's a mistake.
+
+673
+00:39:33,140 --> 00:39:34,620
+它是正比于这个量的。
+It's proportional to this.
+
+674
+00:39:34,660 --> 00:39:39,512
+这里有个比例常数，取决于物质本身。
+There's a constant of proportionality,
+which depends on the substance.
+
+675
+00:39:40,141 --> 00:39:44,290
+κ 叫做热导率，取决于材料性质。
+So kappa is called the heat conductivity,
+and it's proportional to the substance.
+
+676
+00:39:44,330 --> 00:39:46,160
+那么在这种情况下，会发生什么呢？
+So in this circumstance, what happens?
+
+677
+00:39:46,200 --> 00:39:50,320
+如果我们考虑两个极小的平面，
+If we consider two tiny planes,
+
+678
+00:39:50,360 --> 00:39:53,240
+面积无穷小，且靠得非常近，
+infinitesimal and area,
+very close together,
+
+679
+00:39:53,280 --> 00:39:56,622
+那我们知道在那小块区域里，
+情况就和刚才一模一样。
+then we know in that little
+region, it looks just like this.
+
+680
+00:39:57,689 --> 00:39:59,628
+在那个小区域里，这个定律是成立的。
+And in that little
+region, this law is right.
+
+681
+00:40:00,842 --> 00:40:02,910
+单位面积的热流量是什么？
+What is the heat flow per unit area?
+
+682
+00:40:02,950 --> 00:40:03,950
+那就是 H。
+That's H.
+
+683
+00:40:03,990 --> 00:40:06,180
+这就是我说的热流。
+That's what I call the heat flow.
+
+684
+00:40:06,220 --> 00:40:08,300
+那么温差除以两板之间的距离
+And what is the difference in temperature
+
+685
+00:40:08,340 --> 00:40:10,520
+又是什么呢？
+divided by the distance
+between the plates?
+
+686
+00:40:11,646 --> 00:40:14,680
+那就是温度对距离的导数。
+That's just the derivative of the
+temperature with respect to distance.
+
+687
+00:40:15,640 --> 00:40:16,640
+于是我们发现
+And so we find
+
+688
+00:40:16,680 --> 00:40:21,960
+H 等于一个常数乘以温度的变化率。
+that H is equal to a constant times
+the rate of change of the temperature.
+
+689
+00:40:22,775 --> 00:40:23,970
+现在我把这两个极板画在
+Now I've drawn the two plates in
+
+690
+00:40:24,010 --> 00:40:26,800
+温差最大的方向上。
+a direction of the maximum
+difference in temperature.
+
+691
+00:40:26,840 --> 00:40:28,320
+那就是热量流动的方向。
+That's the direction that the heat flows.
+
+692
+00:40:28,360 --> 00:40:30,880
+所以热量流动的方向
+And so the direction
+that the heat flows is in
+
+693
+00:40:30,920 --> 00:40:33,664
+就是温度变化率最大的方向。
+the direction of the maximum
+rate of change of temperature.
+
+694
+00:40:33,941 --> 00:40:37,476
+于是这个定律就变成了这个式子，
+还差一点修正。
+So this law becomes this
+one with some error.
+
+695
+00:40:37,858 --> 00:40:38,920
+是一个负号。
+It's a minus sign.
+
+696
+00:40:38,960 --> 00:40:40,270
+你想一想就会明白，
+After you think about a while,
+
+697
+00:40:40,310 --> 00:40:44,960
+如果温度沿这个方向升高，
+you'll see that if the temperature
+rises in this direction,
+
+698
+00:40:45,000 --> 00:40:48,140
+如果梯度即导数在这个方向为正，
+if that's the direction which
+gradient, the derivative is positive,
+
+699
+00:40:48,180 --> 00:40:50,340
+那热量当然是朝相反方向流的。
+the heat flows the opposite way of course.
+
+700
+00:40:50,380 --> 00:40:54,210
+这就是热传导定律，
+So here is the law of heat conductivity,
+
+701
+00:40:55,660 --> 00:41:01,622
+某些材料——其实是大多数材料中的
+热传导定律。
+heat conduction in a material, in
+some materials, most materials.
+
+702
+00:41:02,598 --> 00:41:03,760
+这就是另一个例子。
+So there's another example.
+
+703
+00:41:03,800 --> 00:41:06,470
+你看，这是一个非常令人满意的方程。
+And you see, it's a perfectly
+satisfactory equation.
+
+704
+00:41:06,510 --> 00:41:07,510
+T 是标量。
+T is a scalar.
+
+705
+00:41:07,550 --> 00:41:10,480
+算符——梯度——把它变成了矢量。
+The operator turns it in, the
+gradient turns it into a vector.
+
+706
+00:41:10,520 --> 00:41:12,960
+前面是个常数，所以它还是矢量。
+This is a constant, so
+it's still a vector.
+
+707
+00:41:13,000 --> 00:41:15,840
+而等号另一边是热流，也是矢量。
+And on the other side, I have
+the heat flow, which is a vector.
+
+708
+00:41:15,880 --> 00:41:17,920
+所以这个方程完全没毛病。
+So it's a perfectly okay equation.
+
+709
+00:41:17,960 --> 00:41:20,520
+所有物理方程都是这种典型形式。
+And it's typical of all
+of the physics equations.
+
+710
+00:41:25,451 --> 00:41:28,660
+不过接下来，在我解释
+Now, however, the next thing I'd
+like to talk about before I explain
+
+711
+00:41:28,700 --> 00:41:31,920
+散度和旋度各项的物理意义之前，
+a physical meaning to the various
+terms in the divergence and the curl,
+
+712
+00:41:31,960 --> 00:41:36,120
+顺便一提，你现在可以自娱自乐一下，
+or incidentally, you may
+amuse yourself now by showing,
+
+713
+00:41:36,842 --> 00:41:42,360
+算算如果 h 等于这个式子且 κ 为常数，
+h 的旋度是多少。
+by calculating what the curl of h is, if
+h equals this, and if kappa is constant.
+
+714
+00:41:46,360 --> 00:41:47,600
+提示：答案是零。
+Hint, the answer is zero.
+
+715
+00:41:47,640 --> 00:41:48,640
+自己试试看。
+I'll try to see.
+
+716
+00:41:50,943 --> 00:41:54,400
+在深入解释这些之前，
+Now, before I go into
+explaining this that much,
+
+717
+00:41:54,440 --> 00:41:58,090
+我想——我总是在黑板上做游戏——
+I would like to, I'm always
+playing games with the blackboard.
+
+718
+00:41:58,130 --> 00:41:59,160
+我想，呃，
+I'd like to, uh,
+
+719
+00:42:01,080 --> 00:42:05,486
+算算二阶导数，纯粹图一乐，
+你看，就是找点乐子。
+go to the second derivative, just for the
+hell of it, you see, just to make fun.
+
+720
+00:42:05,761 --> 00:42:07,440
+假设我们再对它求一次导。
+Suppose we go to another
+derivative of this.
+
+721
+00:42:07,480 --> 00:42:10,789
+其实我刚才已经剧透了我要做什么。
+In fact, I'd given away
+what I was just about to do.
+
+722
+00:42:11,254 --> 00:42:13,870
+假设我们先取——这里有个矢量，
+Suppose first we take,
+we have a vector here,
+
+723
+00:42:13,910 --> 00:42:16,680
+假设我们求些新东西，比如
+suppose that we ask for
+new things, like the curl
+
+724
+00:42:18,920 --> 00:42:20,422
+T 的梯度的旋度。
+of the gradient of t.
+
+725
+00:42:21,323 --> 00:42:24,520
+这就是再求一阶导，
+你总能给自己找点难度的。
+That's, you go to the next derivative, and
+you can always make it hard for yourself.
+
+726
+00:42:26,241 --> 00:42:29,760
+但看这里，我们有 grad 叉乘 grad T。
+But look here, we have grad cross grad t.
+
+727
+00:42:29,800 --> 00:42:32,320
+T 是标量，而这两个是矢量，
+t is a scalar, and these are two vectors,
+
+728
+00:42:32,360 --> 00:42:35,040
+而且它们是同一个矢量，
+因为它们是同一个算符。
+and they're the same vector
+because they're the same operation.
+
+729
+00:42:35,080 --> 00:42:37,680
+d/dx 之类的，你知道，是同一个运算。
+d dx, you know, and so on,
+it's the same operation.
+
+730
+00:42:37,720 --> 00:42:40,730
+所以你看这里，你知道 a 叉乘 a，
+So if you look here,
+you know that a cross a,
+
+731
+00:42:40,770 --> 00:42:42,410
+括号跟这没关系。
+the parentheses has nothing to do with it.
+
+732
+00:42:42,450 --> 00:42:48,163
+如果这里是矢量，
+你会写成 a 叉乘 a 再乘标量。
+If you had vectors here, you'd write
+a cross a, a, where that's a scalar.
+
+733
+00:42:48,417 --> 00:42:52,000
+那当然就等于 (a 叉乘 a) 乘以标量。
+And that's, of course, the same
+as a cross a times a scalar.
+
+734
+00:42:52,040 --> 00:42:56,440
+而 a 叉乘 a 为零，因此这个为零。
+And a cross a is zero, and
+therefore, this is zero.
+
+735
+00:42:56,480 --> 00:42:57,480
+这确实是对的。
+That's true.
+
+736
+00:42:57,520 --> 00:43:01,360
+如果你把旋度的所有定义都代进去，
+And if you substitute from all
+these definitions of the curl,
+
+737
+00:43:01,400 --> 00:43:04,020
+让我做一遍给你们看。
+let me do it once to show you.
+
+738
+00:43:04,060 --> 00:43:07,600
+我们取它的 z 分量，
+看看是不是真的理解了。
+Let's take the z component of this
+thing, just to see if we understand it.
+
+739
+00:43:07,640 --> 00:43:11,580
+如果取 z 分量，z 分量就是
+If we take the z component, the z
+component is the rate of change,
+
+740
+00:43:11,620 --> 00:43:12,620
+这里写的，对 x 的变化率，
+it says here,
+
+741
+00:43:12,660 --> 00:43:14,080
+作用于
+with respect to x of
+
+742
+00:43:14,120 --> 00:43:16,080
+grad T 的
+the y component
+
+743
+00:43:16,120 --> 00:43:22,720
+y 分量。
+of gradient t.
+
+744
+00:43:22,760 --> 00:43:24,540
+再减去 grad T 的 x 分量对 y 的导数。
+Take away the y derivative of
+the x component of gradient t.
+
+745
+00:43:24,580 --> 00:43:25,580
+现在，让我们看看。
+Now, let's see.
+
+746
+00:43:25,620 --> 00:43:26,720
+grad T 的 y 分量是什么来着？
+What was the y component of gradient t?
+
+747
+00:43:26,760 --> 00:43:27,760
+哦，对了。
+Oh, yes.
+
+748
+00:43:27,934 --> 00:43:31,200
+梯度的 y 分量就是 dT/dy。
+The gradient, the y
+component is just dt dy.
+
+749
+00:43:31,240 --> 00:43:34,610
+而这里有 ∂/∂y 作用在 dT/dx。
+And here we have dy times dt dx.
+
+750
+00:43:34,650 --> 00:43:38,880
+这是另一件我希望你们
+还记得的偏导数性质，
+And that's something else I hope that you
+would remember from partial derivatives,
+
+751
+00:43:38,920 --> 00:43:40,270
+就是求偏导的先后顺序
+that it doesn't make any difference in
+
+752
+00:43:40,310 --> 00:43:42,160
+其实没有任何区别。
+which order you take
+the partial derivatives.
+
+753
+00:43:42,200 --> 00:43:44,610
+因此，这两项相等并互相抵消。
+And therefore, this and
+this are equal and cancel.
+
+754
+00:43:44,650 --> 00:43:46,160
+所以这个旋度实际上就是零，
+So the curl is, in fact, zero,
+
+755
+00:43:46,200 --> 00:43:49,890
+就像你不用管别的直接猜的那样。
+as you would guess by just
+saying, never mind anything.
+
+756
+00:43:49,930 --> 00:43:53,560
+我就假设这东西表现得像个矢量。
+I'll just assume that this
+thing behaves like a vector.
+
+757
+00:43:57,011 --> 00:43:58,040
+现在我再来看另一个。
+Now I take another one.
+
+758
+00:43:58,080 --> 00:44:00,880
+看看上面还能不能找到另一个零。
+Let's see if we can find
+another zero up there.
+
+759
+00:44:00,920 --> 00:44:02,120
+对，有个很好的例子。
+Yeah, there's a nice one.
+
+760
+00:44:02,160 --> 00:44:06,790
+A 点乘一个叉乘，
+其中包含一个 A。
+A dot, you see the dot product between a
+cross product, which contains one of them.
+
+761
+00:44:06,830 --> 00:44:07,960
+不管怎样，它等于零。
+Anyway, it's zero.
+
+762
+00:44:08,000 --> 00:44:10,880
+A 点乘 (A 叉乘 B) 为零，
+因为 A 叉乘 B 垂直于 A。
+A dot a cross b because a
+cross b is perpendicular a.
+
+763
+00:44:10,920 --> 00:44:13,840
+于是它在 A 方向上的分量是零。
+And then the component in
+the direction a is zero.
+
+764
+00:44:13,880 --> 00:44:15,190
+所以我们可以写出，
+So we can write that,
+
+765
+00:44:15,230 --> 00:44:21,640
+h 的旋度的散度等于零。
+that the divergence of the
+curl of h is equal to zero.
+
+766
+00:44:26,600 --> 00:44:29,190
+这是因为 A 点乘 (A 叉乘 B) 这个式子，
+That the cause of this
+equation a dot a cross b,
+
+767
+00:44:29,230 --> 00:44:32,920
+我把梯度当作 A，把 h 当作 B。
+which I use for a gradient
+and I use for b h.
+
+768
+00:44:34,260 --> 00:44:36,200
+我留给你们自己代入定义去证明。
+And I let you try to prove
+this by substitution.
+
+769
+00:44:36,240 --> 00:44:37,240
+这是成立的。
+It's true.
+
+770
+00:44:37,280 --> 00:44:38,560
+它总是成立的。
+It always works.
+
+771
+00:44:38,600 --> 00:44:39,600
+它们全都管用。
+They all work.
+
+772
+00:44:39,640 --> 00:44:40,640
+它们必须管用。
+They have to work.
+
+773
+00:44:40,680 --> 00:44:45,040
+现在我要告诉你们一件
+我暂不证明的事。
+Now I'm going to tell you something
+that I'm not proving at this point.
+
+774
+00:44:45,080 --> 00:44:47,760
+这要么留给数学系去证明，
+And we'll leave either for the
+mathematics department to prove
+
+775
+00:44:47,800 --> 00:44:50,280
+要么以后我有空找个证明。
+or maybe I can find a proof in time.
+
+776
+00:44:52,040 --> 00:44:53,040
+无论如何，
+At any rate,
+
+777
+00:44:53,080 --> 00:44:56,090
+物理学家知道下面这件事
+既有趣又非常有用。
+it's interesting and very useful for
+physicists to know the following.
+
+778
+00:44:56,413 --> 00:44:58,400
+既然梯度的旋度为零，
+Since the curl of a gradient is zero,
+
+779
+00:44:58,440 --> 00:45:01,040
+在解题时你经常会遇到
+it's very often sometimes
+in a problem you find
+
+780
+00:45:01,080 --> 00:45:03,840
+某个量（比如 A）的旋度为零。
+that the curl of some
+quantity say a is zero.
+
+781
+00:45:03,880 --> 00:45:07,120
+你已经知道梯度的旋度为零。
+Now you know that the curl
+of a gradient is zero.
+
+782
+00:45:07,160 --> 00:45:09,410
+从矢量的运算规则很容易记住。
+It's easy to remember from
+the way the vectors work.
+
+783
+00:45:09,450 --> 00:45:11,800
+只要懂矢量代数，就能记住这点。
+If you just know the vector
+algebra so you can remember this.
+
+784
+00:45:12,773 --> 00:45:15,680
+所以你可能会想，一种可能是
+A 是某个东西的梯度，
+So you might think one possibility is
+that a is the gradient of something
+
+785
+00:45:15,720 --> 00:45:18,640
+因为如果 A 是某个东西的梯度，
+它的旋度就为零。
+because if a is the gradient of
+something, its curl will be zero.
+
+786
+00:45:18,680 --> 00:45:22,080
+重点是，可以证明如果 A 的旋度为零，
+Well, the point is that you can
+prove that if the curl a is zero,
+
+787
+00:45:22,120 --> 00:45:24,338
+那么 A 确实就是一个梯度。
+then it is true that a is a gradient.
+
+788
+00:45:24,980 --> 00:45:26,800
+A 就是一个梯度。
+That a is a gradient.
+
+789
+00:45:26,840 --> 00:45:29,920
+A 等于某个东西的梯度。
+That a is equal to a
+gradient of something.
+
+790
+00:45:29,960 --> 00:45:32,640
+存在一个 ψ，使得 A 等于 grad ψ。
+There exists a psi such
+that a equals grad psi.
+
+791
+00:45:32,680 --> 00:45:36,050
+换句话说，这类方程是有解的。
+In other words, this kind of
+an equation has a solution.
+
+792
+00:45:36,090 --> 00:45:37,290
+仅仅基于这个恒等式。
+Just by this identity.
+
+793
+00:45:37,330 --> 00:45:38,330
+这些都是恒等式。
+These are identities.
+
+794
+00:45:38,370 --> 00:45:42,520
+同样地，如果 A 的散度为零，
+And in the same manner, if
+the divergence of a is zero,
+
+795
+00:45:43,320 --> 00:45:46,921
+你知道某个矢量的旋度的散度
+总是零。
+you know the divergence of the
+curl of something is always zero.
+
+796
+00:45:47,183 --> 00:45:50,980
+事实证明，如果你发现一个矢量
+它的散度为零，
+And it turns out that if you find
+a vector whose divergence is zero,
+
+797
+00:45:51,020 --> 00:45:55,767
+那么你就可以断定，
+它实际上是某个矢量 C 的旋度。
+then you can conclude that the vector
+is, in fact, the curl of some vector c.
+
+798
+00:45:56,212 --> 00:45:58,798
+它总能写成某个矢量的旋度。
+It always can be written
+some curl of something.
+
+799
+00:45:59,252 --> 00:46:00,733
+这些我在这里没有证明，
+These I did not prove here,
+
+800
+00:46:01,090 --> 00:46:04,563
+但写下来是为了让你们在记住
+前面那些时，顺便把它们也记住。
+but I would only write them down to
+be remembered when you remember these.
+
+801
+00:46:05,777 --> 00:46:07,453
+好，上面那两个结果都是零。
+Well, those were two that were zero.
+
+802
+00:46:07,784 --> 00:46:10,780
+现在我去找几个不为零的。
+And now I go out to find
+some that are not zero.
+
+803
+00:46:11,840 --> 00:46:13,840
+我用两个算符还能构造的
+The other thing that I can make with two
+
+804
+00:46:13,880 --> 00:46:16,737
+另一件事，就是求梯度的散度。
+things is to take the
+divergence of the gradient.
+
+805
+00:46:17,707 --> 00:46:20,080
+那可不是零。
+That's not zero.
+
+806
+00:46:20,120 --> 00:46:26,080
+但从数学上看，这等同于
+(grad 点乘 grad) 作用在 T 上。
+But you see mathematically that that's
+the same as grad dot grad times t.
+
+807
+00:46:26,120 --> 00:46:31,120
+而 grad 点乘 grad 是个很有趣的组合，
+And grad dot grad is an
+interesting combination
+
+808
+00:46:31,160 --> 00:46:37,040
+因为它是 ∂/∂x 乘 ∂/∂x
+加上 ∂/∂y 乘 ∂/∂y，也就是平方。
+because it's ddx times ddx
+plus ddy times ddy square.
+
+809
+00:46:37,080 --> 00:46:42,880
+你看，它就是梯度的平方。
+It's a square of the gradient, you see.
+
+810
+00:46:42,920 --> 00:46:47,680
+它有好几种不同的写法，
+And it's written several different ways,
+
+811
+00:46:47,720 --> 00:46:50,730
+有时也写成梯度的平方乘以 T。
+sometimes as the square
+of the gradient times t.
+
+812
+00:46:50,770 --> 00:46:56,030
+这个特别的组合，梯度的平方，
+也有一个专门的名称。
+And this particular combination, the
+square of the gradient also has a name.
+
+813
+00:46:56,070 --> 00:46:57,940
+这就是这个世界的麻烦之处。
+That's one of the
+troubles with this world.
+
+814
+00:46:57,980 --> 00:46:59,237
+你们要记的名词实在太多了。
+You have so many names to learn.
+
+815
+00:46:59,663 --> 00:47:01,040
+它叫做拉普拉斯算子。
+It's called the Laplacian.
+
+816
+00:47:01,080 --> 00:47:07,600
+但它其实就是梯度的平方。
+But it's just the square of the gradient.
+
+817
+00:47:07,640 --> 00:47:08,800
+不过光知道名字也解决不了问题。
+But they don't get anywhere from that.
+
+818
+00:47:08,840 --> 00:47:11,181
+我刚才已经告诉你们梯度的散度是什么了。
+I just told you what the
+divergence of the gradient is.
+
+819
+00:47:11,667 --> 00:47:16,120
+现在还有最后一种可能。
+Now we have one more possibility.
+
+820
+00:47:16,160 --> 00:47:18,850
+把所有可能都列出来，就只剩这最后一种了。
+If you figure out all the
+possibilities, there's only one more.
+
+821
+00:47:18,890 --> 00:47:20,080
+那就是旋度的旋度。
+And that's the curl of the curl.
+
+822
+00:47:20,120 --> 00:47:24,610
+这个旋度的旋度是可以化简的，
+Now this curl of the curl can be reduced,
+
+823
+00:47:24,650 --> 00:47:28,000
+或者至少可以用这里的公式变换一下。
+or changed at least, by
+use of this formula here.
+
+824
+00:47:28,040 --> 00:47:31,870
+这里是一个旋度，一个叉乘。
+Here's a curl, a cross product.
+
+825
+00:47:31,910 --> 00:47:33,004
+如果我这样写的话。
+If I write it this way.
+
+826
+00:47:33,426 --> 00:47:34,950
+为了套用那个公式，
+In order to use that formula,
+
+827
+00:47:34,990 --> 00:47:38,640
+我把大写 A 写成旋度，
+也就是梯度算符。
+I write capital A is curl,
+is a gradient operation.
+
+828
+00:47:38,680 --> 00:47:41,520
+B 是另一个梯度算符。
+B is another gradient operation.
+
+829
+00:47:41,560 --> 00:47:42,560
+C 等于 H。
+C equal H.
+
+830
+00:47:42,600 --> 00:47:43,650
+于是我照着代换一下。
+So I translate.
+
+831
+00:47:43,690 --> 00:47:45,060
+这里是梯度。
+Here's the gradient.
+
+832
+00:47:45,100 --> 00:47:46,320
+这是 B 的那一项。
+That's the B one.
+
+833
+00:47:46,360 --> 00:47:47,360
+好。
+All right.
+
+834
+00:47:47,400 --> 00:47:49,340
+然后是 A 的那一项。
+And then comes the A one.
+
+835
+00:47:49,380 --> 00:47:50,453
+接着是 H。
+And then comes the H.
+
+836
+00:47:51,740 --> 00:47:53,440
+现在右边这里轮到 C。
+Now over here comes the C.
+
+837
+00:47:53,480 --> 00:47:55,590
+嗯，那就是 H。
+Well, that's the H.
+
+838
+00:47:55,630 --> 00:47:58,650
+然后是 A 和 B。
+And then comes the A and the B.
+
+839
+00:47:58,690 --> 00:48:00,480
+很好。
+Good.
+
+840
+00:48:00,520 --> 00:48:01,650
+我得到了一个很棒的定律。
+I got a wonderful law.
+
+841
+00:48:01,690 --> 00:48:02,690
+新定律。
+New law.
+
+842
+00:48:02,730 --> 00:48:03,830
+那么，这有意义吗？
+Well, does it make sense?
+
+843
+00:48:03,870 --> 00:48:04,970
+这里是一个旋度，没问题。
+Here's a curl. All right.
+
+844
+00:48:05,010 --> 00:48:06,210
+我是说，它是个矢量，没问题。
+I mean, it's a vector. All right.
+
+845
+00:48:06,250 --> 00:48:07,250
+这是个实实在在的矢量。
+It's a vector vector.
+
+846
+00:48:07,290 --> 00:48:08,290
+对。
+Yeah.
+
+847
+00:48:08,330 --> 00:48:13,330
+但这里是一个标量，
+以及标量的梯度。
+But here is a scalar and
+the gradient of a scalar.
+
+848
+00:48:13,370 --> 00:48:14,370
+这也是个矢量。
+That's a vector.
+
+849
+00:48:14,510 --> 00:48:15,510
+那没问题。
+That's all right.
+
+850
+00:48:15,550 --> 00:48:17,830
+而这里这个，嗯，
+这就有点糊涂了。
+And here's a, well, this is a dopiness.
+
+851
+00:48:17,870 --> 00:48:20,580
+因为在这里，这些算符
+并没有对任何东西求导。
+Because here, these things
+don't differentiate anything.
+
+852
+00:48:20,620 --> 00:48:23,040
+你总得作用在某个东西上才行。
+You have to work on something.
+
+853
+00:48:23,080 --> 00:48:26,580
+不过这个 del 点乘 del 是个标量。
+But this del dot del is a scalar.
+
+854
+00:48:26,620 --> 00:48:29,390
+你可以把它放在矢量的前面，
+也可以放在后面。
+And you can put it either behind
+or in front of the vector.
+
+855
+00:48:29,770 --> 00:48:33,210
+你看，在代数上，这里的这个量
+You see, algebraically, this
+quantity here could just as
+
+856
+00:48:33,250 --> 00:48:37,360
+完全可以写成 A 点乘 B 再乘 C。
+well have been written as A dot B times C.
+
+857
+00:48:37,400 --> 00:48:40,400
+事实上，把标量放前面
+通常会更自然一些。
+In fact, it's more natural,
+usually, to put the scalar in front.
+
+858
+00:48:40,440 --> 00:48:41,640
+它们完全是等价的。
+It's just equivalent.
+
+859
+00:48:41,680 --> 00:48:44,240
+所以我本来也可以反过来写。
+So I could have written
+this the other way around.
+
+860
+00:48:44,280 --> 00:48:46,880
+如果不介意的话，我想把它反过来写。
+If you don't mind, I want to
+put it the other way around.
+
+861
+00:48:46,920 --> 00:48:47,920
+好了。
+There.
+
+862
+00:48:48,602 --> 00:48:49,830
+于是这里又出现了拉普拉斯算子。
+And here we have again our Laplacian.
+
+863
+00:48:49,870 --> 00:48:52,160
+你看，这就是拉普拉斯算子作用在 H 上。
+You see, this is Laplacian H.
+
+864
+00:48:52,200 --> 00:48:57,290
+我举这些例子只是让你们练习，
+我是说，
+Now, I've illustrated these points
+only for you to practice, I mean,
+
+865
+00:48:57,330 --> 00:49:00,582
+好熟悉处理这些不同算符的方法。
+to get used to the way of
+handling these different things.
+
+866
+00:49:00,839 --> 00:49:02,972
+我们有好一阵子都不会用到它们。
+We're not going to use
+them for quite a while.
+
+867
+00:49:03,243 --> 00:49:08,040
+但我只是想展示一下
+这些代数规则的威力，
+But I just wanted to illustrate
+the power of the algebraic rules
+
+868
+00:49:09,144 --> 00:49:10,790
+当把它们应用到这些算符上时。
+when applied to these things.
+
+869
+00:49:10,830 --> 00:49:13,600
+你们就能理解所有这些复杂的式子，
+That you can understand all
+these complicated things
+
+870
+00:49:13,640 --> 00:49:15,140
+也就是我写在黑板上的这些，
+which I've written on the blackboard,
+
+871
+00:49:15,180 --> 00:49:17,680
+除了各个物理量的含义之外，
+with the exception of the
+meanings of the quantities,
+
+872
+00:49:17,720 --> 00:49:22,320
+仅仅依靠形式规则就行，
+by just the formal rules
+
+873
+00:49:22,360 --> 00:49:26,892
+因为这种运算就等价于求导。
+that this operation is
+equivalent to differentiation.
+
+874
+00:49:28,506 --> 00:49:34,120
+不过，有两个陷阱
+我想给大家展示一下，
+There are, however, two pitfalls
+which I would like to exhibit,
+
+875
+00:49:35,240 --> 00:49:38,320
+这两个我们在本课程中都不会碰到。
+neither of which will we get
+involved with in this course.
+
+876
+00:49:38,360 --> 00:49:41,320
+但它们确实存在。
+But they're there.
+
+877
+00:49:41,919 --> 00:49:43,450
+下面就是第一个陷阱。
+And the following is the one.
+
+878
+00:49:44,929 --> 00:49:50,080
+假设我要计算
+梯度 ψ 叉乘梯度 φ。
+Suppose that I were to take
+gradient psi cross gradient phi.
+
+879
+00:49:50,120 --> 00:49:55,690
+你看，如果 φ 和 ψ 是两个标量，
+Then you see, if I took phi
+and psi are two scalars,
+
+880
+00:49:55,730 --> 00:49:58,960
+梯度 φ 是个矢量，
+梯度 ψ 也是个矢量。
+and I take gradient phi, that's a
+vector, gradient psi, that's a vector.
+
+881
+00:49:59,000 --> 00:50:02,430
+然后你会说，哦，看，
+梯度叉乘梯度等于零，
+Then you say, oh, look,
+gradient cross gradient is zero,
+
+882
+00:50:02,470 --> 00:50:06,280
+因为当两个矢量相同时，
+A 叉乘 A 等于零。
+because a cross a is zero, when
+a is the same vector as itself.
+
+883
+00:50:07,240 --> 00:50:09,960
+但关键在于，尽管算符本身相同，
+Now, the point is, although
+the operators are the same,
+
+884
+00:50:11,000 --> 00:50:16,040
+这两个梯度其实并不一样，
+因为它们作用的对象不同。
+these two gradients are really different,
+because they do different things.
+
+885
+00:50:17,283 --> 00:50:19,130
+这一个是对 φ 求导的，
+This is a differentiator phi,
+
+886
+00:50:19,170 --> 00:50:22,640
+而这一个是作用在 ψ 上求导的算符。
+and this thing is an operator
+which differentiates a psi.
+
+887
+00:50:22,680 --> 00:50:25,160
+所以如果它们对不同的东西求导，
+So if the things differentiate
+different things,
+
+888
+00:50:25,200 --> 00:50:27,440
+那它们当然就不再完全相同了。
+of course, they're not identical anymore.
+
+889
+00:50:27,480 --> 00:50:31,370
+也就不能再说这个梯度
+和那个梯度一模一样，
+And it's no longer true that this
+grad is exactly the same as that grad,
+
+890
+00:50:31,410 --> 00:50:34,677
+也不能像 A 叉乘 A 那样
+直接当成零。
+and it's exactly the same as
+if you put a cross a somewhere.
+
+891
+00:50:36,083 --> 00:50:37,200
+所以这是需要注意的一点，
+So that's one thing to worry about,
+
+892
+00:50:37,240 --> 00:50:40,930
+不过我们不会遇到
+需要担心这个的具体例子。
+but we won't have any particular
+examples where we'll worry about that.
+
+893
+00:50:40,970 --> 00:50:44,160
+我检查了所有我们要写下的内容。
+I found, I looked over all the things
+right, we're going to write down.
+
+894
+00:50:44,200 --> 00:50:45,840
+我们完全不会牵涉到那种情况。
+We never get involved with that.
+
+895
+00:50:45,880 --> 00:50:48,410
+但这是个你必须意识到的隐患，
+But it is a problem that
+you have to worry, realize,
+
+896
+00:50:48,450 --> 00:50:51,600
+如果梯度碰巧不是作用在
+同一个东西上，
+that if the gradient happens not
+to operate on the same thing,
+
+897
+00:50:51,640 --> 00:50:52,680
+那它们就不是同一个东西。
+then it's not identical.
+
+898
+00:50:52,720 --> 00:50:55,440
+另一方面，如果我把这里的 ψ 去掉，
+If, on the other hand, I
+write without the psi here,
+
+899
+00:50:55,480 --> 00:50:58,570
+那么归根结底，在真正求导时，
+then ultimately, when the
+differentiations occur,
+
+900
+00:50:58,610 --> 00:51:01,000
+这个梯度会作用在 φ 上。
+this gradient will operate on the phi.
+
+901
+00:51:01,304 --> 00:51:04,080
+于是这个梯度也作用在 φ 上，
+完全一样。
+So this gradient also operates
+on the phi, exactly the same.
+
+902
+00:51:04,120 --> 00:51:08,170
+这时结果就为零了，
+因为这就像 A 叉乘 A 一样。
+And then it is zero, because this
+is a cross a, exactly the same.
+
+903
+00:51:08,210 --> 00:51:09,330
+这就是第一个陷阱。
+That's one pitfall.
+
+904
+00:51:09,370 --> 00:51:15,200
+第二个陷阱，我们同样不会深入，
+内容如下。
+Pitfall number two, which again we won't
+get into, and that's the following.
+
+905
+00:51:15,240 --> 00:51:19,990
+我在这里列出的规则是理想的，
+The rules that I've
+outlined here are ideal
+
+906
+00:51:20,030 --> 00:51:23,851
+在直角坐标系下既简单又漂亮。
+and simple and nice in the case
+of rectangular coordinates.
+
+907
+00:51:24,500 --> 00:51:29,520
+举个例子，如果有一个
+H 的拉普拉斯算子，
+For example, it's true that
+if you have Laplacian h
+
+908
+00:51:29,560 --> 00:51:32,400
+你想求它的 x 分量，
+and ask for the x component of that,
+
+909
+00:51:32,440 --> 00:51:36,160
+答案确实是 hx 对 x 的二阶导数，
+that the answer is the second
+derivative with respect to x of h sub x
+
+910
+00:51:36,200 --> 00:51:38,940
+加上对 y 的二阶导数，
+plus the second derivative
+with respect to y
+
+911
+00:51:38,980 --> 00:51:41,790
+再加上对 z 的二阶导数，
+plus the second derivative
+with respect to z,
+
+912
+00:51:41,830 --> 00:51:44,040
+全都是对 hx 求导，正如你预期的那样，
+all of h sub x, as you would expect,
+
+913
+00:51:45,240 --> 00:51:47,600
+也就是标量算子乘以 H 的 x 分量。
+being that the x component
+of the scale at times h.
+
+914
+00:51:47,640 --> 00:51:52,030
+但是，如果你求 H 的径向分量，
+这就不成立了。
+However, it's not true if you ask
+for the radial component of h.
+
+915
+00:51:52,857 --> 00:51:55,360
+如果你试着对径向分量
+取拉普拉斯算子，
+If you try to take the Laplacian
+of the radial component,
+
+916
+00:51:55,400 --> 00:51:58,407
+它并不等于径向分量的这个组合。
+it isn't this combination
+on the radial component.
+
+917
+00:51:59,710 --> 00:52:01,190
+原因如下。
+And the reason is the following.
+
+918
+00:52:01,230 --> 00:52:04,720
+当我们处理矢量代数时，
+When we're dealing with
+algebra of vectors,
+
+919
+00:52:04,760 --> 00:52:06,390
+所有矢量都在同一个点上。
+we have them all on the same point.
+
+920
+00:52:07,154 --> 00:52:08,880
+但当我们处理矢量的导数时，
+But when we're dealing with
+derivatives of vectors,
+
+921
+00:52:08,920 --> 00:52:10,960
+矢量位于不同的空间位置。
+we have vectors at different places.
+
+922
+00:52:11,000 --> 00:52:15,680
+现在，如果你傻到
+在这一点采用一套坐标系
+Now, if you're an idiot enough
+to take a different coordinate
+
+923
+00:52:15,720 --> 00:52:18,836
+来表示该点处矢量的行为，
+system to represent the behavior
+of the vector at this point,
+
+924
+00:52:19,218 --> 00:52:20,440
+然后在另一点又换一套坐标系，
+then you take at this point,
+
+925
+00:52:21,998 --> 00:52:23,160
+那么你就会惹上大麻烦，
+then you're going to
+get in a lot of trouble
+
+926
+00:52:23,200 --> 00:52:25,000
+当你开始对各个分量求导的时候。
+when you start to
+differentiate the components.
+
+927
+00:52:25,969 --> 00:52:28,680
+你看，比如我们取所谓的径向分量，
+You see, for instance, if we take
+what you call the radial component,
+
+928
+00:52:29,451 --> 00:52:31,818
+在这一点，我们取的是这个方向的分量。
+then at this point, we're taking
+a component in this direction.
+
+929
+00:52:32,364 --> 00:52:34,960
+而在那一点，我们取的是那个方向的分量。
+And at this point, we're taking
+a component in that direction.
+
+930
+00:52:35,000 --> 00:52:38,400
+所以我们取的是不同方向上的分量。
+So we're taking components
+in different directions.
+
+931
+00:52:38,440 --> 00:52:41,670
+在求导的同时，
+我们也在旋转坐标系。
+And as we differentiate, we're also
+rotating the coordinate system.
+
+932
+00:52:42,156 --> 00:52:44,950
+于是所有公式都会变得复杂得多。
+And so all the formulas
+get much more complicated.
+
+933
+00:52:44,990 --> 00:52:46,800
+我们完全不会讨论它们。
+And we won't discuss them at all.
+
+934
+00:52:46,840 --> 00:52:49,600
+因为根本没有必要。
+Because there's none necessary.
+
+935
+00:52:49,640 --> 00:52:54,240
+我这辈子从没用过
+曲线坐标系下
+And I have never in my life used
+the formulas for any of these things
+
+936
+00:52:54,280 --> 00:52:58,307
+这些算符的任何公式，只有一个例外。
+when they're in curved coordinate
+systems, with the following exception.
+
+937
+00:52:59,182 --> 00:53:02,633
+就是这个拉普拉斯算子的公式可以写出来，
+因为它是标量。
+That the formula for this thing can
+be written because it's a scalar.
+
+938
+00:53:03,014 --> 00:53:06,230
+这个算符可以用任何你想要的坐标系来写。
+This operator can be written in
+any coordinate system you want.
+
+939
+00:53:06,270 --> 00:53:10,620
+即使它用其他坐标写出，
+这个公式依然成立，
+And this formula is still true, even
+if this is written in coordinates,
+
+940
+00:53:10,660 --> 00:53:15,060
+只要你求导的分量始终是 x、
+provided that the component of
+which you differentiate is always x,
+
+941
+00:53:15,100 --> 00:53:16,620
+y 或 z，也就是直角坐标分量。
+y, or z, or rectangular.
+
+942
+00:53:16,660 --> 00:53:18,400
+换句话说，关键在于这一点，
+In other words, it has to do with this,
+
+943
+00:53:18,440 --> 00:53:22,470
+我们希望始终把矢量
+归结到一个坐标系中，
+that we would like to refer our
+vectors always to a coordinate system
+
+944
+00:53:22,510 --> 00:53:26,200
+这个坐标系是固定的，
+不随你在空间中移动而改变。
+which is fixed and doesn't vary
+as you move around in space.
+
+945
+00:53:27,359 --> 00:53:30,280
+这样取矢量的分量，
+所有公式就都正确了。
+The components of the vectors,
+then the formulas are all correct.
+
+946
+00:53:33,560 --> 00:53:35,920
+现在我还想再讲最后一点。
+And now I would like
+one more point to make.
+
+947
+00:53:35,960 --> 00:53:37,380
+我想来解释一下。
+I would like to interpret.
+
+948
+00:53:37,420 --> 00:53:40,761
+时间不多了，我们下次课再继续这个话题。
+I haven't much time, but we'll do,
+we'll continue the subject next time.
+
+949
+00:53:41,149 --> 00:53:44,487
+但我想至少先解释其中一个，
+就解释这一个吧。
+But I'd like to interpret at least one
+of these, and I'll interpret this one.
+
+950
+00:53:45,363 --> 00:53:47,400
+散度的物理意义是什么？
+What is the physical
+meaning of the divergence?
+
+951
+00:53:49,240 --> 00:53:51,280
+答案是这样，我们来看一下，
+And the answer is the,
+this, we look at it,
+
+952
+00:53:51,320 --> 00:53:53,600
+我们找个例子来试着理解它。
+we try to get an example
+to try to understand it.
+
+953
+00:53:53,640 --> 00:53:55,020
+嗯，我直接告诉你们，
+Well, I'll tell you the,
+
+954
+00:53:55,060 --> 00:53:59,720
+直接给出解释可能更快一些。
+it's probably faster than just tell you
+what the, what the interpretation is.
+
+955
+00:54:03,784 --> 00:54:08,720
+先假设我们有一个矢量，它只有，
+Suppose for first that we
+only have a vector which has,
+
+956
+00:54:08,760 --> 00:54:11,520
+姑且先假设它只有一个 x 分量。
+which has a vector only with an
+x component, just for a moment.
+
+957
+00:54:11,560 --> 00:54:17,360
+那么散度就是 x 分量
+随 x 的变化率。
+Then the divergence is the rate of change
+of the x component with respect to x.
+
+958
+00:54:17,400 --> 00:54:21,520
+换句话说，这里沿 x 方向的流
+更强一些，
+In other words, there's a flow here
+in the x direction that's stronger,
+
+959
+00:54:21,560 --> 00:54:23,570
+比方说比后面这里的流更强，
+say, than the flow back here,
+
+960
+00:54:23,610 --> 00:54:25,610
+这里这段距离是 Δx，
+where this distance is delta x,
+
+961
+00:54:25,650 --> 00:54:32,360
+那么这两股流的差值与距离之比
+就是 dhx/dx。
+then the difference of these
+two flows is a ratio is dhx dx.
+
+962
+00:54:33,320 --> 00:54:35,711
+但 hx 是穿过某个表面的流。
+But hx is the flow through a surface.
+
+963
+00:54:36,132 --> 00:54:39,840
+所以如果我在这里放一个面元，
+这是 x 轴，
+And so if I put the surface
+area here, this is the x-axis,
+
+964
+00:54:39,880 --> 00:54:43,000
+这是一个位于
+and then this is a little plane in the
+
+965
+00:54:43,040 --> 00:54:46,840
+yz 平面上的小矩形，
+高 Δy，宽 Δz，
+yz with height delta y and depth delta z,
+
+966
+00:54:48,146 --> 00:54:52,390
+那么穿过这个表面的流就是
+then the flow through this surface here is
+
+967
+00:54:52,430 --> 00:54:54,880
+x + Δx 处的 hx
+h of x at x plus delta x,
+
+968
+00:54:54,920 --> 00:54:59,530
+在大约 y 和 z 处的值，
+乘以 ΔyΔz。
+and y and z, more or less y and
+z, multiplied by delta y delta z.
+
+969
+00:54:59,570 --> 00:55:04,760
+而穿过后面那个平面的流则不同。
+And the flow through the
+plane back here is different.
+
+970
+00:55:05,480 --> 00:55:08,480
+我打算算的这个东西，
+干脆直接告诉你们吧，
+What I'm going to calculate, I might as
+well give in and tell you what it is,
+
+971
+00:55:08,520 --> 00:55:12,660
+我要计算流出这个体积的
+总热通量，
+I'm going to calculate the total
+flux of heat out of this volume,
+
+972
+00:55:12,700 --> 00:55:15,440
+这个立方体，一个非常小的立方体。
+the cube, a very small cube.
+
+973
+00:55:15,480 --> 00:55:17,600
+流出这个立方体的总热通量是多少？
+How much is the total flux
+of heat out of the cube?
+
+974
+00:55:17,640 --> 00:55:24,240
+从这个面流出的通量是
+h 的 x 分量乘以 ΔyΔz。
+The flux out of this face here is the
+x component of h times delta y delta z.
+
+975
+00:55:24,280 --> 00:55:26,620
+当然是在稍微不同的位置计算的，
+Of course calculated a
+little play different place
+
+976
+00:55:26,660 --> 00:55:28,120
+而另一侧流入的通量，
+than the flux out of the flux in on
+
+977
+00:55:28,160 --> 00:55:34,320
+则是减去 (x, y, z) 处的
+hx 乘以 ΔyΔz。
+the other hand is minus x at x
+at y and z times delta y delta z.
+
+978
+00:55:34,360 --> 00:55:38,000
+你看通量的差值，也就是净流出通量，
+You see the difference in
+the flux, the net flux out,
+
+979
+00:55:38,040 --> 00:55:43,600
+在这个例子里，净流出量
+就是这两者之差，
+net flow out, in this example,
+would be the difference of these,
+
+980
+00:55:43,640 --> 00:55:45,320
+也就是 ∂hx/∂x，
+which is the h sub x dx,
+
+981
+00:55:46,243 --> 00:55:49,990
+因为只随 Δx 变化，
+再乘以 ΔxΔyΔz。
+because it only changes with delta
+x, times delta x delta y delta z.
+
+982
+00:55:50,030 --> 00:55:51,030
+多巧妙啊，
+How cute,
+
+983
+00:55:52,859 --> 00:55:54,592
+因为这正好就是体积元 ΔV。
+because this is the delta of the volume.
+
+984
+00:55:55,606 --> 00:55:58,240
+所以从无穷小体积中净流出的量，
+So the net flow out of an
+infinitesimal volume in the one
+
+985
+00:55:58,280 --> 00:56:01,280
+在这个特例中就是
+∂hx/∂x 乘以无穷小体积。
+case here is the h sub x dx
+times the infinitesimal volume.
+
+986
+00:56:01,320 --> 00:56:04,160
+另外两个方向呢？
+What about the other two things?
+
+987
+00:56:04,200 --> 00:56:07,280
+等等，h 还可以有其他分量，你看
+Well wait, h3 may have
+more components and you see
+
+988
+00:56:07,320 --> 00:56:10,040
+底面和顶面也有流出流入，
+that there's flows in the
+bottom and top surface
+
+989
+00:56:10,905 --> 00:56:12,130
+前面和后面也有流出流入，
+and flows in the front and back surface
+
+990
+00:56:12,170 --> 00:56:16,370
+这些都必须加在一起，
+才能得到流出体积的总流量。
+that all have to be added together to
+get the total flow out of the volume.
+
+991
+00:56:16,410 --> 00:56:20,800
+当然，把 y 方向的推演
+留给你们自己去想象，
+Well of course we leave to your
+imagination the demonstration
+
+992
+00:56:20,840 --> 00:56:22,680
+y 方向的净流量也是
+that the flow from the y direction and
+
+993
+00:56:22,720 --> 00:56:25,290
+∂hy/∂y 乘以体积元，
+that flow is the h sub y
+dy times the delta volume
+
+994
+00:56:25,330 --> 00:56:28,320
+而 z 方向则是 ∂hz/∂z。
+and that the z direction
+is the h sub z dz.
+
+995
+00:56:28,360 --> 00:56:32,082
+所以合起来，h 的散度就是
+And so the total the divergence of h is
+
+996
+00:56:32,484 --> 00:56:35,720
+单位体积内 h 的净流出通量。
+the flow of h out of a unit volume.
+
+997
+00:56:37,581 --> 00:56:39,390
+呃，我们下次接着讲。
+Uh, we'll continue this next time.
+
+998
+00:56:39,430 --> 00:56:44,760
+谢谢大家。
+Thank you.
+
+999
+00:56:46,770 --> 00:56:48,590
+内容
+Pretty
+
+1000
+00:56:48,630 --> 00:56:53,260
+挺重的。
+heavy.
+
+1001
+00:56:53,300 --> 00:56:54,300
+我讲得有点重了，不过我觉得还好。
+I took a little bit heavy,
+but I think it's all right.
+
+1002
+00:56:54,340 --> 00:56:55,340
+我觉得很多学生都在学这些东西。
+I think a lot of the kids do this stuff.
+
+1003
+00:56:55,380 --> 00:56:59,830
+我得让他们多练练这个。
+I have to just practice with this.
+
+1004
+00:56:59,870 --> 00:57:01,190
+我给了他
+I gave him
+
+1005
+00:57:01,230 --> 00:57:02,230
+一些
+some
+
+1006
+00:57:02,270 --> 00:57:08,600
+练习题。
+practice examples.
+
+1007
+00:57:10,580 --> 00:57:11,740
+真有意思
+That's
+
+1008
+00:57:11,780 --> 00:57:17,590
+你居然
+interesting
+
+1009
+00:57:17,630 --> 00:57:19,220
+得出结论说
+that you came to the conclusion
+
+1010
+00:57:19,260 --> 00:57:21,520
+应该从这个角度切入。
+that you should start from
+this aspect of the thing.
+
+1011
+00:57:21,560 --> 00:57:23,530
+是啊，我仔细想过之后决定的。
+Yeah, I did after I thought it over.
+
+1012
+00:57:23,570 --> 00:57:24,760
+哦，我没跟你说吗？
+Oh, did I not tell you?
+
+1013
+00:57:24,800 --> 00:57:26,480
+我下去找你聊过这事。
+I went down and talked to you about this.
+
+1014
+00:57:26,520 --> 00:57:27,520
+哦，你看见我进来了。
+Oh, you saw me come in.
+
+1015
+00:57:27,560 --> 00:57:28,630
+你当时正忙着跟别人说话。
+You were busy with somebody.
+
+1016
+00:57:28,670 --> 00:57:30,340
+我又出去了，没跟你搭上话。
+I went out again. I didn't talk to you.
+
+1017
+00:57:30,380 --> 00:57:31,560
+我本来想告诉你我决定这么讲。
+I wanted to tell you I decided to do it.
+
+1018
+00:57:31,600 --> 00:57:37,120
+我觉得这方法好极了，
+不过书上可找不到。
+I think it's a perfectly good
+approach, but you won't find it.
+
+1019
+00:57:37,160 --> 00:57:43,600
+没什么区别，
+It doesn't make any difference,
+
+1020
+00:57:43,640 --> 00:57:44,640
+除非是很老的版本。
+except if they're very old.
+
+1021
+00:57:46,040 --> 00:57:47,980
+第14版。
+14th.
+
+1022
+00:57:48,020 --> 00:57:50,880
+其实最近几版差别都不大。
+Well, they're not very different
+in the last few editions.
+
+1023
+00:57:50,920 --> 00:57:52,760
+所以第14版，没错。
+So 14th, yeah.
+
+1024
+00:57:54,840 --> 00:57:56,040
+我手头有的就是第14版。
+14th is what I own.
+
+1025
+00:57:56,080 --> 00:57:58,960
+他们现在甚至都不标版次号了。
+They don't even mark them
+edition numbers anymore.
+
+1026
+00:57:59,000 --> 00:58:01,490
+他们只是在持续不断地修订。
+They just keep revising it continuously.
+
+1027
+00:58:01,530 --> 00:58:02,530
+我以前卖过这书。
+I used to sell them.
+
+1028
+00:58:02,570 --> 00:58:03,880
+我去年夏天卖过。什么？第几版？
+I sold them last summer.
+What? What number?
+
+1029
+00:58:03,920 --> 00:58:05,850
+呃，现在是62年的。
+Uh, 62 now.
+
+1030
+00:58:05,890 --> 00:58:06,890
+第几版？
+What edition?
+
+1031
+00:58:06,930 --> 00:58:08,720
+现在大概第15、16版了吧。
+15th, 16th now.
+
+1032
+00:58:08,760 --> 00:58:12,160
+1962年版的百科全书，明白吗？
+The 1962 encyclopedia, see?
+
+1033
+00:58:12,200 --> 00:58:14,050
+他们不再出新版次了。
+They don't give a new edition.
+
+1034
+00:58:14,090 --> 00:58:15,910
+他们不再按版次号来编了，
+They don't give it by
+edition numbers anymore,
+
+1035
+00:58:15,950 --> 00:58:19,060
+因为不像以前那样一次性全部翻新。
+because they don't revamp the whole
+thing at once like they used to.
+
+1036
+00:58:19,100 --> 00:58:21,040
+他们只是每年不断微调修改。
+They just keep modifying it each year.
+
+1037
+00:58:21,080 --> 00:58:22,180
+改改这个条目，改改那个条目。
+This article or that article.
+
+1038
+00:58:22,220 --> 00:58:24,070
+对。所以我一共有四本。
+Right. So, I have four.
+
+1039
+00:58:24,110 --> 00:58:25,400
+哪个版本都行。
+Any edition is all right.
+
+1040
+00:58:29,400 --> 00:58:30,520
+也许你是对的。
+Perhaps you're right.
+
+1041
+00:58:30,560 --> 00:58:32,440
+我不这么觉得。你好。
+I don't think so. Hello.
+
+1042
+00:58:32,480 --> 00:58:33,560
+我们要去吃午饭了，行吗？
+We're going to have lunch, all right?
+
+1043
+00:58:33,600 --> 00:58:34,760
+哦，太好了，走吧。
+Oh, good. Yeah.
+
+1044
+00:58:34,800 --> 00:58:35,960
+你能再解释一遍那个吗？
+Could you explain that again?
+
+1045
+00:58:36,720 --> 00:58:37,720
+行，下次再说。
+Yeah, next time.
+
+1046
+00:58:37,760 --> 00:58:38,760
+好的。
+Okay.
+
+1047
+00:58:41,480 --> 00:58:43,040
+我没给自己留够时间。
+I didn't give myself enough time.
+
+1048
+00:58:43,080 --> 00:58:45,050
+哇。
+Wow.
+
+1049
+00:58:45,090 --> 00:58:50,160
+全在黑板总结里了。
+It's all in the summary.
+
+1050
+00:58:50,200 --> 00:58:56,080
+全在黑板总结里了。
+It's all in the summary.
+
+1051
+00:58:56,120 --> 00:58:57,970
+是啊，我知道。
+Yeah, I know.
+
+1052
+00:58:58,010 --> 00:58:59,840
+而且也全在黑板总结里，
+因为我还没来得及擦掉呢。
+And it's also all in the summary, because
+I haven't cut back in the room yet.
+
+1053
+00:58:59,880 --> 00:59:00,880
+哦，对。
+Oh, yeah.
+
+1054
+00:59:00,920 --> 00:59:04,320
+嗯，上面这些东西应该是常识了。
+Well, this stuff up here,
+that should be well known.
+
+1055
+00:59:04,360 --> 00:59:06,480
+应该都已经背下来了吧。
+Got that memorized.
+
+1056
+00:59:06,520 --> 00:59:08,480
+我想大家都把那些记牢了吧。
+I suppose everybody has
+that stuff memorized.
+
+1057
+00:59:08,520 --> 00:59:10,040
+至少得烂熟于心、信手拈来。
+At least at their fingertips.
+
+1058
+00:59:10,080 --> 00:59:11,080
+嗯，没错。
+Yeah, that's right.
+
+1059
+00:59:11,120 --> 00:59:13,020
+对。那么这些也得练到信手拈来，
+Yeah. Well, then this has
+to become at the fingertips,
+
+1060
+00:59:13,060 --> 00:59:14,410
+剩下的内容就会很简单了。
+and the rest of the stuff will be easy.
+
+1061
+00:59:14,450 --> 00:59:15,730
+从这往后会越来越容易。
+It gets easier from here on.
+
+1062
+00:59:15,770 --> 00:59:16,770
+我是故意这么安排的。
+I made it this way.
+
+1063
+00:59:16,810 --> 00:59:19,120
+不，就是让头几节课最难，
+No, that the first few
+lectures will be the hardest
+
+1064
+00:59:19,160 --> 00:59:20,500
+趁着大家现在精力还集中。
+when everybody's paying attention.
+
+1065
+00:59:20,540 --> 00:59:22,600
+然后再慢慢变容易。
+And then it'll get easier.
+
+1066
+00:59:28,840 --> 00:59:32,630
+这样你们在一开始
+So you get all the
+
+1067
+00:59:32,900 --> 00:59:36,060
+就把全套工具
+machinery at
+
+1068
+00:59:36,100 --> 00:59:40,130
+都掌握了，
+the beginning,
+
+1069
+00:59:40,170 --> 00:59:43,720
+以后就明白了。
+you'll see.
+

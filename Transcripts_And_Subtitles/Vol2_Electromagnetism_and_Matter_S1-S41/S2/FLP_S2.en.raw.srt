@@ -1,0 +1,3340 @@
+1
+00:00:00,000 --> 00:00:17,100
+ Lecture S2, October 1st, 1962
+
+2
+00:00:17,100 --> 00:00:19,320
+ Differential Calculus of Vector Fields
+
+3
+00:00:19,320 --> 00:00:23,040
+ Lecture S2, October 1st, 1962
+
+4
+00:00:23,040 --> 00:00:26,380
+ Differential Calculus of Vector Fields
+
+5
+00:00:26,380 --> 00:00:29,980
+ Lecture S2, October 1st, 1962
+
+6
+00:00:30,000 --> 00:00:33,120
+ Differential Calculus of Vector Fields
+
+7
+00:00:33,120 --> 00:00:43,060
+ As emphasized last time, at a facility in
+
+8
+00:00:43,060 --> 00:00:46,780
+ several points of view. The reason is that
+
+9
+00:00:46,780 --> 00:00:49,080
+ in any real situation, the situation is
+
+10
+00:00:49,080 --> 00:00:51,920
+ fairly complicated to analyze, say, in one
+
+11
+00:00:51,920 --> 00:00:54,540
+ example, it may be too complicated to
+
+12
+00:00:54,540 --> 00:00:56,480
+ analyze directly by solving the
+
+13
+00:00:56,480 --> 00:00:59,580
+ differential equations. But you can still
+
+14
+00:00:59,580 --> 00:01:01,200
+ get a very good idea of what the
+
+15
+00:01:01,200 --> 00:01:03,420
+ behavior of the system is going to be if
+
+16
+00:01:03,420 --> 00:01:07,140
+ you have some feel for the character of
+
+17
+00:01:07,140 --> 00:01:08,400
+ the solutions under different
+
+18
+00:01:08,400 --> 00:01:14,160
+ circumstances. Ideas such as the field
+
+19
+00:01:14,160 --> 00:01:18,640
+ lines, ideas such as lumped convencers and
+
+20
+00:01:18,640 --> 00:01:21,480
+ resistors, or rather capacitors, resistors,
+
+21
+00:01:21,480 --> 00:01:24,060
+ and inductors, and so forth, are very
+
+22
+00:01:24,060 --> 00:01:25,900
+ useful ones. And it's going to take up all
+
+23
+00:01:25,900 --> 00:01:29,660
+ of our time, this first two terms, to study
+
+24
+00:01:29,660 --> 00:01:32,580
+ these things so that we get a feel as to
+
+25
+00:01:32,580 --> 00:01:33,820
+ watch it happen under different
+
+26
+00:01:33,820 --> 00:01:35,520
+ circumstances in electromagnetic
+
+27
+00:01:35,520 --> 00:01:38,980
+ situations. It is not possible to solve the
+
+28
+00:01:38,980 --> 00:01:41,260
+ Maxwell equations in all the circumstances
+
+29
+00:01:41,260 --> 00:01:47,560
+ exactly. And on the other hand, in
+
+30
+00:01:47,560 --> 00:01:50,020
+ presenting the subject of electricity and
+
+31
+00:01:50,020 --> 00:01:54,820
+ magnetism, none of the semi-physical models,
+
+32
+00:01:54,820 --> 00:01:57,480
+ such as field lines and so forth, are
+
+33
+00:01:57,480 --> 00:02:01,660
+ really adequate, inaccurate, precise, and
+
+34
+00:02:01,660 --> 00:02:04,720
+ simple, except the one abstract way of
+
+35
+00:02:04,720 --> 00:02:06,440
+ representing the laws, and that is by the
+
+36
+00:02:06,440 --> 00:02:08,540
+ differential equations. They have the
+
+37
+00:02:08,540 --> 00:02:09,820
+ advantage, therefore, of being
+
+38
+00:02:09,820 --> 00:02:14,300
+ fundamental, exact, as far as we know, and
+
+39
+00:02:14,300 --> 00:02:16,640
+ very precise. And there's nothing else to
+
+40
+00:02:16,640 --> 00:02:19,400
+ learn in the sense of something to unlearn. If
+
+41
+00:02:19,400 --> 00:02:22,200
+ you've learned the differential equations. On
+
+42
+00:02:22,200 --> 00:02:23,600
+ the other hand, you will not be able to
+
+43
+00:02:23,600 --> 00:02:25,560
+ understand right away what should happen in
+
+44
+00:02:25,560 --> 00:02:27,200
+ different circumstances. You'll have to
+
+45
+00:02:27,200 --> 00:02:29,400
+ solve the equation. But it's much better to
+
+46
+00:02:29,400 --> 00:02:31,120
+ know something about the character of the
+
+47
+00:02:31,120 --> 00:02:32,800
+ solutions. And therefore, we must also
+
+48
+00:02:32,800 --> 00:02:35,760
+ study the ideas of field lines and other
+
+49
+00:02:35,760 --> 00:02:37,920
+ concepts which are made to help to
+
+50
+00:02:37,920 --> 00:02:39,840
+ understand the equations. That's the
+
+51
+00:02:39,840 --> 00:02:41,760
+ difference between the mathematics and
+
+52
+00:02:41,760 --> 00:02:45,320
+ physics. Mathematicians, or people who have a very
+
+53
+00:02:45,320 --> 00:02:48,600
+ mathematical mind, are often led astray in
+
+54
+00:02:48,600 --> 00:02:50,600
+ studying physics because they don't study
+
+55
+00:02:50,600 --> 00:02:53,240
+ the physics. They say, "Look, the Maxwell
+
+56
+00:02:53,240 --> 00:02:55,240
+ equations are all there is to
+
+57
+00:02:55,240 --> 00:02:57,000
+ electrodynamics. It's emitted by the
+
+58
+00:02:57,000 --> 00:03:00,360
+ physicist. Nothing else is contained." So
+
+59
+00:03:00,360 --> 00:03:02,600
+ anyway, since the equations, well, they look
+
+60
+00:03:02,600 --> 00:03:04,120
+ fairly complicated, but after all, they're
+
+61
+00:03:04,120 --> 00:03:06,040
+ only mathematical equations. And if I
+
+62
+00:03:06,040 --> 00:03:08,200
+ understand them mathematically inside out,
+
+63
+00:03:08,200 --> 00:03:11,160
+ I'll understand the physics inside out. It
+
+64
+00:03:11,160 --> 00:03:14,360
+ turns out to be a failure. Mathematicians who
+
+65
+00:03:14,360 --> 00:03:16,280
+ study physics this way, and there are many
+
+66
+00:03:16,280 --> 00:03:19,640
+ other, make no contribution to physics or
+
+67
+00:03:19,640 --> 00:03:21,640
+ very little, in fact, to mathematics. And
+
+68
+00:03:21,640 --> 00:03:28,200
+ the reason is that the actual physical
+
+69
+00:03:28,200 --> 00:03:30,280
+ situations in the real world are so
+
+70
+00:03:30,280 --> 00:03:33,480
+ complicated that it's necessary to have a
+
+71
+00:03:33,480 --> 00:03:35,160
+ much broader understanding of the
+
+72
+00:03:35,160 --> 00:03:37,720
+ equations. One must understand the
+
+73
+00:03:37,720 --> 00:03:39,800
+ equations. And that means, not in a
+
+74
+00:03:39,800 --> 00:03:41,640
+ mathematical sense, but understand in a
+
+75
+00:03:41,640 --> 00:03:44,120
+ definition given by Dirac. He said, "I
+
+76
+00:03:44,120 --> 00:03:46,920
+ understand what an equation means. If I
+
+77
+00:03:46,920 --> 00:03:48,520
+ have a way of figuring out the
+
+78
+00:03:48,520 --> 00:03:50,520
+ characteristics of the solution without
+
+79
+00:03:50,520 --> 00:03:53,880
+ actually solving them." So if we have a
+
+80
+00:03:53,880 --> 00:03:55,480
+ way of knowing what should happen in a
+
+81
+00:03:55,480 --> 00:03:56,920
+ given circumstance without actually
+
+82
+00:03:56,920 --> 00:03:59,000
+ solving the equations, then we understand
+
+83
+00:03:59,000 --> 00:04:01,480
+ the equations under these circumstances. So a
+
+84
+00:04:01,480 --> 00:04:03,240
+ physical understanding is a completely
+
+85
+00:04:03,240 --> 00:04:05,800
+ un-mathematical, imprecise, and inexact
+
+86
+00:04:05,800 --> 00:04:08,680
+ thing, but of absolute necessity for a
+
+87
+00:04:08,680 --> 00:04:09,160
+ physicist.
+
+88
+00:04:11,320 --> 00:04:13,800
+ Ordinarily, the course like this is given by
+
+89
+00:04:13,800 --> 00:04:15,800
+ slowly developing physical ideas by
+
+90
+00:04:15,800 --> 00:04:17,640
+ starting with simple situations like
+
+91
+00:04:17,640 --> 00:04:20,040
+ Coulomb's law and going up into more and
+
+92
+00:04:20,040 --> 00:04:22,680
+ more complicated situations. This requires
+
+93
+00:04:22,680 --> 00:04:24,600
+ that you continuously forget things that
+
+94
+00:04:24,600 --> 00:04:27,240
+ you learned before, such for example, that
+
+95
+00:04:27,240 --> 00:04:28,840
+ the electric field is the gradient of a
+
+96
+00:04:28,840 --> 00:04:31,000
+ potential. It's true for a while and then it
+
+97
+00:04:31,000 --> 00:04:35,080
+ disappears. And I prefer instead the
+
+98
+00:04:35,080 --> 00:04:37,960
+ reverse. It's the first to take the
+
+99
+00:04:37,960 --> 00:04:40,360
+ complete laws and then to go backwards
+
+100
+00:04:40,360 --> 00:04:42,840
+ and take simple situations from them to
+
+101
+00:04:42,840 --> 00:04:44,760
+ develop the physical ideas that go with
+
+102
+00:04:44,760 --> 00:04:46,280
+ it. And that's what we're going to do.
+
+103
+00:04:48,280 --> 00:04:51,320
+ This is also completely against history
+
+104
+00:04:51,320 --> 00:04:53,800
+ and it's often complained about physics
+
+105
+00:04:53,800 --> 00:04:55,640
+ costs there should be in terms of the
+
+106
+00:04:55,640 --> 00:04:57,640
+ experiments by which the information was
+
+107
+00:04:57,640 --> 00:05:00,840
+ obtained. And of course, experiments
+
+108
+00:05:00,840 --> 00:05:03,160
+ require a certain history. You first do
+
+109
+00:05:03,160 --> 00:05:04,520
+ one experiment, you get one piece of
+
+110
+00:05:04,520 --> 00:05:05,800
+ information. You do another experiment,
+
+111
+00:05:05,800 --> 00:05:07,240
+ you get another piece of information. And
+
+112
+00:05:07,240 --> 00:05:09,080
+ by presenting all the information at the
+
+113
+00:05:09,080 --> 00:05:12,040
+ end, at the beginning, I don't not give
+
+114
+00:05:12,040 --> 00:05:14,120
+ you a feel for how the subject was
+
+115
+00:05:14,120 --> 00:05:17,080
+ developed. Because of our subject of
+
+116
+00:05:17,080 --> 00:05:18,760
+ physics has been developing for 200
+
+117
+00:05:18,760 --> 00:05:21,240
+ years by some very ingenious people, and
+
+118
+00:05:21,240 --> 00:05:23,080
+ it's necessary to learn all this physics
+
+119
+00:05:23,080 --> 00:05:25,560
+ in a limited time. I'm sorry, but we have
+
+120
+00:05:25,560 --> 00:05:27,400
+ to lose something. And one thing that we
+
+121
+00:05:27,400 --> 00:05:28,760
+ have a tendency to lose in these
+
+122
+00:05:28,760 --> 00:05:31,160
+ lectures is the historical experimental
+
+123
+00:05:31,160 --> 00:05:33,080
+ development. It is hoped that in the
+
+124
+00:05:33,080 --> 00:05:35,640
+ laboratories some of this error is
+
+125
+00:05:37,000 --> 00:05:38,920
+ removed. Another possibility, if you're
+
+126
+00:05:38,920 --> 00:05:40,600
+ interested, is to read the Encyclopedia
+
+127
+00:05:40,600 --> 00:05:43,640
+ Britannica, which has excellent
+
+128
+00:05:43,640 --> 00:05:45,560
+ articles on many subjects of this kind,
+
+129
+00:05:46,280 --> 00:05:49,400
+ or other histories or other textbooks in
+
+130
+00:05:50,120 --> 00:05:52,280
+ electricity and magnetism. Anyway, if you
+
+131
+00:05:52,280 --> 00:05:54,280
+ want to know some more, you can always
+
+132
+00:05:54,280 --> 00:05:57,400
+ find it out. Therefore, today I'm going to
+
+133
+00:05:57,400 --> 00:06:00,680
+ begin with the abstract mathematical
+
+134
+00:06:00,680 --> 00:06:02,280
+ end of the theory of electricity and
+
+135
+00:06:02,280 --> 00:06:04,840
+ magnetism. The ultimate idea is to
+
+136
+00:06:04,840 --> 00:06:06,760
+ explain the meaning of the Maxwell
+
+137
+00:06:06,760 --> 00:06:10,360
+ equations. And in doing so, we find
+
+138
+00:06:10,360 --> 00:06:11,880
+ that we're written in a very peculiar
+
+139
+00:06:11,880 --> 00:06:14,280
+ notation with upside down triangles and so
+
+140
+00:06:14,280 --> 00:06:16,440
+ on, and I have to explain what that is.
+
+141
+00:06:17,800 --> 00:06:20,440
+ And so I disregard completely the
+
+142
+00:06:20,440 --> 00:06:23,160
+ Maxwell equations and start to discuss the
+
+143
+00:06:23,160 --> 00:06:26,200
+ mathematics of vector fields. This will
+
+144
+00:06:26,200 --> 00:06:28,200
+ be of very great importance, not only for
+
+145
+00:06:28,200 --> 00:06:31,000
+ the Maxwell equations, but for all kinds of
+
+146
+00:06:31,000 --> 00:06:32,680
+ physical circumstances. You'll find the
+
+147
+00:06:32,680 --> 00:06:34,920
+ same things, the same writing, the same
+
+148
+00:06:34,920 --> 00:06:37,560
+ notation again and again, just like the
+
+149
+00:06:37,560 --> 00:06:39,560
+ ordinary differential calculus is so
+
+150
+00:06:39,560 --> 00:06:43,000
+ important in all kinds of physics and
+
+151
+00:06:43,000 --> 00:06:45,080
+ integral calculus likewise. So the
+
+152
+00:06:45,080 --> 00:06:47,960
+ differentiation and of vectors is obviously
+
+153
+00:06:47,960 --> 00:06:50,680
+ an important matter. So I now turn to
+
+154
+00:06:50,680 --> 00:06:55,000
+ this subject. I've written on one board
+
+155
+00:06:55,000 --> 00:06:58,520
+ here a few facts from the theory of
+
+156
+00:06:58,520 --> 00:07:00,440
+ vectors, the algebra of vectors and
+
+157
+00:07:00,440 --> 00:07:02,600
+ partial derivatives, which I presume are
+
+158
+00:07:02,600 --> 00:07:04,520
+ known, and I won't have to. I just use them
+
+159
+00:07:04,520 --> 00:07:06,440
+ right off of here. You go back and learn
+
+160
+00:07:06,440 --> 00:07:07,160
+ them if you don't know.
+
+161
+00:07:07,160 --> 00:07:11,240
+ Now, what's the problem? The first thing
+
+162
+00:07:11,240 --> 00:07:13,400
+ we're going to discuss is the simplest
+
+163
+00:07:13,400 --> 00:07:15,640
+ possible field, which is called a scalar
+
+164
+00:07:15,640 --> 00:07:18,280
+ field. By a field, you remember, we mean a
+
+165
+00:07:18,280 --> 00:07:21,080
+ number which depends upon positions in
+
+166
+00:07:21,080 --> 00:07:23,720
+ space. Of course, the number may change
+
+167
+00:07:23,720 --> 00:07:26,600
+ in time also, but that matter we don't
+
+168
+00:07:26,600 --> 00:07:28,120
+ have to worry about now. We'll talk about
+
+169
+00:07:28,120 --> 00:07:30,040
+ what it looks like at a given instant.
+
+170
+00:07:30,040 --> 00:07:33,240
+ Suppose we take a solid block of
+
+171
+00:07:33,240 --> 00:07:34,680
+ material which has been heated at one
+
+172
+00:07:34,680 --> 00:07:36,120
+ end and cooled at the other one, and
+
+173
+00:07:36,760 --> 00:07:38,280
+ someone's hit it with a hammer and so
+
+174
+00:07:38,280 --> 00:07:40,040
+ on. So there are various heats
+
+175
+00:07:40,040 --> 00:07:41,560
+ generated inside in different places,
+
+176
+00:07:41,560 --> 00:07:44,200
+ and so the temperature of the body
+
+177
+00:07:44,200 --> 00:07:45,880
+ varies from point to point in a
+
+178
+00:07:45,880 --> 00:07:48,040
+ complicated way. Then the temperature
+
+179
+00:07:48,040 --> 00:07:50,520
+ will be a function of x, y, and z, the
+
+180
+00:07:50,520 --> 00:07:52,840
+ position in space in a three-dimensional
+
+181
+00:07:52,840 --> 00:07:54,680
+ system. So here's a position, a point
+
+182
+00:07:54,680 --> 00:07:56,520
+ in space, and the temperature varies
+
+183
+00:07:56,520 --> 00:07:58,760
+ as I move around. Hotter here, cooler
+
+184
+00:07:58,760 --> 00:08:02,040
+ there. So what we mean by a scalar field
+
+185
+00:08:02,040 --> 00:08:03,880
+ is this, by a field, merely something
+
+186
+00:08:03,880 --> 00:08:05,560
+ that varies in position in space,
+
+187
+00:08:06,360 --> 00:08:08,200
+ and by a scalar field that the thing
+
+188
+00:08:08,200 --> 00:08:09,880
+ which is varying in position in space
+
+189
+00:08:09,880 --> 00:08:12,760
+ is a scalar, and we have an example of
+
+190
+00:08:12,760 --> 00:08:13,400
+ the temperature.
+
+191
+00:08:15,800 --> 00:08:17,560
+ Now we have another idea, which is a
+
+192
+00:08:17,560 --> 00:08:21,240
+ vector field, and I'll give an example
+
+193
+00:08:21,240 --> 00:08:23,960
+ of such a thing, and the idea is very
+
+194
+00:08:23,960 --> 00:08:27,480
+ simple. It's some vector, a vector,
+
+195
+00:08:27,480 --> 00:08:28,760
+ however, which is different in different
+
+196
+00:08:28,760 --> 00:08:29,240
+ places.
+
+197
+00:08:29,240 --> 00:08:33,800
+ As an example, you have a rotating body,
+
+198
+00:08:33,800 --> 00:08:36,760
+ then the velocity is at any point of a
+
+199
+00:08:36,760 --> 00:08:38,360
+ piece of dirt in the body at a given
+
+200
+00:08:38,360 --> 00:08:41,320
+ instant is a vector, but it's a
+
+201
+00:08:41,320 --> 00:08:42,600
+ function of position. If I took the
+
+202
+00:08:42,600 --> 00:08:43,960
+ dirt somewhere else, it's going at a
+
+203
+00:08:43,960 --> 00:08:44,600
+ different speed.
+
+204
+00:08:45,720 --> 00:08:47,320
+ I'm going to take another example of a
+
+205
+00:08:47,320 --> 00:08:50,600
+ vector here for our particular example
+
+206
+00:08:50,600 --> 00:08:52,120
+ with a block with temperature, and that's
+
+207
+00:08:52,120 --> 00:08:53,480
+ the heat flow in the block.
+
+208
+00:08:53,480 --> 00:08:56,440
+ If the block is here and the temperature,
+
+209
+00:08:56,440 --> 00:08:58,520
+ say, is high at this end and low at this
+
+210
+00:08:58,520 --> 00:09:01,800
+ end, cold and hot, then there'll be some
+
+211
+00:09:01,800 --> 00:09:03,800
+ flow of heat. The heat will run across the
+
+212
+00:09:03,800 --> 00:09:06,040
+ block, and I want to measure the flow.
+
+213
+00:09:09,000 --> 00:09:10,760
+ In certain places, the heat's flowing one
+
+214
+00:09:10,760 --> 00:09:12,280
+ way, in certain places another way.
+
+215
+00:09:12,840 --> 00:09:14,520
+ So it's a directional thing, the
+
+216
+00:09:14,520 --> 00:09:15,800
+ direction of the heat flow.
+
+217
+00:09:16,520 --> 00:09:18,440
+ So the first aspect of the vector heat
+
+218
+00:09:18,440 --> 00:09:21,080
+ flow is going to be its direction, and
+
+219
+00:09:21,080 --> 00:09:22,840
+ its direction is in the direction of the
+
+220
+00:09:22,840 --> 00:09:23,640
+ flow of the heat.
+
+221
+00:09:25,240 --> 00:09:27,160
+ And its magnitude will measure how much
+
+222
+00:09:27,160 --> 00:09:30,040
+ heat is flowing, how fast it's flowing.
+
+223
+00:09:30,040 --> 00:09:32,440
+ But we have to make it more precise, we
+
+224
+00:09:32,440 --> 00:09:34,920
+ talk about how much is flowing per unit
+
+225
+00:09:34,920 --> 00:09:36,920
+ area. If we take an infinitesimal area
+
+226
+00:09:36,920 --> 00:09:39,240
+ here at right angles to the direction of
+
+227
+00:09:39,240 --> 00:09:41,880
+ flow, and ask how much energy passes
+
+228
+00:09:41,880 --> 00:09:45,400
+ through that area per second, that's the
+
+229
+00:09:45,400 --> 00:09:47,560
+ vector length of the vector H. So the
+
+230
+00:09:47,560 --> 00:09:51,000
+ direction is equal to the direction of
+
+231
+00:09:51,000 --> 00:09:54,360
+ flow. This is only an example of a
+
+232
+00:09:54,360 --> 00:09:55,960
+ vector. It's not part of our general
+
+233
+00:09:55,960 --> 00:09:58,360
+ analysis. It's just to give an example
+
+234
+00:09:58,360 --> 00:10:01,400
+ of a vector. Its direction is the
+
+235
+00:10:01,400 --> 00:10:04,920
+ direction of flow, and its magnitude is
+
+236
+00:10:04,920 --> 00:10:07,640
+ equal to the heat flow, or the energy
+
+237
+00:10:07,640 --> 00:10:14,760
+ flow, the heat flow through a unit
+
+238
+00:10:14,760 --> 00:10:17,160
+ area, well, through an infinitesimal
+
+239
+00:10:17,160 --> 00:10:23,320
+ area, divided by that area.
+
+240
+00:10:24,600 --> 00:10:28,520
+ The heat, the flow per second, the heat
+
+241
+00:10:28,520 --> 00:10:30,200
+ that passes per second through here.
+
+242
+00:10:32,200 --> 00:10:33,960
+ The same vector can be defined in another
+
+243
+00:10:33,960 --> 00:10:35,400
+ way by looking at the components.
+
+244
+00:10:37,560 --> 00:10:42,040
+ The X component, well, wait, let's try to
+
+245
+00:10:42,040 --> 00:10:43,640
+ find out how much heat would flow through
+
+246
+00:10:43,640 --> 00:10:45,720
+ an area which was not at right angles to
+
+247
+00:10:45,720 --> 00:10:48,120
+ the direction of the floor. Suppose that
+
+248
+00:10:48,120 --> 00:10:49,720
+ the heat is flowing in some direction
+
+249
+00:10:49,720 --> 00:10:52,680
+ indicated by a vector H. We know that the
+
+250
+00:10:52,680 --> 00:10:54,520
+ amount that flows through a unit area at
+
+251
+00:10:54,520 --> 00:10:57,480
+ right angles to the vector, the amount that
+
+252
+00:10:57,480 --> 00:11:00,600
+ flows through this area is H per second
+
+253
+00:11:00,600 --> 00:11:03,960
+ times the area. But how much would we say
+
+254
+00:11:03,960 --> 00:11:06,280
+ flows if we took a different way of
+
+255
+00:11:06,280 --> 00:11:07,880
+ looking at it? Suppose we had an area, a
+
+256
+00:11:07,880 --> 00:11:11,160
+ surface, this way at some angle. How much
+
+257
+00:11:11,160 --> 00:11:13,160
+ would flow per unit area through that
+
+258
+00:11:13,160 --> 00:11:15,800
+ surface? It's easy to see that all the
+
+259
+00:11:15,800 --> 00:11:17,240
+ heat that flows through the original
+
+260
+00:11:17,800 --> 00:11:21,800
+ thing flows through this, flows through here,
+
+261
+00:11:21,800 --> 00:11:24,200
+ so that this heat flows through a bigger
+
+262
+00:11:24,200 --> 00:11:28,360
+ area. It's less per unit area. Now the
+
+263
+00:11:28,360 --> 00:11:30,520
+ way of looking at it is reverse. If you
+
+264
+00:11:30,520 --> 00:11:34,760
+ took a unit area of this surface, you see
+
+265
+00:11:34,760 --> 00:11:36,360
+ that that doesn't cause that the heat
+
+266
+00:11:36,360 --> 00:11:38,360
+ that flows through there flows through
+
+267
+00:11:38,360 --> 00:11:41,560
+ less of an area at right angles by the
+
+268
+00:11:41,560 --> 00:11:44,280
+ cosine of the angle between the two
+
+269
+00:11:44,280 --> 00:11:46,520
+ surfaces. And therefore, the amount of
+
+270
+00:11:46,520 --> 00:11:48,200
+ heat which flows through arbitrary
+
+271
+00:11:48,200 --> 00:11:51,640
+ surface, when the heat flow is in this
+
+272
+00:11:51,640 --> 00:11:54,680
+ direction, is H times the cosine of the
+
+273
+00:11:54,680 --> 00:11:57,080
+ angle between H and a direction at
+
+274
+00:11:57,080 --> 00:11:59,640
+ right angles to the surface. We will
+
+275
+00:11:59,640 --> 00:12:03,240
+ always use N for a vector of unit length
+
+276
+00:12:03,240 --> 00:12:05,080
+ at right angles to surfaces. We'll call
+
+277
+00:12:05,080 --> 00:12:07,640
+ the normal vector. And then we have a
+
+278
+00:12:07,640 --> 00:12:10,120
+ theme. The thing here is this, that H dot
+
+279
+00:12:10,120 --> 00:12:12,440
+ N, or the component of H in a direction
+
+280
+00:12:12,440 --> 00:12:16,440
+ of N, is equal to the flow per unit
+
+281
+00:12:16,440 --> 00:12:26,840
+ area per second through a surface
+
+282
+00:12:28,920 --> 00:12:30,760
+ perpendicular to the normal end or a
+
+283
+00:12:30,760 --> 00:12:33,080
+ surface who has a normal end. Well,
+
+284
+00:12:33,080 --> 00:12:34,440
+ that's the characteristics of the heat
+
+285
+00:12:34,440 --> 00:12:36,360
+ flow vector. I just wanted to
+
+286
+00:12:36,360 --> 00:12:38,440
+ illustrate an example of a vector in
+
+287
+00:12:38,440 --> 00:12:42,520
+ space. And now comes the central
+
+288
+00:12:42,520 --> 00:12:45,720
+ problem, which is the following. If we
+
+289
+00:12:45,720 --> 00:12:48,680
+ would like to describe the way these
+
+290
+00:12:48,680 --> 00:12:51,800
+ things vary in time, that's easy. We
+
+291
+00:12:51,800 --> 00:12:53,640
+ can differentiate with respect to time.
+
+292
+00:12:53,640 --> 00:12:54,920
+ But if we want to describe the
+
+293
+00:12:54,920 --> 00:12:57,960
+ relationship of the way the
+
+294
+00:12:57,960 --> 00:12:59,400
+ temperature is in one place to the
+
+295
+00:12:59,400 --> 00:13:01,000
+ way the temperature is in a nearby
+
+296
+00:13:01,000 --> 00:13:02,600
+ place, in other words, we start to
+
+297
+00:13:02,600 --> 00:13:03,720
+ think about the problem of
+
+298
+00:13:03,720 --> 00:13:06,200
+ differentiating the temperature with
+
+299
+00:13:06,200 --> 00:13:09,000
+ respect to position, because it
+
+300
+00:13:09,000 --> 00:13:11,400
+ differs in different places. So we
+
+301
+00:13:11,400 --> 00:13:14,200
+ start by analyzing the derivative of the
+
+302
+00:13:14,200 --> 00:13:16,520
+ temperature with respect to position.
+
+303
+00:13:16,520 --> 00:13:17,880
+ But we can differentiate the
+
+304
+00:13:17,880 --> 00:13:20,280
+ temperature with respect to x, or we
+
+305
+00:13:20,280 --> 00:13:21,800
+ could differentiate the temperature
+
+306
+00:13:21,800 --> 00:13:22,920
+ with respect to y and so on.
+
+307
+00:13:25,160 --> 00:13:27,080
+ Now, you know that in order for
+
+308
+00:13:27,080 --> 00:13:29,720
+ physical laws to be useful, they must
+
+309
+00:13:29,720 --> 00:13:31,160
+ have the property, or, well, we know
+
+310
+00:13:31,160 --> 00:13:33,080
+ that the physical laws often have the
+
+311
+00:13:33,080 --> 00:13:34,600
+ property that they do not depend upon
+
+312
+00:13:34,600 --> 00:13:36,280
+ the orientation of the coordinate
+
+313
+00:13:36,280 --> 00:13:38,680
+ system, and therefore they should be
+
+314
+00:13:38,680 --> 00:13:40,920
+ written in some form in which either
+
+315
+00:13:40,920 --> 00:13:42,840
+ both sides are scalars or both sides
+
+316
+00:13:42,840 --> 00:13:43,400
+ of vectors.
+
+317
+00:13:44,120 --> 00:13:45,800
+ Now, when I differentiate, say, I take
+
+318
+00:13:45,800 --> 00:13:48,040
+ the derivative of t with respect to x,
+
+319
+00:13:48,040 --> 00:13:49,640
+ the natural question is, is that a
+
+320
+00:13:49,640 --> 00:13:52,280
+ scalar or a vector, or what is it?
+
+321
+00:13:52,280 --> 00:13:53,720
+ Well, it's neither a scalar nor a
+
+322
+00:13:53,720 --> 00:13:55,480
+ vector, as you can easily appreciate,
+
+323
+00:13:55,480 --> 00:13:57,000
+ because if I took a new axis and
+
+324
+00:13:57,000 --> 00:13:58,840
+ it differentiated with respect to x,
+
+325
+00:13:58,840 --> 00:14:00,280
+ it would be certainly different than
+
+326
+00:14:00,280 --> 00:14:01,400
+ on the new axis.
+
+327
+00:14:01,400 --> 00:14:03,000
+ In fact, I have three possible
+
+328
+00:14:03,000 --> 00:14:05,080
+ derivatives right here with my own axes.
+
+329
+00:14:06,840 --> 00:14:09,800
+ And you say, ah, three, so there are
+
+330
+00:14:09,800 --> 00:14:11,880
+ three kinds of derivatives, and
+
+331
+00:14:11,880 --> 00:14:13,800
+ always three numbers forms a vector.
+
+332
+00:14:14,520 --> 00:14:16,280
+ So these must be the components of a
+
+333
+00:14:16,280 --> 00:14:16,680
+ vector.
+
+334
+00:14:23,000 --> 00:14:28,120
+ Where x, y, and z are the d/dt x is
+
+335
+00:14:28,120 --> 00:14:30,120
+ the x component, d/dt y is the y
+
+336
+00:14:30,120 --> 00:14:32,840
+ component, d/dt dz is the z component.
+
+337
+00:14:33,640 --> 00:14:35,080
+ Now, it's not generally true that any
+
+338
+00:14:35,080 --> 00:14:36,280
+ three numbers form a vector.
+
+339
+00:14:36,280 --> 00:14:38,680
+ It's only true if, when I rotate the
+
+340
+00:14:38,680 --> 00:14:41,800
+ coordinate system, the components of
+
+341
+00:14:41,800 --> 00:14:44,200
+ the vector rotate among themselves in
+
+342
+00:14:44,200 --> 00:14:44,920
+ the correct way.
+
+343
+00:14:45,720 --> 00:14:47,880
+ So it's necessary to analyze how these
+
+344
+00:14:47,880 --> 00:14:50,280
+ things would change if I rotate the
+
+345
+00:14:50,280 --> 00:14:51,160
+ coordinate system.
+
+346
+00:14:51,800 --> 00:14:53,720
+ In order to prevent you from worrying
+
+347
+00:14:53,720 --> 00:14:55,080
+ too long, the answer is, yeah, yeah,
+
+348
+00:14:55,080 --> 00:14:56,040
+ it's a vector, all right?
+
+349
+00:14:56,040 --> 00:14:56,760
+ It's very simple.
+
+350
+00:14:57,320 --> 00:14:58,920
+ So if you now go to sleep while I
+
+351
+00:14:58,920 --> 00:15:00,760
+ demonstrate, in fact, that they rotate
+
+352
+00:15:00,760 --> 00:15:02,680
+ in the right manner, you don't have to
+
+353
+00:15:02,680 --> 00:15:03,880
+ worry about it, you just have to remember
+
+354
+00:15:03,880 --> 00:15:04,600
+ it, that's all.
+
+355
+00:15:05,160 --> 00:15:06,600
+ They form a vector, all right?
+
+356
+00:15:06,600 --> 00:15:08,440
+ The differentials do rotate when they
+
+357
+00:15:08,440 --> 00:15:10,600
+ rotate the coordinate system in the
+
+358
+00:15:10,600 --> 00:15:11,160
+ right way.
+
+359
+00:15:11,960 --> 00:15:13,720
+ Now, I have several ways to show it.
+
+360
+00:15:18,600 --> 00:15:22,200
+ The first way is the following: if we ask an
+
+361
+00:15:22,200 --> 00:15:27,000
+ independent of coordinate system question,
+
+362
+00:15:27,960 --> 00:15:29,800
+ we should get some information.
+
+363
+00:15:29,800 --> 00:15:32,520
+ Suppose that I take two points which
+
+364
+00:15:32,520 --> 00:15:34,760
+ separate it from each other by some
+
+365
+00:15:34,760 --> 00:15:36,760
+ little interval, point one and point two,
+
+366
+00:15:36,760 --> 00:15:38,760
+ and they differ in position by x in the
+
+367
+00:15:38,760 --> 00:15:41,800
+ amount delta x, by y in the amount delta
+
+368
+00:15:41,800 --> 00:15:45,640
+ z, by y, and in the other direction by
+
+369
+00:15:45,640 --> 00:15:46,680
+ the amount delta z.
+
+370
+00:15:48,200 --> 00:15:49,560
+ And I take the difference of the
+
+371
+00:15:49,560 --> 00:15:51,640
+ temperature at those two points.
+
+372
+00:15:51,640 --> 00:15:53,160
+ Now, that difference for those two
+
+373
+00:15:53,160 --> 00:15:54,920
+ points is going to be the same no
+
+374
+00:15:54,920 --> 00:15:56,360
+ matter who measures it, provided those
+
+375
+00:15:56,360 --> 00:15:57,320
+ are the same two points.
+
+376
+00:15:57,320 --> 00:15:59,000
+ I mean, if you take a new coordinate
+
+377
+00:15:59,000 --> 00:16:00,520
+ system and use the same two points,
+
+378
+00:16:00,520 --> 00:16:01,960
+ you're going to get the same answer.
+
+379
+00:16:01,960 --> 00:16:04,200
+ So the difference of temperature is
+
+380
+00:16:04,200 --> 00:16:06,440
+ certainly the same no matter what
+
+381
+00:16:06,440 --> 00:16:07,640
+ coordinate system you use.
+
+382
+00:16:08,760 --> 00:16:10,520
+ No, the difference in temperature is the
+
+383
+00:16:10,520 --> 00:16:13,480
+ temperature at the position x plus delta x,
+
+384
+00:16:13,480 --> 00:16:16,200
+ y plus delta y, and z plus delta z,
+
+385
+00:16:17,320 --> 00:16:19,240
+ take away the temperature at the position
+
+386
+00:16:19,240 --> 00:16:20,040
+ x, y, z.
+
+387
+00:16:21,640 --> 00:16:23,800
+ And it's the most general characteristic
+
+388
+00:16:23,800 --> 00:16:25,560
+ kind of derivative that we can ask for.
+
+389
+00:16:25,560 --> 00:16:27,400
+ It's a derivative in a crazy direction,
+
+390
+00:16:28,360 --> 00:16:30,040
+ depending on the proportions of delta x,
+
+391
+00:16:30,040 --> 00:16:31,240
+ delta y, and delta z.
+
+392
+00:16:32,520 --> 00:16:34,200
+ But if the general proposition of the
+
+393
+00:16:34,200 --> 00:16:36,280
+ partial differentiation business,
+
+394
+00:16:36,280 --> 00:16:37,720
+ which I'm assuming that we know,
+
+395
+00:16:38,760 --> 00:16:40,840
+ that this thing-- in fact, this is a
+
+396
+00:16:40,840 --> 00:16:42,040
+ definition.
+
+397
+00:16:42,040 --> 00:16:42,680
+ Well, it depends.
+
+398
+00:16:42,680 --> 00:16:44,280
+ There's many ways of defining things.
+
+399
+00:16:44,920 --> 00:16:46,520
+ But this is one way of defining the
+
+400
+00:16:46,520 --> 00:16:47,240
+ derivatives.
+
+401
+00:16:47,240 --> 00:16:50,040
+ In the limiting case when delta t, delta x,
+
+402
+00:16:50,040 --> 00:16:52,200
+ delta y, and delta z are infinitesimal,
+
+403
+00:16:52,200 --> 00:16:54,680
+ of course, or in first order,
+
+404
+00:16:54,680 --> 00:16:55,640
+ whichever works well.
+
+405
+00:16:55,640 --> 00:16:55,960
+ All right.
+
+406
+00:16:55,960 --> 00:16:56,680
+ It's equal to this.
+
+407
+00:17:02,280 --> 00:17:06,040
+ Now, the delta x, delta y, and delta z
+
+408
+00:17:06,040 --> 00:17:08,040
+ are the components of a vector.
+
+409
+00:17:08,040 --> 00:17:09,800
+ If you consider the vector difference
+
+410
+00:17:10,760 --> 00:17:13,480
+ in position, let delta r be the vector
+
+411
+00:17:13,480 --> 00:17:14,520
+ between here and here.
+
+412
+00:17:15,480 --> 00:17:17,320
+ Of course, it's components of delta x,
+
+413
+00:17:17,320 --> 00:17:18,520
+ delta y, and delta z.
+
+414
+00:17:20,200 --> 00:17:22,360
+ Now, I have here the kind of combination,
+
+415
+00:17:22,360 --> 00:17:24,360
+ but I have an x component, a y component,
+
+416
+00:17:24,360 --> 00:17:26,440
+ a z component, times three numbers,
+
+417
+00:17:27,000 --> 00:17:28,760
+ which all together make a scalar.
+
+418
+00:17:30,280 --> 00:17:32,360
+ You know from the theory of vector analysis
+
+419
+00:17:33,640 --> 00:17:37,080
+ that if you take a vector and another vector and
+
+420
+00:17:37,080 --> 00:17:39,320
+ multiply them together like this and take that
+
+421
+00:17:39,320 --> 00:17:41,240
+ combination, you do produce a scalar.
+
+422
+00:17:42,040 --> 00:17:43,880
+ It's possible to demonstrate this,
+
+423
+00:17:45,160 --> 00:17:47,160
+ that if you did produce a scalar
+
+424
+00:17:48,200 --> 00:17:52,600
+ by such a combination in which b was known to be a vector,
+
+425
+00:17:53,560 --> 00:17:55,720
+ then the three numbers a must be a vector,
+
+426
+00:17:57,000 --> 00:17:58,680
+ which is nice and natural.
+
+427
+00:17:58,680 --> 00:18:01,160
+ So let's suppose we've proved that some way.
+
+428
+00:18:01,160 --> 00:18:03,640
+ Then we conclude that these three numbers are a vector.
+
+429
+00:18:04,440 --> 00:18:06,760
+ Well, we need a notation for this glorious vector.
+
+430
+00:18:07,480 --> 00:18:10,600
+ And so I write down what the notation is that everyone has used.
+
+431
+00:18:11,400 --> 00:18:16,360
+ They make upside down triangle times t to represent that vector.
+
+432
+00:18:18,680 --> 00:18:23,640
+ This thing is called, sometimes this thing is called del,
+
+433
+00:18:23,640 --> 00:18:25,640
+ so sometimes you'd say it's del t,
+
+434
+00:18:25,640 --> 00:18:31,640
+ but people call this particular combination also grad t or gradient of t.
+
+435
+00:18:32,360 --> 00:18:37,240
+ It's a vector whose components are dt dx, dt dy, dt dz.
+
+436
+00:18:37,240 --> 00:18:39,080
+ So we have a general formula, for instance,
+
+437
+00:18:39,080 --> 00:18:41,800
+ that the difference of t of two infinitesimal points
+
+438
+00:18:42,520 --> 00:18:45,160
+ is equal to the component of gradient t,
+
+439
+00:18:45,160 --> 00:18:48,200
+ I mean at the gradient t dot the difference in distance.
+
+440
+00:18:49,000 --> 00:18:50,600
+ And that's a definition also.
+
+441
+00:18:50,600 --> 00:18:54,520
+ That's an invariant definition that shows that gradient t must be a vector.
+
+442
+00:18:57,800 --> 00:19:00,520
+ Now I'd like to go a little further in analyzing this vector
+
+443
+00:19:00,520 --> 00:19:01,800
+ because it's rather important.
+
+444
+00:19:01,800 --> 00:19:06,120
+ And so I give what I would like to call another proof.
+
+445
+00:19:06,120 --> 00:19:07,720
+ But if you look into it very carefully,
+
+446
+00:19:07,720 --> 00:19:10,280
+ you'll see it's exactly the same proof, but in another form.
+
+447
+00:19:13,160 --> 00:19:20,760
+ Suppose I consider, I would like to show that this gradient t thing that I've talked about
+
+448
+00:19:20,760 --> 00:19:23,080
+ is dt dx dt dy and dt dz.
+
+449
+00:19:23,080 --> 00:19:24,840
+ I'm going to show much more straightforwardly,
+
+450
+00:19:25,480 --> 00:19:32,760
+ that if I calculate dt dx prime, dt dy prime, and dt dz prime in another coordinate system,
+
+451
+00:19:33,480 --> 00:19:37,160
+ that they differ from these by a certain linear combination,
+
+452
+00:19:37,160 --> 00:19:39,480
+ which is the right linear combination for a vector.
+
+453
+00:19:40,360 --> 00:19:41,960
+ So that's what I want to do this time.
+
+454
+00:19:41,960 --> 00:19:45,800
+ So I have a coordinate system x and y, and I have another crazy one at an angle,
+
+455
+00:19:45,800 --> 00:19:48,760
+ x prime, y prime, and I'm not going to worry about z.
+
+456
+00:19:48,760 --> 00:19:51,880
+ You can go home and do the case with three dimensions,
+
+457
+00:19:51,880 --> 00:19:54,520
+ but the idea is clear once you see how it works in two.
+
+458
+00:19:55,640 --> 00:20:01,800
+ For instance, we may have the relationship that x prime equals x cosine theta plus y sine theta,
+
+459
+00:20:02,680 --> 00:20:11,080
+ and that y prime equals minus x sine theta, and y cosine theta.
+
+460
+00:20:11,640 --> 00:20:17,800
+ That incidentally implies that x is equal to x prime cosine theta minus y sine theta,
+
+461
+00:20:17,800 --> 00:20:26,760
+ and that y is equal to y prime, no, x prime sine theta plus y cosine theta.
+
+462
+00:20:29,080 --> 00:20:31,320
+ Prime, prime, prime. See, that's just the backwards of this.
+
+463
+00:20:32,600 --> 00:20:35,480
+ This is not very important what I'm doing. I'm just proving something.
+
+464
+00:20:37,640 --> 00:20:38,440
+ So now,
+
+465
+00:20:41,720 --> 00:20:44,040
+ at a given point here, which is x and y,
+
+466
+00:20:45,400 --> 00:20:48,280
+ I also have another pair of coordinates, x prime, y prime,
+
+467
+00:20:48,280 --> 00:20:50,600
+ which are related to x and y in one of these two manners.
+
+468
+00:20:52,600 --> 00:20:57,080
+ I will remind you, by the way, that a thing is or is not a vector, depending upon whether you can find
+
+469
+00:20:57,560 --> 00:21:07,080
+ a x, a x primes, or that a x, for example, is a x prime times cosine theta minus a y prime sine theta,
+
+470
+00:21:07,080 --> 00:21:13,080
+ and so on, analogous to these. If it's the same transformation, then these things transform the
+
+471
+00:21:13,080 --> 00:21:18,360
+ same as a line, and it can be represented by an arrow, and it's a vector. So why problem is to show
+
+472
+00:21:19,160 --> 00:21:29,320
+ that dt dx, when expressed in terms of dt dx prime and dt dy prime, obeys this combination. That's all, that's all.
+
+473
+00:21:30,360 --> 00:21:32,600
+ So, I have to figure it out. That's all.
+
+474
+00:21:35,560 --> 00:21:38,920
+ So, I see what happens when the guy tries to calculate dt dx.
+
+475
+00:21:41,000 --> 00:21:45,880
+ He takes a point here at x, and he takes another point here at x plus dx.
+
+476
+00:21:46,840 --> 00:21:51,240
+ And dt dx is the difference between the t at x, at this minus,
+
+477
+00:21:54,600 --> 00:21:57,320
+ that's what I mean by delta x times dt dx.
+
+478
+00:21:58,200 --> 00:22:00,280
+ But suppose it's calculated by the other man.
+
+479
+00:22:01,880 --> 00:22:06,680
+ The other man doesn't find that only x prime is changed, but that y prime is changed also.
+
+480
+00:22:07,240 --> 00:22:13,800
+ You see, the other man would calculate the following for this.
+
+481
+00:22:14,360 --> 00:22:18,600
+ He would calculate t at x prime and y prime. That's this point.
+
+482
+00:22:19,640 --> 00:22:23,080
+ But he'd have to take that away from the x prime that belongs to this.
+
+483
+00:22:24,040 --> 00:22:29,400
+ If I substitute in this equation for the x prime that belongs to x plus delta x and y,
+
+484
+00:22:30,520 --> 00:22:32,520
+ I would put x plus delta x in here.
+
+485
+00:22:33,160 --> 00:22:38,280
+ And you see, I get the old x prime just plus delta x times cosine theta.
+
+486
+00:22:39,880 --> 00:22:46,920
+ And the old y prime, I'm only changing the x, you see, minus delta x times sine theta.
+
+487
+00:22:50,520 --> 00:22:55,320
+ Now, we have the difference between the t at this point and the t at that point,
+
+488
+00:22:55,320 --> 00:23:02,440
+ which is by the theory of the partial differentiations over here, d dx, d dx prime,
+
+489
+00:23:02,440 --> 00:23:10,360
+ because that's the variable that goes in here, of t multiplied by delta x cosine theta
+
+490
+00:23:12,520 --> 00:23:19,640
+ and dt dy prime multiplied by minus delta x sine theta.
+
+491
+00:23:22,040 --> 00:23:27,960
+ So here's our equation. It says that the t dx is equal to the t dx prime cosine theta--
+
+492
+00:23:27,960 --> 00:23:32,680
+ I'm canceling delta x-- minus the t dy prime sine theta,
+
+493
+00:23:32,680 --> 00:23:36,600
+ which is just precisely the relationship that components of a vector have, all right?
+
+494
+00:23:36,600 --> 00:23:39,880
+ Anyway, it's a vector. That's all.
+
+495
+00:23:47,160 --> 00:23:57,800
+ And now, I'm going to do something that's extremely amusing, ingenious, and the characteristic that makes mathematics beautiful.
+
+496
+00:24:01,080 --> 00:24:05,800
+ The argument that this is a vector didn't depend upon what I was differentiating.
+
+497
+00:24:07,240 --> 00:24:17,160
+ What it told me is that no matter what I differentiate, if I write d dx equals d dx prime cosine theta minus sine theta d dy prime,
+
+498
+00:24:17,160 --> 00:24:22,760
+ and so on-- the other equations, I didn't do the other two, which is d dy and so on, but they come out right--
+
+499
+00:24:24,200 --> 00:24:27,400
+ that this set of equations will be true no matter what it differentiates.
+
+500
+00:24:28,280 --> 00:24:31,160
+ As long as that's true, we don't write down what it differentiates.
+
+501
+00:24:31,640 --> 00:24:37,240
+ We let these things be written in the way Gene says, hungry for something to differentiate,
+
+502
+00:24:37,240 --> 00:24:38,440
+ but remaining hungry.
+
+503
+00:24:39,240 --> 00:24:41,800
+ And we consider it as an operation or an operator,
+
+504
+00:24:42,920 --> 00:24:47,960
+ which one of the operators is d dx, another operator is d dy, another operator is d dz.
+
+505
+00:24:49,080 --> 00:24:57,000
+ So if we imagine the following operation-- operator, a new idea, a vector operator, or an operator with three components.
+
+506
+00:24:57,000 --> 00:25:01,160
+ An operator becomes three other operators when you-- when you turn the coordinate system.
+
+507
+00:25:02,440 --> 00:25:09,400
+ Three component operator-- the three components are the x component of this operator is d dx,
+
+508
+00:25:10,120 --> 00:25:13,800
+ the y component of the operator is d dy, and the z component is d dz.
+
+509
+00:25:14,280 --> 00:25:17,400
+ In any other coordinate system, they rotate like a vector.
+
+510
+00:25:17,400 --> 00:25:21,800
+ So I can represent it with an arrow on the top with the standard rules about arrows,
+
+511
+00:25:21,800 --> 00:25:27,160
+ that when you rotate the coordinate system, you rotate the components in precisely the same manner
+
+512
+00:25:27,160 --> 00:25:31,000
+ as if it was an ordinary vector instead of being an operator.
+
+513
+00:25:31,000 --> 00:25:33,400
+ So we abstract the gradient away from the t.
+
+514
+00:25:35,000 --> 00:25:36,760
+ That's the brilliant idea.
+
+515
+00:25:36,760 --> 00:25:40,680
+ And with this brilliant idea understood, that it's just abstracted away,
+
+516
+00:25:40,680 --> 00:25:44,360
+ an enormous amount of correct equations can be immediately written down.
+
+517
+00:25:45,160 --> 00:25:47,000
+ And I'll explain how that works.
+
+518
+00:25:49,320 --> 00:25:54,120
+ First of all, the thing-- this thing is an operator, and this is just as hungry as these.
+
+519
+00:25:54,760 --> 00:25:57,400
+ And so the thing all by itself doesn't mean anything.
+
+520
+00:25:57,400 --> 00:26:01,560
+ It's sometimes called del, and in general, it's written without the arrow,
+
+521
+00:26:02,360 --> 00:26:06,920
+ merely for technical reasons to save time, because there's no other meaning of the del.
+
+522
+00:26:06,920 --> 00:26:09,880
+ It's always a vector, and so you don't bother to remember that.
+
+523
+00:26:09,880 --> 00:26:13,880
+ But since this is your first time in, we'll always put the arrow on,
+
+524
+00:26:13,880 --> 00:26:16,680
+ just so you can keep track of what's going to be vectors and what's not.
+
+525
+00:26:17,800 --> 00:26:24,600
+ Now, it by itself doesn't mean anything, but if I multiply it by a scalar, say t is a scalar,
+
+526
+00:26:24,600 --> 00:26:28,360
+ you can always multiply a vector by a scalar, it still doesn't mean anything,
+
+527
+00:26:28,360 --> 00:26:31,720
+ because if I translate it, it would be tddx, which doesn't mean anything.
+
+528
+00:26:31,720 --> 00:26:33,080
+ It's still an operator or something.
+
+529
+00:26:33,880 --> 00:26:38,760
+ However, with the algebra of vectors, we could have a, a would be a vector, but we could also
+
+530
+00:26:38,760 --> 00:26:40,120
+ multiply on the other side.
+
+531
+00:26:41,400 --> 00:26:45,240
+ And so in ordinary algebra, this quantity and this quantity are equal, of course.
+
+532
+00:26:46,120 --> 00:26:50,200
+ But we have to remember one thing about this operator business that's just a little bit
+
+533
+00:26:50,200 --> 00:26:54,680
+ different than the ordinary rules with the vectors is that you want to get the order right,
+
+534
+00:26:54,680 --> 00:26:59,800
+ so that the thing makes sense. In other words, this doesn't make any sense, but this makes sense,
+
+535
+00:26:59,800 --> 00:27:04,920
+ and it's equal. If it were algebra, it would be equal, so this is what it is, what you'll want it to be.
+
+536
+00:27:05,480 --> 00:27:08,600
+ It's just a convention. We've got a confusion of two conventions.
+
+537
+00:27:09,160 --> 00:27:13,640
+ One is the convention that we, when we write a derivative, we always put what we differentiate to
+
+538
+00:27:13,640 --> 00:27:19,000
+ the right, and so we have a certain strain always to write the things in the correct order. But aside
+
+539
+00:27:19,000 --> 00:27:23,960
+ from that minor matter, there's no troubles. In fact, I find that that's such an annoyance that
+
+540
+00:27:23,960 --> 00:27:27,560
+ it's very convenient often to give an arrow to tell what it's supposed to differentiate.
+
+541
+00:27:28,120 --> 00:27:32,440
+ Of course, when you publish your paper, you rearrange the order so it does it right,
+
+542
+00:27:32,440 --> 00:27:34,840
+ and then just write the final equation style.
+
+543
+00:27:36,520 --> 00:27:41,640
+ But never mind this problem of order. We understand that if we multiply a vector by a scalar,
+
+544
+00:27:41,640 --> 00:27:46,840
+ we get a vector. And this is no longer a hungry operator, but a completely satisfied operator,
+
+545
+00:27:46,840 --> 00:27:52,840
+ and is a physical vector. And has a definite sense, because we've already discussed the sense of it.
+
+546
+00:27:52,840 --> 00:27:59,880
+ It represents the rate of change of t. It represents this, that if t is changing from point to point,
+
+547
+00:28:01,320 --> 00:28:05,640
+ the component of this in the x direction is how far t changes when you move in the x direction.
+
+548
+00:28:06,200 --> 00:28:14,200
+ And what is the direction of grad t, incidentally? In as much as the change in t in any direction--it's
+
+549
+00:28:14,200 --> 00:28:22,040
+ missing because it's erased--but the change in t in any direction is the component of the gradient in
+
+550
+00:28:22,040 --> 00:28:26,360
+ that direction. You remember, if we multiply by delta on a given direction, we got the change.
+
+551
+00:28:26,360 --> 00:28:32,600
+ Since the rate of change of t, if you move in any direction, is the component of grad t in that direction,
+
+552
+00:28:34,440 --> 00:28:41,240
+ of course, if we get exactly in the direction of grad t itself, we get the maximum component.
+
+553
+00:28:42,120 --> 00:28:45,960
+ So the direction of gradient t is the direction in which t changes fastest.
+
+554
+00:28:46,680 --> 00:28:51,640
+ In other words, if this is a point in space, and you look around yourself to the place where the--in a
+
+555
+00:28:51,640 --> 00:29:00,440
+ given circ--a given distance, where the t is the furthest away from this, the--higher--then this is the direction of the vector of grad t.
+
+556
+00:29:00,440 --> 00:29:04,520
+ And its components represent the three derivatives.
+
+557
+00:29:06,280 --> 00:29:09,960
+ That's all entertaining enough, but now let's see if this business of abstracting
+
+558
+00:29:10,680 --> 00:29:15,480
+ the operator away from the vector will automatically produce for us physical sense other things.
+
+559
+00:29:16,040 --> 00:29:19,160
+ For other things. I shouldn't have erased that. That's very important.
+
+560
+00:29:23,160 --> 00:29:25,800
+ Well, it's easy enough to combine it with a scalar.
+
+561
+00:29:26,680 --> 00:29:31,080
+ Let's try combining it with a vector. We discussed a particular vector, which is a flow vector.
+
+562
+00:29:31,080 --> 00:29:35,800
+ There's a thousand other vectors, the electric field in space, uh, the velocity of a rotating
+
+563
+00:29:35,800 --> 00:29:41,560
+ object, uh, in different places inside the object, uh, the speed of water flow inside of a tank that's
+
+564
+00:29:41,560 --> 00:29:45,480
+ slursing around, and so on and so on. Now, this is of any vector at all.
+
+565
+00:29:47,160 --> 00:29:56,600
+ Now, this is also our operation. How can we combine the two, so as to make things which are either vectors or scalars?
+
+566
+00:29:58,520 --> 00:30:04,840
+ In the same manner as we do in the algebra, we can combine two vectors to produce a scalar.
+
+567
+00:30:04,840 --> 00:30:09,080
+ So we can combine these two quantities to produce a scalar by putting a dot between.
+
+568
+00:30:09,800 --> 00:30:14,200
+ But again, one of them doesn't make sense. The other one does because it, of the convention
+
+569
+00:30:14,200 --> 00:30:18,040
+ that the differentiations must appear in front of the thing that it differentiates.
+
+570
+00:30:18,600 --> 00:30:25,400
+ And so consider, therefore, the following dot product, dot between two vectors. That must be a scalar.
+
+571
+00:30:26,600 --> 00:30:28,040
+ And what in the devil would it mean?
+
+572
+00:30:30,120 --> 00:30:34,920
+ Well, it means the following. If a dot b is a scalar, we know that in component form,
+
+573
+00:30:34,920 --> 00:30:40,920
+ it's the x component of a times the x component of h. You know, the x component of the grad times
+
+574
+00:30:40,920 --> 00:30:46,280
+ the x component of h plus the y component, and so on. But what is this x component of the gradient?
+
+575
+00:30:46,280 --> 00:30:55,000
+ It's the operation d dx. So this thing is dh x dx plus dh y dy plus dh z dz.
+
+576
+00:30:59,880 --> 00:31:06,200
+ And this combination of things is invariant under coordinate transformations. It's the same in every
+
+577
+00:31:06,200 --> 00:31:13,640
+ coordinate system. It doesn't look the same. dh x prime, dx prime, dhy prime, dy prime, and so on.
+
+578
+00:31:13,640 --> 00:31:17,080
+ It doesn't look like it's equal to that, but it is equal to that. How do I know?
+
+579
+00:31:18,360 --> 00:31:25,640
+ I just proved that these d dx's transform with the cosine, and you know that the h is transformed with the
+
+580
+00:31:25,640 --> 00:31:32,760
+ cosines. So if you multiply the two together, all the cosines and sines and so on will combine in the
+
+581
+00:31:32,760 --> 00:31:38,680
+ same way as they would algebraically and thus produce, as we proved in the algebraic case,
+
+582
+00:31:38,680 --> 00:31:45,480
+ a scalar because of something. And that is that the cosines which appear in front of the h's here
+
+583
+00:31:46,120 --> 00:31:51,960
+ and behind the d dx's can come out in front of the d dx's because they're constants. That's an important
+
+584
+00:31:51,960 --> 00:31:56,920
+ point. So therefore the algebra is exactly the same, and we've proved that this is a scalar.
+
+585
+00:31:58,280 --> 00:32:03,720
+ See, our problem is in the math and the physics. To find out when we want to differentiate things,
+
+586
+00:32:03,720 --> 00:32:10,120
+ we'll never find an equation that looks like this: d h dx with respect to y is equal to the heat is
+
+587
+00:32:10,120 --> 00:32:14,520
+ equal to q or some kind of a physical equation like this, because if someone else uses a different
+
+588
+00:32:14,520 --> 00:32:19,960
+ coordinate system, and if q is a scalar quantity that's the same in both, this thing won't mean anything.
+
+589
+00:32:19,960 --> 00:32:24,680
+ It'll be different in a different system. So our problem is really to find out what combination
+
+590
+00:32:24,680 --> 00:32:29,960
+ of derivatives has physically important sense, a geometrically important sense. And here's one.
+
+591
+00:32:30,520 --> 00:32:36,200
+ This combination is the same in every coordinate system. This particular combination, therefore,
+
+592
+00:32:36,200 --> 00:32:41,240
+ is an important one in physics, appears all the time, and is called the divergence. Well,
+
+593
+00:32:41,240 --> 00:32:46,920
+ it's unfortunate, or maybe it's not unfortunate. It's handy in a way. It's not necessary. One could call
+
+594
+00:32:46,920 --> 00:32:52,600
+ this del dot h, and many people do. It's also called the divergence. So if you don't mind,
+
+595
+00:32:52,600 --> 00:32:57,720
+ we have to learn a few words to go with the things, too. This kind of a thing is called the gradient.
+
+596
+00:32:58,280 --> 00:33:08,760
+ This is called the divergence of a vector A. Since it has the same in all coordinates, since this is the same in all
+
+597
+00:33:08,760 --> 00:33:15,880
+ coordinate systems, it must have some interesting physical definition that's independent of the coordinate
+
+598
+00:33:15,880 --> 00:33:22,680
+ system. Just like I defined the vector gradient without the coordinate system by saying it's the rate of change
+
+599
+00:33:22,680 --> 00:33:29,640
+ of t in the direction in which t changes fastest. That's an absolute definition without coordinates.
+
+600
+00:33:30,280 --> 00:33:36,280
+ And I will have to find for you later a definition, a physical definition of what this is. But in the
+
+601
+00:33:36,280 --> 00:33:42,680
+ meantime, we just look at it formally and continue with this amazing game of cooking things up by supposing
+
+602
+00:33:42,680 --> 00:33:48,040
+ that this is a vector and that this is 2. Well, the obvious other combination of these two things that
+
+603
+00:33:48,040 --> 00:33:57,640
+ we can form in order to combine two vectors is to combine two as the cross product. And this produces a vector.
+
+604
+00:33:58,760 --> 00:34:04,760
+ And sure enough, it's a vector, all right. But what does it mean in a sense? How do I define it?
+
+605
+00:34:05,320 --> 00:34:12,920
+ I can define it by telling you what the three components are. The curl of h, or this rather, this del cross h has
+
+606
+00:34:12,920 --> 00:34:25,400
+ components. The z component is equal to d dx of h sub y minus d dy of h sub x. Now, where does that come from?
+
+607
+00:34:26,840 --> 00:34:35,320
+ It comes from this. The z component of the cross product of any two vectors is a sub x b sub y minus a sub y b sub x.
+
+608
+00:34:35,320 --> 00:34:40,360
+ So the two stages in which I would obtain this would be, I'd say, all right, this is just a vector. Then it would
+
+609
+00:34:40,360 --> 00:34:50,440
+ says like the a over there. And it says a sub x times b, b is the h in this formula, b sub y minus a sub y b sub x.
+
+610
+00:34:52,200 --> 00:34:58,840
+ And now I just remember that this isn't really, honest to goodness, an algebraic vector, but it's a grand vector
+
+611
+00:34:58,840 --> 00:35:06,120
+ operator. That the x component of the gradient is d dx, that the y component is d dy, and that the z
+
+612
+00:35:06,120 --> 00:35:12,280
+ component is d dz. And so by following the algebraic rules, learning nothing new. In other words, I get the
+
+613
+00:35:12,280 --> 00:35:19,560
+ correct formula for this combination del cross h. This combination happens to be called the curl of a.
+
+614
+00:35:20,520 --> 00:35:27,080
+ The reason for the names and the physical meaning of the combination will be discussed later. Of course,
+
+615
+00:35:27,080 --> 00:35:36,360
+ in the same manner, we can find the y component. The y component of a cross b starts like this, yz. It
+
+616
+00:35:36,360 --> 00:35:49,480
+ says d dz component times hx minus hx component times hz, and therefore is d dz of hx minus d dx of hz. And this
+
+617
+00:35:49,480 --> 00:35:55,640
+ combination is a component, the y component of a vector, and will transform as a vector, and so on.
+
+618
+00:35:56,600 --> 00:36:04,520
+ So that's how it's done. You merely put the things together, and it works for the reason outlined.
+
+619
+00:36:07,240 --> 00:36:13,880
+ So we have these two combinations of first derivatives on a vector. On a scalar, the only thing we can make is
+
+620
+00:36:13,880 --> 00:36:19,320
+ the gradient. On a vector we have two things we can make. That's all there is to it.
+
+621
+00:36:21,480 --> 00:36:28,040
+ I have only to tell. I mean, that's when we can expect now, at this level, that the fundamental
+
+622
+00:36:28,040 --> 00:36:31,000
+ equations of physics, which when they're not referring to coordinate systems, will involve only
+
+623
+00:36:31,000 --> 00:36:39,720
+ combinations of divergences and curls and gradients. And I've written as an example the equations, just to
+
+624
+00:36:39,720 --> 00:36:46,040
+ show you what they look like, the Maxwell equations of Maxwell, which we're going to study all during
+
+625
+00:36:46,040 --> 00:36:51,880
+ this year. But you see that they are of the form advertised, that there's a divergence. There's a
+
+626
+00:36:51,880 --> 00:36:57,880
+ formula that tells you what the divergence of e is. It's equal to rho over epsilon zero. Rho is the charge
+
+627
+00:36:57,880 --> 00:37:03,320
+ per unit volume. In these equations, we've assumed not that the electrons are point charges,
+
+628
+00:37:03,960 --> 00:37:10,600
+ but that we're on such a large scale, that we can describe the average density of the charge. Or if
+
+629
+00:37:10,600 --> 00:37:15,960
+ you wish, if you want to describe electrons, we'll suppose electrons have a density over a very small
+
+630
+00:37:15,960 --> 00:37:20,760
+ sphere, and we take the limit of infinitesimal spheres, so that there really is a charge density.
+
+631
+00:37:21,640 --> 00:37:27,960
+ When the electrons move, there's a flow of electricity or a current, current flow. And then there's a
+
+632
+00:37:27,960 --> 00:37:33,400
+ formula for the divergence, for the curl and so on, of e and b, all interrelated. So you see the physics
+
+633
+00:37:33,400 --> 00:37:39,720
+ equation involved just these, this, this symbol. And you can translate all those equations into components
+
+634
+00:37:39,720 --> 00:37:43,400
+ if you wish to, to find out what they mean in components.
+
+635
+00:37:48,840 --> 00:37:53,800
+ Well, let me give another example of a law of physics written in vector notation.
+
+636
+00:37:54,920 --> 00:38:00,360
+ This law is not a precise one, but it is true, that for many metals or a lot of other substances
+
+637
+00:38:01,400 --> 00:38:07,800
+ that conduct heat, the following is so. That if you take a unit, that the material is uniform,
+
+638
+00:38:07,800 --> 00:38:13,560
+ and you take two surfaces, and you heat one to temperature T1, and the other to temperature T2,
+
+639
+00:38:13,560 --> 00:38:19,720
+ that's different. Let's say T2 is cooler than T1, then heat will flow through here.
+
+640
+00:38:19,720 --> 00:38:33,400
+ And the heat that flows is equal to, this year we have new chalk, is equal to the area, is proportional
+
+641
+00:38:33,400 --> 00:38:39,480
+ to the area. Of course, the bigger the area of the plates, the more the flows, the area times,
+
+642
+00:38:40,200 --> 00:38:46,040
+ the temperature difference. No, not quite, divided by the distance between the plates.
+
+643
+00:38:49,800 --> 00:38:54,440
+ If the plates are closer together, and you have five degrees across two plates that are this far apart,
+
+644
+00:38:54,440 --> 00:39:00,120
+ it flows easy. If it's this far apart, it more heat flows in proportion, inversely as the distance,
+
+645
+00:39:00,120 --> 00:39:04,840
+ more as the difference in temperature over the distance. So this is the law of the heat flow,
+
+646
+00:39:04,840 --> 00:39:10,200
+ or the heat that flows per unit area, is equal to this difference.
+
+647
+00:39:10,200 --> 00:39:17,880
+ Now what will happen in a more general circumstance, in which we have a block, a block which has temperature
+
+648
+00:39:17,880 --> 00:39:23,720
+ variations all over it. The temperature is varying all over, and the heat's flowing in all directions.
+
+649
+00:39:24,520 --> 00:39:30,760
+ If I take an infinitesimal area right across the heat flow here, and if this block is made of a
+
+650
+00:39:30,760 --> 00:39:36,840
+ substance, I'm sorry, there's a mistake. It's proportional to this. There's a constant of proportionality,
+
+651
+00:39:37,400 --> 00:39:43,720
+ which depends on the substance. So kappa is called the heat conductivity, and it's proportional to the
+
+652
+00:39:43,720 --> 00:39:51,320
+ substance. So in this circumstance, what happens? If we consider two tiny planes, infinitesimal and
+
+653
+00:39:51,320 --> 00:39:57,960
+ area, very close together, then we know in that little region, it looks just like this. And in that
+
+654
+00:39:57,960 --> 00:40:05,560
+ little region, this law is right. What is the heat flow per unit area? That's H. That's what I call the
+
+655
+00:40:05,560 --> 00:40:10,520
+ heat flow. And what is the difference in temperature divided by the distance between the plates?
+
+656
+00:40:11,560 --> 00:40:14,680
+ That's just the derivative of the temperature with respect to distance.
+
+657
+00:40:15,880 --> 00:40:21,960
+ And so we find that H is equal to a constant times the rate of change of the temperature.
+
+658
+00:40:22,600 --> 00:40:27,160
+ Now I've drawn the two plates in a direction of the maximum difference in temperature. That's the
+
+659
+00:40:27,160 --> 00:40:31,720
+ direction that the heat flows. And so the direction that the heat flows is in the direction of the
+
+660
+00:40:31,720 --> 00:40:38,920
+ maximum rate of change of temperature. So this law becomes this one with some error. It's a minus sign.
+
+661
+00:40:38,920 --> 00:40:45,000
+ After you think about a while, you'll see that if the temperature rises in this direction,
+
+662
+00:40:45,000 --> 00:40:49,800
+ if that's the direction which gradient, the derivative is positive, the heat flows the opposite way of
+
+663
+00:40:49,800 --> 00:41:00,840
+ course. So here is the law of heat conductivity, heat conduction in a material, in some materials,
+
+664
+00:41:00,840 --> 00:41:07,000
+ most materials. So there's another example. And you see, it's a perfectly satisfactory equation. T is a
+
+665
+00:41:07,000 --> 00:41:13,000
+ scalar. The operator turns it in, the gradient turns it into a vector. This is a constant, so it's still a vector.
+
+666
+00:41:13,000 --> 00:41:17,960
+ And on the other side, I have the heat flow, which is a vector. So it's a perfectly okay equation.
+
+667
+00:41:17,960 --> 00:41:20,520
+ And it's typical of all of the physics equations.
+
+668
+00:41:25,320 --> 00:41:29,720
+ Now, however, the next thing I'd like to talk about before I explain a physical meaning to the
+
+669
+00:41:29,720 --> 00:41:36,120
+ various terms in the divergence and the curl, or incidentally, you may amuse yourself now by showing,
+
+670
+00:41:36,680 --> 00:41:42,360
+ by calculating what the curl of h is, if h equals this, and if kappa is constant.
+
+671
+00:41:46,360 --> 00:41:48,280
+ Hint, the answer is zero. I'll try to see.
+
+672
+00:41:50,920 --> 00:41:55,080
+ Now, before I go into explaining this that much, I would like to,
+
+673
+00:41:56,120 --> 00:41:59,160
+ I'm always playing games with the blackboard. I'd like to, uh,
+
+674
+00:42:01,080 --> 00:42:06,360
+ go to the second derivative, just for the hell of it, you see, just to make fun. Suppose we go to
+
+675
+00:42:06,360 --> 00:42:12,680
+ another derivative of this. In fact, I'd given away what I was just about to do. Suppose first we take,
+
+676
+00:42:12,680 --> 00:42:16,680
+ we have a vector here, suppose that we ask for new things, like the curl
+
+677
+00:42:18,920 --> 00:42:24,120
+ of the gradient of t. That's, you go to the next derivative, and you can always make it hard for
+
+678
+00:42:24,120 --> 00:42:32,360
+ yourself. But look here, we have grad cross grad t. t is a scalar, and these are two vectors,
+
+679
+00:42:32,360 --> 00:42:36,520
+ and they're the same vector because they're the same operation. d dx, you know, and so on,
+
+680
+00:42:36,520 --> 00:42:42,040
+ it's the same operation. So if you look here, you know that a cross a, the parentheses has nothing to do
+
+681
+00:42:42,040 --> 00:42:48,680
+ with it. If you had vectors here, you'd write a cross a, a, where that's a scalar. And that's,
+
+682
+00:42:48,680 --> 00:42:56,440
+ of course, the same as a cross a times a scalar. And a cross a is zero, and therefore, this is zero.
+
+683
+00:42:57,160 --> 00:43:03,720
+ That's true. And if you substitute from all these definitions of the curl, let me do it once to show
+
+684
+00:43:03,720 --> 00:43:09,480
+ you. Let's take the z component of this thing, just to see if we understand it. If we take the z component,
+
+685
+00:43:09,480 --> 00:43:16,120
+ the z component is the rate of change, it says here, with respect to x of the y component
+
+686
+00:43:16,120 --> 00:43:25,560
+ of gradient t. Take away the y derivative of the x component of gradient t. Now, let's see. What was
+
+687
+00:43:25,560 --> 00:43:33,320
+ the y component of gradient t? Oh, yes. The gradient, the y component is just dt dy. And here we have dy
+
+688
+00:43:33,880 --> 00:43:38,920
+ times dt dx. And that's something else I hope that you would remember from partial derivatives,
+
+689
+00:43:38,920 --> 00:43:42,760
+ that it doesn't make any difference in which order you take the partial derivatives. And therefore,
+
+690
+00:43:42,760 --> 00:43:48,440
+ this and this are equal and cancel. So the curl is, in fact, zero, as you would guess by just saying,
+
+691
+00:43:49,240 --> 00:43:53,560
+ never mind anything. I'll just assume that this thing behaves like a vector.
+
+692
+00:43:56,840 --> 00:44:02,120
+ Now I take another one. Let's see if we can find another zero up there. Yeah, there's a nice one.
+
+693
+00:44:02,120 --> 00:44:07,960
+ A dot, you see the dot product between a cross product, which contains one of them. Anyway, it's zero.
+
+694
+00:44:07,960 --> 00:44:13,880
+ A dot a cross b because a cross b is perpendicular a. And then the component in the direction a is zero.
+
+695
+00:44:13,880 --> 00:44:21,640
+ So we can write that, that the divergence of the curl of h is equal to zero.
+
+696
+00:44:26,600 --> 00:44:32,920
+ That the cause of this equation a dot a cross b, which I use for a gradient and I use for b h.
+
+697
+00:44:34,120 --> 00:44:39,240
+ And I let you try to prove this by substitution. It's true. It always works. They all work.
+
+698
+00:44:39,960 --> 00:44:45,080
+ They have to work. Now I'm going to tell you something that I'm not proving at this point.
+
+699
+00:44:45,080 --> 00:44:50,280
+ And we'll leave either for the mathematics department to prove or maybe I can find a proof in time.
+
+700
+00:44:52,040 --> 00:44:56,280
+ At any rate, it's interesting and very useful for physicists to know the following.
+
+701
+00:44:56,280 --> 00:45:01,720
+ Since the curl of a gradient is zero, it's very often sometimes in a problem you find that the curl
+
+702
+00:45:01,720 --> 00:45:08,200
+ of some quantity say a is zero. Now you know that the curl of a gradient is zero. It's easy to remember
+
+703
+00:45:08,200 --> 00:45:11,800
+ from the way the vectors work. If you just know the vector algebra so you can remember this.
+
+704
+00:45:12,600 --> 00:45:16,680
+ So you might think one possibility is that a is the gradient of something because if a is the gradient
+
+705
+00:45:16,680 --> 00:45:22,120
+ of something, its curl will be zero. Well, the point is that you can prove that if the curl a is zero,
+
+706
+00:45:22,120 --> 00:45:29,960
+ then it is true that a is a gradient. That a is a gradient. That a is equal to a gradient of something.
+
+707
+00:45:29,960 --> 00:45:35,560
+ There exists a psi such that a equals grad psi. In other words, this kind of an equation has a
+
+708
+00:45:35,560 --> 00:45:42,520
+ solution. Just by this identity. These are identities. And in the same manner, if the divergence of a is zero,
+
+709
+00:45:43,320 --> 00:45:48,920
+ you know the divergence of the curl of something is always zero. And it turns out that if you find a
+
+710
+00:45:48,920 --> 00:45:54,840
+ vector whose divergence is zero, then you can conclude that the vector is, in fact, the curl of
+
+711
+00:45:54,840 --> 00:46:01,480
+ some vector c. It always can be written some curl of something. These I did not prove here, but I would
+
+712
+00:46:01,480 --> 00:46:08,440
+ only write them down to be remembered when you remember these. Well, those were two that were zero. And now I
+
+713
+00:46:08,440 --> 00:46:14,760
+ go out to find some that are not zero. The other thing that I can make with two things is to take the
+
+714
+00:46:14,760 --> 00:46:24,760
+ divergence of the gradient. That's not zero. But you see mathematically that that's the same as grad dot grad
+
+715
+00:46:26,120 --> 00:46:35,160
+ times t. And grad dot grad is an interesting combination because it's ddx times ddx plus ddy times ddy
+
+716
+00:46:35,160 --> 00:46:48,760
+ square. It's a square of the gradient, you see. And it's written several different ways, sometimes as the
+
+717
+00:46:48,760 --> 00:46:55,720
+ square of the gradient times t. And this particular combination, the square of the gradient also has a
+
+718
+00:46:55,720 --> 00:47:00,200
+ name. That's one of the troubles with this world. You have so many names to learn. It's called the
+
+719
+00:47:00,200 --> 00:47:09,320
+ Laplacian. But it's just the square of the gradient. But they don't get anywhere from that. I just told
+
+720
+00:47:09,320 --> 00:47:16,920
+ you what the divergence of the gradient is. Now we have one more possibility. If you figure out all
+
+721
+00:47:16,920 --> 00:47:23,960
+ the possibilities, there's only one more. And that's the curl of the curl. Now this curl of the curl can be
+
+722
+00:47:23,960 --> 00:47:32,520
+ reduced, or changed at least, by use of this formula here. Here's a curl, a cross product. If I write it
+
+723
+00:47:32,520 --> 00:47:40,360
+ this way. In order to use that formula, I write capital A is curl, is a gradient operation. B is another
+
+724
+00:47:40,360 --> 00:47:47,400
+ gradient operation. C equal H. So I translate. Here's the gradient. That's the B one. All right. And then
+
+725
+00:47:47,400 --> 00:47:56,680
+ comes the A one. And then comes the H. Now over here comes the C. Well, that's the H. And then comes
+
+726
+00:47:56,680 --> 00:48:05,240
+ the A and the B. Good. I got a wonderful law. New law. Well, does it make sense? Here's a curl. All right.
+
+727
+00:48:05,240 --> 00:48:12,600
+ I mean, it's a vector. All right. It's a vector vector. Yeah. But here is a scalar and the gradient
+
+728
+00:48:12,600 --> 00:48:18,600
+ of a scalar. That's a vector. That's all right. And here's a, well, this is a dopiness. Because here,
+
+729
+00:48:18,600 --> 00:48:26,040
+ these things don't differentiate anything. You have to work on something. But this del dot del is a
+
+730
+00:48:26,040 --> 00:48:31,240
+ scalar. And you can put it either behind or in front of the vector. You see, algebraically,
+
+731
+00:48:31,240 --> 00:48:37,720
+ this quantity here could just as well have been written as A dot B times C. In fact,
+
+732
+00:48:37,720 --> 00:48:43,000
+ it's more natural, usually, to put the scalar in front. It's just equivalent. So I could have written
+
+733
+00:48:43,000 --> 00:48:47,160
+ this the other way around. If you don't mind, I want to put it the other way around. There.
+
+734
+00:48:48,440 --> 00:48:55,320
+ And here we have again our Laplacian. You see, this is Laplacian H. Now, I've illustrated these points
+
+735
+00:48:55,320 --> 00:49:01,000
+ only for you to practice, I mean, to get used to the way of handling these different things. We're not
+
+736
+00:49:01,000 --> 00:49:08,040
+ going to use them for quite a while. But I just wanted to illustrate the power of the algebraic rules
+
+737
+00:49:09,000 --> 00:49:14,280
+ when applied to these things. That you can understand all these complicated things which I've written
+
+738
+00:49:14,280 --> 00:49:22,840
+ on the blackboard, with the exception of the meanings of the quantities, by just the formal rules that this
+
+739
+00:49:22,840 --> 00:49:34,120
+ operation is equivalent to differentiation. There are, however, two pitfalls which I would like to exhibit,
+
+740
+00:49:35,240 --> 00:49:43,000
+ neither of which will we get involved with in this course. But they're there. And the following is the
+
+741
+00:49:43,000 --> 00:49:55,000
+ one. Suppose that I were to take gradient psi cross gradient phi. Then you see, if I took phi and psi
+
+742
+00:49:55,000 --> 00:49:59,480
+ are two scalars, and I take gradient phi, that's a vector, gradient psi, that's a vector. Then you say,
+
+743
+00:49:59,480 --> 00:50:06,280
+ oh, look, gradient cross gradient is zero, because a cross a is zero, when a is the same vector as itself.
+
+744
+00:50:07,240 --> 00:50:09,960
+ Now, the point is, although the operators are the same,
+
+745
+00:50:11,000 --> 00:50:16,040
+ these two gradients are really different, because they do different things.
+
+746
+00:50:17,160 --> 00:50:23,160
+ This is a differentiator phi, and this thing is an operator which differentiates a psi. So if the
+
+747
+00:50:23,160 --> 00:50:29,000
+ things differentiate different things, of course, they're not identical anymore. And it's no longer
+
+748
+00:50:29,000 --> 00:50:34,040
+ true that this grad is exactly the same as that grad, and it's exactly the same as if you put a cross a
+
+749
+00:50:34,040 --> 00:50:40,120
+ somewhere. So that's one thing to worry about, but we won't have any particular examples where we'll
+
+750
+00:50:40,120 --> 00:50:44,840
+ worry about that. I found, I looked over all the things right, we're going to write down. We never get
+
+751
+00:50:44,840 --> 00:50:49,880
+ involved with that. But it is a problem that you have to worry, realize, that if the gradient happens
+
+752
+00:50:49,880 --> 00:50:54,680
+ not to operate on the same thing, then it's not identical. If, on the other hand, I write without
+
+753
+00:50:54,680 --> 00:51:01,160
+ the psi here, then ultimately, when the differentiations occur, this gradient will operate on the phi.
+
+754
+00:51:01,160 --> 00:51:07,320
+ So this gradient also operates on the phi, exactly the same. And then it is zero, because this is a cross a,
+
+755
+00:51:07,320 --> 00:51:13,560
+ exactly the same. That's one pitfall. Pitfall number two, which again we won't get into,
+
+756
+00:51:14,200 --> 00:51:22,440
+ and that's the following. The rules that I've outlined here are ideal and simple and nice in the case of
+
+757
+00:51:22,440 --> 00:51:32,040
+ rectangular coordinates. For example, it's true that if you have Laplacian h and ask for the x component of
+
+758
+00:51:32,040 --> 00:51:37,960
+ that, that the answer is the second derivative with respect to x of h sub x plus the second derivative
+
+759
+00:51:37,960 --> 00:51:44,040
+ with respect to y plus the second derivative with respect to z, all of h sub x, as you would expect,
+
+760
+00:51:45,240 --> 00:51:51,000
+ being that the x component of the scale at times h. However, it's not true if you ask for the radial
+
+761
+00:51:51,000 --> 00:51:57,320
+ component of h. If you try to take the Laplacian of the radial component, it isn't this combination on the radial
+
+762
+00:51:57,320 --> 00:52:04,760
+ component. And the reason is the following. When we're dealing with algebra of vectors,
+
+763
+00:52:04,760 --> 00:52:09,720
+ we have them all on the same point. But when we're dealing with derivatives of vectors, we have
+
+764
+00:52:09,720 --> 00:52:16,360
+ vectors at different places. Now, if you're an idiot enough to take a different coordinate system to
+
+765
+00:52:16,360 --> 00:52:20,440
+ represent the behavior of the vector at this point, then you take at this point,
+
+766
+00:52:21,800 --> 00:52:25,000
+ then you're going to get in a lot of trouble when you start to differentiate the components.
+
+767
+00:52:25,960 --> 00:52:28,680
+ You see, for instance, if we take what you call the radial component,
+
+768
+00:52:29,240 --> 00:52:33,640
+ then at this point, we're taking a component in this direction. And at this point, we're taking a
+
+769
+00:52:33,640 --> 00:52:38,840
+ component in that direction. So we're taking components in different directions. And as we
+
+770
+00:52:38,840 --> 00:52:44,120
+ differentiate, we're also rotating the coordinate system. And so all the formulas get much more
+
+771
+00:52:44,120 --> 00:52:50,680
+ complicated. And we won't discuss them at all. Because there's none necessary. And I have never
+
+772
+00:52:50,680 --> 00:52:56,280
+ in my life used the formulas for any of these things when they're in curved coordinate systems,
+
+773
+00:52:56,280 --> 00:53:02,920
+ with the following exception. That the formula for this thing can be written because it's a scalar.
+
+774
+00:53:02,920 --> 00:53:08,520
+ This operator can be written in any coordinate system you want. And this formula is still true,
+
+775
+00:53:08,520 --> 00:53:14,920
+ even if this is written in coordinates, provided that the component of which you differentiate is always
+
+776
+00:53:14,920 --> 00:53:19,960
+ x, y, or z, or rectangular. In other words, it has to do with this, that we would like to refer
+
+777
+00:53:19,960 --> 00:53:26,200
+ our vectors always to a coordinate system which is fixed and doesn't vary as you move around in space.
+
+778
+00:53:27,160 --> 00:53:30,280
+ The components of the vectors, then the formulas are all correct.
+
+779
+00:53:33,560 --> 00:53:38,280
+ And now I would like one more point to make. I would like to interpret. I haven't much time,
+
+780
+00:53:38,280 --> 00:53:42,840
+ but we'll do, we'll continue the subject next time. But I'd like to interpret at least one of these,
+
+781
+00:53:42,840 --> 00:53:47,400
+ and I'll interpret this one. What is the physical meaning of the divergence?
+
+782
+00:53:49,240 --> 00:53:54,120
+ And the answer is the, this, we look at it, we try to get an example to try to understand it. Well,
+
+783
+00:53:54,120 --> 00:53:59,720
+ I'll tell you the, it's probably faster than just tell you what the, what the interpretation is.
+
+784
+00:54:03,560 --> 00:54:10,840
+ Suppose for first that we only have a vector which has, which has a vector only with an x component,
+
+785
+00:54:10,840 --> 00:54:17,400
+ just for a moment. Then the divergence is the rate of change of the x component with respect to x.
+
+786
+00:54:17,400 --> 00:54:23,160
+ In other words, there's a flow here in the x direction that's stronger, say, than the flow back
+
+787
+00:54:23,160 --> 00:54:32,360
+ here, where this distance is delta x, then the difference of these two flows is a ratio is dhx dx.
+
+788
+00:54:33,320 --> 00:54:39,880
+ But hx is the flow through a surface. And so if I put the surface area here, this is the x-axis,
+
+789
+00:54:39,880 --> 00:54:46,840
+ and then this is a little plane in the yz with height delta y and depth delta z,
+
+790
+00:54:47,960 --> 00:54:57,560
+ then the flow through this surface here is h of x at x plus delta x, and y and z, more or less y and z,
+
+791
+00:54:57,560 --> 00:55:04,760
+ multiplied by delta y delta z. And the flow through the plane back here is different.
+
+792
+00:55:05,480 --> 00:55:09,400
+ What I'm going to calculate, I might as well give in and tell you what it is, I'm going to calculate the
+
+793
+00:55:09,400 --> 00:55:17,000
+ total flux of heat out of this volume, the cube, a very small cube. How much is the total flux of heat
+
+794
+00:55:17,000 --> 00:55:24,360
+ out of the cube? The flux out of this face here is the x component of h times delta y delta z. Of
+
+795
+00:55:24,360 --> 00:55:29,800
+ course calculated a little play different place than the flux out of the flux in on the other hand is
+
+796
+00:55:29,800 --> 00:55:38,040
+ minus x at x at y and z times delta y delta z. You see the difference in the flux, the net flux out,
+
+797
+00:55:38,040 --> 00:55:45,320
+ net flow out, in this example, would be the difference of these, which is the h sub x dx,
+
+798
+00:55:46,120 --> 00:55:50,680
+ because it only changes with delta x, times delta x delta y delta z. How cute,
+
+799
+00:55:52,680 --> 00:55:58,280
+ because this is the delta of the volume. So the net flow out of an infinitesimal volume in the one
+
+800
+00:55:58,280 --> 00:56:05,080
+ case here is the h sub x dx times the infinitesimal volume. What about the other two things? Well wait,
+
+801
+00:56:05,080 --> 00:56:10,040
+ h3 may have more components and you see that there's flows in the bottom and top surface
+
+802
+00:56:10,760 --> 00:56:15,240
+ and flows in the front and back surface that all have to be added together to get the total flow out
+
+803
+00:56:15,240 --> 00:56:21,640
+ of the volume. Well of course we leave to your imagination the demonstration that the flow from
+
+804
+00:56:21,640 --> 00:56:28,360
+ the y direction and that flow is the h sub y dy times the delta volume and that the z direction is the h sub z dz.
+
+805
+00:56:28,360 --> 00:56:35,720
+ And so the total the divergence of h is the flow of h out of a unit volume.
+
+806
+00:56:37,400 --> 00:56:44,760
+ Uh, we'll continue this next time. Thank you.
+
+807
+00:56:44,760 --> 00:56:54,760
+ Pretty heavy. I took a little bit heavy, but I think it's all right. I think a lot of the kids do this stuff.
+
+808
+00:56:54,760 --> 00:57:08,600
+ I have to just practice with this. I gave him some practice examples.
+
+809
+00:57:08,600 --> 00:57:21,560
+ That's interesting that you came to the conclusion that you should start from this aspect of the thing.
+
+810
+00:57:21,560 --> 00:57:26,680
+ Yeah, I did after I thought it over. Oh, did I not tell you? I went down and talked to you about this.
+
+811
+00:57:26,680 --> 00:57:31,560
+ Oh, you saw me come in. You were busy with somebody. I went out again. I didn't talk to you. I wanted to tell you I decided to do it.
+
+812
+00:57:31,560 --> 00:57:37,160
+ I think it's a perfectly good approach, but you won't find it.
+
+813
+00:57:37,160 --> 00:57:44,600
+ It doesn't make any difference, except if they're very old.
+
+814
+00:57:46,040 --> 00:57:52,760
+ 14th. Well, they're not very different in the last few editions. So 14th, yeah.
+
+815
+00:57:54,840 --> 00:58:00,520
+ 14th is what I own. They don't even mark them edition numbers anymore. They just keep revising it
+
+816
+00:58:00,520 --> 00:58:03,880
+ continuously. I used to sell them. I sold them last summer. What? What number?
+
+817
+00:58:03,880 --> 00:58:12,200
+ Uh, 62 now. What edition? 15th, 16th now. The 1962 encyclopedia, see?
+
+818
+00:58:12,200 --> 00:58:17,080
+ They don't give a new edition. They don't give it by edition numbers anymore, because they don't revamp
+
+819
+00:58:17,080 --> 00:58:22,120
+ the whole thing at once like they used to. They just keep modifying it each year. This article or that
+
+820
+00:58:22,120 --> 00:58:25,400
+ article. Right. So, I have four. Any edition is all right.
+
+821
+00:58:29,400 --> 00:58:33,560
+ Perhaps you're right. I don't think so. Hello. We're going to have lunch, all right?
+
+822
+00:58:33,560 --> 00:58:34,760
+ Oh, good. Yeah.
+
+823
+00:58:34,760 --> 00:58:35,960
+ Could you explain that again?
+
+824
+00:58:36,760 --> 00:58:37,720
+ Yeah, next time.
+
+825
+00:58:37,720 --> 00:58:38,200
+ Okay.
+
+826
+00:58:41,480 --> 00:58:43,080
+ I didn't give myself enough time.
+
+827
+00:58:43,080 --> 00:58:56,120
+ Wow. It's all in the summary. It's all in the summary.
+
+828
+00:58:56,120 --> 00:58:59,880
+ Yeah, I know. And it's also all in the summary, because I haven't cut back in the room yet.
+
+829
+00:58:59,880 --> 00:59:04,360
+ Oh, yeah. Well, this stuff up here, that should be well known.
+
+830
+00:59:04,360 --> 00:59:08,520
+ Got that memorized. I suppose everybody has that stuff memorized.
+
+831
+00:59:08,520 --> 00:59:10,440
+ At least at their fingertips.
+
+832
+00:59:10,440 --> 00:59:13,800
+ Yeah, that's right. Yeah. Well, then this has to become at the fingertips, and the rest of the stuff
+
+833
+00:59:13,800 --> 00:59:18,520
+ will be easy. It gets easier from here on. I made it this way. No, that the first few lectures
+
+834
+00:59:18,520 --> 00:59:22,600
+ will be the hardest when everybody's paying attention. And then it'll get easier.
+
+835
+00:59:28,840 --> 00:59:43,720
+ So you get all the machinery at the beginning, you'll see.
+

@@ -1,0 +1,1492 @@
+function handleRestore()
+{
+    var ref = document.referrer;
+    if (ref.indexOf("www.feynmanlectures.caltech.edu")<0) return;
+    
+    var refile = ref.slice(ref.lastIndexOf("/")+1);
+        
+    if (refile == "" || refile == "index.html")
+    {
+        var restoretarget;
+        try { restoretarget = localStorage["FLP-last-viewed"] } catch(e) { return }
+        if (restoretarget==undefined) return;
+        
+        var href = window.location.href;
+        if (restoretarget != href.slice(href.lastIndexOf("/")+1)) return;
+        
+        //file was restored
+        
+        $(document).ready(function()
+        {
+            _sendGAevent('Restore',
+            window.location.hash.substr(1),
+            window.location.pathname.slice(window.location.pathname.lastIndexOf("/")+1),
+            '0');
+        });
+    }
+    
+    if (typeof MathJax == 'undefined' || !flpPlaylistPlayer) return;
+    
+    var playrestoretarget;
+    var targetrectime;
+    var rec;
+    
+    if (refile != "flptapes.html")
+    {
+        try { playrestoretarget = localStorage["FLP-last-viewed-played"] } catch(e) { return }
+        if (playrestoretarget==undefined) return;
+
+        targetrectime = JSON.parse(playrestoretarget);
+        
+        if (targetrectime.target != restoretarget) return;
+        rec = targetrectime.rec;
+    }
+    else
+    {
+        try { playrestoretarget = localStorage["FLP-last-played"] } catch(e) { return }
+        if (playrestoretarget==undefined) return;
+
+        targetrectime = JSON.parse(playrestoretarget);
+
+        if (targetrectime.chaprec == undefined) return;
+        rec = targetrectime.chaprec;
+    }
+    flpPlaylistPlayer.playlist[rec].currentTime = targetrectime.time;
+    flpPlaylistPlayer.select(rec);
+ }
+ 
+//save URL of topmost item in view, and save audio selection and playpoint (if any)
+function saveRestoreState()
+{
+    var filepath = window.location.pathname;
+    var target = filepath.slice(filepath.lastIndexOf("/")+1);
+    
+    var topid = $('div.para:in-viewport:first, div.table:in-viewport:first, div.figure:in-viewport:first, div.summary:in-viewport:first, li.footnote a[id]:in-viewport:first').attr('id');
+    
+    if (topid != undefined) target = target + "#" + topid;
+    
+    try { localStorage["FLP-last-viewed"] = target } catch(e) { return }
+    
+    if (typeof flpPlaylistPlayer == 'undefined') return;
+    
+    var rec = flpPlaylistPlayer.current;
+    var time = flpPlaylistPlayer.playlist[rec].currentTime||0;
+    var targetrectime = {"target":target,"rec":rec,"time":time};
+    
+    try { localStorage["FLP-last-viewed-played"] = JSON.stringify(targetrectime) } catch(e) {}
+}
+
+$(document).ready(function()
+{
+    if (typeof lifecycle == 'undefined') /* lifecycle does not work in some older Android Chrome browsers */
+        $(window).on('beforeunload',saveRestoreState);
+    else
+        lifecycle.addEventListener('statechange', function(event)
+        {
+            if ((event.oldState == 'passive') && (event.newState == 'hidden'))
+                saveRestoreState();
+        },true);
+});
+//folding equations
+var detachedeqs;
+var narroweqs;
+var wideeqs;
+
+var dontFold = true; //don't fold while MathJax is running
+$(document).ready(function()
+{
+    if (typeof MathJax != 'undefined')
+        MathJax.Hub.Register.StartupHook("End",function ()
+        {
+            MathJax.Hub.Queue(function () {
+                dontFold = false;
+                foldEqs();
+
+                initAudio();     //defer loading audio until after MathJax is completely done
+                handleRestore(); //can't do this before audio is initialized
+            });
+        });
+});
+
+var firstFold = true;
+function foldEqs()
+{
+    if (dontFold) return;
+
+    var attachedeqs=false;
+    var docwidth = $('div.document').width()/parseFloat($("div.para").css('font-size'));
+    
+    if (docwidth > 37 && detachedeqs===wideeqs)
+        attachedeqs = narroweqs;
+    else if (docwidth <= 37 && detachedeqs===narroweqs)
+        attachedeqs = wideeqs;
+  
+    if (!attachedeqs) return;
+    
+    TheRefPopEquation.foldEqs(attachedeqs);
+    
+    attachedeqs.each(function(index) {
+        $(this).after(detachedeqs[index]);
+    });
+    detachedeqs = attachedeqs.detach();
+    
+    if (!firstFold) return;
+    firstFold = false;
+    
+    var enp = EqnumPrefix();
+    var detachedpopups = $('div.concealed,div.revealed').detach();
+    
+    MathJax.Hub.Queue(
+        ["resetEquationNumbers",MathJax.InputJax.TeX,100], //reset to 100 so eqnum won't crowd eq
+        ["Typeset",MathJax.Hub], function () {
+            $("span.eq-narrow,span.eq-wide").find("span.mtd[ID^='mjx-eqn-Eq']").each(function()
+            {
+                var eqnum = enp + $(this).attr('id').match(/\d+[a-z]?/)[0].slice(enp.length-1);
+                var eqlabel = $(this).find("> span.mrow > span.mtext");
+                eqlabel.text('(' + eqnum + ')');
+            });
+            detachedpopups.insertAfter('div.main');
+        }
+    )
+    AnimateMathjaxMessage();
+}
+
+function initFoldingEqs()
+{
+    narroweqs = $(".eq-narrow");
+    wideeqs = $(".eq-wide");
+    
+    if  ($('div.document').width()/parseFloat($("div.para").css('font-size')) > 37)
+        detachedeqs = narroweqs.detach();
+    else
+        detachedeqs = wideeqs.detach();
+}
+
+$(document).ready(function()
+{
+    // Swap in PNGs for SVGs in IE for Windows XP.
+    if (!window.SVGSVGElement) {
+         var main = $('div.main');
+         main.html(main.html().replace(/_big/g, '').replace(/\.svgz/g, '.png'));
+    }
+     
+    initFoldingEqs();
+        
+    //open other chapters in a new window
+    $("a[href^='I']").each(function()
+    {
+        var patt = /^I+_\d\d\.html/;
+        var href = $(this).attr("href");
+        
+        if(patt.test(href))
+            $(this).attr("target",href.match(patt)[0]).addClass('otherchapter');
+    });
+     
+    if (typeof MathJax != 'undefined')
+          MathJax.Hub.Queue(function () { initBraces(); });
+    else
+        initBraces();
+ });
+
+var flpPlaylistPlayer;
+function initAudio()
+{
+    if (typeof flpPlaylist !== 'undefined')
+    {
+        flpPlaylistPlayer = new jPlayerPlaylist({
+            jPlayer: "#jquery_jplayer_1",
+            cssSelectorAncestor: "#jp_container_1"
+        }, flpPlaylist,
+            {
+                swfPath: "./",
+                supplied: "m4a,oga",
+                wmode: "window",
+                useStateClassSkin: true,
+                autoBlur: false,
+                smoothPlayBar: false,
+                keyEnabled: true,
+                toggleDuration: true
+            });
+    }
+    else
+    {
+        $("#norecording").removeClass("nodisplay");
+        $(".jp-type-playlist").addClass("nodisplay");
+    }
+}
+//all top-level popup objects must go into this array
+var registeredPopups = new Array(); //keep track of popups
+
+/************ POPUP BASE CLASS ************/
+
+// Popup constructor
+var Popup = function(refpatt,id,isTouchy)
+{
+    this.refpatt = refpatt; //pattern to select references
+    this.id = id;           //id of popup div
+    this.isTouchy = isTouchy==undefined ? isTouchDevice : isTouchy;
+
+    this.ref = null;    //reference element
+    this.href = null;   //id of target element
+    this.tgt = null;    //target element
+
+    this.pudiv = null;  //popup div
+    
+    this.isrendered = false;
+    
+    this.timeout = false;
+    this.delay = false;
+    
+    this.registerSafe();
+}
+
+// concealRenderedPopups (class) helper function
+Popup.concealRenderedPopups  = function()
+{
+    $.each(registeredPopups, function(index, thepopup) {
+        if (thepopup.isrendered)
+        {
+            thepopup.concealImmediate();
+            return;
+        }
+    });
+}
+
+// reregisterPopups (class) helper function
+Popup.reregisterPopups = function()
+{
+    $.each(registeredPopups, function(index, thepopup) {
+        thepopup.register();
+    });
+}
+
+//reference UI event handlers
+Popup.prototype.refevent = function(ref)
+{
+    this.ref = $(ref);
+    this.href = this.ref.attr('href');
+    this.tgt = this.target(this.href);
+    return this;
+}
+Popup.prototype.refclick = function(e)      {e.data.thispopup.refevent(e.currentTarget).reveal();}
+Popup.prototype.refmouseenter = function(e) {e.data.thispopup.refevent(e.currentTarget).reveal();}
+Popup.prototype.refmouseleave = function(e) {e.data.thispopup.conceal();}
+
+//popup UI event handlers
+Popup.prototype.puclick = function(e)      {e.data.thispopup.conceal();}
+Popup.prototype.pumouseenter = function(e) {e.data.thispopup.keepvisible();}
+Popup.prototype.pumouseleave = function(e) {e.data.thispopup.conceal();}
+
+Popup.prototype.register = function()
+{
+    clearTimeout(this.timeout);
+    clearTimeout(this.delay);
+    if (this.isrendered)
+        this.concealImmediate();
+}
+
+Popup.prototype.registerHandlers = function()
+{
+    var refs = $(this.refpatt);
+    refs.off();
+    this.pudiv.off();
+    
+    if(this.isTouchy)
+    {
+        refs.on('click', {thispopup:this}, this.refclick);
+        this.pudiv.on('click', {thispopup:this}, this.puclick);
+    }
+    else
+    {
+        refs.on('mouseenter', {thispopup:this}, this.refmouseenter);
+        refs.on('mouseleave',  {thispopup:this}, this.refmouseleave);
+
+        this.pudiv.on('mouseenter', {thispopup:this}, this.pumouseenter);
+        this.pudiv.on('mouseleave', {thispopup:this}, this.pumouseleave);
+    }
+    refs.removeClass('disabled');
+}
+
+Popup.prototype.getpopupdiv = function()
+{
+    var pudiv = $(this.id);
+
+    if (pudiv.length == 0)
+    {
+        this.pudiv = $(document.createElement('div')).attr('id',this.id.substr(1));
+        $(document.body).append(this.pudiv);
+    }
+    else
+        this.pudiv = pudiv;
+
+    this.pudiv.addClass('popup');
+    this.hide();
+}
+
+Popup.prototype.registerSafe = function(dontneedMathJax)
+{
+    var thispopup = this;
+    $(document).ready( function()
+    {
+        var tgts = $(thispopup.refpatt);
+        if (!tgts.length)
+        {
+            registeredPopups = registeredPopups.filter(function(currentValue){
+                return currentValue != thispopup;
+            });
+            delete thispopup;
+            return;
+        }
+    
+        $(thispopup.refpatt).addClass('disabled');
+        
+        thispopup.getpopupdiv();
+      
+        if (dontneedMathJax || typeof MathJax == 'undefined')
+        {
+             thispopup.register();
+             thispopup.registerHandlers();
+        }
+        else
+            MathJax.Hub.Queue(function () {
+                thispopup.register();
+                thispopup.registerHandlers();
+            });
+    });
+}
+
+Popup.prototype.target = function(href)
+{
+    return  $(href); //this usually works, but needs to be over-ridden in several cases
+}
+
+Popup.prototype.render = function()
+{
+    var tgtclass = this.tgt.attr('class');
+    this.pudiv.addClass(tgtclass);
+    return true; //NOTE: render method must return true or there will be no popup
+}
+
+//Popup.prototype.position = function() { /* virtual */ }
+
+Popup.prototype.revealImmediate = function()
+{
+    clearTimeout(this.timeout);
+    this.pudiv.stop(true);
+
+    this.isrendered = this.render();
+
+    if (this.isrendered) //NOTE: render method must return true or there will be no popup
+    {
+        this.position();
+        this.show();
+    }
+}
+
+Popup.prototype.reveal = function()
+{
+    if(this.isTouchy)
+    {
+        this.pudiv.stop(true);
+        
+        if (this.isrendered)
+        {
+            if (this.href == this.pudiv.attr('href'))
+            {
+                this.conceal();
+                return;
+            }
+        }
+        else
+            Popup.concealRenderedPopups();
+
+        this.revealImmediate();
+    }
+    else
+        this.delay =
+            setTimeout(function(thispopup)
+            {
+                Popup.concealRenderedPopups();
+                thispopup.revealImmediate();
+            },
+            175,this);
+}
+
+Popup.prototype.concealImmediate = function()
+{
+    this.hide();
+    this.isrendered = false;
+}
+
+Popup.prototype.conceal = function()
+{
+    clearTimeout(this.delay);
+    this.pudiv.stop(true);
+
+    if (!this.isrendered)
+        this.concealImmediate();
+    else
+        this.timeout = setTimeout(
+            function(thispopup) {
+                thispopup.pudiv.animate(
+                    { opacity: 0 },
+                    {
+                        duration: 250,
+                        complete: function() { thispopup.concealImmediate() },
+                        fail:     function() { thispopup.pudiv.css('opacity','') }
+                    }
+                );
+            },
+            100,this
+        );
+}
+
+Popup.prototype.keepvisible = function()
+{
+    clearTimeout(this.timeout);
+    this.pudiv.stop(true)
+    this.show();
+}
+
+Popup.prototype.hide = function()
+{
+    this.pudiv.addClass('concealed').removeClass('revealed').stop(true).removeAttr('style');
+}
+
+Popup.prototype.show = function()
+{
+     this.pudiv.removeClass('concealed').addClass('revealed');
+}
+
+Popup.prototype.scrollto = function()
+{
+    if (this.isrendered)
+        this.pudiv.css('pointer-events','none');
+
+    this.sendGAevent("Scroll",this.href,1);
+}
+
+function functionName(fun) {
+  var ret = fun.toString();
+  ret = ret.substr('function '.length);
+  ret = ret.substr(0, ret.indexOf('('));
+  return ret;
+}
+Popup.prototype.sendGAevent = function(action,href,value)
+{
+    var filepath = window.location.pathname;
+    var filename = filepath.slice(filepath.lastIndexOf("/")+1);
+    var filename = filename.slice(0,filename.indexOf("."));
+    
+    var shref = href.replace(/(Ch\d+\-|mjx\-eqn\-|I+)/g,"").replace("#",":");
+    
+    if (shref.indexOf('Eq')>-1)
+    {
+        var filenum = filename.replace(/I+_0*/,"");
+        shref = shref.replace(filenum,"");
+    }
+    
+    var constructorname = typeof this.constructor.name !== 'undefined' ? this.constructor.name : functionName(this.constructor);
+    
+    _sendGAevent(
+        constructorname.replace(/(Highpop|Refpop)/,""),
+        action,
+        filename + shref,
+        value.toFixed(0)
+    );
+}
+
+/************ POPUP MENUPOP SUBCLASS ************/
+
+// Menupop constructor
+function Menupop(refpatt,id)
+{
+    Popup.call(this,refpatt,id,true); // Call  parent constructor
+}
+
+//make Menupop prototype that inherits from Popup prototype
+Menupop.prototype = Object.create(Popup.prototype);
+
+// Set the "constructor" property to refer to Menupop
+Menupop.prototype.constructor = Menupop;
+
+// concealMenuPopups (class) helper function
+Menupop.concealMenuPopups  = function()
+{
+    $.each(registeredPopups, function(index, thepopup) {
+        if (thepopup.isrendered && thepopup.pudiv.hasClass('menupop'))
+        {
+            thepopup.conceal();
+            return;
+        }
+    });
+}
+
+//override the refclick event handler
+Menupop.prototype.refclick = function(e)
+{
+    e.preventDefault();
+
+    var thispopup = e.data.thispopup;
+    
+    thispopup.refevent(e.currentTarget);
+    
+    if (thispopup.pudiv.hasClass('concealed'))
+    {
+        e.stopImmediatePropagation();
+        thispopup.reveal();
+    }
+    else
+        thispopup.conceal();
+}
+
+//override the "getpopupdiv" method to add menupop classs
+Menupop.prototype.getpopupdiv = function()
+{
+    Popup.prototype.getpopupdiv.call(this);
+    this.pudiv.addClass('menupop');
+}
+
+Menupop.prototype.position = function()
+{
+    this.pudiv.css($('div.floating-menu').offset().left ? 'right':'left',0);
+    
+    var winwidth = $(window).width();
+    if (this.pudiv.width() > winwidth)
+    {
+        this.pudiv.outerWidth(winwidth);
+        this.pudiv.css('white-space','normal');
+    }
+    
+    var reftop    = this.ref.offset().top - $(window).scrollTop();
+    var refbottom = reftop + this.ref.outerHeight();
+    var puheight = this.pudiv.outerHeight();
+    var bottomroom = $(window).outerHeight() - refbottom;
+    
+    var putop;
+    if (bottomroom >= puheight)
+        putop = refbottom;
+    else if (reftop >= puheight)
+        putop = reftop - puheight;
+    else
+    {   //popup has to scroll vertically
+        if (bottomroom > reftop)
+        {
+            putop = refbottom;
+            this.pudiv.css('max-height',bottomroom);
+        }
+        else
+        {
+            putop = reftop - puheight; //will be < 0
+            this.pudiv.css('max-height',putop + this.pudiv.innerHeight());
+            putop = 0;
+        }
+        this.pudiv.css('min-width',this.pudiv.width()+this.pudiv[0].scrollWidth-this.pudiv[0].clientWidth); //for vertical scrollbar
+    }
+    this.pudiv.css('top',putop);
+}
+
+Menupop.prototype.render = function()
+{
+    this.pudiv.css('font-size',$('div.document').css('font-size'));
+    return true;
+}
+
+//add Analytics to popup reveal
+Menupop.prototype.revealImmediate = function()
+{
+    this.sendGAevent("Popup",this.href,1);
+    Popup.prototype.revealImmediate.call(this); //call parent method
+}
+
+
+/************ POPUP HIGHPOP SUBCLASS ************/
+
+// Highpop constructor
+function Highpop(refpatt,id,isTouchy)
+{
+    Popup.call(this,refpatt,id,isTouchy); // Call  parent constructor
+
+    this.revealTime = false;
+}
+
+//make Highpop prototype that inherits from Popup prototype
+Highpop.prototype = Object.create(Popup.prototype);
+
+// Set the "constructor" property to refer to Highpop
+Highpop.prototype.constructor = Highpop;
+
+// override the "register" method
+Highpop.prototype.register = function()
+{
+    Popup.prototype.register.call(this); //call parent method
+}
+
+Highpop.prototype.registerHandlers = function()
+{
+    Popup.prototype.registerHandlers.call(this); //call parent method
+
+    var thispopup = this;
+    $(this.refpatt).each(function()
+    {
+        var href = $(this).attr('href');
+        var tgt = thispopup.target(href);
+        
+        if(tgt.offset()!=undefined)
+        {
+            if (this.isTouchy)
+                $(this).off('taphold').on('taphold', {thispopup:thispopup}, thispopup.reftaphold);
+            else
+                $(this).off('click').on('click', {thispopup:thispopup}, thispopup.refclick);
+        }
+        else
+             $(this).off('mouseenter').off('mouseleave').off('click').off('taphold').addClass('badlink'); //make bad links red
+    });
+
+    if (this.isTouchy)
+        this.pudiv.on('taphold', {thispopup:this}, this.putaphold);
+    else
+        this.pudiv.on('click', {thispopup:this}, this.puclick);
+}
+
+Highpop.prototype.completelyVisible = function()
+{
+    return (this.tgt.offset().top + parseFloat(this.tgt.css('border-top-width')) >= $(window).scrollTop()) &&
+         ($(window).scrollTop()+$(window).height() > this.tgt.offset().top + this.tgt.height());
+}
+
+// override the "render" method
+Highpop.prototype.render = function()
+{
+    if (!this.completelyVisible())
+    {
+        Popup.prototype.render.call(this); //call parent method
+
+        if (this.href != this.pudiv.attr('href'))
+            this.pudiv.html(this.tgt.html()).attr('href',this.href).find("*[id]").removeAttr("id");
+        this.pudiv.css('font-size',parseFloat(this.tgt.css('font-size')));
+        return true;
+    }
+    else
+    {
+        this.tgt.css({
+            'transition':'',
+            'background': this.pudiv.css('background-color')
+        });
+        return false;
+    }
+}
+
+//override the "conceal" method
+Highpop.prototype.conceal = function()
+{
+    Popup.prototype.conceal.call(this); //call parent method
+
+    if( !this.isrendered )
+    {
+        this.tgt.stop(true,true).css({
+            'transition':'background .3s linear 0s',
+            'background': ''
+        });
+    }
+}
+
+Highpop.prototype.revealEvent = function()
+{
+    if (this.revealTime != false)
+    {
+        this.sendGAevent(
+            this.isrendered?"Popup":"Hilite",
+            this.href,
+            ((new Date).getTime() - (this.revealTime).getTime())/10
+        );
+        this.revealTime = false;
+    }
+}
+
+Highpop.prototype.concealImmediate = function()
+{
+    this.revealEvent();
+    
+    if (this.isrendered)
+    {
+        Popup.prototype.concealImmediate.call(this); //call parent method
+        
+        //restore click method after (possibly) preventing bouncing in puclick method
+        this.pudiv.off('click', {thispopup:this}, this.puclick); //in case not
+        this.pudiv.on('click', {thispopup:this}, this.puclick);
+    }
+}
+
+Highpop.prototype.revealImmediate = function()
+{
+    this.revealEvent();
+    this.revealTime = new Date;
+    
+    Popup.prototype.revealImmediate.call(this); //call parent method
+}
+
+// override the ".scrollto" method
+Highpop.prototype.scrollto = function()
+{
+    Popup.prototype.scrollto.call(this);
+    this.revealEvent();
+}
+
+//override the puclick event handler
+Highpop.prototype.puclick = function(e) {
+
+    e.stopImmediatePropagation();
+    
+    var thispopup = e.data.thispopup;
+ 
+    thispopup.conceal();
+
+    if (e.target.localName == "a") return; //let links go where they may
+ 
+    if (!thispopup.isTouchy)
+    {
+        // prevent bouncing from extra clicks!
+        $(this).off('click', thispopup.puclick);
+
+        try { history.pushState(null,'',thispopup.href); } catch(e) {}
+        thispopup.scrollto();
+        return false; //prevent browser default action
+    }
+ }
+
+//override the refclick event handler
+Highpop.prototype.refclick = function(e)
+{
+    e.preventDefault();
+    
+    var thispopup = e.data.thispopup;
+    
+    thispopup.refevent(e.currentTarget);
+    
+    if (thispopup.completelyVisible())
+    {
+        Popup.concealRenderedPopups();
+
+        var pubgcolor = thispopup.pudiv.css('background-color');
+        
+        thispopup.tgt.css({
+            'transition':'',
+            'background':pubgcolor
+        });
+        
+        thispopup.tgt.animate({
+            backgroundColor: thispopup.isTouchy ? pubgcolor : '#808080',
+            color: thispopup.isTouchy ? '' : $('body').css('background-color')
+        }, 250, 'linear', function() {
+            thispopup.tgt.css({
+                'transition': 'background .25s linear 0s, color .25s linear 0s',
+                'background': thispopup.isTouchy ? '' : pubgcolor,
+                'color': ''
+            });
+        });
+        
+        thispopup.sendGAevent("Wink",thispopup.href,1);
+    }
+    else
+    {
+        thispopup.reveal();
+        
+        if(!thispopup.isTouchy)
+        {
+            try { history.pushState(null,'',thispopup.href); } catch(e) {}
+            thispopup.scrollto();
+            thispopup.conceal();
+        }
+    }
+}
+
+Highpop.prototype.putaphold = function(e)
+{
+    var thispopup = e.data.thispopup;
+    
+    if (e.target.localName != "a") //let links go where they may
+    {
+        try { history.pushState(null,'',thispopup.href); } catch(e) {}
+        thispopup.scrollto();
+    }
+    thispopup.conceal();
+    return false; //prevent browser default action
+ }
+
+Highpop.prototype.reftaphold = function(e)
+{
+    var thispopup = e.data.thispopup;
+
+    thispopup.refevent(e.currentTarget);
+
+    if (!thispopup.completelyVisible())
+    {
+        if (!thispopup.isrendered)
+        {
+            Popup.concealRenderedPopups();
+            thispopup.revealImmediate();
+        }
+
+        try { history.pushState(null,'',thispopup.href); } catch(e) {}
+        thispopup.scrollto();
+        
+        if (thispopup.isrendered)
+            thispopup.conceal();
+    }
+    return false; //prevent browser default action
+}
+
+/************ HIGHPOP HIPOPFOOTNOTE SUBCLASS ************/
+
+//HighpopFootnote constructor
+function HighpopFootnote()
+{
+    Highpop.call(this, "a[id^='footnote_source']","#footnotediv"); // Call  parent constructor
+}
+
+//make HighpopFootnote prototype that inherits from Highpop prototype
+HighpopFootnote.prototype = Object.create(Highpop.prototype);
+
+// Set the "constructor" property to refer to HighpopFootnote
+HighpopFootnote.prototype.constructor = HighpopFootnote;
+
+// override the "target" method
+HighpopFootnote.prototype.target = function(href)
+{
+    var id = href.substr(1);
+    return $('a[id=' + id + ']').parent();
+}
+
+HighpopFootnote.prototype.position = function()
+{
+    var refoffset = this.ref.offset();
+    var puwidth = this.pudiv.outerWidth();
+
+    var doc = $("div.document");
+    var docleft = doc.offset().left + parseFloat(doc.css('padding-left'));
+    var docright = docleft + doc.width();
+    var maxleft = docright - puwidth;
+
+    var left = refoffset.left + 10;
+    if(left > maxleft) left = Math.max(maxleft,docleft);
+
+    this.pudiv.css({
+        'left':left,
+        'max-width': docright - left - (puwidth - this.pudiv.innerWidth()),
+        'height':''
+    });
+
+    var puheight = this.pudiv.outerHeight();
+    
+    var winheight = $(window).height();
+    var winscrolltop = $(window).scrollTop();
+
+    var hightop = refoffset.top - puheight - 10;
+    var lowtop = refoffset.top + this.ref.outerHeight()+10;
+    var top;
+
+    if(lowtop + puheight + 20   <=  winscrolltop + winheight)
+        top = lowtop;
+    else if ( (hightop >= winscrolltop) && (hightop + puheight <=  refoffset.top) )
+        top = hightop;
+    else
+        top = winscrolltop;
+    
+    this.pudiv.css('top',top-winscrolltop);
+    if (puheight >= winheight)
+        this.pudiv.css('height',winheight - 20);
+}
+
+// override the "render" method
+HighpopFootnote.prototype.render = function()
+{
+    var isrendered = Highpop.prototype.render.call(this); //call parent method
+
+   if(isrendered)
+        this.pudiv.css('max-width','none').find('a:empty,a[href*=footnote]').remove();
+
+    return isrendered;
+}
+
+// override the ".scrollto" method
+HighpopFootnote.prototype.scrollto = function()
+{
+    Highpop.prototype.scrollto.call(this);
+    window.scrollTo(0, this.tgt.offset().top + this.tgt.outerHeight(true) - $(window).height());
+}
+
+registeredPopups.push(new HighpopFootnote());
+
+const flpHelpText = [
+"The <b>Buy</b> control opens a new browser tab on the Basic Books Richard P. Feyman page, which lists all the books by Feynman that Basic Books publishes, with pictures of the covers, brief descriptions and links to retailers. Clicking on a cover takes you to a page with a more detailed description, more links to retailers, and also a link to request desk/exam copies.",
+
+"The <b>Info</b> control opens a new browser tab on " + window.location.origin + "/info/, which is a copy of the original Feynman Lectures Website, created in 2005 mainly for the purpose of gathering and documenting FLP errata. Over time a substantial amount of other content of interest was added. After 2013, when the online edition of FLP was posted at Caltech, the original website was moved onto Caltech’s server.",
+
+'The <b>Contact Us</b> control opens your email client to send a message to us with subject: <i>“FLP-NM HTML Edition Comment.”</i>',
+
+'The <b>Twitter</b> control opens twitter.com in a new browser tab, with status: <i>“Check out the HTML edition of The Feynman Lectures on Physics, free for all to view at ' + window.location.origin  + '.”</i>',
+
+"The <b>Facebook</b> control opens facebook.com in a new tab, with a link to " + window.location.origin + " for you to share.",
+
+'The <b>Email This Page</b> control will open your email client to send a message with subject: <i>“' + document.title + ',”</i> and text: <i>“Check out the HTML edition of The Feynman Lectures on Physics, free for all to view at ' +  window.location.origin  + ". I’m reading this page right now: " + window.location.origin + window.location.pathname + '.”</i>',
+
+"The <b>Last</b> control takes you to the page that precedes this one in our website’s hierarchy.",
+
+"The <b>Up</b> control takes you to the page above this one in our website’s hierarchy.",
+
+"The <b>Next</b> control takes you to the page that follows this one in our website’s hierarchy.",
+
+"The <b>Small Fonts</b> control selects small-sized fonts.",
+
+"The <b>Medium Fonts</b> control selects medium-sized fonts.",
+
+"The <b>Big Fonts</b> control selects big-sized fonts.",
+
+"The <b>Navigation Panel</b> control lets you choose between an always-visible floating navigation panel (the default on desktops) and a usually-hidden sliding navigation panel (the default on mobile platforms).",
+
+"The <b>Dark Mode</b> control enables Dark Mode if you are in Light Mode, and Light Mode if you are in Dark Mode.",
+
+"The <b>Text Width</b> control lets you choose between wide text that spans the width of the window, or narrow text that is 36em wide. If the window is narrower than 36em this control will be greyed-out and inactive.",
+
+"The <b>Audio</b> control displays the Audio popup for listening to lecture recordings.",
+
+"The <b>Table of Contents</b> control displays a popup with links to the sections of this chapter.",
+
+"The <b>Help</b> control puts the navigation panel in Help mode. In this mode you can click on any other control in the panel to see a Help popup (such as this) that descibes what the control does. To exit Help mode click on the Help control again or click on the Help popup.",
+
+"The <b>Summary</b> control displays a popup of Feynman’s summary of the most important points in this lecture."
+];
+
+/************ MENUPOP HELPPOP SUBCLASS ***********/
+
+// Helppop constructor
+function Helppop()
+{
+    Menupop.call(this,"a[href='NavPanel-help']","#helppopdiv"); // Call  parent constructor
+    
+    this.boundcapture = Helppop.capture.bind(this);
+}
+
+//make Helppop prototype that inherits from Menupop prototype
+Helppop.prototype = Object.create(Menupop.prototype);
+
+// Set the "constructor" property to refer to Helppop
+Helppop.prototype.constructor = Helppop;
+
+//override the refclick event handler
+Helppop.prototype.refclick = function(e)
+{
+    e.stopImmediatePropagation();
+    Menupop.prototype.refclick(e);
+}
+
+//helper, bound in constructor
+Helppop.capture = function(e)
+{
+    if (e.currentTarget.id == "HelpControl")
+        return;
+        
+    this.ref = $(e.currentTarget) //works because of bind() in constructor
+    
+    $(".floating-menu td.helpicon").removeClass("helpicon");
+    $(e.currentTarget).parent().addClass("helpicon");
+    
+    theHelpPopup.render($(e.currentTarget));
+    theHelpPopup.position();
+
+    e.stopImmediatePropagation();
+    e.preventDefault();
+}
+
+//override the "registerSafe" method: don't delay for MathJax
+Helppop.prototype.registerSafe = function()
+{
+    Menupop.prototype.registerSafe.call(this,true);
+}
+
+Helppop.prototype.concealImmediate = function()
+{
+    Menupop.prototype.concealImmediate.call(this); //call parent method
+    
+    var thispopup = this;
+    $(".floating-menu a").each(function()
+    {
+        this.removeEventListener('click',thispopup.boundcapture,true);
+    });
+    
+    $(".floating-menu").removeClass("helpmode");
+    $(".floating-menu td.helpicon").removeClass("helpicon");
+}
+
+//Helppop.prototype.show = function()
+Helppop.prototype.revealImmediate = function()
+{
+    Menupop.prototype.revealImmediate.call(this); //call parent method
+    
+    var thispopup = this;
+    $(".floating-menu a").each(function()
+    {
+        this.addEventListener('click',thispopup.boundcapture,true);
+    });
+    
+    $(".floating-menu").addClass("helpmode");
+    this.ref.parent().addClass("helpicon");
+}
+
+Helppop.prototype.render = function()
+{
+    Menupop.prototype.render.call(this); //call parent method
+
+    var helptextindex = 3*this.ref.closest('tr').index() + this.ref.closest('td').index();
+    
+    this.pudiv.html('<div><p>' + flpHelpText[helptextindex] + '</p></div>');
+    return true;
+}
+
+Helppop.prototype.position = function()
+{
+    this.pudiv.css('top',0);
+ 
+    var navpanelwidth = $('div.floating-menu').outerWidth();
+    this.pudiv.css($('div.floating-menu').offset().left ? 'right':'left',navpanelwidth);
+    
+    var maxwidth = Math.min($(window).innerWidth()-navpanelwidth,36*parseFloat(this.pudiv.css('fontSize')));
+    this.pudiv.css('width','');
+    if (this.pudiv.outerWidth() > maxwidth)
+        this.pudiv.outerWidth(maxwidth);
+         
+    var winheight = $(window).innerHeight();
+    if (this.pudiv.outerHeight() > winheight)
+        this.pudiv.outerHeight(winheight);
+}
+
+var theHelpPopup = new Helppop();
+registeredPopups.push(theHelpPopup);
+
+/* ************ MENUPOP SUMPOP SUBCLASS ***********/
+
+// Sumpop constructor
+function Sumpop()
+{
+    Menupop.call(this,"a[href^='#Ch'][href*='-NEWSUM']","#popupsumdiv"); // Call  parent constructor
+}
+
+//make Sumpop prototype that inherits from Menupop prototype
+Sumpop.prototype = Object.create(Menupop.prototype);
+
+// Set the "constructor" property to refer to Sumpop
+Sumpop.prototype.constructor = Sumpop;
+
+Sumpop.prototype.position = function()
+{
+    var isfloatingpanel = thePlatformPreference.get()==2;
+    
+    if (!isfloatingpanel)
+        thePlatformPreference.slidingMenuCloseImmediate();
+
+    var panelwidth = $('div.floating-menu').outerWidth();
+    var openwidth = $(window).innerWidth()-panelwidth;
+   
+    this.pudiv.css('width','');
+    if (this.pudiv.outerWidth() > openwidth)
+        this.pudiv.outerWidth(openwidth);
+    
+    this.pudiv.css('top',0).css(isfloatingpanel ? 'right':'left',panelwidth);
+    
+    var winheight = $(window).innerHeight();
+    if (this.pudiv.outerHeight() > winheight)
+        this.pudiv.outerHeight(winheight);
+}
+
+Sumpop.prototype.show = function()
+{
+    Menupop.prototype.show.call(this); //call parent method
+    
+    $("div.summary").css("opacity",
+        //### change to "0.2" after all img's replaced with formatted versions
+        this.pudiv[0].firstElementChild.tagName=="IMG"?"0.0":"0.2");
+}
+
+Sumpop.prototype.hide = function()
+{
+    Menupop.prototype.hide.call(this); //call parent method
+    $("div.summary").css("opacity","1.0");
+}
+
+var theSumpopup = new Sumpop();
+registeredPopups.push(theSumpopup);
+
+
+//************ HIGHPOP REFPOP SUBCLASS ************
+
+//Refpop constructor
+function Refpop(refpatt,id,isTouchy)
+{
+    Highpop.call(this,refpatt,id,isTouchy); // Call  parent constructor
+}
+
+//make Refpop prototype that inherits from Highpop prototype
+Refpop.prototype = Object.create(Highpop.prototype);
+
+// Set the "constructor" property to refer to Refpop
+Refpop.prototype.constructor = Refpop;
+
+//Refpops determine their own widths
+Refpop.prototype.width = function()
+{
+    return this.tgt[0].getBoundingClientRect().width;
+}
+
+Refpop.prototype.render = function()
+{
+    var isrendered = Highpop.prototype.render.call(this); //call parent method
+    if (isrendered)
+        this.pudiv.css('width',this.width());
+
+    return isrendered;
+}
+
+//override Popup class method "position"
+Refpop.prototype.position = function()
+{
+    var refoffset = this.ref.offset();
+    var tgtoffset = this.tgt.offset();
+
+    var left = tgtoffset.left + parseFloat(this.tgt.css('border-left-width')) + parseFloat(this.tgt.css('padding-left')) - parseFloat(this.pudiv.css('border-left-width')) - parseFloat(this.pudiv.css('padding-left'));
+
+    var ws = $(window).height()-parseFloat(this.pudiv.css('border-top-width'))-parseFloat(this.pudiv.css('border-bottom-width'))-parseFloat(this.pudiv.css('padding-top'))-parseFloat(this.pudiv.css('padding-bottom'));
+    
+    this.pudiv.css('height', ws < this.tgt.height() ? ws : '');
+ 
+    if (refoffset.top < tgtoffset.top)
+        this.pudiv.css({
+            'left':left,
+            'bottom':0,
+            'top':''
+        });
+    else
+          this.pudiv.css({
+            'left':left,
+            'top':0,
+            'bottom':''
+        });
+}
+
+Refpop.prototype.scrollto = function()
+{
+    Highpop.prototype.scrollto.call(this);
+
+    var tgtoffset = this.tgt.offset();
+    var dest;
+    
+    //forward reference
+    if (tgtoffset.top > $(window).scrollTop())
+        dest = tgtoffset.top  + this.tgt.outerHeight() - $(window).height() + parseFloat(this.pudiv.css('border-bottom-width')) + parseFloat(this.pudiv.css('padding-bottom'));
+    else //backward reference
+        dest = tgtoffset.top + parseFloat(this.tgt.css('border-top-width')) + parseFloat(this.tgt.css('padding-top'))
+            -  parseFloat(this.pudiv.css('border-top-width')) - parseFloat(this.pudiv.css('padding-top'));
+
+    window.scrollTo(0, dest);
+}
+
+//************ REFPOP REFPOPSCROLL SUBCLASS ************
+
+//RefpopScroll constructor
+function RefpopScroll(refpatt,id,isTouchy)
+{
+    Refpop.call(this,refpatt,id,isTouchy); // Call  parent constructor
+}
+
+//make Refpop prototype that inherits from Highpop prototype
+RefpopScroll.prototype = Object.create(Refpop.prototype);
+
+// Set the "constructor" property to refer to Refpop
+RefpopScroll.prototype.constructor = RefpopScroll;
+
+RefpopScroll.prototype.width = function()
+{
+    var winspace = $(window).width() - (this.tgt.offset().left + parseFloat(this.tgt.css('border-left-width')) + parseFloat(this.tgt.css('padding-left')) + parseFloat(this.pudiv.css('border-left-width')) + parseFloat(this.pudiv.css('padding-left')));
+    
+    return Math.min(this.tgt.children().last()[0].getBoundingClientRect().width + (this.tgt.height()>$(window).height() ? 17:0), winspace)
+}
+
+//************ REFPOPSCROLL REFPOPEQUATION SUBCLASS ************
+
+//RefpopEquation constructor
+function RefpopEquation()
+{
+    RefpopScroll.call(this, "a[href^='#mjx']","#popupeqdiv"); // Call parent constructor
+}
+
+//make RefpopEquation prototype that inherits from Refpop prototype
+RefpopEquation.prototype = Object.create(RefpopScroll.prototype);
+
+// Set the "constructor" property to refer to RefpopEquation
+RefpopEquation.prototype.constructor = RefpopEquation;
+
+//override the "target" method
+RefpopEquation.prototype.target = function(href)
+{
+    return  $(href).closest("div");
+}
+
+RefpopEquation.prototype.position = function()
+{
+    RefpopScroll.prototype.position.call(this); //call parent method
+    
+    this.pudiv.css('overflow-x',
+        this.pudiv.children().outerWidth(true) > this.pudiv.outerWidth() ?
+        'scroll' : 'hidden');
+}
+
+RefpopEquation.prototype.foldEqs = function(attachedeqs)
+{
+    if (this.tgt == null) return;
+    var tgtelem = this.tgt[0];
+    
+    if (attachedeqs.is(function(i,foldeqspan){return $.contains(foldeqspan,tgtelem);}))
+            this.pudiv.attr('href',"folded"); //force reloading html in highpop.render
+}
+
+var TheRefPopEquation = new RefpopEquation();
+registeredPopups.push(TheRefPopEquation);
+
+//************ REFPOP REFPOPFIGURE SUBCLASS ************
+
+//RefpopFigure constructor
+function RefpopFigure()
+{
+    Refpop.call(this, "a[href^='#Ch'][href*='-F']","#popupfigdiv"); // Call  parent constructor
+}
+
+//make RefpopFigure prototype that inherits from Refpop prototype
+RefpopFigure.prototype = Object.create(Refpop.prototype);
+
+// Set the "constructor" property to refer to RefpopFigure
+RefpopFigure.prototype.constructor = RefpopFigure;
+
+registeredPopups.push(new RefpopFigure());
+
+//************ REFPOPSCROLL REFPOPTABLE SUBCLASS ************
+
+//RefpopTable constructor
+function RefpopTable()
+{
+    RefpopScroll.call(this, "a[href^='#Ch'][href*='-T']","#popuptbldiv"); // Call  parent constructor
+}
+
+//make RefpopTable prototype that inherits from Refpop prototype
+RefpopTable.prototype = Object.create(RefpopScroll.prototype);
+
+// Set the "constructor" property to refer to RefpopTable
+RefpopTable.prototype.constructor = RefpopTable;
+
+registeredPopups.push(new RefpopTable());
+
+
+/************ MENUPOP AUDIOPOP SUBCLASS ************/
+
+// Audiopop constructor
+function Audiopop()
+{
+    Menupop.call(this,"a[href^='#Ch'][href*='-audio']","#audiopopdiv"); // Call  parent constructor
+}
+
+//make Audiopop prototype that inherits from Menupop prototype
+Audiopop.prototype = Object.create(Menupop.prototype);
+
+// Set the "constructor" property to refer to Audiopop
+Audiopop.prototype.constructor = Audiopop;
+
+//only hide popup if click isn't handled
+Audiopop.prototype.puclick = function(e)
+{
+    if (!e.isDefaultPrevented())
+        Menupop.prototype.puclick(e);
+}
+
+var theAudioPopup = new Audiopop();
+registeredPopups.push(theAudioPopup);
+
+
+/************ MENUPOP TOCPOP SUBCLASS ************/
+
+// Tocpop constructor
+function Tocpop()
+{
+    Menupop.call(this,"a[href^='#Ch'][href*='-toc']","#tocpopdiv"); // Call  parent constructor
+    
+    //create TOC dynamically
+    this.getpopupdiv();
+    const pu = this.pudiv;
+    const sections = $('div.section h3.section-title');
+    sections.each(function() {
+        const fec = this.firstElementChild;
+        const punode = document.createElement('a')
+        punode.href = "#" + this.parentNode.id;
+        punode.innerHTML = "<span class='tag'>" + fec.innerHTML + "</span>" + fec.nextSibling.data;
+        pu.append(punode);
+    });
+}
+
+//make Tocpop prototype that inherits from Menupop prototype
+Tocpop.prototype = Object.create(Menupop.prototype);
+
+// Set the "constructor" property to refer to Tocpop
+Tocpop.prototype.constructor = Tocpop;
+
+Tocpop.prototype.puclick = function(e)
+{
+    Menupop.prototype.puclick(e);
+    
+    if($(e.originalEvent.srcElement).is('a') && thePlatformPreference.get()!=2)
+        thePlatformPreference.slidingMenuToggle();
+}
+
+var theTocPopup = new Tocpop();
+registeredPopups.push(theTocPopup);
+$.ajax({url:"https://www.googletagmanager.com/gtag/js?id=G-GZ7WM3DRRS", dataType:"script", cache:true});
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-GZ7WM3DRRS', {'send_page_view': false});
+gtag('config', 'G-7B1M78W1QZ', {'send_page_view': false});
+
+(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+ga('create', 'UA-43056719-2', 'caltech.edu');
+ga('create', 'UA-43056719-4', 'caltech.edu','inactivityTracker');
+
+function _sendGAevent(category, action, label, value)
+{
+    ga('send', 'event', category, action, label, value);
+    /* NOTWORKINGEVENTS gtag('event', action, {
+            'event_category': category,
+               'event_label': label,
+                     'value': value,
+                   'send_to': 'G-GZ7WM3DRRS'
+    }); */
+}
+
+try {
+    window.onerror = function (msg, url, lineNo, colNo)
+    {
+        if (!msg.includes("Script error") && !msg.includes("bannerNight"))
+        {
+            var label = url.split('/').pop().split('.')[0] + ":" + lineNo;
+            if (typeof colNo != 'undefined') label += ("," + colNo);
+            _sendGAevent('Error', msg, label, 0);
+            return false;
+        }
+    }
+} catch(e) { _sendGAevent('Error', "noonerr", "noonerr", 0); }
+
+var hidden, visibilityChange; //Visibility API compatibility
+if (typeof document.hidden !== "undefined") {
+    hidden = "hidden";
+    visibilityChange = "visibilitychange";
+} else if (typeof document.msHidden !== "undefined") {
+    hidden = "msHidden";
+    visibilityChange = "msvisibilitychange";
+} else if (typeof document.webkitHidden !== "undefined") {
+    hidden = "webkitHidden";
+    visibilityChange = "webkitvisibilitychange";
+}  //else hidden is undefined, and !document[hidden] == true
+
+var INTERACTION_EVENTS = 'focus resize scroll mousedown mouseup mousemove wheel touchstart touchend touchmove keydown keyup';
+var interactionHappened = false;
+function handleInteraction()
+{
+    $(window).off(INTERACTION_EVENTS,handleInteraction);
+    interactionHappened = true;
+}
+
+var mediaTimeupdateHappened = false;
+function handleMediaTimeupdate()
+{
+    if (this.readyState && !this.paused)
+    {
+        $('audio,video').off('timeupdate',handleMediaTimeupdate);
+        mediaTimeupdateHappened = true;
+    }
+}
+
+var visibilityChanged = false;
+function handleVisibilityChange() //not called if there's no Visibility API
+{
+    document.removeEventListener(visibilityChange, handleVisibilityChange, false);
+    visibilityChanged = true;
+    
+    if (!document[hidden]) handleInteraction();
+}
+
+var intervalsSinceLastInteraction;
+function pageviewTimerHandler()
+{
+    if (interactionHappened)
+    {
+        interactionHappened = false;
+        $(window).one(INTERACTION_EVENTS,handleInteraction);
+        intervalsSinceLastInteraction = 0;
+     }
+    else
+        intervalsSinceLastInteraction++;
+    
+    if (((visibilityChanged || !document[hidden]) && intervalsSinceLastInteraction < 6) || mediaTimeupdateHappened)
+    {
+        ga('send', 'pageview');
+        gtag('event', 'page_view', {'send_to': 'G-GZ7WM3DRRS'});
+    }
+    else
+    {
+        ga('inactivityTracker.send', 'pageview');
+        gtag('event', 'page_view', {'send_to': 'G-7B1M78W1QZ' });
+    }
+    
+    if (mediaTimeupdateHappened)
+    {
+        mediaTimeupdateHappened = false;
+        $('audio,video').one('timeupdate',handleMediaTimeupdate);
+    }
+    
+    if (visibilityChanged)
+    {
+        visibilityChanged = false;
+        document.addEventListener(visibilityChange, handleVisibilityChange, false);
+    }
+}
+
+function sendPageview()
+{
+    if (!document[hidden])
+    {
+        intervalsSinceLastInteraction = 0;
+        ga('send', 'pageview');
+        gtag('event', 'page_view', {'send_to': 'G-GZ7WM3DRRS'});
+    }
+    else
+    {
+        intervalsSinceLastInteraction = 6;
+        ga('inactivityTracker.send', 'pageview');
+        gtag('event', 'page_view', {'send_to': 'G-7B1M78W1QZ' });
+    }
+}
+
+function _GAStart()
+{
+    sendPageview();
+
+    setInterval(pageviewTimerHandler, 300000); //every 5 minutes
+    $(window).one(INTERACTION_EVENTS,handleInteraction);
+    
+    $(document).ready(function()
+    {
+        $('audio,video').on('timeupdate',handleMediaTimeupdate);
+    });
+    
+    document.addEventListener(visibilityChange, handleVisibilityChange, false);
+}
+_GAStart();

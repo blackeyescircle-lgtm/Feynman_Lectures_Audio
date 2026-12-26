@@ -1,0 +1,885 @@
+ Lecture S3, October 4th, 1962, Vector Integral Calculus.
+ Okay. Last time in dealing with the derivatives of vectors, we found a few combinations which made vectors and so forth.
+ And although it looked like a very large number of formulas, as a matter of fact, everything in that lecture could be summarized in one rule and that is that the operator ddx, ddy, and ddz form the components of a vector operator and then if you take any of the algebraic equations for vectors and replace a vector by this operator, by one or more of them, then you get correct equations.
+ That's, that's lecture one.
+ Now, we're still left with the problem of interpretation of the combinations involved in the divergence and the curl and so on.
+ Now, only because it's useful to have some kind of feel of what an equation means and then just know that the symbol means the derivative of h sub x with respect to x and so on.
+ So, in interpreting the, interpreting these things is best done in terms of the integrals that are involved in vector analysis.
+ These are not things that can be obtained from vector algebra by merely substituting one thing for another.
+ And so, these integral form is one of which is practically trivial and the other two are not at all.
+ The two that are not at all will also have to be memorized and they are, uh, I will explain how they work and all, but, uh, they just have to be, they're not something you can get from the vector algebra.
+ And they will have several things.
+ First, they will be useful for interpreting the meaning of the, of the divergence and the curl.
+ Second, they are useful for, for theoretical physicists to prove theorems about the, their equations.
+ Like, uh, the theorem of conservation of energy in, in, uh, mechanics is an example of a theorem.
+ It isn't just to solve problems.
+ The integrals are not useful for solving problems with the exception of the very simplest problems, which can be solved at all.
+ And then they're very clever.
+ They can solve, the integrals can be used either to prove theorems or to solve very simple problems.
+ And it's very delightful at the beginning to find yourself solving all these simple problems with these integrals.
+ One, two, three.
+ But then you discover as the problems get harder, you can't use that method anymore.
+ And it's just a, it's just a trick from that point of view.
+ But from the point of view of proving theorems later on, it's useful.
+ And from the point of view of interpreting the meaning of the combinations of derivatives in the divergence and the curl.
+ So we start to discuss that.
+ The first thing I would like to discuss is an integral formula involving the gradient.
+ And that's really a very simple idea.
+ Since the gradient represents the rate of change, if you integrate the rate of change, you should get the change.
+ So for instance, uh, since the gradient, I'll tell you what the final formula is and we can see it right away.
+ In fact, it's in the summary here.
+ Suppose that you have two points in space, one and two, and, uh, you take a line between one and two.
+ Then if we have the difference of a function between these two points, uh, well, let's calculate first, just to see what happens.
+ The gradient adding together, you have the gradient of some function and we want to add it together over the entire line.
+ And the symbol means, the symbols mean the following thing.
+ Here's a gradient of psi and by ds, the vector, I mean, if two points are on the line during the integral here and here, then ds is the limit of delta s, the difference in the position of these two points.
+ And there's a vector directed along the line.
+ If you want to, you can write this just as well, gradient psi, tangential component of the line times the differential length of the line without worrying it.
+ It's the same thing.
+ It's identically the same thing, except you feel better using dots than you do by subscripts, huh?
+ Now, what will this amount to?
+ Suppose that we took this over an infinitesimal distance between this point and this point.
+ Then, the integral of the gradient times delta s, that's just, of course, since the points are so close together, just the gradient times the shift in s, in the length, rather, delta s, which we've already discussed is the difference of the psi at the first place and the second place.
+ It's the first point and the thing minus the second, no, the second point minus the first, if they're close enough together.
+ It's just the difference of the psi at these two places, because the integral of it, it's just the derivative times the distance.
+ Now, of course, if you add that difference all along the line, and you see how everything cancels out, and all you get is the difference between the value at the one and then the other.
+ Because when I take this minus that, plus this minus that, I cancel that one out again, and then I take this minus that, I cancel that one out.
+ When I'm all done, I have the last one minus the first one.
+ So this is the same as the integral of a derivative.
+ So we write psi at 2 minus psi at 1.
+ And now I introduce another complication-- notation, rather.
+ I'm too lazy to write x2, y2, z2, the coordinates of point 2
+ in here.
+ What I really mean is to write psi of x2, y2, z2 minus psi of x1,
+ y1, z1, where x1, y1, z1 are the coordinates of the first point.
+ But to save time in writing, I just say psi at position 2
+ minus psi at position 1.
+ Well, that's easy enough.
+ So the gradient is completely immediately
+ converted into an integral formula,
+ an almost direct analogy to the relation
+ between the integral of a derivative
+ and the difference of the values that we change,
+ except it's on a line instead.
+ The next, to get to the divergence,
+ we'll come to the divergence in a minute.
+ We would like to study a certain idea in the special applique,
+ which has physical significance in the special case of heat flow.
+ We had a vector h.
+ We discussed the vector h last time,
+ which represented the amount of heat which flows per unit area
+ in, say, a block of steel per second.
+ Now we would like to consider how much heat flows through a large area.
+ Suppose that we have inside the block made some kind of a closed surface,
+ for instance.
+ It doesn't have to be closed.
+ This also can work it with an open one.
+ But suppose we have a nice closed surface like this,
+ which encloses a volume.
+ You can figure out what happens with a Mervius strip.
+ I'm not going to.
+ We just have a nice surface which encloses a volume.
+ And we would like to find the following out.
+ How much heat is flowing out of this volume?
+ So we stand here with a whole bunch of guys standing,
+ registering how much heat comes out of each area.
+ Everybody tells us, I've seen so much heat go by.
+ I've seen so much heat go by, and you collect all the information,
+ and that's how much heat goes out of a volume.
+ OK, now we make the mathematics of this.
+ If we took a little differential area,
+ I'm going to let dA represent a differential area.
+ You must appreciate that this is a two-dimensional differential.
+ And for instance, if the area happened to be in the xy plane nicely,
+ there would be, for instance, a little area would be dx by dy.
+ But I write for short dA area.
+ So for instance, later I'm going to have
+ integrals over volume.
+ I'm going to write dVolume.
+ And strictly in coordinates, it will be dx, dy, dz.
+ You'll have to integrate over x, y, and z.
+ A differential volume is a little cube by dx, by dy, by dz.
+ And a differential area has two dimensions.
+ Some people like to put a 2 here to remind them
+ that's kind of second order if they forget that a is for area
+ and v is for volume.
+ So some people like to write d2a and d3v.
+ But I wouldn't bother with that.
+ I'll just say a is for area.
+ v is for volume.
+ And when I get nervous, I write volume.
+ And s vector is length, for some reason or other.
+ OK, now we need to find, of course,
+ the heat that flows through this area, dA.
+ And if dA is the area and the heat is flowing this way,
+ it's only the component in the direction of the normal,
+ as previously discussed, which measures the flow through here.
+ So the flow through here is the component of h
+ in the direction of the normal, where I mean by the normal,
+ a line drawn at right angles of the surface,
+ pointing out a unit vector.
+ This is exactly the same as h dot a unit vector
+ in the direction of the normal.
+ That's identical.
+ I like to put it this way easier.
+ It's a normal component.
+ That sub n means in the direction of the normal.
+ If you would like to write h dot n, write h dot n.
+ Then the amount of stuff which flows out of this,
+ the amount of heat which flows out of here,
+ is simply h dot n times the area.
+ And that's the amount that's contributed
+ by our registering man at that particular point.
+ And then there's another guy at the next area, and so on.
+ And we add them all together.
+ That is to say, we integrate them.
+ Of course, there should be delta a's, and you stack the limits,
+ and this and that.
+ But this is the integral, right?
+ So this integral is a total amount of heat
+ which would flow out of the volume.
+ If this is the heat flow, this would
+ be the total heat that flows out of the volume,
+ and has a definite physical significance,
+ in this case, of heat flow.
+ So let's say this.
+ If you have a closed surface here, and if h is a flow vector
+ of heat, then this is the total heat which
+ flows out of the surface.
+ Now, we're also going to call this the same-- also,
+ we're going to call this the flux of h out of the surface,
+ just for words.
+ Now, you may remember if you-- well,
+ some people say, you know, flux means flow.
+ So it just means the flow of h out of the surface,
+ but it doesn't.
+ It's the flow of heat.
+ h isn't heat, h is heat current.
+ That's nerve-wracking.
+ This is the heat that's flowing out of-- total heat flowing
+ out of the surface per second.
+ Let's take the case-- we would like to generalize this
+ to the case where this h doesn't represent the flow of anything,
+ for it may be the electric field, which
+ doesn't represent the flow of anything.
+ Well, you can certainly integrate
+ the normal component of the electric field over an area,
+ if you feel like it.
+ Then what are you going to call it the flow of?
+ It's not the flow of anything.
+ So they call it not the flow, but the flux of e,
+ by definition.
+ The flux means the surface integral of the vector.
+ It's not the flow of e, because there's-- well, OK.
+ Anyway, that's just to add to the confusion.
+ You see, people always trying to distinguish things that are subtle,
+ and that always-- to prevent you from getting confused,
+ and only produces confusion, and that's what I'm doing.
+ As an example of a physical circumstance,
+ you see, when h is the current of heat,
+ then this means something.
+ But when h hasn't got any physical meaning,
+ you can't say what it is that flowed out of the surface.
+ You can't write something here.
+ But you can still call it the flux of the electric field
+ out of the surface.
+ In the special case, again, of heat,
+ when we have this proposition, just so that you really
+ understand what I'm talking about,
+ let us take the case of a situation
+ in which the heat is conserved, in which something--
+ that this thing was heated up at the beginning,
+ and you didn't put any more energy in or take any energy out.
+ Then if the heat flows out of the surface,
+ the heat content of what's inside would decrease.
+ So under a circumstance in which the heat would be conserved,
+ I could say that this integral is equal to minus the rate
+ of change with respect to time of the total heat
+ inside the surface.
+ But I would warn you that these two parts of the equation
+ are only to interpret in the case of heat flow.
+ But this, from here to here, is a definition.
+ And when heat is not conserved, of course,
+ this isn't true, because there's no such a thing
+ as a total heat inside.
+ If somebody's generating heat all the time
+ and that accounts for the flow, well, that's another case.
+ So this is only if it's conserved.
+ Now, that's all there is to the idea
+ of a flux, of a vector.
+ But you can see, of course, that it
+ has important applications precisely in the case
+ when those vectors represent the flow of something,
+ like electric current or heat or something.
+ At any rate, we'll always call the normal component of A
+ of any vector, say, C, integrate over an area,
+ over a closed surface, the flux through the closed surface.
+ Because this is a flux of C through the surface.
+ Now, I'm going to try to find a-- show you an interesting thing
+ about the flux of any vector.
+ Think of it as heat if you want to, but it's general, of course.
+ Take the same area that we've-- same volume-- same surface,
+ rather, that we had before.
+ Same surface.
+ It's an integral over surface.
+ Now, imagine that the volume that this surface surrounds
+ be divided into two parts in an arbitrary way,
+ into two sub-volumes, number one and number two,
+ each of which has its own surface.
+ I have this original volume.
+ And I integrate-- I mean, I didn't integrate on a volume.
+ Excuse me.
+ I integrate on a certain surface.
+ But I'd like you to imagine that this object,
+ that you could take it apart and they had to--
+ broke it so that there were two new surfaces on the inside.
+ Then I'd like you to consider the following question.
+ Suppose I calculate the flux through number one's surface
+ and add to it the flux through number two's surface.
+ Is that the same thing as the flux through the whole surface
+ that I started with?
+ And the answer is yeah, because if the flux through number one
+ is equal to-- it's too hard to--
+ it's harder to write than it is to understand, you see?
+ But anyway, I'm going to write what I want to say,
+ which is that the flux through number one plus the flux
+ through the number two surface-- by number one surface,
+ I mean this part plus this part, of course,
+ for the surface of number one area here, volume here.
+ And the same for flux number two.
+ And this thing is the original flux through the outer surface,
+ if you want.
+ Outer surface, meaning the thing where you don't see that stuff
+ on the inside there.
+ Now the reason is pretty clear.
+ Without writing a lot of things, just understand the reason.
+ It's because when you're integrating the flux for number one,
+ you're integrating this area.
+ Well, that was right.
+ You should have integrated on that area in order
+ to get the outer one.
+ That's OK.
+ But you, in addition, are integrating the flux
+ through this thing with the outward drawn normal this way,
+ and are taking an integral over this surface here
+ of the normal component of C.
+ Now when you do number two, when you're adding number two,
+ you're doing this surface all right.
+ And that's part of what you're supposed to add on to get that.
+ That's right.
+ But in addition to that, you've got this other surface here.
+ And at first, you say, by golly,
+ I got that one in there twice.
+ But no, you haven't.
+ Because you see, you're supposed to take the component
+ to the outward drawn normal, which
+ is in the exact opposite direction
+ as the outward drawn normal was when you were doing number one.
+ And the component of C in this direction
+ is obviously the negative of the component in that direction.
+ And so the integral of this part, when you're doing number two,
+ when you're doing number one, cancel out.
+ There's no use belaboring the point.
+ If you can't just see it, there's no-- I can never explain it.
+ The integral of this surface and the other surface
+ cancel out, because what flows out--
+ if you think of it as heat, it's very simple.
+ What's flowing through this surface in this way
+ is what's flowing back into the other one.
+ What flows out of one goes into the other.
+ That part will cancel out.
+ If there's any doubt, the only doubt
+ must be this, that you don't realize what I'm talking about.
+ These two surfaces are infinitesimally close together.
+ They're right on top of each other.
+ All right?
+ So this idea is right, that this flux through a complete outer
+ surface can be considered as a sum of the fluxes
+ through pieces over which the volume can be broken.
+ Because of course, I can do this again.
+ I can take number one and cut it by another surface,
+ and so on, and so on.
+ And when I'm all finished, if I want to,
+ I can say this.
+ Here's the original surface, and now let's divide
+ into tiny, wheatsy little pieces.
+ You'll see millions of little pieces all over inside,
+ and calculate the flux through all of those little pieces
+ and add them together.
+ So if you add the flux through all those little pieces
+ together with enough patience, everything cancels out.
+ I mean, after all, the flux from this one going that way,
+ and the flux out of this one going they all cancel out, except
+ for the ones that are on the surface.
+ I mean, this piece has nobody to cancel it, OK?
+ So you're going to get the total flux.
+ So we have now another fact, that the flux through the outer
+ surface, which is the original integral that we're talking
+ about here, is equal to a sum over all the little pieces, sum
+ over all the little pieces of the flux
+ through a little piece, a little cube.
+ So let's take a little cube to start with,
+ and find out what the flux is through an infinitesimal cube.
+ Because you see what I'm going to get as an integral formula.
+ So I calculate the flux through an infinitesimal cube.
+ Here is an infinitesimal cube magnified
+ so that it can be seen.
+ And you say, why cube?
+ Just let me make it of cubes, will you?
+ I divide the thing into cubes.
+ Because after all, I can divide it into any form I want,
+ except for technical details at the surface,
+ which we can discuss later.
+ Here's a cube.
+ And let's suppose that the coordinates of the corner
+ down here are x, y, z.
+ And let delta x be the length of the cube one way,
+ and delta y be the length the other way,
+ and delta z be the length the other way.
+ But to be definite, I'll put x and y this way.
+ And z will be down into the border.
+ That's not the right hand.
+ But z is this way, anyway.
+ Delta z is this thing.
+ OK, OK, OK, OK, OK.
+ Z is up.
+ And y is back.
+ And x-- then it's a right hand system.
+ Everybody's happy.
+ Now this point here is located at x plus delta x, y, and z.
+ And you can figure out all the points.
+ You can amuse yourself by labeling all eight of these things.
+ Delta y, delta z, and so on.
+ Now the problem is to find the flux of C through that surface.
+ We have to take the flux through this area, through this area,
+ this area, this area, and there's six areas.
+ And in each case, we must multiply the normal component of C
+ by the area in question.
+ I'm going to take the areas, if you do not mind, in pairs,
+ two at a time.
+ I mean, you didn't do two of them.
+ First, I'm going to take the flux through this side face here.
+ That's the normal.
+ And there's also-- in a moment later,
+ I will consider it through this side face here.
+ And that's the normal.
+ Now the question is, what's the flux through here?
+ And the answer is, it's the component of C
+ in the normal direction, which you realize is C sub x,
+ multiplied by Delta y and Delta z.
+ Good.
+ Now we do the same thing here at this surface.
+ Oh, I forgot.
+ You must draw the outward normal, right?
+ That's going this way.
+ So the flux through the second of the two surfaces
+ is minus C sub x, and the area is Delta y, Delta z.
+ So we get nothing.
+ And we get nothing from the other faces,
+ and we got nothing.
+ But we have to be a little more careful.
+ We be a little more precise.
+ The two C's are not absolutely equal,
+ because they correspond to different points.
+ The points have the same y and z coordinates.
+ I don't mean it's y and z.
+ It's up in the middle here, for instance.
+ But they differ by Delta x.
+ And so I believe that you can appreciate that this C
+ and this C aren't exactly the same, that this C belongs
+ at one end at one face, and this C belongs to the other face.
+ And the two differ in the position along the x direction
+ by Delta x.
+ And therefore, the difference of these two C's
+ that I'm supposed to put in here, which looks like 0,
+ but they refer to different points,
+ is Delta x times the rate of change of C
+ with respect to x.
+ OK, I'll be more careful.
+ This C is, to an excellent approximation,
+ the value of C at the center of the face, which is at the point x
+ plus Delta x, y plus Delta y over 2, z plus Delta z over 2.
+ The other one should have been at the center of the other face,
+ which is at x, at the same y, and at the same z.
+ And these two must be together subtracted and multiplied
+ by the same common factor, Delta y, Delta z.
+ Now, here's a thing where you have to calculate the difference
+ of a function of three variables at two different points.
+ And, you know, the formulas for derivatives
+ say that you take Delta x times dc sub x dx,
+ calculate it at the point, more or less, x, y plus Delta y
+ over 2 or something, and Delta y z plus Delta z over 2.
+ This thing times Delta y Delta z.
+ Now, I don't need the enormous precision anymore
+ of being careful to calculate it at y plus Delta y
+ over 2 and z plus Delta z over 2,
+ because for the accuracy that I need,
+ this derivative is about the same everywhere in the box.
+ Therefore, the net flux from those two faces alone
+ is dc sub x dx times Delta x times Delta y times Delta z.
+ Remember, the Delta y Delta z is the area,
+ and the Delta x is the difference in distance.
+ I come from completely different places,
+ but beautifully put together to represent
+ the differential volume.
+ Now, I leave up to the advanced student the problem
+ of finding the difference, the flux that comes because
+ of the components here.
+ Well, I'll tell you what the answer is,
+ and you can see if you can get at it.
+ The other one comes c sub y dy times Delta y times Delta x Delta z, as you can well imagine.
+ And the net flux, the total flux through the whole business is the sum of these, because you're
+ supposed to integrate over the whole six faces, and the first term I've written down is only
+ over two.
+ When you integrate over all six faces, you add these together.
+ And you notice that these products are all the same on our Delta v, the volume element,
+ or the volume of the little box, and you find yourself adding these three things together.
+ Where have we seen that before?
+ Well, that's the divergence of c, and therefore, we discover that the flux through an infinitesimal
+ cube is equal to the divergence of the vector times the volume element, the differential volume.
+ If it's an infinitesimal, then it becomes suddenly a differential, huh?
+ The differential volume, or dx, dy, dz, in that case.
+ So the idea, therefore, is that the meaning of the divergence of a vector is the flux, the
+ outgoing flow of the c, the normal component integrator of a very small volume.
+ It's the degree to which the vector is going out from itself, times the per unit volume.
+ Okay, now we have each little piece worked out, and each little piece gives us the divergence
+ of c, and then times its little element of volume.
+ But it's said to add them, and adding little things is integrating, and it says to integrate
+ over the entire volume on the inside, of course, the divergence of c.
+ And this gives us this theorem down here in the summary, that the integral of the normal
+ component of any vector over an area, which we also call the flux of that vector.
+ It can be also written, if you don't feel like integrating over an area, integrating over
+ a volume, the divergence of the same thing.
+ And that's an interpretation of the divergence.
+ This theorem is called Gauss's theorem, I believe.
+ I don't know whether Gauss's theorem is a theorem when it's applied only to electricity,
+ so it's the theorem in general arbitrary vectors, but I don't care.
+ We'll call it Gauss's theorem.
+ Oh, that's the first theorem.
+ Now I give a few examples of the use of this theorem, just to get kind of a little bit familiar
+ with the feel of the thing.
+ Suppose we take the case of heat flow again.
+ Then if we understand this thing right, that means that in a very small volume inside of
+ a piece of metal or something where the heat is flowing, there's a net heat flow away from
+ the little volume which is measured per second by the divergence of h per unit volume.
+ That's how fast the heat is flowing away.
+ Now let me take a simple situation in which all the heat's been put in and the thing is
+ just cooling off or something like that.
+ There are no sources of heat.
+ So the heat is conserved, we'll suppose.
+ Then if the heat is conserved, how much heat is there in this unit volume, in the little volume?
+ Let us call Q equal the heat per unit volume, the heat content of the metal per unit volume.
+ And let us suppose that the heat is conserved.
+ Then if we think of everything in terms of an infinitesimal volume, we can feel the following
+ equation, that the heat which flows out changes the heat that's inside.
+ In other words, the rate of change of the heat that's inside with respect to time is
+ the heat that flows out, minus.
+ If it flows out, the heat goes down.
+ The heat inside decreases with time per unit volume because it's flowing out.
+ So you should-- we're going to do many more of these things much later in the course where
+ we're going to write down equations by arguing about things directly from their meaning.
+ But there's an example.
+ This is a law of conservation of heat if it were true.
+ I mean, by that, there's no chemical reactions inside or something else generating heat.
+ Now let's play a game with another problem.
+ Suppose we take a different case.
+ Imagine that we have a block of steel or something like that.
+ That inside, for some technical reason, somebody's doing some dopey experiment or something or
+ other.
+ There's a very tiny hole in which there's some chemical reaction which is generating heat.
+ Or there are some wires running in here which are generating heat from a resistance right
+ there.
+ So small we can consider it almost as a point.
+ I will consider it as practically a point.
+ And that W is equal to the energy liberated per second at the point.
+ And that otherwise, the heat is conserved.
+ And that this thing has been going on for the last 20 years and the temperature is no longer
+ changing anywhere.
+ Problem, what does the heat vector look like?
+ How much heat flow is there everywhere?
+ To solve this problem, we take a good guess that the heat flow, whatever it is, is radial.
+ We'll suppose that the heat flows out from this place.
+ Now we know that if we take some kind of a surface and integrate the normal component of the heat
+ flux vector, which is what we're trying to find.
+ We're trying to find H.
+ If we integrate the normal component of H over a closed surface, we'll always get W.
+ Because all the heat that's coming in here is flowing out of the surface.
+ I said it was steady.
+ It had been running for a long time.
+ So at any moment, the rate at which heat is being put in is the same as the rate at which
+ it's flowing out.
+ That's a terrible problem.
+ Find the function, find the vector such that when you integrate over any old shape, you
+ always get zero, you always get W. Too hard.
+ However, we can find the vector much better by taking as a special case of the theorem a
+ special surface.
+ It's always a good idea.
+ And we take, to try a special example, we take a sphere of radius R. And then we assume
+ that the heat is radial.
+ We suppose H is radial because we have intuition about the problem.
+ See, we add a certain amount of mathematics to a certain amount of guesswork and get the
+ right answer.
+ So we suppose that H is radial and that now we know that the integral of the normal component
+ of H over the area, which is child's play, because the normal component is the magnitude
+ of H since it's radial and the normal is the radius.
+ And this-- oh, I forgot to say not only is it radial, but we're going to suppose it's
+ the same amount in all directions at the same distance.
+ OK.
+ I mean, that's-- so the area, it's constant, see, and the area is 4 pi r squared.
+ That's that.
+ And this thing must equal the amount of heat that's generated per second from the inside.
+ Oh, no, that's-- ha, ha, ha.
+ So H varies inversely as the square of the distance.
+ And if you're mathematically inclined and would love to write a vector for this, then you can
+ remember that it's radial and you can put a unit vector in a radial direction or even
+ more obscurely, you can multiply by the radius vector and divide by its length.
+ So there's an example of a heat flow problem solved by this Hocus Pocus.
+ And it says then that the heat gets weaker and weaker as you go further, the flow gets
+ weaker and weaker as you go further and further out.
+ I would just give one more-- well, another-- I want to come back and say a little more.
+ If you actually have a situation in which the heat is conserved, there's no sources like this, then when the Q--
+ and if we all suppose it's a material in which the heat flow is proportional to the gradient of the temperature, a thing that we discussed last time when we had heat conductivity.
+ And we have H is equal minus Kappa times gradient T. But if Q is the heat content of a region is decreasing, the temperature of that region is decreasing.
+ So let's suppose that the stuff has a definite specific heat.
+ So that if any change-- any change of Q is proportional to the change in temperature--
+ In other words, if Cv is a specific heat, then this will be the rate of change of the temperature with time.
+ Because when the heat goes out, it cools off.
+ So we write it this way.
+ Now, if both of these things are simultaneously true and the conservation of heat is true, when we put it all together, we get this.
+ The divergence of this is minus Kappa times the divergence of the gradient of T, it's a very high class now, we're doing a very high class thing, is equal to minus Cv times DT/DT.
+ And rearranging the equation just a little bit, that means that DT/DT is equal to a certain constant times the Laplacian of T.
+ This constant in our particular example is Kappa over C sub V.
+ This equation is called a diffusion equation.
+ If you don't know what the Laplacian means, I remind you, it's a second derivative of T with respect to x, second derivative of T with respect to y, second derivative of T with respect to z.
+ What I'm trying to illustrate is the power of the vector notations of divergences and gradients and so on, to generate the correct physical laws in complicated situations.
+ You know, the general laws in arbitrary situations.
+ This particular equation, the heat diffusion equation, is a very important one because it appears also in neutron diffusion and gas diffusion and so on.
+ And we'll discuss the characteristics of its solutions and how things cool off and so on in the last part of the course.
+ But we won't go any further than here.
+ It's just to illustrate that if we put our various equations together, that we get important equations in the laws in the physical-- for the physical world.
+ This equation is a very important one, and we'll study it later more.
+ Well, now I've got-- I've done very well so far, but we have to go now to find another theorem because we've got the divergence, but we haven't got the curl.
+ In order to get the divergence here, I started by talking about the integral through a surface, and it was not obvious at the beginning that I was going to get the divergence.
+ How did I know that I was supposed to integrate through a surface in order to get the divergence?
+ Well, I went to school and somebody told me that they're related.
+ And so, with equal lack of rationale, I will calculate something else for a vector and show you that it's related to the curl.
+ But it's not self-evident when we begin that it's related to the curl, just like the other one wasn't self-evident either.
+ And this time, we calculate what's called the circulation of a vector.
+ Now, the idea is if C is any vector at all, we can take its component along a line.
+ This is now an integral around a line, not a surface.
+ It's hard to tell on the blackboard when I draw whether I'm drawing a surface of a volume or a line.
+ This is a line in space, see?
+ It's not a surface that I'm not worried about.
+ There's a line going around.
+ And I'm going to take the component of C that's tangential along the line.
+ Just as a similar kind of an integral that we were talking about when we were in a special case when C was a gradient.
+ Only this time C is not a gradient.
+ And we have to do the integral from one point to another, say.
+ That would really be a line from one to two.
+ Well, the integral from one to two of an arbitrary vector has no simple properties
+ and cannot be related in any nice way to anything else.
+ If it's a gradient, it's beautiful.
+ But if it's not...
+ However, let's consider the integral all the way around the closed path.
+ Let's calculate this integral all the way around the closed line.
+ So we put here closed line all the way around a particular line.
+ To make sure that you remember it's all the way around, some people like to also put a little circle on the integral sign for that.
+ Well, you may see that sometimes.
+ It means go all the way around the line and come back to where you started.
+ I'll leave you to prove that it doesn't make any difference where you start, that the integral is the same.
+ If you go around the line, you're just adding the tangential component of C.
+ It's the same thing.
+ It's the tangential component of C times dS, the length along the line, all the way around the line.
+ This we're going to call the circulation.
+ It's the circulation of fluid if it's a fluid.
+ But if it's not a fluid but it's the magnetic field, it's not the circulation of anything.
+ I mean, it's called the circulation, just like the other ones called the flock, just to give it a name.
+ The circulation of the vector C.
+ Well, it's an interesting quantity of why it's useful.
+ It's only really useful because it's related to the curl and the curl is useful because it's a combination of vectors that is a vector.
+ It's a combination of the derivatives and gradients that's equal to a vector.
+ Now, this integral around a line can, by the same kind of game, be shown to be the integral around two lines.
+ Suppose, for instance, I had this original line, which I tried to imitate more or less the same.
+ There's the original line.
+ Now, in space.
+ Now, it's not a surface, please.
+ It's just a line.
+ Now, I just make a little tiny hole here and here, you see, and I put a line that goes from here to here and another line right next to it, all infinitesimally far away.
+ In fact, right on top of it.
+ Now, I have two lines, both closed.
+ And I can integrate the integral around the first line or I can integrate the integral around the second line.
+ The first line includes, of course, this section here and the second line in this section here.
+ Now, I have to go around a certain direction.
+ Suppose we go around this way and we go around the same way on the other surface.
+ That means that when I'm integrating along this line here, the arrow is down.
+ That means to say I'm taking the tangential component of C, the component of C down.
+ When I integrate on the number two line, I will have to take the component this way, which is the tangential component up.
+ Now, if you didn't understand what I did the time before with the surfaces, you're not going to understand what I did this time and vice versa.
+ And it's perfectly obvious that if I integrate around the closed line, number one, and add it to the closed, to the, well, if I take the circulation, let's be technical.
+ Take the circulation around line number one plus the circulation around line number two equals the circulation about that part of the line, which is not, has no common thing, the outer line.
+ Well, okay, so I could keep on doing the same game.
+ In order to keep from having the lines get into knots, which is also possible, I mean, you guys are clever, you try to figure out what happened if you take this thing and you break it into a line and it goes around and, well, never mind.
+ We'll do a simpler thing.
+ We'll take this line here that we started with and then we'll take any surface.
+ To make it very easy, we'll take, if the line were flat, there's a flat surface, but if you want to do it in space, imagine here's a line, then there's some kind of a bulge or something.
+ I very carefully drew a line with a bulge, this, my maximum ability at art.
+ If you can't see that the thing is supposed to be a sort of bubble with an edge, that's the bubble.
+ So we have a surface, which we can, might as well take flat, but you could also draw it that way.
+ And then when we do our breakings, we can break always on that surface.
+ See, you'd have to make sure that all the lines are nicely and neatly arranged and that nothing happens as you keep on breaking it up.
+ You don't get more and more knots or anything.
+ So what we're going to do, of course, is to break the thing up into lots of wheatsy little circles, in fact squares.
+ So we break it into tiny squares.
+ And we say the following, that the total circulation on the outside is equal to the sum of the circulation on each little piece.
+ So now we have only to figure out the circulation on a square, an infinitesimal square or rectangle.
+ And that's what I will next do.
+ So we do that.
+ We find the circulation on a square.
+ Now, problem.
+ Which way is the square oriented in space?
+ The square can be at some cockeyed angle.
+ Let me, for a moment, make it easy for myself.
+ And suppose that the square happens to lie on one or another of the three coordinate planes.
+ So if you want to, you could have made that surface by bending and so on.
+ So it's true.
+ But we'll come back and straighten that out.
+ That's a minor technical point, which takes a certain amount of finagling, but it's right.
+ So let's just first consider a square on one of the coordinate planes, you see.
+ Let's say a square whose normal is in the z direction.
+ In other words, a square which lies on the xy plane.
+ So here's the x axis, well, here's the x and y axis.
+ And this z is this way.
+ And there's our square.
+ And we need the circulation around this square.
+ This way we'll say we go around.
+ And I'll tell you how we're going to decide which way we're going to go around.
+ We're going to, well, never mind.
+ I never can keep track.
+ But we go in such a way that turns out to be the right hand so the z direction is,
+ that plus z is in the direction of a screw.
+ In the recitation section, I'll explain to you what the right sign is.
+ Now we have to do the circulation around this thing as a vector c.
+ What's the circulation?
+ It's the tangential component of c.
+ Well, there's a contribution in this line, this line, this line, this line.
+ Let's take this line first, this one.
+ What's the contribution?
+ Again, this point is xy and this is x plus delta x, y and so on.
+ What's the contribution here?
+ Answer.
+ Answer.
+ It's this component, which is the y component of c, multiplied by the length of the line.
+ And then the length of the line is delta y.
+ That's what that is.
+ Now we come down on the other, when we're coming down on this side, I'll take care of these two
+ sides in a moment.
+ But we're coming down on this side.
+ We, again, have to take the y component times delta y.
+ But now watch out, you see, because we're going around this, follow the arrows.
+ The tangent that we're thinking of is down.
+ So it's the negative y component that we have to take.
+ So we take cy delta y minus cy delta y.
+ We get nothing.
+ You've heard this before.
+ The trouble is, the trouble is that these two c's belong to slightly different places.
+ Never mind the delta y over twos and all that stuff this time.
+ They differ in a position by an amount, delta x.
+ And so the difference of these two c's, the two c's, is equal to the rate of change of c
+ with respect to x times delta x.
+ I get a little few less details than I did before, but the same general idea, because it's
+ just the same thing.
+ Therefore, the contribution of this is dc y dx times delta x times delta y.
+ So these two contribute a total circulation, which is simply the difference of the c values here,
+ the y component of the c values here, you see, naturally, times the delta x delta y.
+ Now delta x delta y is comfortably the area of the little square, but we're not quite finished,
+ because we haven't done the circulation on this part.
+ Well, here we're going to have, as you might guess, the x component of c.
+ And we're going to have the derivative of the x component with respect to y.
+ And it's even delta y delta x.
+ From just, you can see why.
+ But the reason that it's negative is because the place where y is largest, it's the component
+ that we want, is in this direction, which is minus the component in the x direction.
+ So it comes out minus.
+ And is therefore equal to what we have previously called the curl, z component of c, dc y, that's dc y dx minus dc x dy times delta x delta y.
+ See, times the differential area.
+ But z was the direction of the normal to the surface.
+ And we've previously proved that curl c is a vector.
+ In fact, therefore, this thing must be true even for planes, not necessarily a coordinate plane,
+ because it could have been somebody else's coordinate system that this plane was on.
+ So it's really true in general.
+ The curl of c in a direction normal to a surface, the component in a direction normal to a surface times a differential area,
+ is the circulation around an infinitesimal ring, a loop, on that surface whose normal is n.
+ If I change from here to here, only the generalization that somebody could have had his z-axis along the normal.
+ And since we know this is a vector, everything's all right.
+ Therefore, that's the circulation on each piece.
+ And then a sum is an integral.
+ And we have the curl of c in the direction of the normal to the surface times the area of the surface.
+ And then we have then the second theorem, or really the third.
+ This one's trivial though.
+ Now, that the integral of any vector around the closed line, which we also call the circulation,
+ is equal to the integral of the normal component of the curl of that vector over the finite area,
+ which is bounded by the line.
+ Only one problem.
+ Which finite area?
+ Any finite area.
+ Just like the integral of a gradient along a line is the difference of the values at the two points.
+ Irrespective of what line, so I've written any here.
+ So also is the line integral of c equal to the surface integral of the normal component of curl c,
+ sometimes called the flux of curl c, through any surface, that's finite at least, bounded by the line.
+ So you can put the cap anywhere you want.
+ It gives the same answer.
+ I'd like to illustrate one or two points with this theorem.
+ This theorem is called Stokes' theorem.
+ The first example is to say, let's take the case of something whose curl, a vector whose curl is zero.
+ Suppose we have a vector whose curl is zero.
+ Then on the right side of that Stokes' theorem business, the circulation around any tiny loop is zero.
+ Because the curl is zero, that's the circulation around any line, any small area is zero.
+ And that means that the integral, the circulation around any curve is zero, even a finite curve.
+ The integral around the closed curve is zero.
+ Now if I choose two points on the closed curve, one and two, then that means that the integral from one to two is independent of the root.
+ And if you follow the logic out carefully, you can show that the integral from one to two is a difference of some function at the two points.
+ This logical argument was made in a lecture on the conservation of-- on lecture 14, in which we proved that if the integral around a closed loop of something is zero,
+ then that something can be represented as a property that the line integral from one point to another is independent of the path,
+ and therefore can be represented as a difference of a function at the two ends,
+ two ends, and that therefore also that something is a gradient of a vector-- of a scalar.
+ So this argument, when carried out-- I didn't do it in detail, I only outlined just this moment--
+ shows that if you have the curl of A as zero, so that A can be represented as a--
+ that the line integral of A is always zero, so that the integral of A along a line from one to two is the same on this section as this section,
+ then A must be representable as the gradient of something.
+ And that's one of the things that we said earlier the last time.
+ That's one example.
+ Again, let's take a-- try to trick this theorem into getting itself in trouble.
+ Suppose, instead of taking a finite surface bounded by-- well, we take a finite surface, but we take a very tiny line,
+ so that we have practically a closed surface.
+ You see, suppose that the surface-- it's very hard to draw on the blackboard surfaces and lines.
+ This is a surface, and this is the line.
+ Only the line is going to get to be nothing.
+ When the line gets to zero size, the circulation around it, around the closed line, has got to be zero.
+ Therefore, we conclude that the integral of the curl of any vector whatsoever, normal component integrated over A, over a closed surface--
+ see, we just snap out the last remnant of the ring line-- must be nothing.
+ That's mathematically necessary, or we're in a jam.
+ So we have a wonderful theorem, but can we see why it's true?
+ In fact, look, here's a one-- here we're going to use it against the other theorem.
+ We're going to play games with these things.
+ We're going to get used to them.
+ That's all.
+ Just as examples.
+ We know that the integral over a closed surface of any vector whatsoever-- and curl C.
+ Well, that's any vector whatsoever, isn't it?
+ I mean, it's a curl-- it's something.
+ So this is true of any vector, but the normal component-- the integral of the normal component of any vector along a closed surface--
+ see, this first thing-- is equal by Gauss's theorem, the third equation, to the integral over the volume bounded by the surface of the divergence of the vector whose normal component you were taking, which in our case is the curl of C.
+ And so we find a remarkable theorem that the integral over any volume whatsoever of the divergence of the curl of any vector whatsoever guaranteed to be zero.
+ because the divergence of the curl is zero, because the grad is equal in the A dot A cross B is zero.
+ So that's zero.
+ So this is zero.
+ So it checks.
+ It's all right.
+ Didn't get in any trouble.
+ You can make an analogous game that goes with the identity.
+ See if you can find an analogous argument with using these theorems over there in some other way, which goes with this theorem, that the divergence of the--
+ not the divergence-- the curl of a gradient is automatically and identically zero.
+ You can do that with these two by suitable shenanigans.
+ This then is-- well, of course, you're-- I must say that why you ever do line integrals, you'll, of course, appreciate that the integral of the force times the distance is work.
+ And if you divide by the charge, the integral of the electric field times ds is equal to the work per unit charge that you get carrying a charge around a line.
+ And that is of some importance.
+ For instance, if the field is conservative, then this integral around a closed ring must be zero, because the work you do by carrying something around a closed circuit, around a closed loop, must be zero.
+ If it's a conservative force or a conservative field.
+ So in a conservative field, the curl of E must be zero.
+ So on.
+ So there's some physical importance.
+ Well, that machine-- mathematical machinery-- is quite enough to tire you out, and it also turns out quite enough to understand everything that we're going to have for a long time.
+ There'll be no additional, uh, new mathematical points.
+ I, therefore, would like to summarize what we've said about the vector calculus.
+ And there are really the salient points of these last two lectures are two main things.
+ First, that the operators ddx, ddy, and ddz can be considered as the three components of a vector operator grad.
+ And all the formulas which result as a consequence of vector algebra by substituting this grad operator in for the vectors in the algebraic equations are all true.
+ That's lecture one, yeah?
+ Second, we have a set of three integral theorems relating three kinds of quantities that can be obtained from this grad operator, the del operator.
+ The grad, the curl, and the divergence.
+ And these integrals-- I'll just say them again, uh, in words so that-- what these things say.
+ First, the difference of the value of a scalar at two different points is equal to the line integral of the tangential component of the gradient of that scalar on any line at all between the first and second point, independent of the line.
+ Next, the line integral of an arbitrary vector around the closed line is equal to the surface integral-- this sounds complicated-- the surface integral of the normal component of the curl of that vector over any surface which is bounded by the line.
+ Now, to make clear what I mean, I draw a picture of a surface bounded by a line.
+ And the answer shall be independent of the surface and only depend on the boundary line.
+ And the third theorem says that the surface integral-- not of a curl-- but the surface integral of an arbitrary vector, however, over a closed surface-- is equal to the integral over the volume-- the divergence of the vector over the volume interior to the surface.
+ Now, I apologize for loading you up with this much mathematics, in a way, but I remind you that's all there is to it.
+ So you get that, you got it all.
+ Thank you.
+ Thank you.
+ Thank you.
+ Thank you.
+ Thank you.
+ Thank you.
+ Thank you.
+ Thank you.
+ Thank you.
+ Thank you.
+ Thank you.
+ Thank you.
+ Thank you.
+ Thank you.
+ I thought that's the design of the-- content for you to drive.
+ It's rho C sub V.
+ It depends what you mean by C sub V.
+ You said specific heat.
+ Yeah.
+ Well, I don't know.
+ What do you mean by it?
+ The heat needed to increase the temperature by one degree.
+ I have a one-unit volume.
+ Three-unit volume.
+ Wow.
+ How do you know?
+ It depends.
+ You're quite right.
+ It depends whether it's a gram, a mole, or a unit volume.
+ Could you explain, once again, the significance of that last difference?
+ Which?
+ I was just playing with the equations.
+ You mean not this.
+ You don't mean this.
+ No, no, my goodness.
+ This.
+ Yeah.
+ I understand why that has to be zero.
+ Why this has to be zero.
+ Why this has to be zero.
+ The line is gone.
+ Right, right.
+ But then I wanted to see whether I get something new from my other theorem.
+ And the integral of any vector, normal component over an area, closed surface, is a volume integral
+ of the divergence of that thing.
+ So, therefore, I know this integral equals this.
+ And I have already proved this is zero.
+ Well, this integral is zero for any volume at all, only if this is zero.
+ So, this tells me that for any vector whatsoever, the divergence of the curl is zero.
+ Oh.
+ But it's true.
+ Because that's one of the--
+ That's one of the--
+ That's one of our formulas.
+ And just, just, I was just playing.
+ I wasn't trying to, I was just trying to show that, uh, that's all.
+ I just wondered what the significance here was.
+ No, no.
+ I was just trying to, uh, to connect two things.
+ Well, I mean, that's--
+ That's--
+ Just to get used to it.
+ Yeah.
+ Because otherwise, you don't-- you're not quite sure if everything is--
+ Well, yeah, of course.
+ And not only that, but you get used to looking.
+ The moment you see a closed surface and a normal component, then you think, well, I can use
+ that other theory.
+ You're just getting used to it.
+ That's all.
+ And I-- I suggest that there's a problem that the other identity, this one, could be obtained
+ by playing with the first two in a somewhat similar way.
+ Thank you.
+ In other words, taking a limiting case.
+ Taking a limiting case, yeah.
+ On the big surface, it's gonna be closed.
+ Thank you.
+ We'll be right back.
