@@ -1,0 +1,6075 @@
+﻿1
+00:00:02,154 --> 00:00:07,190
+第 61 讲，
+Lecture 61,
+
+2
+00:00:07,230 --> 00:00:10,710
+1964 年 5 月 25 日。
+May 25, 1964.
+
+3
+00:00:10,750 --> 00:00:13,260
+角动量。
+Angular Momentum.
+
+4
+00:00:13,300 --> 00:00:16,960
+第 61 讲，1964 年 5 月 25 日。
+Lecture 61, May 25, 1964.
+
+5
+00:00:17,000 --> 00:00:18,780
+角动量。
+Angular Momentum.
+
+6
+00:00:18,820 --> 00:00:23,420
+第 61 讲，1964 年 5 月 25 日。
+Lecture 61, May 25, 1964.
+
+7
+00:00:23,460 --> 00:00:25,520
+角动量。
+Angular Momentum.
+
+8
+00:00:25,560 --> 00:00:31,800
+本讲包含大量第 52 章和第 53 章的内容。
+This lecture contains a lot of
+material from chapters 52 and 53.
+
+9
+00:00:48,180 --> 00:00:51,260
+我今天的目的有三个。
+My purpose today is threefold.
+
+10
+00:00:51,300 --> 00:00:52,720
+这节课我要讲三件事。
+I have three things in this lecture.
+
+11
+00:00:52,860 --> 00:00:56,020
+首先，我想做一些应用，
+First, I would like to
+make some applications
+
+12
+00:00:56,060 --> 00:00:58,360
+关于我们上次讨论过的
+角动量守恒定律。
+of the law of conservation
+of angular momentum
+
+13
+00:00:58,400 --> 00:00:59,825
+就是我们上次讨论的那个定律。
+which we discussed last time.
+
+14
+00:01:00,161 --> 00:01:04,060
+其次，我想推广两个结果，
+Second, I would like to
+generalize two results
+
+15
+00:01:04,100 --> 00:01:06,940
+也就是我们之前在简单例子中得到的结果。
+that we obtained previously
+in some simple examples.
+
+16
+00:01:06,980 --> 00:01:11,000
+第一个是找出旋转的规律，
+The first is to find
+the rules for rotation,
+
+17
+00:01:11,040 --> 00:01:15,820
+即任意自旋的旋转矩阵，而不仅是 1/2 和 1。
+the rotation matrices for any
+spin, not just one half and one.
+
+18
+00:01:15,860 --> 00:01:18,830
+第二个则涉及将两个不同物体的
+And the second has to do
+with the combination of
+
+19
+00:01:18,870 --> 00:01:23,200
+角动量组合起来，形成第三个角动量。
+angular momentum of two different
+objects to make a third.
+
+20
+00:01:23,240 --> 00:01:28,240
+首先来看上次内容的应用。
+First, for the applications
+from last time.
+
+21
+00:01:28,280 --> 00:01:31,910
+其中一个应用在第 52 章有描述，
+One of the applications is
+described in chapter 52,
+
+22
+00:01:31,950 --> 00:01:34,500
+但我会在这一讲里详细说明。
+but I'll describe it in this lecture.
+
+23
+00:01:34,540 --> 00:01:38,340
+这与 Λ 粒子的衰变有关。
+This has to do with the
+disintegration of a lambda.
+
+24
+00:01:38,380 --> 00:01:40,940
+Λ 粒子是一种自旋为 1/2 的粒子。
+A lambda is a particle of spin a half.
+
+25
+00:01:40,980 --> 00:01:45,090
+事实上，它自旋为 1/2 正是这样测出来的：
+As a matter of fact, the fact that it
+is spin a half was determined this way,
+
+26
+00:01:45,130 --> 00:01:48,300
+先假设它自旋为 3/2、5/2 等等。
+that you assume it's spin three
+halves, five halves, and so on.
+
+27
+00:01:48,340 --> 00:01:53,960
+它必须是半整数自旋，
+因为它衰变成一个质子和一个 π 介子，
+It has to be half integral because it
+disintegrates into a proton and a pion,
+
+28
+00:01:54,000 --> 00:01:58,560
+质子自旋为 1/2，π 介子自旋为 0。
+and the proton has spin a
+half and a pi and a zero spin.
+
+29
+00:01:58,600 --> 00:02:00,710
+但这并不意味着 Λ 粒子自旋就一定是 1/2，
+But that doesn't mean that the
+lambda has that spin a half
+
+30
+00:02:00,750 --> 00:02:03,000
+因为它们之间还可以有
+because there can be angular momentum of
+
+31
+00:02:03,040 --> 00:02:08,240
+相互绕转的轨道角动量。
+orbital rotation of these
+two around each other.
+
+32
+00:02:08,280 --> 00:02:10,800
+但人们可以假设它的自旋为 1/2、
+But the assumption was made
+that it's spin one half,
+
+33
+00:02:10,840 --> 00:02:13,520
+3/2、5/2 等等。
+three halves, five halves, and so on.
+
+34
+00:02:13,560 --> 00:02:18,030
+假设 Λ 粒子沿 z 方向极化，
+And the probability of disintegration
+as a function of the angle is supposing
+
+35
+00:02:18,070 --> 00:02:22,360
+即它们的自旋沿 z 方向，
+that the lambdas are polarized with
+their spin along the z direction,
+
+36
+00:02:22,400 --> 00:02:25,380
+或者说角动量沿 z 方向，
+衰变概率随角度变化。
+or their angular momentum, whatever
+it is, along the z direction.
+
+37
+00:02:25,420 --> 00:02:29,100
+问题是：从极化的 Λ 粒子中
+The problem is at what function of
+angle should the probability of finding
+
+38
+00:02:29,140 --> 00:02:35,320
+测得质子的概率，是角度的什么函数？
+a proton be as a function of the
+angle from the polarized lambdas.
+
+39
+00:02:35,360 --> 00:02:37,670
+结果发现，关于自旋的不同假设
+It turns out that the different cases of
+
+40
+00:02:37,710 --> 00:02:41,400
+会给出不同的角分布，
+different assumptions about the spin
+give different angular distributions,
+
+41
+00:02:41,440 --> 00:02:43,980
+而通过测量实际的角分布，
+and by measuring the actual
+angular distribution,
+
+42
+00:02:44,020 --> 00:02:46,260
+人们发现它的自旋就是 1/2。
+it was found that the spin is a half.
+
+43
+00:02:46,300 --> 00:02:50,770
+接下来我们就针对自旋 1/2 的情况来计算，
+We will then calculate it
+for the case of spin a half
+
+44
+00:02:50,810 --> 00:02:53,680
+看看结果会是怎样的。
+and see how it would work out.
+
+45
+00:02:53,720 --> 00:02:58,180
+我现在要做的，是在对衰变机制
+What I'm going to try to do now is knowing
+nothing whatever about the machinery by
+
+46
+00:02:58,220 --> 00:03:00,510
+一无所知的情况下，研究 Λ 粒子如何衰变成质子
+which the lambda
+disintegrates into a proton
+
+47
+00:03:00,550 --> 00:03:03,240
+和 π 介子——因为确实没人知道具体机制，
+and a pi because nobody
+does know anything,
+
+48
+00:03:03,280 --> 00:03:06,920
+只知道它是弱衰变，
+所以宇称守恒很可能被破坏了。
+except that it's a weak decay so that
+the parity law is violated, probably.
+
+49
+00:03:06,960 --> 00:03:12,600
+已知 Λ 粒子的自旋沿某个方向 z，
+To find this, given that the spin of
+the lambda is in a certain direction,
+
+50
+00:03:12,640 --> 00:03:18,480
+它衰变成质子和 π 介子的概率是多少？
+z, what is the probability of
+disintegration into a proton and a pi?
+
+51
+00:03:18,520 --> 00:03:21,100
+看，这是“爆炸”之前的状态。
+See, this is before the explosion.
+
+52
+00:03:21,140 --> 00:03:22,140
+Λ 粒子在这里。
+The lambda is here.
+
+53
+00:03:22,180 --> 00:03:26,780
+π 介子往这边飞，质子往这边飞，明白吗？
+The pi goes off this way
+and a proton this way, see?
+
+54
+00:03:26,820 --> 00:03:28,860
+而且 π 介子的自旋是 0。
+And the pi has got zero spin.
+
+55
+00:03:28,900 --> 00:03:31,010
+知道得这么少，却能算出角分布的形状，
+It seems incredible
+that we would be able to
+
+56
+00:03:31,050 --> 00:03:34,660
+这听起来简直不可思议。
+obtain the angular distribution
+shape with knowing so little.
+
+57
+00:03:34,700 --> 00:03:37,540
+让我们看看这是否可能。
+Let's see if it's possible.
+
+58
+00:03:37,580 --> 00:03:40,260
+我举这个例子，是因为我在这些讲座中
+I give this example
+because many of the things
+
+59
+00:03:40,300 --> 00:03:44,860
+讲的许多内容都是以抽象的方式表述的，
+that I'm telling you in these
+lectures are told in an abstract way
+
+60
+00:03:44,900 --> 00:03:50,340
+这样才能应用到更困难的问题中，
+so that they can be applied to
+the more difficult problems,
+
+61
+00:03:50,380 --> 00:03:53,340
+也就是我们知之甚少的情况。
+the situations where we know little.
+
+62
+00:03:53,380 --> 00:03:56,020
+它们不是那种……不是……
+They're not built in a way that
+you're going to-- they're not--
+
+63
+00:03:56,060 --> 00:03:58,860
+它们不是靠薛定谔方程之类推导出来的，
+they didn't use the Schrodinger equation
+and so on to deduce the results,
+
+64
+00:03:58,900 --> 00:04:02,480
+因为我们并不知道 Λ 粒子的正确方程是什么。
+always because we don't know what the
+right equations are for the lambdas.
+
+65
+00:04:02,520 --> 00:04:06,990
+尽管如此，我们现在使用的这部分量子力学，
+Nevertheless, this part of quantum
+mechanics, of the kind we're using now,
+
+66
+00:04:07,030 --> 00:04:09,212
+甚至对奇异粒子也是完全适用的。
+is valid even for the strange particles.
+
+67
+00:04:09,610 --> 00:04:10,920
+该怎么做呢？
+How to do it.
+
+68
+00:04:12,412 --> 00:04:15,200
+让我们取我们希望质子飞出的方向，
+Let's take this direction in which
+we want the proton to come out
+
+69
+00:04:15,240 --> 00:04:16,847
+并称之为 z' 方向。
+and call it the z' direction.
+
+70
+00:04:17,665 --> 00:04:20,316
+现在先假设问题更简单一些。
+Now for a moment, suppose
+that the problem was simpler.
+
+71
+00:04:20,637 --> 00:04:21,820
+假设已知
+Suppose it were given
+
+72
+00:04:21,860 --> 00:04:24,000
+Λ 粒子的自旋沿
+that the lambda was spinning with its
+
+73
+00:04:24,040 --> 00:04:28,660
+z' 方向为 +1/2，
+spin along the z' direction plus 1/2
+
+74
+00:04:28,700 --> 00:04:33,400
+且衰变沿 z' 方向发生，质子从这里飞出。
+and that the disintegration is along the
+z' direction so the proton comes out here.
+
+75
+00:04:33,440 --> 00:04:35,940
+这就是反应之前的状态。
+So this is before the reaction.
+
+76
+00:04:35,980 --> 00:04:40,060
+反应之后的状态，我用黄色……橙色来画。
+And after the reaction,
+I'll draw in yellow, orange.
+
+77
+00:04:40,100 --> 00:04:43,780
+反应之后，我们在这一侧找到质子，
+After the reaction, we find a proton here
+
+78
+00:04:43,820 --> 00:04:48,360
+而 π 介子向相反方向飞去，
+and a pion here going off
+in the opposite direction
+
+79
+00:04:48,400 --> 00:04:52,771
+这是因为动量守恒。
+because of the conservation of momentum.
+
+80
+00:04:53,248 --> 00:04:55,040
+负 π 介子（π⁻）。
+Pi minus.
+
+81
+00:04:55,080 --> 00:04:58,641
+现在的问题是：质子比如能不能自旋朝下？
+Now the question is, can the proton,
+for example, be spinning down?
+
+82
+00:04:59,084 --> 00:05:00,540
+我们来看看。
+Let's see.
+
+83
+00:05:00,580 --> 00:05:03,260
+根据角动量守恒，
+According to the conservation
+of angular momentum,
+
+84
+00:05:03,300 --> 00:05:06,960
+如果初态具有这样的性质：当你把波……
+if the state initially has the
+property that if you rotate the wave--
+
+85
+00:05:07,000 --> 00:05:09,589
+把参考系绕着轴旋转——
+the reference system around the axis--
+
+86
+00:05:10,274 --> 00:05:16,140
+比如我绕着 z' 轴旋转——
+say I'm going to rotate around
+the z' axis over the z' axis--
+
+87
+00:05:16,180 --> 00:05:17,180
+如果相位变化了一定的量，
+if the phase changes by a certain amount,
+
+88
+00:05:17,220 --> 00:05:22,140
+即 e^{imφ}，那么之后也必须如此。
+e to the im phi, then this
+must be true later also.
+
+89
+00:05:22,180 --> 00:05:25,800
+因为角动量是守恒的，而角动量正是这个性质。
+Because the angular momentum is conserved
+and the angular momentum is just that.
+
+90
+00:05:25,840 --> 00:05:27,630
+所以事先，既然我假设了
+So beforehand, since I assumed
+
+91
+00:05:27,670 --> 00:05:31,140
+Λ 粒子指向正 z' 方向，
+that the lambda was directed
+in the positive z' direction,
+
+92
+00:05:31,180 --> 00:05:34,140
+那么事先我就知道波函数具有这样的性质：
+beforehand I know that the
+wave function has a property
+
+93
+00:05:34,180 --> 00:05:36,750
+如果我绕轴旋转角度 φ，
+that if I rotate around by angle phi,
+
+94
+00:05:36,790 --> 00:05:40,140
+它会乘上一个因子 e^{iφ/2}。
+it changes by e to the i phi over 2.
+
+95
+00:05:40,180 --> 00:05:42,820
+现在假设 Λ 粒子已经不在了，
+Now suppose that I have
+no longer got the lambda
+
+96
+00:05:42,860 --> 00:05:46,130
+我得到橙色这幅图：质子朝这个方向飞，
+and I have the orange picture with
+a proton going in this direction
+
+97
+00:05:46,170 --> 00:05:48,060
+π 介子朝相反方向飞，
+and a pion going in
+the opposite direction,
+
+98
+00:05:48,100 --> 00:05:49,270
+然后我考虑会发生什么，
+and I contemplate what happens
+
+99
+00:05:49,310 --> 00:05:52,707
+如果我把参考系绕着运动轴旋转。
+if I rotate my reference system
+around the axis of motion.
+
+100
+00:05:53,134 --> 00:05:55,510
+这当然不会以任何方式改变粒子的运动，
+It doesn't change the
+parent motion in any way,
+
+101
+00:05:55,550 --> 00:05:58,360
+因为运动本来就沿着这条轴。
+of course, because it's
+still along the axis.
+
+102
+00:05:58,400 --> 00:06:01,260
+这是非常重要的一点，因为如果它也改变了运动，
+That's a very important point,
+because if it changed the motion,
+
+103
+00:06:01,300 --> 00:06:03,514
+分析起来就会困难得多。
+too, I would be much more
+difficult to analyze.
+
+104
+00:06:04,054 --> 00:06:05,230
+事实上，这就是为什么我
+That's why I, in fact,
+
+105
+00:06:05,270 --> 00:06:09,500
+专门讨论原始自旋沿运动方向的情况，
+refer to the case that the original
+spin is in the direction of motion,
+
+106
+00:06:09,540 --> 00:06:12,180
+因为如果我绕其他轴旋转，
+because if I were to
+turn around this axis,
+
+107
+00:06:12,220 --> 00:06:15,500
+就会涉及质子的不同运动方向，那会非常混乱。
+I'm talking about different directions
+for the proton, which is very confusing.
+
+108
+00:06:15,540 --> 00:06:18,700
+但如果我讨论绕这条轴旋转，
+But if I talk about
+rotating about this axis,
+
+109
+00:06:18,740 --> 00:06:21,500
+这里的末态就具有这样的性质。
+the final state here has this property.
+
+110
+00:06:21,540 --> 00:06:24,980
+也就是说，如果你绕着这个方向旋转，
+That is, the pion, if you rotate
+around the direction here,
+
+111
+00:06:25,020 --> 00:06:29,680
+π 介子不会带来任何相位变化，因为它自旋为 0。
+the pion has no change in phase due
+to it, because it has spin zero.
+
+112
+00:06:29,720 --> 00:06:32,380
+而质子如果指向这个方向（负方向），
+The proton, if it were
+directed in this direction,
+
+113
+00:06:32,420 --> 00:06:36,620
+就会贡献一个负相位，即 -iφ/2。
+would contribute a minus
+phase, minus 1/2 phi i.
+
+114
+00:06:36,660 --> 00:06:38,620
+因此，如果真是这种情况，
+And so, if this were the actual situation,
+
+115
+00:06:38,660 --> 00:06:41,390
+反应后的状态沿 z' 轴的角动量
+the state after the reaction
+would have a different
+
+116
+00:06:41,430 --> 00:06:45,380
+就会与反应前不同。
+angular momentum along the
+z prime axis than before.
+
+117
+00:06:45,420 --> 00:06:47,160
+所以这是不可能的。
+So this is impossible.
+
+118
+00:06:47,200 --> 00:06:51,440
+所以这是不允许的，振幅为零。
+So this is not allowed
+and has zero amplitude.
+
+119
+00:06:51,480 --> 00:06:54,720
+然而相反的情况是允许的，而且是唯一允许的。
+The opposite, however, is
+allowed, and the only one that is.
+
+120
+00:06:54,760 --> 00:06:57,560
+唯一的可能性是，质子在衰变产生时，
+The only possibility is that the
+proton, when it disintegrates,
+
+121
+00:06:57,600 --> 00:07:00,320
+自旋方向与 Λ 粒子相同。
+is spinning in the same
+direction as the lambda.
+
+122
+00:07:00,360 --> 00:07:03,100
+我用这种方式推导出的角动量守恒——
+The conservation of angular
+momentum, which I deduce this way,
+
+123
+00:07:03,140 --> 00:07:07,160
+为了使它成为正相位，我这样推导出来的结论——
+so that this will be a positive
+phase, so that I deduce this way,
+
+124
+00:07:07,200 --> 00:07:10,690
+从经典物理的直觉来看当然是不言自明的：
+of course, is perfectly self-evident from
+the intuition from classical physics that
+
+125
+00:07:10,730 --> 00:07:13,520
+如果角动量原本朝这个方向，它就依然朝这个方向。
+if the angular momentum is directed
+this way, it's still directed this way.
+
+126
+00:07:13,560 --> 00:07:15,870
+这种直觉是合理且完全正确的，
+And that intuition is legitimate
+and perfectly all right,
+
+127
+00:07:15,910 --> 00:07:17,070
+你可以随时使用这个捷径，
+and you can use that shortcut,
+
+128
+00:07:17,110 --> 00:07:20,000
+而不必去想那些旋转的量子态。
+whatever you want, without having
+to think about the rotating states.
+
+129
+00:07:20,040 --> 00:07:24,760
+但论证是一样的，只不过……事实上，
+But the argument is the
+same, just that I-- in fact,
+
+130
+00:07:24,800 --> 00:07:28,310
+技巧就在于画出这些古怪的箭头作为这种信息的符号，
+the trick is to draw these crazy arrows
+as a symbol for this information,
+
+131
+00:07:28,350 --> 00:07:30,560
+真的，画出这些箭头后，
+really, and that the arrows
+are so drawn so that,
+
+132
+00:07:30,600 --> 00:07:31,600
+你只要看一眼，
+if you look at them,
+
+133
+00:07:31,640 --> 00:07:35,230
+它们就对应着角动量的矢量守恒。
+they correspond to the vector
+conservation of angular momentum.
+
+134
+00:07:36,285 --> 00:07:39,730
+好了，现在假设这个过程每秒发生的振幅
+All right, now, let's suppose that
+this has a certain amplitude to occur,
+
+135
+00:07:39,770 --> 00:07:42,400
+是一个未知量，比如叫 A。
+which is unknown, per second, say, a.
+
+136
+00:07:42,440 --> 00:07:46,900
+那么这种衰变每秒发生的概率，
+Then the probability per second of
+the disintegration of this type,
+
+137
+00:07:46,940 --> 00:07:49,200
+如果 Λ 粒子朝这个方向，
+if the lambda were in this direction,
+
+138
+00:07:49,240 --> 00:07:51,600
+而我们要求质子自旋也朝同一方向，
+and we ask for a proton in the
+same direction as the spin,
+
+139
+00:07:51,640 --> 00:07:54,025
+就应该是 A 的平方，绝对值的平方。
+should be a square, absolute square.
+
+140
+00:07:55,233 --> 00:08:00,000
+不过，我们还有一种情况需要考虑。
+Now, however, we have one more
+case that we have to worry about.
+
+141
+00:08:00,040 --> 00:08:03,190
+即使质子仍然沿 z 方向——
+Even if the proton is still
+going in the z direction,
+
+142
+00:08:03,230 --> 00:08:05,290
+z' 方向飞出，还有另一种可能，
+z prime direction, it's also possible,
+
+143
+00:08:05,330 --> 00:08:07,600
+即不同的初始条件：
+an initial condition that's different,
+
+144
+00:08:07,640 --> 00:08:11,520
+假设 Λ 粒子的自旋沿负 z' 方向。
+let's take the case where the lambda
+were in the negative z prime direction.
+
+145
+00:08:12,127 --> 00:08:14,270
+那么正如你现在已经能看出来的，质子
+Then the proton, as you
+by this time can see,
+
+146
+00:08:14,310 --> 00:08:17,027
+也必须沿负 z' 方向，
+must be in the negative
+z prime direction also,
+
+147
+00:08:17,513 --> 00:08:22,200
+而这个反应的振幅，我们称之为 B。
+and the amplitude for this
+reaction will be B, say.
+
+148
+00:08:22,240 --> 00:08:25,600
+凭某种直觉，你可能会觉得这两者应该是相等的。
+Now, you would expect that the two will
+be equal by some kind of intuition.
+
+149
+00:08:25,640 --> 00:08:27,460
+总觉得
+There seems to be, somehow,
+
+150
+00:08:27,500 --> 00:08:31,200
+这两种情况非常相似。
+the feeling that this situation
+is very similar to that.
+
+151
+00:08:31,240 --> 00:08:34,190
+从某种意义上说是的：如果你做一次空间反演，
+It is, in the sense, that
+if you perform an inversion,
+
+152
+00:08:34,230 --> 00:08:36,800
+或者照镜子，
+or if you look in the mirror,
+
+153
+00:08:36,840 --> 00:08:40,800
+你在镜子或反演中看这个过程，自旋方向——
+you look at this thing in an
+inversion, then the spin direction--
+
+154
+00:08:40,840 --> 00:08:47,400
+这就是镜面反演，或者说把里外翻过来——
+this is inversion in the
+mirror, or just turn inside out.
+
+155
+00:08:47,440 --> 00:08:48,440
+自旋方向是不变的。
+The spin directions don't change.
+
+156
+00:08:48,480 --> 00:08:51,400
+这类箭头有件很有趣的事：
+It's a funny thing with
+those kind of arrows.
+
+157
+00:08:51,440 --> 00:08:54,590
+如果它原本朝这边旋转，
+After some thought that
+it's rotating this way,
+
+158
+00:08:54,630 --> 00:08:58,400
+你在镜子里看，它还是朝这边旋转。
+and you look in the mirror,
+it's still rotating this way.
+
+159
+00:08:58,440 --> 00:09:02,510
+但是质子的位置从这边移到了那边，
+But the position of the proton
+moves from here to here,
+
+160
+00:09:02,550 --> 00:09:07,400
+自旋方向不变，于是我们得到这幅图。
+and we have the same direction
+of spin, so we have this picture.
+
+161
+00:09:07,440 --> 00:09:09,220
+反演之后，我们可以
+After the inversion, we can
+
+162
+00:09:09,260 --> 00:09:13,830
+再绕这里旋转 180 度，就得到了这幅图。
+then make a 180-degree rotation
+about here and produce this picture.
+
+163
+00:09:14,238 --> 00:09:20,156
+所以这幅图确实通过一次反演和一次旋转与那幅图联系起来。
+So this picture is definitely related to
+this through an inversion and a rotation.
+
+164
+00:09:21,332 --> 00:09:25,200
+旋转会产生确定的效果。
+Now, the rotation will
+do a definite thing.
+
+165
+00:09:25,240 --> 00:09:26,994
+我们知道怎么处理旋转。
+We know how to handle that.
+
+166
+00:09:27,722 --> 00:09:29,200
+那么反演会产生确定的效果吗？
+And the inversion, will
+it do a definite thing?
+
+167
+00:09:29,240 --> 00:09:30,800
+是的，如果宇称守恒的话，
+Yes, if parity were conserved,
+
+168
+00:09:30,840 --> 00:09:35,800
+我们就会知道反演后的情况会给出相同或相反的符号，
+then we would know that the inverted case
+would give the same or the opposite sign,
+
+169
+00:09:35,840 --> 00:09:38,400
+这取决于末态和初态的宇称。
+depending on the parity of the
+final state and the final state.
+
+170
+00:09:38,440 --> 00:09:42,400
+这会给振幅带来相同或相反的符号。
+We'll either give the same or the
+opposite sign to this amplitude.
+
+171
+00:09:42,440 --> 00:09:45,060
+在这里，这个振幅应该和 A 一样，
+Here, this amplitude
+should have the same as A,
+
+172
+00:09:45,100 --> 00:09:47,000
+是 +A 或 -A，取决于具体情况。
+plus or minus A, depending
+on some circumstances.
+
+173
+00:09:47,040 --> 00:09:51,000
+因此，这样绕一圈下来，结果应该是 +A 或 -A。
+And therefore, after chasing this around,
+this should come out plus or minus A.
+
+174
+00:09:51,040 --> 00:09:54,130
+然而，在这类反应中宇称是不守恒的，
+However, parity is not conserved
+for this kind of a reaction,
+
+175
+00:09:54,170 --> 00:09:56,000
+所以我们并没有这个额外的信息。
+so we do not have that extra information.
+
+176
+00:09:56,040 --> 00:09:58,990
+因此，A 实际上并不等于 B。
+So A, in fact, is not equal to B.
+
+177
+00:09:59,030 --> 00:10:00,040
+它们相当不同。
+They're quite different.
+
+178
+00:10:00,080 --> 00:10:04,510
+现在，我们如何求另一种情况下的衰变呢，
+Now, how can we find the disintegration
+for another circumstance,
+
+179
+00:10:04,550 --> 00:10:06,600
+也就是我们最初的问题？
+namely the original problem?
+
+180
+00:10:06,640 --> 00:10:09,600
+假设它最初沿 z 方向极化。
+Suppose that it were polarized
+originally in the z-direction.
+
+181
+00:10:09,640 --> 00:10:12,590
+作为第一个例子，我们先求
+And we would like to ask
+first for the amplitude
+
+182
+00:10:12,630 --> 00:10:17,600
+质子沿 z' 方向极化飞出的振幅。
+that the proton is coming out polarized in
+the z-prime direction, as a first example.
+
+183
+00:10:17,640 --> 00:10:19,600
+怎么做呢？
+How to do it?
+
+184
+00:10:19,640 --> 00:10:23,600
+哦，这不难。
+Oh, it's not hard.
+
+185
+00:10:23,640 --> 00:10:26,440
+毕竟，沿 z 方向极化的粒子可以看作
+After all, a proton polarized
+in a z-direction can be thought
+
+186
+00:10:26,480 --> 00:10:29,600
+有一定的振幅处于 +z' 态，
+of as having a certain amplitude
+to be in the z-prime plus,
+
+187
+00:10:29,640 --> 00:10:32,200
+也有一定的振幅处于 -z' 态。
+and a certain amplitude to
+be in the z-prime minus.
+
+188
+00:10:32,240 --> 00:10:36,200
+事实上，如果这个夹角是 θ，
+我希望你们现在已经记住了：
+In fact, if this angle is theta,
+probably now by this time, I hope,
+
+189
+00:10:36,240 --> 00:10:40,200
+当它沿这个方向极化，分解到夹角为 θ 的轴上时，
+remember that when it's polarized this
+way, when resolved at an angle theta,
+
+190
+00:10:40,240 --> 00:10:44,200
+沿该轴正方向的振幅是 cos(θ/2)，
+the amplitude to be along the
+axis is cosine theta over 2,
+
+191
+00:10:44,240 --> 00:10:46,758
+沿反方向的振幅是 sin(θ/2)。
+and to be in the opposite
+direction is sine theta over 2.
+
+192
+00:10:47,240 --> 00:10:49,182
+因此，在这个衰变过程中，
+And therefore, in this disintegration,
+
+193
+00:10:49,824 --> 00:10:52,400
+原始 Λ 粒子处于正方向的振幅为
+in which the original
+lambda has an amplitude to
+
+194
+00:10:52,440 --> 00:10:55,200
+cos(θ/2)，
+be in this condition
+of cosine theta over 2,
+
+195
+00:10:55,240 --> 00:10:59,200
+处于负方向的振幅为 sin(θ/2)，
+and an amplitude to be in this
+condition sine theta over 2,
+
+196
+00:10:59,240 --> 00:11:02,800
+那么衰变出那样自旋的质子的振幅
+the amplitude to disintegrate
+with a proton spinning
+
+197
+00:11:02,840 --> 00:11:06,800
+就不过是 A 乘以 cos(θ/2)，
+that way is nothing but A
+times cosine theta over 2,
+
+198
+00:11:06,840 --> 00:11:09,840
+加上 0 乘以 sin(θ/2)，
+plus 0 times sine theta over 2,
+
+199
+00:11:11,440 --> 00:11:14,400
+之所以是 0，是因为当它那样极化时，
+because the 0 because
+this case does not allow
+
+200
+00:11:14,440 --> 00:11:18,400
+这种情况不允许
+when it's polarized this way,
+
+201
+00:11:18,440 --> 00:11:20,400
+质子的极化方向以正号出现。
+there is no way for the polarization
+of the proton to come out plus.
+
+202
+00:11:20,440 --> 00:11:21,575
+你看，我们必须取确定的末态，
+You see, we must take
+the definite final state,
+
+203
+00:11:22,626 --> 00:11:24,400
+也就是质子自旋沿 z' 方向。
+which is that the proton is
+along the z-prime direction.
+
+204
+00:11:24,440 --> 00:11:28,000
+如果你们光靠比划手臂还理解不了，
+I've written this horrible
+thing out in much more detail
+
+205
+00:11:28,040 --> 00:11:31,000
+我已经把这个讨厌的式子更详细地写出来了。
+if you can't appreciate
+it with waving of arms.
+
+206
+00:11:31,040 --> 00:11:33,000
+我已经详细写出来了。
+I've written it out in detail.
+
+207
+00:11:33,040 --> 00:11:35,600
+各态的定义如下。
+The definitions of the
+states are as follows.
+
+208
+00:11:35,640 --> 00:11:40,600
+质子自旋 +z'、沿正 z' 方向运动，这是由
+Protons spin plus z-prime motion
+along positive z-prime as a result
+
+209
+00:11:40,640 --> 00:11:43,600
+自旋为 +z' 的 Λ 粒子衰变产生的结果。
+of a disintegration from a lambda
+whose spin is plus z-prime.
+
+210
+00:11:43,640 --> 00:11:49,600
+振幅为 A，这是一种略微简化的记法。
+Amplitude A, shorthand, slight shorthand.
+
+211
+00:11:49,640 --> 00:11:54,110
+而 +z' 的 Λ 粒子产生
+Then 0 is the amplitude that a lambda
+and a plus z-prime will produce a proton
+
+212
+00:11:54,150 --> 00:11:56,880
+-z' 质子的振幅为 0，另一种情况也同理。
+and a minus z-prime, and
+likewise in the other case.
+
+213
+00:11:57,240 --> 00:12:01,768
+B 则是从 -z' 到 -z' 的振幅。
+And B will be the amplitude to go
+from minus z-prime to minus z-prime.
+
+214
+00:12:03,330 --> 00:12:05,800
+现在，我们希望 Λ 粒子处于 +z 态。
+Now, then, we want the
+lambda to be in plus z.
+
+215
+00:12:05,840 --> 00:12:07,620
+所以我们要问的是：来自 +z 态的 Λ 粒子
+So we're asking for the proton to be
+
+216
+00:12:07,660 --> 00:12:09,980
+衰变后，质子沿 z' 方向运动
+in the plus z-prime spin
+state moving along the
+
+217
+00:12:10,020 --> 00:12:12,950
+并处于 +z' 自旋态的振幅。
+z-prime direction as a result
+of a disintegration of a lambda
+
+218
+00:12:12,990 --> 00:12:15,400
+来自 +z 态。
+which has come from the plus z-state.
+
+219
+00:12:15,440 --> 00:12:17,698
+不，不是 +z'，而是 +z。
+No, not plus z-prime, but plus z.
+
+220
+00:12:18,273 --> 00:12:19,950
+现在，利用著名的量子力学定律，
+Now, this can always be written by the
+
+221
+00:12:19,990 --> 00:12:22,800
+这总可以写成十万种形式，
+famous laws of quantum
+mechanics in 100,000 ways,
+
+222
+00:12:22,840 --> 00:12:26,400
+其中我想用的方法，是把它分解到一组基态上，
+of which the one that I want to use is
+to resolve into a set of base states
+
+223
+00:12:26,440 --> 00:12:29,400
+这些基态沿 z' 方向，因为手头只有这些。
+which are in the z-prime direction
+because that's what I have available.
+
+224
+00:12:29,440 --> 00:12:32,040
+所以利用把事物分解到一组基态的一般原理，
+So with the general principle
+of splitting the thing
+
+225
+00:12:32,080 --> 00:12:35,150
+我写出这个式子，
+up into a set of base
+states, I write that,
+
+226
+00:12:35,190 --> 00:12:37,300
+然后把求和详细写下来，
+and then I write down the sum in detail
+
+227
+00:12:37,340 --> 00:12:40,640
+因为两个基态就是 +z' 态和 -z' 态。
+because the two base states are the
+plus z-prime and minus z-prime states.
+
+228
+00:12:41,440 --> 00:12:43,000
+现在我只要直接读出每一项就行了。
+And now I just read off everything.
+
+229
+00:12:43,040 --> 00:12:44,300
+这样做未免太枯燥了。
+This is a dull way to do something.
+
+230
+00:12:44,340 --> 00:12:47,100
+直接靠物理直觉去体会要好得多。
+It's much better to feel your way along.
+
+231
+00:12:47,140 --> 00:12:49,400
+不过，如果你想非常严谨，就可以这样写。
+However, if you want to be very
+careful, you can write it like this.
+
+232
+00:12:49,440 --> 00:12:51,200
+你会得到这两项之和。
+You get the sum of these two terms.
+
+233
+00:12:51,240 --> 00:12:54,400
+这一项我们叫它 A，另一项你去查表。
+This one we call A, and this
+one you look up in the table.
+
+234
+00:12:54,440 --> 00:12:56,340
+它是 +z 到 +z' 的跃迁振幅。
+It's the plus z to plus z-prime.
+
+235
+00:12:56,962 --> 00:13:00,450
+绕轴旋转角度 θ 时，+ 到 + 的振幅
+The plus to plus for rotation
+around by an angle theta,
+
+236
+00:13:00,490 --> 00:13:02,700
+就是 cos(θ/2)。
+and it's cosine theta over two.
+
+237
+00:13:02,740 --> 00:13:04,850
+另一项是 + 到 -，
+The other term here is plus to minus,
+
+238
+00:13:04,890 --> 00:13:07,000
+查表告诉我它是 -sin(θ/2)。
+and the table tells me it's
+minus sine theta over two.
+
+239
+00:13:07,040 --> 00:13:09,040
+然而，在这个问题里，前面的因子是 0。
+However, this factor in
+this problem is zero.
+
+240
+00:13:11,830 --> 00:13:13,700
++z' 的情况就完成了。
+Finished for the case of plus z-prime.
+
+241
+00:13:13,740 --> 00:13:14,840
+不过，质子还有一定的振幅
+However, there is some amplitude
+
+242
+00:13:14,880 --> 00:13:18,700
+以自旋沿负 z' 方向飞出。
+that the proton B coming out with the
+spin in the negative z-prime direction.
+
+243
+00:13:18,740 --> 00:13:23,700
+这只有当 Λ 粒子处于负方向时才可能发生，
+That it can only do if the lambda
+were in the negative direction,
+
+244
+00:13:23,740 --> 00:13:25,600
+对应的振幅是 sin(θ/2)。
+which has amplitude sine theta.
+
+245
+00:13:25,640 --> 00:13:28,900
+所以答案应该是 B sin(θ/2)。
+So the answer should be
+B sine theta over two.
+
+246
+00:13:28,940 --> 00:13:31,600
+这完全可以通过同样的写法推导出来。
+And it just follows by
+the same kind of writing.
+
+247
+00:13:31,640 --> 00:13:33,600
+不过那一个我就不写出来了。
+But I won't write that one out.
+
+248
+00:13:33,640 --> 00:13:38,500
+于是我们发现，在反应最终结束时，质子
+So we find out that the proton has,
+ultimately at the end of the reaction,
+
+249
+00:13:38,540 --> 00:13:42,500
+处于 +z' 态的振幅是 A cos(θ/2)。
+amplitude A cosine theta
+over two to be plus z-prime.
+
+250
+00:13:42,540 --> 00:13:48,500
+而处于 -z' 态的振幅是 B sin(θ/2)。
+And amplitude B sine theta
+over two to be minus z-prime.
+
+251
+00:13:48,540 --> 00:13:54,630
+这就是衰变结束时质子的状态，
+And this is the state of the proton
+at the end of the disintegration,
+
+252
+00:13:54,670 --> 00:13:57,500
+或者说是每秒钟所产生的状态。
+or per second, that state
+that's generated per second.
+
+253
+00:13:57,540 --> 00:14:00,960
+现在，如果你想求找到质子的概率，
+Now, if you want the probability
+of finding the proton,
+
+254
+00:14:01,000 --> 00:14:03,000
+不去测量它的自旋，
+never mind measuring its spin,
+
+255
+00:14:03,040 --> 00:14:05,680
+那它就只是处于这个方向的概率，
+that'll simply be the probability
+that it's in this direction,
+
+256
+00:14:05,720 --> 00:14:07,400
+加上处于那个方向的概率，
+plus the probability that
+it's in that direction,
+
+257
+00:14:07,440 --> 00:14:09,400
+也就是这两项的平方和。
+and this is the sum of these two squares.
+
+258
+00:14:09,440 --> 00:14:16,000
+cos²(θ/2) 等于
+Cosine squared theta over two is equal
+
+259
+00:14:16,040 --> 00:14:18,400
+(1 + cosθ)/2。
+to one plus cosine theta over two.
+
+260
+00:14:18,440 --> 00:14:24,400
+而 sin²(θ/2) 等于 (1 - cosθ)/2。
+And sine squared theta over two is equal
+to one minus cosine theta over two.
+
+261
+00:14:24,440 --> 00:14:28,000
+所以在概率表达式里最好把半角消掉。
+So it's better to get rid of the
+half angles in the probability.
+
+262
+00:14:28,040 --> 00:14:32,071
+它可以写成一个常数，加上另一个常数乘以 cosθ。
+And it can be written as a constant, plus
+another constant, times cosine theta.
+
+263
+00:14:32,540 --> 00:14:35,698
+于是我们预言这个问题的角分布，
+And so we predict that the angular
+distribution for this problem,
+
+264
+00:14:36,385 --> 00:14:38,120
+也就是探测到的质子数，
+or the number of protons to be discovered,
+
+265
+00:14:38,160 --> 00:14:44,300
+将具有 α + β cosθ 之类的形式。
+will be of the form alpha plus
+beta cosine theta, or something.
+
+266
+00:14:44,340 --> 00:14:49,300
+如果最初的 Λ 粒子不是 100% 极化的，
+If the original lambdas
+are not 100% polarized,
+
+267
+00:14:49,340 --> 00:14:52,300
+那你就得加上一点反方向极化的情况。
+then you have to add a little
+bit of the case upside down.
+
+268
+00:14:52,340 --> 00:14:55,900
+这样做的净结果只是改变比例，
+So the net result of that
+is to change the proportion,
+
+269
+00:14:55,940 --> 00:15:00,400
+而不会改变 α + β cosθ 这种函数形式。
+but not to change the shape
+of the alpha and beta.
+
+270
+00:15:00,440 --> 00:15:04,400
+事实上，实验测得的角分布正是如此。
+So, in fact, it has been discovered
+that the angular distribution is that.
+
+271
+00:15:04,440 --> 00:15:09,078
+这就是我们如何知道 Λ 粒子自旋为 1/2 的。
+And that's how we know the
+lambda has been a half.
+
+272
+00:15:10,041 --> 00:15:13,500
+现在我再举一个角动量的例子。
+I'll do another example
+now of angular momentum.
+
+273
+00:15:13,540 --> 00:15:16,700
+这个讨论非常有趣，
+Considerations, which
+is an interesting one,
+
+274
+00:15:16,740 --> 00:15:18,000
+因为它的推论实在太有意思了。
+because the consequences
+are so interesting.
+
+275
+00:15:18,040 --> 00:15:21,000
+哦，你们想看那个吗？
+Oh, you want to see that?
+
+276
+00:15:21,040 --> 00:15:22,040
+好吧。
+All right.
+
+277
+00:15:22,080 --> 00:15:24,100
+好吧。
+All right.
+
+278
+00:15:24,140 --> 00:15:26,100
+嗯，等一下。
+Well, wait a minute.
+
+279
+00:15:26,140 --> 00:15:29,600
+这样好多了。
+That's better.
+
+280
+00:15:29,640 --> 00:15:34,600
+假设——这次我就只考虑它。
+Suppose-- I'm going to
+just consider it this time.
+
+281
+00:15:34,640 --> 00:15:36,600
+哦，你们自己也能算出来的。
+Oh, you can figure it out.
+
+282
+00:15:36,640 --> 00:15:38,600
+我要讲的就是这个——这正是本讲的核心。
+I'm going to consider this-- that's
+the whole point of the lecture.
+
+283
+00:15:38,640 --> 00:15:41,600
+你们能推导出来的。
+You can figure it out.
+
+284
+00:15:41,640 --> 00:15:43,750
+这叫作正电子素，它由一个电子
+What's called positronium,
+which is an electron
+
+285
+00:15:43,790 --> 00:15:47,200
+和一个正电子束缚在一起，很像氢原子，
+and a positron bound together
+much like a hydrogen atom,
+
+286
+00:15:47,240 --> 00:15:51,700
+我们假设它基本上处于基态。
+and we'll say in the near-- in
+essentially the ground state.
+
+287
+00:15:51,740 --> 00:15:56,200
+它就像氢原子，只不过用正电子代替了质子，
+Now, like the hydrogen atom, except that
+the positron is instead of the proton,
+
+288
+00:15:56,240 --> 00:15:58,200
+而且因为正电子并不比电子重很多，
+and because it's not so
+much heavier than the other,
+
+289
+00:15:58,240 --> 00:16:01,200
+它们俩其实是绕着共同的质心运动，
+they both move around rather--
+around a common center of gravity,
+
+290
+00:16:01,240 --> 00:16:02,700
+可以说，而不是一个绕着另一个转。
+so to speak, rather than
+one around the other.
+
+291
+00:16:02,740 --> 00:16:05,800
+我不知道这是否会有影响。
+I don't know if it's making a difference.
+
+292
+00:16:05,840 --> 00:16:09,300
+这些能级具有精细结构，
+The states have a fine structure
+
+293
+00:16:09,340 --> 00:16:11,700
+这是因为磁矩之间的相互作用。
+because of the interaction
+of the magnetic moments.
+
+294
+00:16:11,740 --> 00:16:16,700
+顺便一提，这只占实际劈裂的七分之四。
+Incidentally, that only accounts for
+four-sevenths of the actual splitting.
+
+295
+00:16:16,740 --> 00:16:19,100
+还有另一种效应贡献了另外的七分之三，
+There's another effect that
+makes another three-sevenths,
+
+296
+00:16:19,140 --> 00:16:20,600
+但我们不用去管它。
+but we won't worry about that.
+
+297
+00:16:20,640 --> 00:16:26,200
+无论如何，基态会略微劈裂成两个态，
+At any rate, the ground state is
+slightly split into two states,
+
+298
+00:16:26,240 --> 00:16:30,000
+其中一个态里两个自旋是平行的，
+one in which the two spins are parallel,
+
+299
+00:16:30,040 --> 00:16:33,800
+比如说，电子的自旋
+which could be, for instance,
+the spins of the electron,
+
+300
+00:16:33,840 --> 00:16:36,498
+和正电子的自旋可以是“上-上”。
+and the posit proton could be up-up.
+
+301
+00:16:37,268 --> 00:16:40,200
+例如，这就对应自旋为 1。
+For instance, that has a spin one.
+
+302
+00:16:40,240 --> 00:16:42,707
+还有另一个自旋为 1 的态，
+There's also another spin one state,
+
+303
+00:16:42,957 --> 00:16:49,550
+就是这个线性组合，它也是自旋为 1，
+which is this linear combination,
+which is spin one also,
+
+304
+00:16:49,590 --> 00:16:53,300
+但前一个沿 z 方向的角动量分量是 +1。
+but this has the component of angular
+momentum plus one along the z-direction.
+
+305
+00:16:53,340 --> 00:16:55,732
+而这个的分量是 0，
+This has a component zero,
+
+306
+00:16:56,334 --> 00:16:59,500
+正如你们从氢原子里知道的，也许你们忘了，
+and as you know from the hydrogen
+case, which you may have forgotten,
+
+307
+00:16:59,540 --> 00:17:02,130
+但结果就是这样，还有第三个态，
+but this is what comes
+out, there's another state,
+
+308
+00:17:02,170 --> 00:17:03,900
+自旋为 1，M 等于 -1。
+spin one, with M equal minus one.
+
+309
+00:17:03,940 --> 00:17:08,350
+最后还有第四个态，是另一个线性组合，
+And finally, there's a fourth state, which
+is a different linear combination, plus,
+
+310
+00:17:08,390 --> 00:17:12,400
+“上下”减去“下上”，这是自旋为 0 的态，
+minus, minus, minus,
+plus, which is spin zero,
+
+311
+00:17:12,440 --> 00:17:16,651
+当然，M 也等于 0。
+and, of course, M equals zero.
+
+312
+00:17:17,012 --> 00:17:21,200
+所以我们有四个态，我们来讨论它们的性质。
+So we have four states, and we'd like
+to discuss the properties of this.
+
+313
+00:17:21,240 --> 00:17:24,800
+这东西会衰变成两个光子。
+This thing disintegrates into two photons.
+
+314
+00:17:24,840 --> 00:17:28,400
+有人把这叫作物质湮灭成辐射，
+Some people call this the
+annihilation of matter into radiation,
+
+315
+00:17:28,440 --> 00:17:30,950
+但按照我们如今对自然界的看法，
+but in our views of the nature today,
+
+316
+00:17:30,990 --> 00:17:34,800
+很难说光子比电子更“非物质”。
+it's hard to say whether a photon
+is less matter than an electron.
+
+317
+00:17:34,840 --> 00:17:37,400
+它的静止质量为零。
+It has a rest mass zero.
+
+318
+00:17:37,440 --> 00:17:39,550
+如果你把这看作没有物质，
+If you consider that lack of matter,
+
+319
+00:17:39,590 --> 00:17:43,800
+那我们就是把东西衰变成纯粹的虚无了。
+then we are disintegrating
+something into pure nothing.
+
+320
+00:17:43,840 --> 00:17:47,400
+但它的能量还在那里，诸如此类。
+But its energy is still there, and so on.
+
+321
+00:17:47,440 --> 00:17:48,521
+好吧，没关系。
+Well, all right.
+
+322
+00:17:49,335 --> 00:17:51,000
+不管怎样，它会衰变成两个光子。
+Anyhow, this disintegrates
+into two photons.
+
+323
+00:17:51,040 --> 00:17:55,150
+现在，首先让我们考虑
+Now, first, let us consider the case of
+
+324
+00:17:55,190 --> 00:17:57,400
+自旋为 0 的态衰变成两个光子的情况。
+the spin zero disintegrating
+into the two photon.
+
+325
+00:17:57,440 --> 00:18:03,000
+在这个自旋为 0 的特例中，我不用关心角分布，
+In this particular case, with spin zero, I
+don't care about the angular distribution,
+
+326
+00:18:03,040 --> 00:18:04,600
+因为我知道初始态是各向同性的。
+because I know that the
+original state is the same.
+
+327
+00:18:04,640 --> 00:18:07,590
+无论你怎么旋转坐标轴都没有区别，
+It doesn't make any difference
+if you rotate the axis,
+
+328
+00:18:07,630 --> 00:18:09,000
+这就是自旋为 0 的特征。
+that's the character of spin zero.
+
+329
+00:18:09,040 --> 00:18:12,160
+所以角分布在所有方向上必须相同，
+So the angular distribution must
+be the same in all directions,
+
+330
+00:18:12,200 --> 00:18:13,200
+在各个方向上等概率出现。
+equally likely in all directions.
+
+331
+00:18:13,240 --> 00:18:18,600
+不过，让我们假设两个光子朝相反方向飞出。
+However, let's suppose that the two
+photons came out in opposite directions.
+
+332
+00:18:18,640 --> 00:18:22,600
+在静止系中，它们必须如此，且具有相同的能量。
+They have to, with the same energy,
+they have to, in the rest system.
+
+333
+00:18:22,640 --> 00:18:24,600
+假设这个衰变发生在静止系中。
+Suppose this disintegrates
+in the rest system.
+
+334
+00:18:24,640 --> 00:18:28,600
+由能量守恒和动量守恒，它们必须这样。
+And they'd have to do that by the
+conservation of energy and momentum.
+
+335
+00:18:28,640 --> 00:18:33,110
+现在，起初它的自旋为 0，
+Now, originally, this has spin zero,
+
+336
+00:18:33,150 --> 00:18:35,840
+沿 z 轴的 m 为 0。
+and along the z-axis, m is zero.
+
+337
+00:18:37,240 --> 00:18:38,240
+有哪些可能的结果呢？
+What is possible?
+
+338
+00:18:38,280 --> 00:18:41,390
+嗯，如果我们愿意，分析光子的一种方式
+Well, one way that we can
+analyze photons if we want to,
+
+339
+00:18:41,430 --> 00:18:46,400
+就是用右旋和左旋圆偏振光，这次我就这么用。
+and this time I want to, is to enter right
+and left-hand circularly polarized light.
+
+340
+00:18:47,440 --> 00:18:49,440
+例如，如果这束光是右旋圆偏振，
+For instance, if this
+is right-hand circular,
+
+341
+00:18:50,400 --> 00:18:52,180
+这意味着由偏振引起的
+that means that the
+angular momentum of the
+
+342
+00:18:52,220 --> 00:18:54,720
+光沿 z 方向的角动量
+light due to the polarization
+along the z-direction
+
+343
+00:18:55,840 --> 00:18:57,120
+是 +1。
+for the light is plus one.
+
+344
+00:18:58,240 --> 00:19:00,360
+那么在另一侧，
+Then the other side, on the other side,
+
+345
+00:19:00,400 --> 00:19:02,760
+那束光也必须是右旋圆偏振。
+the light will have to again
+be right-hand circular.
+
+346
+00:19:02,800 --> 00:19:03,800
+很奇特吧。
+Very peculiar.
+
+347
+00:19:04,080 --> 00:19:07,200
+但右旋圆偏振是相对于光传播的方向而言的。
+But right-hand circular refers to the
+direction in which the light moves.
+
+348
+00:19:07,760 --> 00:19:09,800
+所以这边的右旋圆偏振是 +1，
+So that right-hand
+circular here is plus one,
+
+349
+00:19:09,840 --> 00:19:13,640
+而那边的右旋圆偏振沿 z 轴就是 -1。
+or a right-hand circular here will
+be minus one along the z-axis.
+
+350
+00:19:13,680 --> 00:19:15,520
+抱歉，但结果就是这样。
+Excuse me, but that's
+the way it comes out.
+
+351
+00:19:16,480 --> 00:19:19,170
+这样它沿 z 轴的分量就是 -1，
+So that the component along
+the z-axis will be minus one,
+
+352
+00:19:19,210 --> 00:19:20,560
+于是总角动量就等于 0。
+so that the total will be zero.
+
+353
+00:19:21,881 --> 00:19:24,720
+有没有可能一个光子是右旋，另一个是左旋？
+Is it possible that one photon
+be right-hand and the other left?
+
+354
+00:19:25,080 --> 00:19:26,080
+不可能。
+No.
+
+355
+00:19:26,120 --> 00:19:27,920
+因为如果一个右旋、一个左旋，
+For if one were right and the other left,
+
+356
+00:19:31,520 --> 00:19:36,250
+衰变后就会是这样，带有 +1 的分量，
+the thing would look like this, after the
+disintegration, with a plus one component,
+
+357
+00:19:36,290 --> 00:19:39,200
+如果绕 z 方向旋转坐标系，
+that if you rotate the coordinate
+system around the z-direction,
+
+358
+00:19:39,240 --> 00:19:42,040
+每个光子的相位会改变 e^{iφ}，
+the phase would change by e
+to the i phi for each photon,
+
+359
+00:19:42,080 --> 00:19:43,880
+合起来就是 e^{2iφ}，
+or e to the two i phi altogether,
+
+360
+00:19:43,920 --> 00:19:47,000
+角动量就不守恒了，因为它最初是 0。
+and the angular momentum wouldn't be
+conserved because it's initially zero.
+
+361
+00:19:47,040 --> 00:19:52,440
+因此，只能出现“右-右”形式，而不能是“右-左”。
+So therefore, it can only occur in this
+right-right form, not in the right-left.
+
+362
+00:19:52,480 --> 00:19:54,590
+当然，我必须立刻补充，
+It can, of course, also occur, I must say,
+
+363
+00:19:54,630 --> 00:20:01,040
+它也能以另一种方式发生，即“左-左”，都是左旋。
+immediately in another way, which is
+in the left-left, left-hand, both left.
+
+364
+00:20:09,324 --> 00:20:10,400
+这就是两种可能。
+Those are two possibilities.
+
+365
+00:20:10,440 --> 00:20:12,560
+我们设这两种情况的振幅分别是 a 和 b。
+We'll say the amplitudes
+for this are a and b.
+
+366
+00:20:15,272 --> 00:20:16,272
+下一个。
+Next.
+
+367
+00:20:16,312 --> 00:20:17,750
+这是自旋为 0 的情况。
+That's for the case of spin zero.
+
+368
+00:20:17,790 --> 00:20:21,720
+为了把其他情况排除掉，我只想向你们证明，
+And I just want to show
+you, to get rid of the case,
+
+369
+00:20:21,760 --> 00:20:23,870
+其他几种情况都不能衰变成双光子。
+that none of these other
+cases can disintegrate.
+
+370
+00:20:23,910 --> 00:20:27,840
+首先，如果是自旋为 1 且 m = +1，
+First, if it's in spin
+one with m equal plus one,
+
+371
+00:20:28,960 --> 00:20:30,600
+它不能衰变，
+it cannot disintegrate
+
+372
+00:20:30,640 --> 00:20:36,800
+因为 m = +1 意味着衰变前角动量为 1。
+because m equal plus one would be
+angular momentum one beforehand.
+
+373
+00:20:37,440 --> 00:20:39,220
+而两种可能的选择——
+Now, neither of the two possible choices,
+
+374
+00:20:39,260 --> 00:20:42,360
+或者说四种可能的选择：右-右、
+right-right, or another four
+possible choices, right-right,
+
+375
+00:20:42,400 --> 00:20:45,560
+右-左、左-左或左-右，
+or right-left, or
+left-left, or left-right,
+
+376
+00:20:45,600 --> 00:20:49,320
+它们只能产生 +2、-2 或 0。
+those produce only plus
+twos, minus twos, or zeros.
+
+377
+00:20:49,360 --> 00:20:50,400
+它们产生不了 1。
+They don't produce ones.
+
+378
+00:20:50,440 --> 00:20:54,800
+所以沿 z 方向角动量为 1 的态无法衰变。
+So angular momentum one along the
+z-direction can't disintegrate.
+
+379
+00:20:55,360 --> 00:20:57,670
+但这个态看起来似乎能衰变，
+But this one would look
+like a Candace integrate.
+
+380
+00:20:57,710 --> 00:21:00,280
+就是这个 m = 0 的态。
+This one, m equals zero.
+
+381
+00:21:00,320 --> 00:21:02,280
+它看起来和刚才那幅图完全一样，
+It would look just like
+the same picture here,
+
+382
+00:21:02,320 --> 00:21:04,680
+只不过这里写的是自旋 1，m = 0。
+except would say here,
+spin one, m equals zero.
+
+383
+00:21:04,720 --> 00:21:05,720
+这有什么问题吗？
+What's wrong with that?
+
+384
+00:21:07,049 --> 00:21:08,240
+没什么，只是件很奇特的事。
+Nothing but a curious thing.
+
+385
+00:21:08,280 --> 00:21:11,350
+这与玻色统计有关。
+It has to do with the Bose statistics.
+
+386
+00:21:11,390 --> 00:21:17,110
+如果我把它绕这根轴旋转 180 度，
+If I will rotate this around
+this axis here by 180 degrees,
+
+387
+00:21:17,150 --> 00:21:21,920
+末态就会把这个光子转到上面，那个转到下面。
+the final state will put this photon
+up here and that photon down there.
+
+388
+00:21:23,120 --> 00:21:25,930
+现在，玻色粒子的原理是
+Now, it's the principle of
+the Bose particle principle
+
+389
+00:21:25,970 --> 00:21:27,960
+如果你交换两个光子，
+that if you interchange two photons,
+
+390
+00:21:28,000 --> 00:21:30,520
+振幅和原来完全一样。
+it's exactly the same
+amplitude as it was before.
+
+391
+00:21:30,560 --> 00:21:32,460
+不是负号，而是完全相同。
+Not minus, but the same.
+
+392
+00:21:32,500 --> 00:21:35,560
+因此，这个态必须具有这样的性质：
+Therefore, this state must
+have the property that
+
+393
+00:21:35,600 --> 00:21:37,940
+如果我在衰变后旋转它，它具有这种性质：
+if I rotate it afterwards,
+it has the property.
+
+394
+00:21:37,980 --> 00:21:41,827
+绕这根轴旋转 180 度，它的符号不变。
+If I rotate it around this axis by
+180 degrees, it does not change sign.
+
+395
+00:21:42,150 --> 00:21:44,350
+但根据角动量守恒，
+But by the conservation
+of angular momentum,
+
+396
+00:21:44,390 --> 00:21:47,960
+态的旋转性质在过程中不会改变。
+the rotational properties of states
+has not changed in the processes.
+
+397
+00:21:48,000 --> 00:21:51,240
+因此，初始态也必须具有这样的性质：
+And therefore, the original
+state must have the property that
+
+398
+00:21:51,280 --> 00:21:55,502
+绕这根轴旋转 180 度时，它的符号不变。
+if it rotated 180 degrees around
+this axis, it doesn't change sign.
+
+399
+00:21:55,863 --> 00:22:02,070
+但是自旋为 1 的旋转矩阵在 m = 0 的那一项，
+But the rotation matrix for spin one
+has in the entry that for m equals zero,
+
+400
+00:22:02,110 --> 00:22:05,516
+绕轴旋转时有一个 cos θ。
+for rotation around has a cosine theta.
+
+401
+00:22:06,112 --> 00:22:09,300
+旋转 180 度会改变它的符号。
+And rotation by 180
+degrees changes the sign.
+
+402
+00:22:09,340 --> 00:22:12,120
+所以自旋为 1 的系统不会这样衰变。
+And so a spin one object
+will not disintegrate.
+
+403
+00:22:12,160 --> 00:22:16,830
+因此当电子和正电子构成自旋为 1 的态时，
+So in the case that the two electron and
+positron forms spin one, they cannot,
+
+404
+00:22:16,870 --> 00:22:19,880
+作为自由正电子素，它不能衰变成两个光子，
+as a free positronium
+disintegrate into two photons,
+
+405
+00:22:19,920 --> 00:22:22,230
+实际上，它会衰变成三个光子。
+they disintegrate, in
+fact, into three photons.
+
+406
+00:22:22,270 --> 00:22:23,870
+这需要长得多得时间。
+It takes them a lot longer.
+
+407
+00:22:23,910 --> 00:22:25,620
+大约要长一千倍。
+It takes them a thousand times as long.
+
+408
+00:22:25,660 --> 00:22:28,320
+正电子素衰变成两个光子大约需要 10^{-10} 秒，
+The positronium into two
+photons takes about 10
+
+409
+00:22:28,360 --> 00:22:30,880
+而衰变成三个光子
+to the minus 10 seconds into three photons
+
+410
+00:22:32,000 --> 00:22:34,506
+大约是 10^{-7} 秒。
+is 10 to the minus seven seconds, roughly.
+
+411
+00:22:35,130 --> 00:22:37,680
+好了，现在我们有这两种情况，a 和 b。
+All right, now we have
+these two cases, a and b.
+
+412
+00:22:40,128 --> 00:22:41,280
+再看一种情况。
+One more situation.
+
+413
+00:22:41,320 --> 00:22:45,870
+如果我对它取镜像，也就是空间反演，不是旋转，
+If I would take a mirror image of
+this, now an inversion, not a rotation,
+
+414
+00:22:45,910 --> 00:22:50,280
+是反演，那么不难证明右旋圆偏振光——
+an inversion, then it's not hard to
+show that the right hand circular light,
+
+415
+00:22:50,320 --> 00:22:53,570
+你得画些带箭头的图来表示这种旋转——
+you have to make pictures with
+arrows, with this rotation,
+
+416
+00:22:53,610 --> 00:22:55,868
+这个东西反演后会变成下面这个。
+that this thing comes
+down here as this one.
+
+417
+00:22:56,167 --> 00:22:59,800
+它不改变自旋方向，但会翻到另一侧去。
+It doesn't change its spin direction,
+but it turns over to the other side.
+
+418
+00:22:59,840 --> 00:23:01,480
+而这个会变成这一个。
+And this one goes to this one.
+
+419
+00:23:01,520 --> 00:23:04,930
+现在，电磁现象是宇称守恒的。
+Now, electromagnetic
+phenomena do conserve parity.
+
+420
+00:23:04,970 --> 00:23:08,285
+因此，这就是它的反演态。
+And therefore, this is the
+inversion state of this.
+
+421
+00:23:09,066 --> 00:23:12,500
+下一个问题是，初始态的反演性质是什么？
+The next question is, what is
+the inversion property of this?
+
+422
+00:23:12,540 --> 00:23:17,280
+如果我对初始态做反演或反射，会发生什么？
+What happens with the original state if
+I perform an inversion or reflection?
+
+423
+00:23:17,780 --> 00:23:18,780
+事实证明，由于某些原因——
+It turns out for reasons
+
+424
+00:23:18,820 --> 00:23:24,200
+我一直没能用初等的方法弄明白——
+that I have not been able to
+discover in an elementary way
+
+425
+00:23:24,240 --> 00:23:25,780
+作为一个基本事实，
+that as an elementary fact,
+
+426
+00:23:25,820 --> 00:23:28,200
+我无法从初等角度推导出这一点，
+which I can't deduce from
+an elementary point of view,
+
+427
+00:23:28,240 --> 00:23:33,670
+那就是正电子与电子具有相反的宇称。
+which is that the positron has the
+opposite parity of the electron.
+
+428
+00:23:33,710 --> 00:23:38,520
+所以当你对这样的正负电子对做反射时，
+So that when you perform a reflection
+on a positron-electron pair like this,
+
+429
+00:23:38,560 --> 00:23:39,700
+你会得到一个负号。
+you get a minus sign.
+
+430
+00:23:39,740 --> 00:23:41,160
+这个系统具有奇宇称。
+The system has odd parity.
+
+431
+00:23:41,200 --> 00:23:44,800
+我没法用初等的方式解释原因。
+I can't explain the reason
+in an elementary way.
+
+432
+00:23:45,550 --> 00:23:49,200
+我打电话问盖尔曼，他也说：你才是这方面的专家，
+And I call up Gelman, and he was also--
+he says, but you're the expert at that.
+
+433
+00:23:49,240 --> 00:23:50,240
+我也解释不了。
+I can't do that.
+
+434
+00:23:50,280 --> 00:23:51,440
+你还指望什么呢？诸如此类。
+What do you expect? And so on.
+
+435
+00:23:52,880 --> 00:23:54,660
+所以这一点我帮不了你们。
+So I can't help you on that one.
+
+436
+00:23:54,700 --> 00:23:56,520
+但让我们先假定这个事实。
+But let's suppose we assume that.
+
+437
+00:23:56,560 --> 00:24:00,030
+那么初始态就具有负宇称的性质。
+Then the initial state has the
+property that the parity is negative.
+
+438
+00:24:00,070 --> 00:24:05,880
+这意味着宇称算符作用在初始态上，
+That means that the parity operator on
+this original state will produce this--
+
+439
+00:24:05,920 --> 00:24:07,670
+会得到它自己的负值。
+will produce it minus itself.
+
+440
+00:24:07,710 --> 00:24:10,870
+而宇称算符作用在末态上会得到这个。
+But the parity operator on
+this final state produces this.
+
+441
+00:24:10,910 --> 00:24:13,350
+也就是说，我们这里有这样一个陈述：
+That is, we have here the statement
+
+442
+00:24:13,390 --> 00:24:16,950
+它会衰变成态 R1, R2，
+that it will disintegrate
+into the state R1, R2,
+
+443
+00:24:16,990 --> 00:24:19,980
+意思是两个都右旋，加上 B 乘以
+meaning both right, plus
+B times the amplitude
+
+444
+00:24:20,020 --> 00:24:23,240
+L1, L2 态的振幅。
+is the amplitude for R2-- uh, L1, L2.
+
+445
+00:24:23,280 --> 00:24:28,360
+但我刚才说，宇称操作作用在 R1、
+But what I say is that the
+parity operation on R1,
+
+446
+00:24:28,400 --> 00:24:31,250
+R2 上会产生 L1, L2 态。
+R2 produces the state L1, L2.
+
+447
+00:24:31,290 --> 00:24:34,160
+所以如果这是末态（out 态），
+So if this is the out state,
+
+448
+00:24:36,160 --> 00:24:40,120
+宇称操作作用在 out 态上，理所当然会得到
+the parity operation on
+the out state will produce,
+
+449
+00:24:40,160 --> 00:24:46,800
+B 乘以 R1, R2，加上 A 乘以 L1, L2。
+of course, B times R1,
+R2, plus A times L1, L2.
+
+450
+00:24:48,160 --> 00:24:52,480
+但根据已知事实，宇称操作作用在初态（in 态）上
+But according to the-- the fact is that
+the parity operation on the in state
+
+451
+00:24:54,000 --> 00:24:59,120
+会变成负的 in 态，由于电动力学过程宇称守恒，
+makes minus in, and because parity is
+conserved in electrodynamic relations,
+
+452
+00:24:59,760 --> 00:25:02,920
+我推导出宇称作用在 out 
+态上也必须是负的 out 态。
+I deduce that parity on the
+out state must be minus out.
+
+453
+00:25:02,960 --> 00:25:05,360
+因此，这个必须等于那个的负值。
+Therefore, this must be
+the negative of that.
+
+454
+00:25:06,400 --> 00:25:09,210
+唯一能满足这点的办法就是 A 等于 -B，
+The only way that can happen
+is that A be the negative of B,
+
+455
+00:25:09,250 --> 00:25:12,280
+B 等于 -A，幸好这俩是自洽的。
+and B the negative of A, which
+is fortunately consistent.
+
+456
+00:25:12,320 --> 00:25:16,920
+因此，如果我们先不管归一化，
+So therefore, if we forget
+about the normalization,
+
+457
+00:25:16,960 --> 00:25:19,940
+我们就发现出来的态是——
+we've discovered that the
+state that comes out is--
+
+458
+00:25:19,980 --> 00:25:22,260
+除了归一化因子，那关系到
+except for normalizations,
+which has to do with
+
+459
+00:25:22,300 --> 00:25:24,540
+反应速率，眼下我不关心那个。
+the rate of the reaction,
+which doesn't bother me.
+
+460
+00:25:24,580 --> 00:25:27,320
+在这里，我们关心的是偏振性质。
+Here, we're worrying about
+the polarization properties.
+
+461
+00:25:27,360 --> 00:25:28,400
+这就是那个末态。
+That's the state.
+
+462
+00:25:29,160 --> 00:25:30,160
+这又意味着什么呢？
+And what does that mean?
+
+463
+00:25:30,200 --> 00:25:35,440
+意思是：如果有人拿着计数器站在这边，
+That means this: that if someone would
+stand over here with a counter and look
+
+464
+00:25:35,700 --> 00:25:36,700
+观测其中一个光子，
+at one of the photons,
+
+465
+00:25:36,740 --> 00:25:40,040
+他发现它是，比如说，右旋圆偏振。
+he would find it was, say,
+right circularly polarized.
+
+466
+00:25:40,080 --> 00:25:41,080
+那么他就能预测
+Then he could predict
+
+467
+00:25:41,120 --> 00:25:44,440
+另一位伙计会发现他的光子也是右旋圆偏振。
+that the other fellow would discover
+his was right circularly polarized.
+
+468
+00:25:44,480 --> 00:25:48,060
+另一方面，因为如果一个是右旋，
+On the other hand, if he
+discovered-- because if one is right,
+
+469
+00:25:48,100 --> 00:25:51,240
+另一个也是——如果他发现它是左旋圆偏振，
+the other is-- if he discovered
+that it's left circularly polarized,
+
+470
+00:25:51,280 --> 00:25:52,860
+那么另一位伙计就会发现——
+and the other fellow would discover--
+
+471
+00:25:52,900 --> 00:25:54,840
+他就能预测另一位伙计会得到什么结果。
+he could predict what the
+other fellow is going to get.
+
+472
+00:25:54,880 --> 00:25:57,120
+所以通过测量这边的一个光子，
+So from measuring in one
+of the photons over here,
+
+473
+00:25:57,160 --> 00:25:58,760
+我就能预测你在另一边
+I can predict whether
+you're going to get right
+
+474
+00:25:58,800 --> 00:26:03,470
+会测到右旋还是左旋圆偏振。
+or left circular polarization from
+this side, from the other side.
+
+475
+00:26:04,355 --> 00:26:09,250
+不过更有趣的是，来问问线偏振的情况。
+More interesting, though, is to
+ask about the linear polarization.
+
+476
+00:26:09,290 --> 00:26:11,540
+比如说，如果我要求
+And if I ask, for instance,
+
+477
+00:26:11,580 --> 00:26:16,440
+我的光子是 X 偏振，你的也是 X 偏振，
+that it be X polarized and
+that yours also be X polarized,
+
+478
+00:26:16,480 --> 00:26:18,790
+我们可以问它们都沿 X 方向偏振的
+we can ask with what
+amplitude will it come out
+
+479
+00:26:18,830 --> 00:26:21,080
+振幅是多少？
+that they're both polarized
+in the X direction?
+
+480
+00:26:21,120 --> 00:26:22,851
+假设我测量线偏振。
+Suppose I measure linear polarization.
+
+481
+00:26:22,891 --> 00:26:23,891
+我们需要用到那个。
+We need that.
+
+482
+00:26:23,931 --> 00:26:26,680
+嗯，我得查一堆表才行。
+Well, I have to have a
+lot of tables for this.
+
+483
+00:26:26,720 --> 00:26:30,360
+我需要知道 <X|R> 等于——是多少来着？
+I have to have Xr is
+equal to-- what is it?
+
+484
+00:26:30,400 --> 00:26:31,630
+根号 2 分之 1 吗？
+1 over the square root of 2?
+
+485
+00:26:31,670 --> 00:26:33,440
+我当然记不住。
+I don't know, of course.
+
+486
+00:26:34,080 --> 00:26:37,410
+<X|L> 等于负的根号 2 分之 1。
+Xl is equal to minus 1
+over the square root of 2.
+
+487
+00:26:37,450 --> 00:26:43,640
+<Y|R> 等于负的根号 2 分之 i。
+Yr is equal to minus i
+over the square root of 2.
+
+488
+00:26:43,680 --> 00:26:47,480
+而 <Y|L> 也等于负的根号 2 分之 i。
+And yl is equal to minus i
+over the square root of 2.
+
+489
+00:26:47,520 --> 00:26:50,270
+这只是因为我刚好备了课，
+This is only because I
+happened to prepare the lecture
+
+490
+00:26:50,310 --> 00:26:51,520
+把这些式子写在了纸上。
+and wrote the things down on the paper.
+
+491
+00:26:51,560 --> 00:26:54,960
+不然的话，我无论如何也记不住这些正负号。
+I would otherwise, of course, not be able
+to remember the signs in any way at all.
+
+492
+00:26:56,800 --> 00:26:59,140
+现在，如果这么算，我们有两项。
+Now, if we do this, we have two terms.
+
+493
+00:26:59,180 --> 00:27:00,360
+我们有 <X1 X2|
+We have X1, X2,
+
+494
+00:27:00,400 --> 00:27:04,900
+R1 R2> 和 <X1
+Rr, and X1,
+
+495
+00:27:04,940 --> 00:27:07,360
+X2|L1 L2>。
+X2, Ll.
+
+496
+00:27:09,840 --> 00:27:12,600
+<X1|R1>——我想我讲得太快了。
+X1, Rr1-- I'm talking too fast, I guess.
+
+497
+00:27:12,640 --> 00:27:13,760
+根号 2 分之 1。
+1 over the square root of 2.
+
+498
+00:27:15,701 --> 00:27:18,530
+X2——这个东西等于 <X1|R1>，
+X2-- this thing is equal to X1, R1,
+
+499
+00:27:18,570 --> 00:27:24,550
+也就是 1 号光子处于 R 态时
+the amplitude that the polar number 1 is X
+
+500
+00:27:24,590 --> 00:27:25,590
+测得 X 偏振的振幅，
+if it's R,
+
+501
+00:27:25,630 --> 00:27:27,080
+再乘上 2 号光子的同一振幅。
+and the same with number
+2, multiplied together.
+
+502
+00:27:27,120 --> 00:27:30,250
+所以它是根号 2 分之 1 乘以根号 2 分之 1，
+So it's 1 over the square root of 2
+times 1 over the square root of 2 minus 1
+
+503
+00:27:30,290 --> 00:27:34,870
+减去负根号 2 分之 1 乘以负根号 2 分之 1，
+over the square root of 2 times
+minus 1 over the square root of 2,
+
+504
+00:27:34,910 --> 00:27:36,920
+加起来等于零。
+which adds up to nothing.
+
+505
+00:27:36,960 --> 00:27:38,419
+换句话说，这种情况不会发生。
+In other words, this doesn't happen.
+
+506
+00:27:39,686 --> 00:27:44,560
+不过，如果你还想着第一束光测得 X 偏振，
+However, if you're still thinking
+that we get X in the first beam,
+
+507
+00:27:45,313 --> 00:27:49,920
+我们可以算这一项（X1 Y2），就会发现它确实会发生。
+we can ask for this one, and
+we'll find that this does happen.
+
+508
+00:27:49,960 --> 00:27:50,960
+这是非零的。
+This is non-zero.
+
+509
+00:27:53,606 --> 00:27:57,360
+实际上把它们加起来，结果大约是 -i。
+This comes out, in fact, about minus
+i altogether when you add it together.
+
+510
+00:27:58,255 --> 00:28:02,280
+这意味着：如果我在这边测量 X 偏振，
+This means the following: that if I would
+measure the X polarization over here,
+
+511
+00:28:02,320 --> 00:28:04,690
+我就能预测他那边
+I can predict what he would get for X,
+
+512
+00:28:04,730 --> 00:28:08,080
+如果用一块方解石，光子一定会进入 Y 偏振束。
+Y, if he had a piece of calcite
+that would go into the Y beam.
+
+513
+00:28:09,280 --> 00:28:10,600
+情况就是这样。
+So this is the situation.
+
+514
+00:28:10,640 --> 00:28:13,720
+如果我想预测另一个光子是右旋还是左旋，
+If I want to predict whether
+it's right or left polarized,
+
+515
+00:28:13,760 --> 00:28:16,000
+我能做到。
+the other photon is right
+or left polarized, I can.
+
+516
+00:28:18,536 --> 00:28:22,200
+而且如果你要我告诉你，我也能告诉你
+And I can also tell you whether it's
+going to be, if you want me to tell you,
+
+517
+00:28:22,240 --> 00:28:23,990
+它究竟是沿 X 方向偏振
+I can tell you whether it ought to be
+
+518
+00:28:24,030 --> 00:28:26,080
+还是沿 Y 方向偏振，
+polarized in the X
+direction or the Y direction
+
+519
+00:28:26,720 --> 00:28:30,160
+只需通过在一侧进行测量。
+by measurements on the
+one side, on one side.
+
+520
+00:28:32,917 --> 00:28:35,520
+这常常让人们觉得量子力学里
+This has often caused people
+to think that there's a paradox
+
+521
+00:28:36,640 --> 00:28:38,750
+存在一个悖论，
+in the quantum mechanics,
+
+522
+00:28:38,790 --> 00:28:41,630
+因为如果我测量这一个，
+because if I measure this one,
+
+523
+00:28:41,670 --> 00:28:45,040
+我就能预测它是左旋还是右旋，那它要么左旋要么右旋。
+I can predict whether it's left or
+right, then it's either left or right.
+
+524
+00:28:45,646 --> 00:28:49,160
+如果它是右旋，它就有 50% 的概率是 X 或 Y，
+Now, if it's right, it's got
+a 50-50 chance to be X and Y,
+
+525
+00:28:49,200 --> 00:28:50,890
+谁也无法预测是哪一个。
+and nobody can predict which.
+
+526
+00:28:50,930 --> 00:28:53,640
+如果它是左旋，它也有 50% 的概率是 X 或 Y，
+And if it's left, it's got a
+50-50 chance of being X and Y,
+
+527
+00:28:53,680 --> 00:28:54,840
+谁也无法预测是哪一个。
+and nobody can predict which.
+
+528
+00:28:54,880 --> 00:28:57,640
+可你却告诉我，只要我在这边做一次测量，
+And yet you tell me by making
+a right measurement over here,
+
+529
+00:28:57,680 --> 00:29:00,000
+就能预测它什么时候是 Y、什么时候是 X？
+I can predict when it's going to
+be Y and when it's going to be X?
+
+530
+00:29:01,720 --> 00:29:02,720
+是的，我就是这么说的。
+Yes, I do.
+
+531
+00:29:02,760 --> 00:29:08,560
+因为不能说那个光子非左即右地去分析它。
+Because it isn't to be analyzed by saying
+that that photon is either right or left.
+
+532
+00:29:09,280 --> 00:29:10,990
+它可能是既有右旋的振幅，
+It could be that it has
+an amplitude to be right
+
+533
+00:29:11,030 --> 00:29:13,040
+又有左旋的振幅，两者发生干涉。
+and amplitude to be left, which interfere.
+
+534
+00:29:13,130 --> 00:29:14,130
+而这种干涉的性质，
+And the character of
+
+535
+00:29:14,170 --> 00:29:17,640
+可以由我在这边对第一个光子
+that interference can be determined
+by the measurement conditions
+
+536
+00:29:17,680 --> 00:29:20,440
+所做的测量条件来决定。
+that I make over here on the first photon.
+
+537
+00:29:20,480 --> 00:29:25,480
+如果我能同时测量第一个光子
+If it were possible for me to measure
+both whether the first photon,
+
+538
+00:29:25,520 --> 00:29:29,000
+是不是右旋圆偏振，以及是不是 X 偏振，
+whether it was right circular,
+and whether it was X polarized,
+
+539
+00:29:29,040 --> 00:29:32,520
+那我就厉害了，因为如果我能同时测出这两个，
+then I would be in a great condition,
+because if I could measure both of those,
+
+540
+00:29:32,560 --> 00:29:34,280
+我就能说：好吧，你那边将会是左旋圆偏振。
+I could say, well, yours is
+going to be left circular.
+
+541
+00:29:34,320 --> 00:29:37,800
+而如果你说：不不，我临时决定改测
+And if you say, no, no, I
+decided to measure, instead,
+
+542
+00:29:37,840 --> 00:29:40,970
+Y 偏振，那也没问题，结果就会是如此这般。
+the Y polarization, it's all right,
+then it'll come out so-and-so.
+
+543
+00:29:41,010 --> 00:29:42,010
+你做不到这一点。
+You can't do that.
+
+544
+00:29:42,050 --> 00:29:45,670
+你无法成功预测圆偏振是左旋的。
+You can't be successful in predicting
+the circular polarization is left.
+
+545
+00:29:45,710 --> 00:29:48,920
+同时，也就是说，在同一时刻，
+And at the same time,
+again, at the same moment,
+
+546
+00:29:48,960 --> 00:29:51,320
+如果那个人在你测量之后改变了主意，
+if the guy changes his mind after
+you've made the measurement,
+
+547
+00:29:51,360 --> 00:29:54,160
+你还能告诉他它是 X 还是 Y。
+be able to tell him whether it's X or Y.
+
+548
+00:29:55,120 --> 00:29:56,160
+但你能做的是提前准备，
+But what you can do is ahead of time,
+
+549
+00:29:56,200 --> 00:29:58,720
+如果他告诉你他想要什么，要测什么，
+if he tells you what he wants,
+what he's going to measure,
+
+550
+00:29:59,520 --> 00:30:01,640
+只测 X 和 Y，或者右旋和左旋，
+only X and Y, or right or left,
+
+551
+00:30:01,680 --> 00:30:05,640
+那你就能通过合适的测量
+来预测将会发生什么。
+then you can predict by making a suitable
+measurement, what's going to happen.
+
+552
+00:30:05,680 --> 00:30:07,720
+这件事在书里讨论得更仔细，
+That this thing is discussed
+much more carefully,
+
+553
+00:30:07,760 --> 00:30:10,120
+它确实需要慢慢地、耐心地思考，
+it does require some
+slow and patient thought,
+
+554
+00:30:10,160 --> 00:30:13,161
+所以我认为读一读比讲出来更好。
+so I think it's better to
+read than it is to talk about.
+
+555
+00:30:13,458 --> 00:30:15,920
+但我的意思是，先去读，
+然后再和你的朋友们争论。
+But I think you, I mean, read it
+and then argue with your friends.
+
+556
+00:30:18,952 --> 00:30:21,610
+现在，我接下来想讨论的主题是
+Now, the next topic I want to discuss is
+
+557
+00:30:21,650 --> 00:30:27,480
+我们之前遇到过的一个东西的推广，
+a generalization of a
+thing that we came across,
+
+558
+00:30:27,520 --> 00:30:30,811
+把我们从一开始就推导出的东西
+a generalization to
+arbitrary spins of something
+
+559
+00:30:31,600 --> 00:30:33,480
+推广到任意自旋的情况。
+that we worked out from
+the very beginning.
+
+560
+00:30:33,520 --> 00:30:37,080
+首先，转动矩阵，你看，用来旋转自旋。
+First, the rotation matrices,
+see, to rotate the spins.
+
+561
+00:30:37,120 --> 00:30:41,230
+自旋二分之一的情况是靠纯脑力推出来的。
+For spin a half was worked
+out by sheer mental effort.
+
+562
+00:30:41,270 --> 00:30:45,120
+自旋为一的情况则是通过
+For spin one was worked out by
+
+563
+00:30:45,160 --> 00:30:48,480
+把两个自旋二分之一的物体
+放在一起推出来的。
+putting two spin one
+half objects together.
+
+564
+00:30:48,690 --> 00:30:49,690
+比如，这里
+Here, for example,
+
+565
+00:30:49,730 --> 00:30:54,270
+我们有一个最初来自
+氢原子超精细结构的情况，
+we have a situation that came originally
+from the hydrogen hyperfine structure
+
+566
+00:30:54,310 --> 00:30:57,600
+其中我们把两个自旋二分之一的物体
+放在了一起。
+where we had two objects put
+together, each of spin a half.
+
+567
+00:30:58,480 --> 00:31:03,440
+我们发现那三个态合起来
+可以构成一个自旋为一的态。
+And we found out that those three
+together could form a state of spin one.
+
+568
+00:31:04,240 --> 00:31:07,490
+知道了当你旋转坐标系时，
+And knowing how the
+state plus would change
+
+569
+00:31:07,530 --> 00:31:10,727
+正态会如何变化，
+when you rotated the coordinate system,
+
+570
+00:31:11,245 --> 00:31:15,650
+那么就有可能
+then it's possible
+
+571
+00:31:15,690 --> 00:31:17,889
+确定这个
+to determine how the,
+
+572
+00:31:18,802 --> 00:31:21,800
+整个态将如何变化。
+this whole state will change.
+
+573
+00:31:21,840 --> 00:31:24,760
+例如，在坐标系的某种转动下，
+For instance, under a certain
+rotation of the coordinate system,
+
+574
+00:31:24,800 --> 00:31:28,270
+正态可能会变成一个线性组合，
+the plus state might become
+a linear combination,
+
+575
+00:31:28,310 --> 00:31:33,350
+A 倍的上和 B 倍的下，
+而下态，比方说在新坐标轴下，
+A of up and B of down, whereas the
+down state, let's say in the new axis,
+
+576
+00:31:33,390 --> 00:31:36,080
+我们加上撇号来表示新坐标轴，
+we'll put a prime on there
+to represent the new axis,
+
+577
+00:31:36,120 --> 00:31:39,100
+负态从新坐标轴来看就是
+minus comes and looked
+at from a new axis is
+
+578
+00:31:39,140 --> 00:31:44,560
+一定量的下加上一定量的上。
+a certain amount of down
+plus a certain amount of up.
+
+579
+00:31:45,760 --> 00:31:51,040
+让我确认一下用的字母和我想要的一致。
+Let me make sure I got the same
+letters on there as I want.
+
+580
+00:31:53,360 --> 00:31:54,510
+C 倍的正。
+C plus.
+
+581
+00:31:54,550 --> 00:31:55,960
+现在这里是反过来的。
+Now it's backwards here.
+
+582
+00:31:56,000 --> 00:32:02,080
+C 是翻转过来，D 是保持不变。
+C to turn over and D to stay the same.
+
+583
+00:32:03,668 --> 00:32:09,160
+现在，在绕轴旋转 θ 角的情况下，
+Now, in the case of a rotation
+of theta around the axis theta,
+
+584
+00:32:09,200 --> 00:32:11,120
+例如，A 和 B，
+for example, the A and the B,
+
+585
+00:32:12,000 --> 00:32:15,160
+A 和 D 等于 cos(θ/2)，
+the A and the B were equal
+to cosine theta over 2,
+
+586
+00:32:15,200 --> 00:32:21,440
+C 是 sin(θ/2)，而 B 是它的负值，举个例子。
+and the C was sine theta over 2, and
+the B was minus that, for instance.
+
+587
+00:32:23,200 --> 00:32:26,530
+那么，我们发现通过取这样一个态，
+Now then, we found out that by
+taking a state such as this,
+
+588
+00:32:26,570 --> 00:32:28,520
+因为它包含两个物体，
+since it has two objects,
+
+589
+00:32:28,560 --> 00:32:30,870
+它们中的每一个都会变成这些中的一个，
+each one of them would
+go into one of these,
+
+590
+00:32:30,910 --> 00:32:33,440
+因此我们就能算出这个态变成了什么态。
+and thus we could figure out
+what states this went into.
+
+591
+00:32:34,000 --> 00:32:38,460
+这对任意数量的聚集自旋都适用。
+And this can be done for any
+number of spins together.
+
+592
+00:32:38,500 --> 00:32:42,170
+用这种方法，我们可以通过类似的步骤，
+And in this way, we can
+obtain, by a similar method,
+
+593
+00:32:42,210 --> 00:32:45,520
+得到任意自旋的转动矩阵公式。
+the formulas for the
+rotation matrix for any spin.
+
+594
+00:32:46,160 --> 00:32:50,960
+我在这里做一下二分之三的情况。
+I'll do the case of three halves here.
+
+595
+00:32:51,000 --> 00:32:55,000
+我在这里从二分之三的情况开始，
+I'll begin the case of three halves here,
+
+596
+00:32:55,040 --> 00:32:58,080
+然后告诉你们其他情况的答案是怎么算的。
+and then tell you the answer is how
+to work them out for other cases.
+
+597
+00:33:01,200 --> 00:33:02,200
+我们要假设
+We were going to assume
+
+598
+00:33:02,240 --> 00:33:04,360
+答案并不取决于
+that the answer does not depend upon the
+
+599
+00:33:04,400 --> 00:33:07,240
+这个自旋二分之三物体的内部构造。
+internal construction of the
+object of spin three halves.
+
+600
+00:33:07,280 --> 00:33:09,800
+因此我们可以想象一个自旋二分之三的物体，
+And so we could imagine an
+object of spin three halves,
+
+601
+00:33:09,840 --> 00:33:13,640
+它由三个内部部分组成。
+which is made of three interior pieces.
+
+602
+00:33:13,680 --> 00:33:20,290
+例如，氘原子，即氢的同位素氘，
+有一个质子、
+For example, the deuteron atom,
+the H-deuterium, has a proton,
+
+603
+00:33:20,330 --> 00:33:23,560
+一个中子、一个电子，
+每个的自旋都是二分之一。
+a neutron, an electron, each
+of which has spin a half.
+
+604
+00:33:23,600 --> 00:33:26,660
+在所有可能的态中，电子、
+And among other possible
+states, the electron,
+
+605
+00:33:26,700 --> 00:33:29,160
+质子和中子可能全都自旋向上。
+proton, and neutron
+could all be spinning up.
+
+606
+00:33:29,200 --> 00:33:34,430
+这个表示它们全都自旋向上的态，
+拥有什么？拥有最大的，
+This state representing them all
+spinning up has, what, the most,
+
+607
+00:33:34,470 --> 00:33:38,840
+可能的最大 z 方向角动量分量。
+the maximum amount of z component
+of angular momentum that's possible.
+
+608
+00:33:38,880 --> 00:33:41,400
+而且因为如果我旋转坐标系，
+这个、这个和这个，
+And since if I rotate the
+coordinates, this, this, and this,
+
+609
+00:33:41,440 --> 00:33:45,800
+每个都贡献一个相位因子 e^(iφ/2)，
+each contribute by multiplication
+of phase e to the i phi over 2,
+
+610
+00:33:45,840 --> 00:33:51,160
+我有三个这样的因子，
+所以这个东西按 e^(3φ/2) 变化。
+I have three such factors, and this
+thing varies as e to the 3 phi over 2.
+
+611
+00:33:51,200 --> 00:33:55,280
+所以这个态在 z 方向的角动量是二分之三。
+So the angular momentum of this state
+in the z direction is three halves.
+
+612
+00:33:56,400 --> 00:34:01,920
+没有更高的可能了，
+所以这三个物体合起来可以构成一个态，
+There is no higher possibility so that the
+three objects together can make a state
+
+613
+00:34:02,720 --> 00:34:06,880
+至少 j 等于二分之三，肯定不会更高。
+at least if j equals three halves,
+and certainly not a higher one.
+
+614
+00:34:07,850 --> 00:34:08,850
+当然，我们需要找出
+We need, of course, to find out
+
+615
+00:34:08,890 --> 00:34:12,680
+j 等于二分之三的其余所有态在哪里，
+where all the rest of the states
+of j equals three halves are,
+
+616
+00:34:12,720 --> 00:34:16,560
+因为你知道对于 j 等于二分之三，
+我们有 m 等于二分之三、
+because you know that for j equals three
+halves, we have m equals three halves,
+
+617
+00:34:18,659 --> 00:34:20,340
+二分之一、负二分之一和负二分之三，
+one half, minus a half,
+and minus three halves,
+
+618
+00:34:20,380 --> 00:34:23,520
+我们想知道它们在哪里。
+and we would like to know where they are.
+
+619
+00:34:24,480 --> 00:34:27,240
+找出它们在哪里，或者它们是什么，
+一个简单的方法是
+One easy way to find out where
+they are, or what they are,
+
+620
+00:34:27,280 --> 00:34:30,490
+直接旋转这个东西，并在新坐标轴下观察它，
+is to simply rotate this thing
+and look at it in the new axis,
+
+621
+00:34:30,530 --> 00:34:32,070
+因为如果你从新坐标轴去看，
+because if you look at a new axis,
+
+622
+00:34:32,110 --> 00:34:35,250
+你必然会发现所有这些态的混合，
+you're bound to find a mixture
+of all of these things,
+
+623
+00:34:35,290 --> 00:34:38,040
+于是你就能对你将要得到的东西
+有个大致的概念。
+and so you can get a pretty good
+idea of what you're going to have.
+
+624
+00:34:38,080 --> 00:34:40,340
+所以实际上，我就要取这个态
+So in fact, I'm just
+going to take this state
+
+625
+00:34:40,380 --> 00:34:42,200
+并旋转它，从新坐标轴下去观察。
+and rotate it to look at it in new axes.
+
+626
+00:34:42,240 --> 00:34:44,011
+这意味着我把这个变成这个。
+That means I change this to this.
+
+627
+00:34:44,429 --> 00:34:46,850
+每一个正号都以同样的方式改变，
+Each one of the pluses
+get changed the same way,
+
+628
+00:34:46,890 --> 00:34:49,610
+因此在旋转到新坐标轴后，
+and therefore on rotation to new axes,
+
+629
+00:34:49,650 --> 00:34:55,080
+这个态会变成一个看起来像这样的复杂东西。
+this state is going to become a rather
+complicated thing that looks like this.
+
+630
+00:34:55,120 --> 00:34:58,800
+A 立方乘以正撇、正撇、正撇，
+A cube times plus prime,
+plus prime, plus prime,
+
+631
+00:35:00,800 --> 00:35:05,400
+加上，现在可能有两个这个和一个那个。
+plus, now there could be two
+of these and one of these.
+
+632
+00:35:05,440 --> 00:35:09,000
+所以你有 A 平方 B，但有三种可能的方式。
+So you have a squared b, but
+you have three possible ways.
+
+633
+00:35:09,040 --> 00:35:11,220
+你有正撇、正撇、负撇，
+You have a plus prime,
+plus prime, minus prime,
+
+634
+00:35:11,260 --> 00:35:13,080
+其中 B 来自第三个因子，
+where the b came from the third factor,
+
+635
+00:35:13,120 --> 00:35:16,280
+或者 B 可能来自中间那个因子，
+or it could be that the b
+came from the middle factor,
+
+636
+00:35:16,320 --> 00:35:21,120
+或者 B 可能来自第一个因子。
+or it could be that the b
+came from the first factor.
+
+637
+00:35:23,439 --> 00:35:24,750
+嗯，你可以继续这样写下去。
+Well, you can keep going with this.
+
+638
+00:35:24,790 --> 00:35:25,790
+这非常简单。
+It's very easy.
+
+639
+00:35:25,830 --> 00:35:29,880
+B A 平方，然后是两个负号和一个正号
+的各种排列，
+b a square, and then you have two
+minuses and a plus every which way,
+
+640
+00:35:29,920 --> 00:35:34,190
+然后它们可能全都是负的。
+and then you could have them all negative.
+
+641
+00:35:34,230 --> 00:35:35,530
+那是 B A 平方。
+That's b a square.
+
+642
+00:35:35,570 --> 00:35:36,770
+真聪明。
+That's clever.
+
+643
+00:35:36,810 --> 00:35:38,040
+B 平方 A。
+b squared a.
+
+644
+00:35:38,080 --> 00:35:40,160
+这就是让你考试不及格的原因。
+That's what makes your flunk exams.
+
+645
+00:35:40,200 --> 00:35:41,200
+B 平方 A。
+b squared a.
+
+646
+00:35:41,240 --> 00:35:43,980
+所以现在你有三个负号，因为每个都翻转了，
+So now you have three minuses,
+because each one turned over,
+
+647
+00:35:44,020 --> 00:35:45,020
+于是你有了一个因子 B 立方。
+so you have a factor b cubed.
+
+648
+00:35:45,060 --> 00:35:47,800
+现在让我们看看这些态是什么。
+And now let's see what the states are.
+
+649
+00:35:47,840 --> 00:35:51,990
+这里这个可能有 m 等于二分之三，
+正如我解释过的。
+This one here could have m equal
+three halves, as I already explained.
+
+650
+00:35:52,030 --> 00:35:54,260
+这里这个有 m 等于负二分之三，
+This one here has an m
+equal minus three halves,
+
+651
+00:35:54,300 --> 00:35:57,680
+显然它就是 m 等于负二分之三的正确态。
+and is evidently the right state
+for m equals minus three halves.
+
+652
+00:36:00,240 --> 00:36:04,200
+另一方面，这些中的每一个
+都有相同的 m 值，
+On the other hand, each one of
+these has the same value of m,
+
+653
+00:36:04,240 --> 00:36:06,120
+因为如果我旋转坐标系，
+because if I rotate the coordinate system,
+
+654
+00:36:06,160 --> 00:36:08,360
+这会给出一个 φ/2 的正相位，
+this gives a positive
+phase of phi over two,
+
+655
+00:36:08,400 --> 00:36:11,800
+一个 φ/2 的正相位，
+和一个 φ/2 的负相位。
+a positive phase of phi over two,
+and a negative phase of phi over two.
+
+656
+00:36:11,840 --> 00:36:16,360
+加起来，1 个 φ，2 个 φ，1 个 φ/2。
+Altogether, one phi, two
+phi, one phi over two.
+
+657
+00:36:16,400 --> 00:36:18,080
+所以这个的 m 是二分之一。
+So this has an m of phi over two.
+
+658
+00:36:19,120 --> 00:36:22,320
+所以这个态，一定对应于这个组合。
+So that this state, this must
+correspond to this combination.
+
+659
+00:36:24,640 --> 00:36:26,760
+事实上，情况正是如此。
+And in fact, that's what happens.
+
+660
+00:36:26,800 --> 00:36:31,040
+所以我们得到，我们要找的四个态
+So we have that the four
+states that we're looking for
+
+661
+00:36:32,845 --> 00:36:37,284
+是由三个自旋二分之一构成的
+j 等于二分之三的态。
+are for j equals three halves
+made of three spin halves.
+
+662
+00:36:37,689 --> 00:36:42,400
+m 等于正二分之三是正正正态。
+The m equal plus three halves
+is a plus plus plus state.
+
+663
+00:36:43,842 --> 00:36:47,637
+m 等于正二分之一是正
+the m equals plus a half is a plus
+
+664
+00:36:48,193 --> 00:36:50,380
+正负加正
+plus minus plus plus
+
+665
+00:36:50,420 --> 00:36:55,480
+负正加负正正。
+minus plus plus minus plus.
+
+666
+00:36:55,520 --> 00:36:57,240
+不过，这非常方便。
+However, it's very convenient.
+
+667
+00:36:57,280 --> 00:37:00,228
+实际上，我们希望这些态是归一化的，
+In fact, we desire that
+these states be normalized,
+
+668
+00:37:00,597 --> 00:37:03,880
+并且它在这些每一种情况下的振幅相等。
+and it has an equal amplitude to
+be in each of these conditions.
+
+669
+00:37:03,920 --> 00:37:05,750
+这意味着概率相等。
+That means equal probability.
+
+670
+00:37:05,790 --> 00:37:09,240
+如果我让它们保持为 1，
+找到那个态的概率就会是 3。
+And if I left them as one, I would get
+probability of three to find that state.
+
+671
+00:37:09,280 --> 00:37:12,120
+为了修正这一点，我除以根号 3。
+To fix that, I divide by
+the square root of three.
+
+672
+00:37:12,160 --> 00:37:17,000
+如果这堂课时间够讲到那么远的话，
+我打算把那个数称作
+I'm going to call that number, if I have
+time in this lecture to get far enough,
+
+673
+00:37:17,040 --> 00:37:19,000
+我打算把那个数称作
+I'm going to call that
+number the number of ways
+
+674
+00:37:19,040 --> 00:37:20,610
+你把东西放在下面这里的方式数，
+that you can put the thing down here,
+
+675
+00:37:20,650 --> 00:37:22,440
+待会再把字母 C 混进来。
+mixing up the letter C later.
+
+676
+00:37:22,480 --> 00:37:24,280
+好的，所以它是根号 C 分之一，
+Okay, so it's one over
+the square root of C,
+
+677
+00:37:24,320 --> 00:37:26,590
+在这个例子里是 3，在第一个例子里是 1。
+which is three in this
+case, one in the first case.
+
+678
+00:37:26,630 --> 00:37:32,020
+那么按照同样的方法，m 等于负二分之一就是
+Then m equal minus a half by the
+same scheme is one over the square
+
+679
+00:37:32,060 --> 00:37:35,830
+根号三分之一乘以负负正
+root of three times minus minus plus
+
+680
+00:37:35,870 --> 00:37:41,640
+加上负正负加上正负负，
+plus plus plus minus plus minus plus minus
+
+681
+00:37:41,680 --> 00:37:45,590
+而 m 等于负二分之三就是负负负态。
+and m equal minus three halves
+is the state minus minus minus.
+
+682
+00:37:45,630 --> 00:37:48,720
+现在我们已经知道了旋转时发生了什么。
+Now we found out already what
+happened when this rotated.
+
+683
+00:37:49,920 --> 00:37:53,720
+换句话说，我们已经得到了
+表格中很大一部分内容。
+We have, in other words, a good
+deal, a piece of our table already.
+
+684
+00:37:53,760 --> 00:37:55,750
+假设我们试着为自旋二分之一以外的
+二分之三自旋，
+Suppose that we try to make one of those
+
+685
+00:37:55,790 --> 00:37:58,770
+制作一张旋转 θ 角或任何其他旋转的表格，
+tables for rotation by angle
+theta or any other rotation,
+
+686
+00:37:58,810 --> 00:38:03,040
+这取决于我们用的 A、B、C、D。
+depends on the ABCs that we
+use, for spin three halves.
+
+687
+00:38:03,080 --> 00:38:07,520
+那么我们就会有四个态变成四个态，
+Then we would have the four
+states going into four states
+
+688
+00:38:08,640 --> 00:38:10,520
+而不是二变二或三变三。
+instead of two into two
+or three into three.
+
+689
+00:38:10,560 --> 00:38:12,680
+我们越来越高级了。
+We're getting more advanced.
+
+690
+00:38:12,720 --> 00:38:13,840
+变成了四变四。
+They got four into four.
+
+691
+00:38:14,880 --> 00:38:16,070
+那么它们是怎么变的呢？
+Now how do they go?
+
+692
+00:38:16,110 --> 00:38:17,400
+嗯，我们来看看。
+Well, let's see.
+
+693
+00:38:17,440 --> 00:38:19,870
+如果我们从正二分之三开始，
+If we start with the plus three halves,
+
+694
+00:38:19,910 --> 00:38:22,940
+这就是我们现在要算出来的这一列。
+that's this column that
+we're going to now work out.
+
+695
+00:38:22,980 --> 00:38:27,560
+我们发现，当我们旋转它时，正正正态，
+We found out that when we rotated
+it, the plus plus plus state,
+
+696
+00:38:27,600 --> 00:38:31,080
+按照这里的态词典就是这个态，
+which is this one by this
+dictionary of states here,
+
+697
+00:38:31,120 --> 00:38:33,880
+会变成这些组合。
+goes into this these combinations.
+
+698
+00:38:33,920 --> 00:38:35,810
+首先，它是正撇、正撇、正撇。
+First, it's plus prime,
+plus prime, plus prime.
+
+699
+00:38:35,850 --> 00:38:38,040
+根据词典，那就是正二分之三。
+According to the dictionary,
+that's plus three half.
+
+700
+00:38:38,080 --> 00:38:41,530
+所以它进入那个态的振幅是 A 立方。
+So it has an amplitude, a
+cube to get into that state.
+
+701
+00:38:41,570 --> 00:38:46,240
+然后它进入这个态的振幅是 A 平方 B。
+And then it has an amplitude, a
+squared b to get into this state.
+
+702
+00:38:46,800 --> 00:38:52,350
+不对，它进入那个态的振幅是
+根号 3 倍的 A 平方 B，
+No, it has an amplitude square root of
+three, a squared b to get into that state,
+
+703
+00:38:52,390 --> 00:38:54,460
+因为那个态里带有一个根号 3。
+because that state has got
+a square root of three.
+
+704
+00:38:54,500 --> 00:38:57,810
+你在前面放个根号 3 和根号三分之一，就对了。
+You put square root of three in front and
+one over square of three, then it's right.
+
+705
+00:38:57,850 --> 00:38:59,070
+它还有这个公式。
+And it has this formula.
+
+706
+00:38:59,110 --> 00:39:01,910
+它进入那个态的振幅是根号 3 倍的 B 平方 A，
+It has an amplitude square root
+of three b squared a to get into
+
+707
+00:39:01,950 --> 00:39:04,200
+而进入那个态的振幅是 A 立方。
+that state and a cubed
+to get into that state.
+
+708
+00:39:04,240 --> 00:39:06,120
+是 B 立方。
+B-tube.
+
+709
+00:39:06,160 --> 00:39:09,720
+现在，下一个态会怎么样呢？
+Now, what happens to the next one?
+
+710
+00:39:09,760 --> 00:39:10,760
+嗯，这很简单。
+Well, it's easy.
+
+711
+00:39:10,800 --> 00:39:12,070
+原则上很简单。
+In principle, it's easy.
+
+712
+00:39:12,110 --> 00:39:13,200
+只是有很多代数运算。
+It's a lot of algebra.
+
+713
+00:39:13,240 --> 00:39:16,360
+你取这里的这个态，然后根据旋转正负号的
+一般规则，
+You take this state here
+and you rotate the plus
+
+714
+00:39:16,400 --> 00:39:22,840
+来旋转其中的正号和负号。
+and the minuses according to this general
+rule for rotating pluses and minuses.
+
+715
+00:39:22,880 --> 00:39:26,890
+于是，通过辨认你得到的结果，
+就可以填满整张表。
+And thus, you can fill out the whole
+table by identifying what you get.
+
+716
+00:39:26,930 --> 00:39:30,440
+书里也写了这些情况具体怎么做。
+And it's written there in the book
+how to do that for these cases.
+
+717
+00:39:30,480 --> 00:39:31,960
+不过，我想向你们展示，
+However, I would like to show you
+
+718
+00:39:32,000 --> 00:39:34,650
+你其实可以直接写出答案，
+that you can really write
+down the answer directly
+
+719
+00:39:34,690 --> 00:39:37,390
+不需要做大量的代数运算，方法如下。
+without doing a lot of
+algebra in the following way.
+
+720
+00:39:37,430 --> 00:39:42,780
+我想试着猜一猜，比如你想得到这里这个元素。
+I'd like to try to guess, for example,
+suppose you want to get this element here.
+
+721
+00:39:42,820 --> 00:39:44,840
+如果你取其他任何元素，你马上就能做出来。
+If you take any other element,
+you can do it right away.
+
+722
+00:39:44,880 --> 00:39:47,370
+但看，这个态，我这样写它。
+But look, this state,
+I write it like this.
+
+723
+00:39:47,410 --> 00:39:48,760
+我这样去想它。
+I think of it this way.
+
+724
+00:39:48,800 --> 00:39:53,614
+这里这个态是两个上和一个下。
+This state here are two ups and one down.
+
+725
+00:39:54,566 --> 00:39:57,720
+这是初始态。
+That's the original state.
+
+726
+00:39:57,760 --> 00:40:02,580
+我想最终得到，嗯，让它更有意思一点。
+And I want to end up with, well,
+let's make it more interesting.
+
+727
+00:40:02,620 --> 00:40:03,990
+我们进入这一个态。
+Let's go into this one.
+
+728
+00:40:04,030 --> 00:40:05,879
+这样稍微有意思一点。
+That's a little more interesting.
+
+729
+00:40:06,648 --> 00:40:07,648
+一个上和两个下，
+The one up and two down,
+
+730
+00:40:08,680 --> 00:40:09,680
+举个例子。
+for instance.
+
+731
+00:40:09,720 --> 00:40:12,500
+现在我有一套规则：
+And now I have a lot of rules
+
+732
+00:40:12,540 --> 00:40:18,200
+上保持为上的振幅是 A。
+that the amplitude that
+an up goes to up is A.
+
+733
+00:40:18,240 --> 00:40:22,360
+上变成下的振幅是 B。
+That an amplitude that an
+up goes to a down is B.
+
+734
+00:40:22,400 --> 00:40:27,920
+下变成上的振幅是 C，我想是这样。
+That an amplitude that a
+down comes up is C, I think.
+
+735
+00:40:30,000 --> 00:40:31,000
+是的。
+Yeah.
+
+736
+00:40:31,040 --> 00:40:35,440
+下保持为下的振幅是 D。
+And the amplitude that
+a down stays down is D.
+
+737
+00:40:35,480 --> 00:40:36,480
+现在，这怎么实现呢？
+Now, how to do this?
+
+738
+00:40:36,520 --> 00:40:38,200
+怎么会这样呢？
+How can this be?
+
+739
+00:40:38,240 --> 00:40:43,990
+嗯，其中一个上保持为上，另一个上变成下。
+Well, one of the ups stays up,
+and one of the ups goes down.
+
+740
+00:40:44,030 --> 00:40:46,480
+而那个下保持为下。
+And the down stays down.
+
+741
+00:40:46,520 --> 00:40:49,390
+现在，让我们记住这一点。
+Now, let's remember that.
+
+742
+00:40:49,430 --> 00:40:52,360
+其中一个上保持为上，振幅是 A。
+One of the ups stays up, amplitude A.
+
+743
+00:40:52,400 --> 00:40:55,160
+另一个上变成下，那是 B。
+One of the ups goes down, that's B.
+
+744
+00:40:55,200 --> 00:40:57,820
+下保持为下，那是 D。
+And the down stays down, that's D.
+
+745
+00:40:57,860 --> 00:40:59,510
+但这可以通过两种方式实现，
+But that can be done in two ways
+
+746
+00:40:59,550 --> 00:41:03,720
+因为你可以选第一个上或者第二个上变成下。
+because you could have chosen the up to
+go down of either the first or the second.
+
+747
+00:41:03,760 --> 00:41:04,760
+所以这里有一个 2。
+So there's a two.
+
+748
+00:41:05,448 --> 00:41:06,620
+不过，这还没完。
+That ain't all, however.
+
+749
+00:41:06,660 --> 00:41:09,280
+还有另一种方式可以发生这种情况。
+There's another way that this can happen.
+
+750
+00:41:10,160 --> 00:41:14,320
+两个上都变成下，而那个下变成上。
+Both of the ups could go down
+and the down could have come up.
+
+751
+00:41:16,127 --> 00:41:18,390
+所以我们有双双变成下的两个上，
+So we have both of the ups going down,
+
+752
+00:41:18,430 --> 00:41:22,150
+那是 BB，而下变成上，那是 C。
+that's BB, and the down
+coming up, that's C.
+
+753
+00:41:22,190 --> 00:41:24,440
+把这个结果填进这里。
+And throw the entry in here.
+
+754
+00:41:24,480 --> 00:41:29,490
+就是 2ABD 加上 B 平方 C。
+There's 2ABD plus B squared C.
+
+755
+00:41:29,530 --> 00:41:33,520
+现在，不幸的是，我们有所有这些讨厌的根号。
+And now, unfortunately, we have
+all these dirty square roots.
+
+756
+00:41:34,640 --> 00:41:36,950
+要把它们理顺相当令人困惑。
+And it's quite confusing to
+get them straightened out.
+
+757
+00:41:36,990 --> 00:41:39,800
+不过，这个规则算出来是正确的，如下所述。
+However, the rule, it
+comes out right as follows.
+
+758
+00:41:39,840 --> 00:41:43,720
+这只是——请允许我给你们一个任意的规则。
+This is just a-- you'll permit
+me to give you an arbitrary rule.
+
+759
+00:41:43,760 --> 00:41:45,860
+乘以 C 因子，
+Multiplied by the C factor,
+
+760
+00:41:45,900 --> 00:41:48,200
+我解释过它就是所谓的重数。
+which I explained is the
+multiplicity, so to speak.
+
+761
+00:41:48,240 --> 00:41:50,130
+也就是你能把这个东西写下来的方式数。
+A number of ways you can
+write the thing down.
+
+762
+00:41:50,170 --> 00:41:51,170
+初态的（C），
+Of the initial,
+
+763
+00:41:52,400 --> 00:41:54,180
+除以末态的 C。
+divided by a C of the final.
+
+764
+00:41:54,220 --> 00:41:57,120
+在这个具体问题中，它们都是 3。
+In this particular problem,
+they're both three.
+
+765
+00:41:58,592 --> 00:42:00,360
+所以根号 3 除以根号 3 等于 1。
+So the square root of three over
+square root of three is one.
+
+766
+00:42:00,400 --> 00:42:04,100
+这碰巧是对的，没有任何额外系数，我希望如此。
+This happens to be right,
+without any coefficient, I hope.
+
+767
+00:42:04,140 --> 00:42:07,160
+不管怎样，看起来差不多就是这样。
+Looks something like that, anyway.
+
+768
+00:42:07,200 --> 00:42:08,430
+我希望如此。
+I hope.
+
+769
+00:42:08,470 --> 00:42:10,480
+现在，我想
+Now, I would like to
+
+770
+00:42:12,763 --> 00:42:17,110
+向你们展示你们可以做出更复杂的表，
+我们再做一个。
+to show you that you can do a more
+elaborate tables, and we'll do one more.
+
+771
+00:42:17,150 --> 00:42:23,740
+这一次，我要做一个我之后讲氢原子时
+会用到的。
+This time, I'm going to do one that I'm
+going to need for the hydrogen atom later.
+
+772
+00:42:23,780 --> 00:42:26,240
+它非常重要。
+It's very important.
+
+773
+00:42:26,280 --> 00:42:29,110
+事实证明，出于许多目的，
+It turns out, for many purposes,
+
+774
+00:42:29,150 --> 00:42:35,920
+需要知道从 j 和 m 等于 0 的态出发的
+转动矩阵是什么。
+to know what the rotation matrices are
+from a state with j and m equals 0.
+
+775
+00:42:39,600 --> 00:42:43,800
+这些函数非常重要，
+我之后会解释其中的物理原因。
+These functions are very important, as I
+will explain the physical reason later.
+
+776
+00:42:43,840 --> 00:42:45,690
+我们现在没有时间解释它。
+We don't have time to explain it now.
+
+777
+00:42:45,730 --> 00:42:47,560
+所以我来算出其中的几个。
+So I'll work out a few of them.
+
+778
+00:42:47,600 --> 00:42:51,380
+从 m 等于 0 的态出发，最终到达态 m，
+To start from the state with m equals
+0, and end up with the state m,
+
+779
+00:42:51,420 --> 00:42:54,960
+我来为 j 等于 2 的情况算出其中一个。
+and I'll work out one of
+them for the case j equal 2.
+
+780
+00:42:55,000 --> 00:43:00,470
+我们可以算任何你想要的，
+但我们这里算 j 等于 2。
+We can work out any one you want,
+but we can work out j equal 2.
+
+781
+00:43:00,510 --> 00:43:06,630
+这是 j 等于 2 时矩阵的中间那一列，
+只是我变懒了，
+This is the central column of a matrix
+for this case 2, only I'm getting lazy,
+
+782
+00:43:06,670 --> 00:43:09,000
+与其把所有列都填满，
+and instead of filling
+out all the columns,
+
+783
+00:43:09,040 --> 00:43:10,830
+我只打算填这一列。
+I'm only going to fill out this one.
+
+784
+00:43:10,870 --> 00:43:13,430
+现在，别费心去抄了，
+因为你会发现怎么算它，
+Now, don't bother the copy, because
+you'll find out how to do it,
+
+785
+00:43:13,470 --> 00:43:15,480
+然后你马上就能自己写出来。
+and you can write them down immediately.
+
+786
+00:43:15,520 --> 00:43:16,520
+我们来试试看。
+Let's try it.
+
+787
+00:43:16,560 --> 00:43:18,850
+我们来看这个。
+Let's take this.
+
+788
+00:43:18,890 --> 00:43:22,440
+态 0 意味着没有净角动量，
+The state 0 means that there's
+no net angular momentum,
+
+789
+00:43:22,480 --> 00:43:25,320
+但有四个自旋合起来构成总数 2。
+but there are four spins
+to make up a total of two.
+
+790
+00:43:25,360 --> 00:43:27,440
+所以是两个上，两个下。
+So it's two ups, two downs.
+
+791
+00:43:30,110 --> 00:43:31,110
+它的 C 是多少？
+What's the c for it?
+
+792
+00:43:31,150 --> 00:43:32,150
+嗯，我们来看看。
+Well, let's see.
+
+793
+00:43:32,190 --> 00:43:34,200
+它是正、正、负、负，以及正、负、
+It's plus, plus, minus,
+minus, and plus, minus,
+
+794
+00:43:34,240 --> 00:43:37,950
+负、正，正、负、正、负，等等。
+minus, plus, plus, minus,
+plus, minus, and so on.
+
+795
+00:43:37,990 --> 00:43:39,120
+结果是 6。
+Six, it turns out.
+
+796
+00:43:39,160 --> 00:43:41,790
+有六种排列方式。
+There are six ways of laying it out.
+
+797
+00:43:41,830 --> 00:43:44,360
+所以初态的 C 是 6。
+So the c is six for the initial state.
+
+798
+00:43:44,400 --> 00:43:48,368
+事实上，这些 C 正好就是二项式系数。
+In fact, the c's are just
+the binomial coefficients.
+
+799
+00:43:48,631 --> 00:43:51,040
+1、4、6、4、1，
+One, four, six, four, one,
+
+800
+00:43:52,960 --> 00:43:54,665
+大家大概也能猜到。
+as somebody could probably guess.
+
+801
+00:43:55,082 --> 00:43:57,430
+现在，我们从两个上、两个下开始。
+Now, we start with two up, two down.
+
+802
+00:43:57,470 --> 00:43:58,970
+让我们试着进入，比如说，
+And let's try to go, for example,
+
+803
+00:43:59,010 --> 00:44:03,360
+进入这个特殊的态，在其中它们全都是——
+这写反了——
+into this particular state in which
+they're all-- this is backwards--
+
+804
+00:44:08,520 --> 00:44:09,520
+在其中它们全都是上。
+in which they're all up.
+
+805
+00:44:09,560 --> 00:44:11,960
+那我们来试试看。
+So let's try that.
+
+806
+00:44:12,000 --> 00:44:14,120
+我们想让它们全都变成上。
+We want them to go all up.
+
+807
+00:44:14,160 --> 00:44:16,400
+那是四个上。
+That's four up.
+
+808
+00:44:17,590 --> 00:44:18,590
+只有一种方式能做到。
+There's only one way to do that.
+
+809
+00:44:18,630 --> 00:44:22,120
+两个下必须变成上，而两个上保持为上。
+The two downs have to come
+up, and the two ups stay up.
+
+810
+00:44:22,160 --> 00:44:24,070
+振幅方面，第一个上保持为上，是 a。
+Amplitude, the first up stays up, is a.
+
+811
+00:44:24,110 --> 00:44:26,360
+第二个上保持为上，也是 a。
+The second up stays up, is also a.
+
+812
+00:44:26,400 --> 00:44:27,920
+下变成上是 c。
+That the downs go up is c.
+
+813
+00:44:28,560 --> 00:44:29,560
+我希望如此。
+I hope.
+
+814
+00:44:29,600 --> 00:44:30,600
+我找不到那张表了，真糟糕。
+I lost the table. That's bad.
+
+815
+00:44:30,640 --> 00:44:33,520
+我写过黑板的内容会在这里。
+I wrote the blackboards
+are going to be here.
+
+816
+00:44:34,200 --> 00:44:35,200
+向下变向上是 c。
+Downs up a c.
+
+817
+00:44:35,240 --> 00:44:38,640
+好吧，所以这里写错了。
+Okay, so it's wrong here.
+
+818
+00:44:41,120 --> 00:44:42,120
+这里应该是 c。
+It should be c.
+
+819
+00:44:45,520 --> 00:44:46,800
+但这里好像也有点不对劲。
+But then there's wrong
+here, too, or something.
+
+820
+00:44:46,840 --> 00:44:48,080
+不管怎样，
+At any rate,
+
+821
+00:44:52,320 --> 00:44:55,920
+只要你算对了，结果就对了。
+it's, uh, you work the thing
+out right when you do it right.
+
+822
+00:44:56,640 --> 00:45:01,720
+现在，你可以从两上两下变到
+Now, you can go from two
+up and two down to, uh,
+
+823
+00:45:01,760 --> 00:45:05,960
+三上一下，用的也是同样的
+three up and one down
+by the same kind of a
+
+824
+00:45:06,000 --> 00:45:08,120
+数一数有多少种不同方式的游戏。
+game of counting how many
+different ways you can do it.
+
+825
+00:45:08,160 --> 00:45:11,240
+我想我不会——好吧，我就再算一个。
+I don't think I'll-- well,
+I'll just do one more.
+
+826
+00:45:11,280 --> 00:45:13,160
+我们来算两上两下
+Let's do the-- let's do two up,
+
+827
+00:45:13,200 --> 00:45:16,080
+变到两上两下，因为这个很有意思。
+two down to two up, two down,
+because that's an interesting one.
+
+828
+00:45:18,406 --> 00:45:23,120
+首先，两个向上的可以保持向上，
+两个向下的保持向下。
+First of all, the two ups could stay
+up, and the two downs could stay down.
+
+829
+00:45:25,384 --> 00:45:29,280
+或者一个向上的保持向上，
+另一个变成向下。
+Or else one of the ups could go-- could
+stay up, and the other one go down.
+
+830
+00:45:30,750 --> 00:45:34,400
+一个向下的保持向下，
+另一个变成向上。
+One of the downs stay down,
+and the other one come up.
+
+831
+00:45:39,040 --> 00:45:40,820
+不过这有四种方式，
+But there's four ways of doing that,
+
+832
+00:45:40,860 --> 00:45:44,000
+因为你可以从两个里任选第一个，
+从两个里任选第二个。
+because you can pick the first out
+of any two and the second any two.
+
+833
+00:45:44,480 --> 00:45:49,520
+或者两个向上的都向下，
+两个向下的都向上。
+Or else both ups can go
+down and both downs up.
+
+834
+00:45:54,422 --> 00:45:56,000
+于是我们就得到了这里的这一项。
+So we get this-- this entry here.
+
+835
+00:45:58,261 --> 00:45:59,440
+这样你就可以把它们全写出来。
+And so you can write them all out.
+
+836
+00:46:00,000 --> 00:46:02,160
+其实，我们不希望它们是这种复杂形式。
+Actually, we don't want them
+in this complicated form.
+
+837
+00:46:02,901 --> 00:46:08,120
+我们代入 A 等于 cos θ，
+D 也等于 cos θ。
+We'll substitute that A equals cosine
+theta and D equals cosine theta.
+
+838
+00:46:08,160 --> 00:46:12,620
+比如这一项，就变成了 cos²(θ/2)
+So this, for instance, becomes
+cosine squared theta over 2,
+
+839
+00:46:12,660 --> 00:46:14,800
+乘以 sin²(θ/2)。
+sine squared theta over 2.
+
+840
+00:46:15,840 --> 00:46:16,840
+这是第一项。
+The first term.
+
+841
+00:46:17,603 --> 00:46:20,960
+最后一项——不对，是 cos⁴(θ/2)。
+The last term-- no, cosine 4 theta over 2.
+
+842
+00:46:22,803 --> 00:46:23,803
+A 和 D 是相等的。
+A and D are equal.
+
+843
+00:46:24,560 --> 00:46:29,750
+然后 4abc 变成 4 sin²(θ/2)
+Then the 4abc becomes 4
+sine squared theta over 2,
+
+844
+00:46:29,790 --> 00:46:33,040
+cos²(θ/2)，前面带一个负号，
+cosine squared theta
+over 2 with a minus sign,
+
+845
+00:46:33,920 --> 00:46:35,720
+因为其中有一项是负的。
+because if one of the things is negative.
+
+846
+00:46:35,760 --> 00:46:39,520
+然后 C² 变成 sin⁴(θ/2)。
+And then C squared becomes
+sine 4 theta over 2.
+
+847
+00:46:41,200 --> 00:46:44,040
+现在你只需要把 1 减 cos θ 代入
+And now you have just to
+put 1 minus cosine theta in
+
+848
+00:46:44,080 --> 00:46:45,480
+这些平方项中，以此类推。
+and so on for the squares of these.
+
+849
+00:46:45,520 --> 00:46:47,240
+但还有另一种看法值得注意。
+But there's another way to notice.
+
+850
+00:46:47,280 --> 00:46:49,680
+如果这里是 2（虽然实际不是），
+If this had been a 2, which it isn't,
+
+851
+00:46:50,240 --> 00:46:52,040
+它就会是 (cos²(θ/2)
+it would have been
+cosine squared theta over
+
+852
+00:46:52,080 --> 00:46:54,240
+减 sin²(θ/2)) 的平方。
+2 minus sine squared theta over 2 squared.
+
+853
+00:46:55,694 --> 00:46:58,840
+二倍角的余弦等于余弦平方减正弦平方。
+The cosine of twice an angle is
+cosine squared minus sine squared.
+
+854
+00:46:58,880 --> 00:47:00,480
+所以它就是 cos² θ。
+So it's cosine theta squared.
+
+855
+00:47:01,520 --> 00:47:03,160
+不过，我刚才说的是如果它是 2。
+However, I said that if it was a 2.
+
+856
+00:47:03,200 --> 00:47:06,040
+但我还得再减去两倍的这一项。
+But I still have to
+take away two of these.
+
+857
+00:47:06,080 --> 00:47:07,080
+但你知道
+But you know
+
+858
+00:47:07,120 --> 00:47:08,642
+sin θ cos θ 等于
+that sine theta cosine theta is
+
+859
+00:47:09,054 --> 00:47:13,720
+二倍角的正弦
+sine theta of twice the angle.
+
+860
+00:47:13,760 --> 00:47:15,240
+再除以 2。
+So you divide by 2.
+
+861
+00:47:15,280 --> 00:47:16,480
+但这里有 2 和 4。
+But you have 2, 4.
+
+862
+00:47:16,520 --> 00:47:17,520
+你这里会多出一个 1/2。
+You have a half here.
+
+863
+00:47:21,451 --> 00:47:25,000
+最后，因为 sin² θ 等于 1 减 cos² θ，
+And finally, since sine squared
+theta is 1 minus cosine theta,
+
+864
+00:47:25,040 --> 00:47:29,000
+这就变成了 3/2 cos² θ 减 1/2。
+this becomes 3/2 cosine
+squared theta minus 1/2.
+
+865
+00:47:29,040 --> 00:47:31,908
+所以这里这一项中
+So that the function of importance in
+
+866
+00:47:33,026 --> 00:47:36,440
+真正重要的函数要简单得多。
+this particular entry
+in here is much simpler.
+
+867
+00:47:36,480 --> 00:47:39,400
+它就是 3/2 cos² θ 减 1/2。
+It's 3/2 cosine squared theta minus 1/2.
+
+868
+00:47:39,440 --> 00:47:41,240
+这叫做勒让德多项式。
+That's called a Legendre polynomial.
+
+869
+00:47:41,280 --> 00:47:43,760
+它通常是通过解微分方程得到的，
+It's usually obtained by
+solving differential equations.
+
+870
+00:47:44,400 --> 00:47:46,320
+但用代数方法很容易就推出来了。
+But it's easy to do it by the algebra.
+
+871
+00:47:51,890 --> 00:47:53,880
+现在，下一个问题我没时间讲了，
+Now, the next problem
+I haven't got time for,
+
+872
+00:47:53,920 --> 00:47:55,920
+就像刚才这个问题其实我也没时间一样。
+just like I didn't really
+have time for this one.
+
+873
+00:47:58,800 --> 00:48:00,430
+我想，嗯，
+I think that, well,
+
+874
+00:48:00,470 --> 00:48:03,440
+作为替代，我讲一个很容易一直算出来的例子。
+instead I'll tell one example that's
+very easy to get all the time.
+
+875
+00:48:04,000 --> 00:48:08,450
+那就是当你从 0 出发，
+And that is the entry when
+you start with 0 to go into
+
+876
+00:48:08,490 --> 00:48:11,560
+变到 m 等于 l 的那一项，也就是一列中最上面那项。
+where the m is equal to l,
+the top entry in a column.
+
+877
+00:48:11,600 --> 00:48:15,640
+因为我们待会儿至少需要一个任意 l 的矩阵元。
+Because we need at least one
+entry later for arbitrary l.
+
+878
+00:48:15,680 --> 00:48:20,240
+所以我们取从 j 等于 0 开始的情况。
+So let's take the case that
+we start with j equals 0.
+
+879
+00:48:22,338 --> 00:48:27,560
+有时人们叫它 l，因为它是整数，
+这样好记。
+Sometimes people call it l because it's an
+integer and they remember that that way.
+
+880
+00:48:27,600 --> 00:48:34,000
+不管怎样，我们取这个乘以 l，
+然后 m 取最大值，即正 l。
+But anyway, we'll take this times l
+and then m is a maximum, positive l.
+
+881
+00:48:35,181 --> 00:48:37,120
+让我把它叫作 j_l 吧，这习惯真不好改。
+Let me call it j l because
+it's such a bad habit.
+
+882
+00:48:39,200 --> 00:48:43,280
+m 等于 0 对应 l 个向上和 l 个向下。
+l equals 0 corresponds to l up and l down.
+
+883
+00:48:46,689 --> 00:48:48,590
+我要变到 2l 个向上，因为这就是它所对应的，
+I want to go into 2l up
+because that's what has this,
+
+884
+00:48:48,630 --> 00:48:51,920
+在这种情况下它们全都是向上的。
+all of them are up in this case.
+
+885
+00:48:52,640 --> 00:48:53,720
+所以我用向上的 a，
+So I have the ups, a,
+
+886
+00:48:53,760 --> 00:48:59,680
+那 l 个向上的必须保持向上，
+而 l 个向下的必须转成向上。
+each l of them have to remain up and
+the l that are down have to turn up.
+
+887
+00:49:00,481 --> 00:49:01,760
+向下变向上是 c。
+The down goes to up is c.
+
+888
+00:49:04,285 --> 00:49:08,680
+所以除了前面一个带根号的数之外，
+就是这样变的。
+So this is the way it goes except
+for a number in front, square root.
+
+889
+00:49:08,720 --> 00:49:09,720
+把那些 a 和 c 代进去，
+And putting in those a and c,
+
+890
+00:49:09,760 --> 00:49:14,160
+这就变成了 cos(θ/2) 的 l 次方
+this becomes cosine theta over 2 to the l
+
+891
+00:49:14,880 --> 00:49:16,960
+乘以 sin(θ/2) 的 l 次方。
+times sine theta over 2 to the l.
+
+892
+00:49:19,040 --> 00:49:24,880
+除了前面一个系数之外，
+这就等于 sin^l(θ)。
+And this is equal to, except for a
+coefficient in front, sine to the l theta.
+
+893
+00:49:26,240 --> 00:49:28,120
+如果考虑到这一点，
+And if the thing is considered,
+
+894
+00:49:28,160 --> 00:49:31,520
+如果你不仅把坐标轴旋转角度 θ，
+if you take the case not only of
+rotating the axis out to angle theta,
+
+895
+00:49:32,080 --> 00:49:37,520
+还旋转 φ，那么 φ 旋转只会给你带来 e^(imφ)，
+but also phi, then the phi rotation
+will just give you the i m phi,
+
+896
+00:49:37,560 --> 00:49:38,640
+或者在这里就是 e^(ilφ)。
+or in this case l phi.
+
+897
+00:49:39,680 --> 00:49:44,680
+所以这个就是我们能算出的
+任意 l 的情况之一。
+So one of the cases that we can work
+out with arbitrary l is this one.
+
+898
+00:49:44,720 --> 00:49:46,866
+我待会儿需要一个任意 l 的结果。
+I need one later for arbitrary l.
+
+899
+00:49:49,316 --> 00:49:51,720
+至于两个角动量相加的问题，抱歉。
+The problem of combining two
+angular momenta, I'm sorry.
+
+900
+00:49:51,760 --> 00:49:54,920
+我觉得在课程这么晚的时候
+I don't feel it's worthwhile
+starting in at the beginning
+
+901
+00:49:54,960 --> 00:49:58,440
+从头开始讲这个问题不太划算。
+of it at such a late
+moment in the lecture.
+
+902
+00:49:58,480 --> 00:50:01,960
+所以下次课，我会把我们今天
+So next time, I'll apply these results
+
+903
+00:50:02,000 --> 00:50:06,760
+得到的结果应用到氢原子的讨论中。
+that we obtain here to a
+discussion of the hydrogen atom.
+
+904
+00:50:06,800 --> 00:50:08,580
+谢谢
+Thank
+
+905
+00:50:08,620 --> 00:50:15,620
+大家。
+you.
+
+906
+00:50:21,400 --> 00:50:22,400
+我有个问题。
+I got a question.
+
+907
+00:50:22,440 --> 00:50:23,440
+什么问题？
+What?
+
+908
+00:50:23,480 --> 00:50:26,800
+我想把一个光子和另一个光子组合起来。
+I want to combine a photon with a photon.
+
+909
+00:50:27,080 --> 00:50:28,080
+嗯。
+Yeah.
+
+910
+00:50:28,120 --> 00:50:30,610
+我想知道能得到多少 j 等于 3/2
+And I want to know how
+much j equal three halves
+
+911
+00:50:30,650 --> 00:50:32,040
+以及多少 j 等于 1/2。
+and how much j equal one half I get.
+
+912
+00:50:32,080 --> 00:50:33,240
+嗯，那正是我本来接下来要讲的。
+Well, that's what I was going to do next.
+
+913
+00:50:33,280 --> 00:50:34,320
+但那个很难。
+But that's hard.
+
+914
+00:50:34,360 --> 00:50:35,360
+那不只是那样而已。
+That's not just that.
+
+915
+00:50:35,400 --> 00:50:37,400
+那不是 l 等于 1 和 l 等于 1/2 的组合。
+That's not l equal one
+with l equal a half.
+
+916
+00:50:37,440 --> 00:50:38,920
+因为光子是个很奇特的东西。
+Because the photon is a funny object.
+
+917
+00:50:38,960 --> 00:50:40,680
+我不知道怎么算那个。
+I don't know how to do that.
+
+918
+00:50:40,720 --> 00:50:41,720
+哦。
+Oh.
+
+919
+00:50:41,840 --> 00:50:43,080
+书上没告诉我。
+The book didn't tell me.
+
+920
+00:50:43,120 --> 00:50:45,880
+我想不出来，只能瞎猜两个方向
+I couldn't figure it out except
+I could make two wild guesses
+
+921
+00:50:45,920 --> 00:50:46,960
+然后凑出不同的答案。
+and locate a different answer.
+
+922
+00:50:51,440 --> 00:50:52,640
+我想把作业写完。
+I want to get my homework done.
+
+923
+00:50:52,680 --> 00:50:53,920
+你为什么不这样开始呢？
+Why don't you start this way?
+
+924
+00:50:54,200 --> 00:50:55,200
+这样开始。
+Start this way.
+
+925
+00:50:55,240 --> 00:50:58,080
+假设你有一个自旋为 3/2 的粒子。
+Say, you have an object
+of spin three halves.
+
+926
+00:50:58,720 --> 00:50:59,720
+好。
+Okay.
+
+927
+00:50:59,760 --> 00:51:03,680
+它衰变成一个质子和一个光子。
+Which disintegrates into
+a proton and a photon.
+
+928
+00:51:06,480 --> 00:51:07,800
+现在，你可以问所有你想知道的问题。
+Now, you can ask all you want to know.
+
+929
+00:51:07,840 --> 00:51:10,840
+质子朝这里向上、光子朝那边飞出的振幅是多少？
+What is the amplitude that the proton is
+up here and that the photon is out here?
+
+930
+00:51:10,880 --> 00:51:12,080
+右旋圆偏振之类的。
+Right circular and so on.
+
+931
+00:51:12,440 --> 00:51:13,440
+哦，等一下。
+Oh, wait a minute.
+
+932
+00:51:13,480 --> 00:51:14,640
+我觉得你把我搞糊涂了。
+You're screwing me up, I think.
+
+933
+00:51:14,680 --> 00:51:15,680
+哦，我没把你搞糊涂。
+Oh, I'm not screwing up.
+
+934
+00:51:15,720 --> 00:51:17,520
+你正在做我想知道答案的事。
+You're doing what I want
+to know the answer for.
+
+935
+00:51:17,640 --> 00:51:18,640
+没错。
+That's right.
+
+936
+00:51:18,680 --> 00:51:19,680
+这就是我们说的可以做的事。
+That's what we say we can do.
+
+937
+00:51:19,720 --> 00:51:23,320
+假设你从处于某个态的自旋 3/2 粒子开始，对吧？
+Suppose you start with an object that's
+spin three halves in some states, right?
+
+938
+00:51:23,360 --> 00:51:24,360
+正 3/2 态。
+Plus three halves.
+
+939
+00:51:25,760 --> 00:51:26,760
+嗯。
+Yeah.
+
+940
+00:51:28,000 --> 00:51:31,080
+你想知道它衰变成一个质子的振幅。
+And you want to know with one amplitude
+of disintegration to a proton.
+
+941
+00:51:31,120 --> 00:51:32,680
+比如说，你可以问一千个问题。
+For instance, you can
+ask a thousand questions.
+
+942
+00:51:32,720 --> 00:51:33,720
+挑一个。
+Take one.
+
+943
+00:51:33,760 --> 00:51:36,280
+它会自旋为正，并带有右旋圆偏振
+It would spin positive and with
+right hand circularly polarized.
+
+944
+00:51:36,320 --> 00:51:37,840
+光以角度 θ 射出。
+light coming off an angle theta.
+
+945
+00:51:38,640 --> 00:51:39,880
+这是个合理的问题。
+That's a legitimate question.
+
+946
+00:51:39,920 --> 00:51:41,600
+嗯，好吧，那怎么算？
+Yeah. All right. How to do it?
+
+947
+00:51:41,640 --> 00:51:42,720
+这不是我想问的问题。
+It's not the question I wanted to ask.
+
+948
+00:51:42,760 --> 00:51:44,640
+但这是可以算的。那你想问什么？
+But it's possible. What
+do you want to ask?
+
+949
+00:51:44,680 --> 00:51:47,480
+我想问，给定一个光子入射到质子上。
+I want to ask, given a
+photon incident on a proton.
+
+950
+00:51:47,520 --> 00:51:48,520
+入射。
+Incident.
+
+951
+00:51:48,560 --> 00:51:51,120
+j 等于 3/2 的占多少，j 等于 1/2 的占多少？
+How much j for three halves
+and how much j for one half?
+
+952
+00:51:51,360 --> 00:51:52,360
+入射。
+Incident.
+
+953
+00:51:53,280 --> 00:51:55,120
+一个光子入射到一个质子上。
+A photon is incident on a proton.
+
+954
+00:51:55,760 --> 00:51:56,760
+好。
+Okay.
+
+955
+00:51:56,800 --> 00:51:57,800
+这是一个质子。
+Here's a proton.
+
+956
+00:51:59,120 --> 00:52:00,440
+这是一个光子。
+And here's a photon.
+
+957
+00:52:00,480 --> 00:52:01,480
+好。
+Okay.
+
+958
+00:52:01,520 --> 00:52:03,160
+现在，它们合在一起要形成
+Now, together they're going to combine to
+
+959
+00:52:03,200 --> 00:52:05,360
+一个角动量为 3/2 的态。
+form a state of angular
+momentum three halves.
+
+960
+00:52:06,160 --> 00:52:07,800
+你想知道它们是怎么做到的。
+And you would like to
+know how they do that.
+
+961
+00:52:07,840 --> 00:52:09,920
+我想知道 3/2 占多少，1/2 占多少。
+How much three halves and how much
+one half is what I want to know.
+
+962
+00:52:11,432 --> 00:52:12,432
+你回答不了这个问题。
+You can't answer that.
+
+963
+00:52:12,520 --> 00:52:13,520
+回答不了吗？
+Can't you?
+
+964
+00:52:13,560 --> 00:52:14,560
+对。
+No.
+
+965
+00:52:14,600 --> 00:52:16,000
+这取决于……的机制。
+It depends on the mechanism of the...
+
+966
+00:52:16,200 --> 00:52:17,200
+好吧。
+Okay.
+
+967
+00:52:17,240 --> 00:52:18,240
+但我想……
+But I want to...
+
+968
+00:52:18,280 --> 00:52:19,880
+我的意思是，3/2 和 1/2 的耦合是不同的，
+I mean, the coupling is different in
+the three halves and the one half,
+
+969
+00:52:19,920 --> 00:52:21,880
+所以你那样问的信息没用。
+so your information isn't useful that way.
+
+970
+00:52:21,920 --> 00:52:24,320
+嗯，我的意思是，那只是给定理增加一个参数。
+Well, I mean, that just adds
+a parameter to the theorem.
+
+971
+00:52:24,600 --> 00:52:25,600
+我知道，可是……
+I know, but...
+
+972
+00:52:25,640 --> 00:52:26,640
+我的意思是，你想算……
+I mean, you want to do...
+
+973
+00:52:26,680 --> 00:52:27,960
+我知道，但我们没法……
+I know, but we're not in a position...
+
+974
+00:52:28,000 --> 00:52:29,120
+……3/2 共振态，你看。这是……
+...three halves resonance,
+you see. This is...
+
+975
+00:52:29,160 --> 00:52:30,160
+我知道。
+I know.
+
+976
+00:52:30,200 --> 00:52:31,640
+那好，你只看通过 3/2 共振态的过程。
+Well, then you're looking only
+to go through the three halves.
+
+977
+00:52:31,680 --> 00:52:33,200
+我想知道有多大比例的时间是通过 3/2 态的。
+I want to know what fraction of the
+time I go through the three halves.
+
+978
+00:52:33,240 --> 00:52:34,240
+那很简单。
+That's easy.
+
+979
+00:52:34,280 --> 00:52:35,600
+这没问题。但你不想知道……
+That's all right. But you
+don't want to know the...
+
+980
+00:52:35,640 --> 00:52:36,640
+是的，没错。
+Yes, all right.
+
+981
+00:52:36,680 --> 00:52:38,080
+哦，你不知道。不，你不知道。
+Oh, you don't know. No, you don't know.
+
+982
+00:52:38,120 --> 00:52:39,720
+因为你不知道反应率是多少。
+Because you don't know
+what the reaction rate is.
+
+983
+00:52:39,760 --> 00:52:43,480
+你试图让他去预言那个 3/2 共振态。
+You're trying to tell him to
+predict the three halves resonance.
+
+984
+00:52:43,520 --> 00:52:45,760
+嗯，你可以预言 3/2 态，但强度是没法预言的。
+Well, you can predict the three
+halves, the strength you can't predict.
+
+985
+00:52:45,800 --> 00:52:46,800
+没错。
+That's right.
+
+986
+00:52:46,840 --> 00:52:47,840
+这正是你在问的。
+Well, that's what you're asking.
+
+987
+00:52:47,880 --> 00:52:49,600
+你没法预言我没法预言的强度。
+You can't predict the
+strength I can't predict.
+
+988
+00:52:51,280 --> 00:52:53,880
+而且 3/2 和 1/2 有一个相对强度。
+And the three halves and one
+half have a relative strength.
+
+989
+00:52:53,920 --> 00:52:55,160
+这取决于具体机制。
+It depends on the mechanism.
+
+990
+00:52:55,200 --> 00:52:56,680
+嗯，我跟你说我原以为需要做什么。
+Yeah, I'll tell you what
+I thought I needed to do.
+
+991
+00:52:56,720 --> 00:52:57,760
+嗯。
+Yeah.
+
+992
+00:52:57,800 --> 00:53:00,840
+因为我想算角分布，假设……
+Because I want to do the angular
+distribution, assuming...
+
+993
+00:53:00,880 --> 00:53:02,080
+让我换种说法……
+Let me say a different way...
+
+994
+00:53:02,120 --> 00:53:03,360
+好，相信我。
+Yes. Trust me.
+
+995
+00:53:03,400 --> 00:53:07,000
+取 3/2 态，然后我想取 m_z，
+The three halves, and then
+I want to take m sub z,
+
+996
+00:53:07,040 --> 00:53:08,240
+也就是原来方向上的……
+which is the direction of the original...
+
+997
+00:53:08,280 --> 00:53:09,280
+好。
+Okay.
+
+998
+00:53:09,320 --> 00:53:10,400
+……我想按你的套路来算。
+...and I want to play your game.
+
+999
+00:53:10,440 --> 00:53:11,440
+好吧。
+All right.
+
+1000
+00:53:11,480 --> 00:53:13,600
+对于 3/2，我知道我有四种可能。
+And for three halves, I know
+I have four possibilities.
+
+1001
+00:53:16,200 --> 00:53:17,200
+好。
+All right.
+
+1002
+00:53:17,240 --> 00:53:19,400
+我们来听听原问题，你到底想算什么。
+Let's hear the original problem,
+what you're trying to do.
+
+1003
+00:53:19,440 --> 00:53:20,440
+原问题就是这个。
+The original problem is just this.
+
+1004
+00:53:20,480 --> 00:53:22,360
+散射作为角度的函数，也就是角分布。
+The scattering as a function,
+angular distribution.
+
+1005
+00:53:22,400 --> 00:53:26,200
+γ 加 p 变成 π⁰ 加 p。
+Gamma plus p going to pi zero plus p.
+
+1006
+00:53:26,240 --> 00:53:27,240
+好。
+All right.
+
+1007
+00:53:27,280 --> 00:53:31,240
+我想研究存在一个 3/2 共振态的假设。
+And I'm interested in a hypothesis
+that there's a three halves resonance.
+
+1008
+00:53:31,280 --> 00:53:32,560
+好，很好，很好。
+Okay, good, good.
+
+1009
+00:53:33,200 --> 00:53:34,240
+我把这个留给他当作业了。
+I gave him this for homework.
+
+1010
+00:53:34,280 --> 00:53:36,200
+好吧，让我演示一下我会怎么做。
+All right, let me show
+you how I would do it.
+
+1011
+00:53:36,240 --> 00:53:38,760
+我能先把问题问完吗，这样我就能……
+Can I just finish asking you the
+question so I can say it with...
+
+1012
+00:53:38,800 --> 00:53:39,800
+可以。
+Yes.
+
+1013
+00:53:40,480 --> 00:53:42,880
+为了按你通常做这类题的方式来算，
+In order to do this the way
+you usually do these problems,
+
+1014
+00:53:43,729 --> 00:53:45,320
+那我必须知道那个比例……
+then I have to know that proportion...
+
+1015
+00:53:45,360 --> 00:53:46,460
+这些 m 态的布居数……
+the population of these m states...
+
+1016
+00:53:46,500 --> 00:53:47,840
+没错。……把它们投影出来。
+That's true. ...project them.
+
+1017
+00:53:47,880 --> 00:53:48,880
+对。
+That's right.
+
+1018
+00:53:48,920 --> 00:53:53,120
+我的困难在于，我知道我能做出 3/2 或 1/2。
+And my trouble was that I know I can
+make either three halves or one half.
+
+1019
+00:53:54,400 --> 00:53:56,480
+但我不知道这些 m 态是不是等概率布居的。
+And I don't know these m
+states are equally populated.
+
+1020
+00:53:56,520 --> 00:53:57,520
+不，它们不是。
+No, they aren't.
+
+1021
+00:53:57,560 --> 00:53:58,560
+不是吗。
+They aren't.
+
+1022
+00:53:58,600 --> 00:54:00,360
+那我怎么知道它们的相对布居数？
+How do I know they're
+relative populations?
+
+1023
+00:54:00,400 --> 00:54:02,800
+你得像我刚才试着向你解释的那样去算。
+You have to do it like I was
+trying to explain to you.
+
+1024
+00:54:05,120 --> 00:54:06,920
+既然你主张它通过 3/2 态进行，
+Since you would claim it
+goes through three halves,
+
+1025
+00:54:06,960 --> 00:54:08,600
+那你就要从物理上思考。
+then you have to physically think.
+
+1026
+00:54:08,640 --> 00:54:10,720
+这是光子，这是质子。
+Here's the photon and here's the proton.
+
+1027
+00:54:11,280 --> 00:54:13,050
+反应的第一部分是
+And the first part of the reaction is
+
+1028
+00:54:13,090 --> 00:54:16,360
+它们形成一个角动量、自旋 J 等于 3/2 的
+that these make an intermediate
+state of angular momentum,
+
+1029
+00:54:16,400 --> 00:54:17,440
+中间态。
+spin J equals three halves.
+
+1030
+00:54:18,160 --> 00:54:19,200
+这是第一个问题。
+That's problem one.
+
+1031
+00:54:19,240 --> 00:54:21,510
+然后分析的下一阶段是一个
+And then the next stage in
+the analysis is an object
+
+1032
+00:54:21,550 --> 00:54:25,520
+自旋 J 等于 3/2 的粒
+子衰变成一个质子和 π 介子。
+that spins J equals three halves
+disintegrates into a proton and a pion.
+
+1033
+00:54:26,960 --> 00:54:27,960
+现在，你需要的是……
+Now, what you need...
+
+1034
+00:54:28,800 --> 00:54:32,680
+在这里，你必须把这两个问题联系起来。
+And here you have each of these two
+problems have to be tied together.
+
+1035
+00:54:32,720 --> 00:54:35,040
+也就是说，你自始至终都要保留振幅。
+That is, you've got to
+keep amplitudes throughout.
+
+1036
+00:54:36,720 --> 00:54:37,960
+也就是说，这有……
+That is, this has...
+
+1037
+00:54:38,000 --> 00:54:39,240
+现在，我们有几种可能的……
+Now, we have several possible...
+
+1038
+00:54:39,280 --> 00:54:41,840
+假设光子从这边来，质子在这里。
+Suppose that the photon comes
+this way and here's the proton.
+
+1039
+00:54:42,480 --> 00:54:43,880
+那么有两种可能。
+Then there are two possibilities.
+
+1040
+00:54:43,920 --> 00:54:47,240
+我只分析这里质子朝 +z 方向的情况，
+And I'm going to analyze it
+only for the case plus Z here,
+
+1041
+00:54:47,280 --> 00:54:49,600
+因为另一种情况你得自己算，好吗？
+because you have to do the
+other case yourself, all right?
+
+1042
+00:54:50,480 --> 00:54:51,480
+好吗？
+All right?
+
+1043
+00:54:51,520 --> 00:54:52,720
+现在我们有两种情况。
+Now we have two cases.
+
+1044
+00:54:52,760 --> 00:54:55,000
+我们可以有右旋圆偏振光或左旋圆偏振光。
+We can either have right hand
+circular light or left hand.
+
+1045
+00:54:55,040 --> 00:54:56,640
+我们可以从其中任意一种开始。
+We can either start with one or the other.
+
+1046
+00:54:58,160 --> 00:55:00,560
+假设我从左旋开始，让问题更难一点。
+Suppose I start with
+left to make it harder.
+
+1047
+00:55:02,720 --> 00:55:03,720
+好吗？
+Okay?
+
+1048
+00:55:05,831 --> 00:55:10,360
+如果我从左旋圆偏振光和 +z 质子开始，
+If I start with left and circularly
+polarized light and a proton plus Z,
+
+1049
+00:55:10,400 --> 00:55:12,400
+那我就知道我进入的这个态
+then I know that this
+state in which I enter
+
+1050
+00:55:15,960 --> 00:55:16,960
+是 J 等于 3/2。
+is J equals three.
+
+1051
+00:55:17,000 --> 00:55:18,960
+我看出你确实需要知道点什么，不是吗？
+I see you do need to
+know something, isn't it?
+
+1052
+00:55:19,760 --> 00:55:22,400
+M 等于负 1/2。
+M equals minus a half.
+
+1053
+00:55:23,889 --> 00:55:28,080
+但你想知道它和右旋圆偏振光
+But you want it to know how strong that
+is compared to the right-hand circular
+
+1054
+00:55:30,181 --> 00:55:33,200
+加上 +z 质子进入 3/2 态相比有多强。
+with the proton plus Z,
+which goes into three halves.
+
+1055
+00:55:35,031 --> 00:55:36,080
+此时 M 等于 3/2。
+M equals three halves.
+
+1056
+00:55:37,349 --> 00:55:38,800
+你想知道这两者的相对强度。
+And you would like to know the
+relative strength of these two.
+
+1057
+00:55:38,840 --> 00:55:39,840
+这是个问题。
+That's a problem.
+
+1058
+00:55:39,880 --> 00:55:40,880
+这确实是个问题。
+And that is a problem.
+
+1059
+00:55:40,920 --> 00:55:46,920
+这是针对光子而不是普通粒子的自旋组合问题。
+It's a combining of spins problem for a
+photon instead of for an ordinary neuron.
+
+1060
+00:55:46,960 --> 00:55:50,240
+嗯，那我得算一下。
+Well, then I'd have to do the thing.
+
+1061
+00:55:51,120 --> 00:55:52,120
+我们算不出来。
+We can't do it.
+
+1062
+00:55:54,144 --> 00:55:55,480
+我觉得我们算不出来。
+I don't think we can do that.
+
+1063
+00:55:55,520 --> 00:55:56,520
+也许可以。
+Maybe we can.
+
+1064
+00:55:56,560 --> 00:55:59,480
+我再折腾一下，但这不是显而易见的。
+I'll fiddle around some more,
+but it's not self-evident.
+
+1065
+00:55:59,520 --> 00:56:01,760
+我想我们得反过来考虑这个东西的衰变。
+I think we have to think of the
+thing disintegrating the other way.
+
+1066
+00:56:02,320 --> 00:56:06,840
+也就是说，从一个确定的中间态开始，让它衰变出去。
+That is, start with a definite
+central state and have it go out.
+
+1067
+00:56:06,880 --> 00:56:10,840
+两个方向上，一定有类似这样的关系。
+In both directions, it must
+be something like that.
+
+1068
+00:56:10,880 --> 00:56:12,760
+我查过你的氘核电子表，
+I looked at your Deuteron electron table
+
+1069
+00:56:12,800 --> 00:56:16,070
+我把氘核的
+and I set the Deuteron
+
+1070
+00:56:16,110 --> 00:56:20,360
+M 等于 0 态设为不存在。
+M equals zero state non-existent.
+
+1071
+00:56:20,400 --> 00:56:26,350
+不，我想我
+No, I guess I'd
+
+1072
+00:56:26,390 --> 00:56:29,040
+还得
+have to
+
+1073
+00:56:29,080 --> 00:56:30,080
+再
+be
+
+1074
+00:56:30,120 --> 00:56:36,280
+仔细一点。
+more careful.
+
+1075
+00:56:36,320 --> 00:56:39,070
+我不知道用我们目前列出的方法
+I don't know if it's
+possible with the methods
+
+1076
+00:56:39,110 --> 00:56:40,360
+在不继续往下讲的情况下能不能算出来。
+that we have laid out without going on.
+
+1077
+00:56:40,400 --> 00:56:41,880
+关于组合的要求非常清楚。
+It's very clear about the combined demand.
+
+1078
+00:56:41,920 --> 00:56:43,620
+这个粒子在这里运动。
+This particle here moves.
+
+1079
+00:56:43,660 --> 00:56:44,660
+嗯。
+Yeah.
+
+1080
+00:56:44,700 --> 00:56:45,800
+这个粒子在这里运动。
+This particle here moves.
+
+1081
+00:56:45,840 --> 00:56:46,856
+但它可能——
+But it might--
+

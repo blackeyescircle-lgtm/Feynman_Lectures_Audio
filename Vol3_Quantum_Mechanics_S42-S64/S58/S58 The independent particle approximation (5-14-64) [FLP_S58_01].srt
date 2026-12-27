@@ -1,0 +1,7494 @@
+﻿1
+00:00:01,665 --> 00:00:04,460
+第 58 讲，1964 年 5 月 14 日，
+Lecture 58, May 14th,
+
+2
+00:00:04,500 --> 00:00:07,880
+《独立粒子
+1964, The Independent Particle
+
+3
+00:00:07,920 --> 00:00:08,920
+近似》。
+Approximation.
+
+4
+00:00:09,540 --> 00:00:12,095
+第 58 讲，1964 年 5 月 14 日，
+Lecture 58, May 14,
+
+5
+00:00:12,512 --> 00:00:16,400
+《独立粒子
+1964, The Independent Particle
+
+6
+00:00:16,440 --> 00:00:17,440
+近似》。
+Approximation.
+
+7
+00:00:18,200 --> 00:00:20,755
+第 58 讲，1964 年 5 月 14 日，
+Lecture 58, May 14,
+
+8
+00:00:21,288 --> 00:00:25,280
+《独立粒子
+1964, The Independent Particle
+
+9
+00:00:25,320 --> 00:00:26,320
+近似》。
+Approximation.
+
+10
+00:00:30,140 --> 00:00:35,420
+我打算
+I'm going to
+
+11
+00:00:35,460 --> 00:00:37,060
+讲得
+go a
+
+12
+00:00:37,100 --> 00:00:40,370
+稍微
+little
+
+13
+00:00:42,846 --> 00:00:44,720
+慢一点，
+slower,
+
+14
+00:00:44,760 --> 00:00:47,600
+我之前答应过你们这讲要讲薛定谔方程，
+so I promised you the Schrodinger
+equation for this lecture,
+
+15
+00:00:47,640 --> 00:00:49,134
+但我们把它推迟到下一讲再讲。
+but we'll defer that to next lecture.
+
+16
+00:00:53,908 --> 00:00:59,887
+上次我们讨论粒子
+Last time when we were previously
+discussing the propagation of particles
+
+17
+00:01:00,239 --> 00:01:02,021
+或波（随你怎么称呼）在晶体中的传播时，
+or waves or whatever they
+are through crystals,
+
+18
+00:01:02,828 --> 00:01:06,055
+我们推导了单个激发态的理论，
+we worked out the theory
+for a single excitation,
+
+19
+00:01:06,407 --> 00:01:08,604
+也就是单个粒子或单个物体穿行其中的情况。
+a single particle or a
+single object going through.
+
+20
+00:01:09,184 --> 00:01:10,900
+但在半导体的应用中，
+But in our application of semiconductors,
+
+21
+00:01:10,940 --> 00:01:13,165
+我们讨论了存在不止一个粒子的情况。
+we talked about the situation
+where there's more than one.
+
+22
+00:01:13,918 --> 00:01:16,310
+而且我们忽略了它们之间的任何相互作用。
+And we disregarded any
+interactions between them.
+
+23
+00:01:17,064 --> 00:01:20,877
+能够这样做，仅仅是一种近似。
+The idea that one can do
+this is only approximate.
+
+24
+00:01:22,080 --> 00:01:26,760
+今天我想讨论一下这一想法的某些推论，
+And today I want to discuss some
+of the consequences of an idea,
+
+25
+00:01:26,800 --> 00:01:30,102
+即你可以忽略电子之间相互作用的这一想法。
+of the idea that you can disregard
+the interaction between the electrons.
+
+26
+00:01:30,709 --> 00:01:33,400
+这将为我们提供一个机会，来展示
+This will give us an
+opportunity to illustrate
+
+27
+00:01:33,440 --> 00:01:39,195
+关于相互作用理论的更多应用，
+some more applications of
+the theory of interacting,
+
+28
+00:01:39,930 --> 00:01:43,300
+也就是物体从一点传播到另一点的理论。
+of the propagation of an object
+from one point to another.
+
+29
+00:01:43,440 --> 00:01:44,771
+我们还会介绍其他几个应用。
+We'll have a few other applications.
+
+30
+00:01:45,641 --> 00:01:50,500
+同时我们也会展示，当你有多个粒子时，
+And we'll also illustrate
+what you can do with it
+
+31
+00:01:50,540 --> 00:01:51,963
+能用这个理论做些什么。
+when you have several particles.
+
+32
+00:01:52,711 --> 00:01:54,059
+这其实是一件非常简单的事。
+It's really a very simple matter.
+
+33
+00:01:54,741 --> 00:01:56,640
+如果你忽略相互作用，每个粒子就各行其是，
+Each particle does what it wants to do,
+
+34
+00:01:56,680 --> 00:01:59,709
+不受其他粒子行为的影响。
+independent of what the others are
+doing, if you disregard the interaction.
+
+35
+00:02:00,231 --> 00:02:02,135
+这里面其实没有什么真正新鲜的东西，
+And there is very little really new,
+
+36
+00:02:02,580 --> 00:02:05,669
+主要就是我接下来要描述的那些新应用。
+except the new applications
+mainly, which I'll describe here.
+
+37
+00:02:06,235 --> 00:02:09,610
+不过，我要举的第一个应用是这样一个例子：
+However, the first application
+I'm going to take is one in
+
+38
+00:02:09,650 --> 00:02:12,840
+在其中我们可以用数学
+which it is possible to
+mathematically describe
+
+39
+00:02:12,880 --> 00:02:17,480
+非常清楚地精确描述正确的方程是什么，
+quite clearly exactly what
+the correct equations are
+
+40
+00:02:17,520 --> 00:02:19,577
+当存在不止一个激发态的时候。
+when there is more than
+one excitation present.
+
+41
+00:02:20,760 --> 00:02:22,550
+然后我们就能大致看出，
+And then we can see how the
+
+42
+00:02:22,590 --> 00:02:26,240
+忽略相互作用的近似是如何产生的。
+approximation of disregarding the
+interactions comes about roughly.
+
+43
+00:02:26,280 --> 00:02:28,000
+但我不打算非常仔细地分析
+But I'm not going to analyze the
+
+44
+00:02:28,040 --> 00:02:29,444
+这两种情况之间的差异。
+difference of the two
+cases very carefully.
+
+45
+00:02:30,576 --> 00:02:34,559
+为此，我选择了所谓“自旋波”的例子。
+And so I've chosen the example
+of what is called spin waves.
+
+46
+00:02:35,960 --> 00:02:41,363
+在铁磁学理论中，我们知道在零温下，
+In the theory of ferromagnetism,
+we know that at zero temperature,
+
+47
+00:02:41,835 --> 00:02:44,944
+铁（或者说镍吧）中所有电子系统的自旋，
+all the spins of all the
+electron systems in the iron,
+
+48
+00:02:45,532 --> 00:02:47,407
+都是互相平行的。
+say, let's say nickel, are all parallel.
+
+49
+00:02:49,307 --> 00:02:50,460
+但我们也理解——
+But we also appreciate--
+
+50
+00:02:50,500 --> 00:02:53,900
+我们已经讨论过一个理论，即这些自旋之间
+we discussed already a theory that
+there was an interaction between--
+
+51
+00:02:53,940 --> 00:02:55,880
+存在着一种有效相互作用。
+an effective interaction
+between these spins.
+
+52
+00:02:55,920 --> 00:02:57,848
+因此，要把其中一个翻转过来是很困难的。
+And so to turn one upside down is hard.
+
+53
+00:02:58,423 --> 00:03:00,100
+然而，随着温度升高，
+That as the temperature rises, however,
+
+54
+00:03:00,140 --> 00:03:02,847
+就有一定概率使其中一些自旋发生翻转。
+there is some chance of a number
+of them going upside down.
+
+55
+00:03:03,560 --> 00:03:06,126
+我们在上次——或者更早的某次课上——
+And we calculated this chance in an
+
+56
+00:03:07,368 --> 00:03:10,422
+用近似的方法计算过这个概率。
+approximate manner last
+time-- some earlier lecture.
+
+57
+00:03:11,300 --> 00:03:14,660
+这一次，我想比较完整地描述一下量子力学理论，
+This time, I would like to describe
+the quantum mechanical theory more
+
+58
+00:03:14,700 --> 00:03:17,060
+说明如果你想更精确地解决这个问题，
+or less completely of exactly
+what you would have to do
+
+59
+00:03:17,100 --> 00:03:19,100
+到底需要做些什么。
+if you wanted to solve
+the problem more exactly.
+
+60
+00:03:21,988 --> 00:03:25,760
+这里仍然存在一个理想化假设，即自旋局域在原子上，
+There is still an idealization about
+the spins being localized at the atoms
+
+61
+00:03:25,800 --> 00:03:27,847
+并且只与相邻的自旋发生相互作用。
+and only interacting
+with neighboring spins.
+
+62
+00:03:28,274 --> 00:03:30,370
+但即便如此，问题依然相当复杂。
+But even then, there's
+a lot of complication.
+
+63
+00:03:31,160 --> 00:03:34,794
+要建立这样一个理论，我们需要这样做：
+What one would have to do to work out a
+theory like this is something like this.
+
+64
+00:03:35,404 --> 00:03:39,580
+我们说每个原子上都有自旋——
+We would say that there are the
+spins on each of the atoms--
+
+65
+00:03:39,620 --> 00:03:41,360
+我以自旋 1/2 为例，
+and I'll take the case of spin 1/2,
+
+66
+00:03:41,400 --> 00:03:43,504
+如果我没记错的话，这对应的就是镍。
+which, if I remember correctly,
+corresponds to nickel.
+
+67
+00:03:44,825 --> 00:03:47,490
+那么两个自旋之间就会有相互作用，
+Then there would be an interaction
+between the two spins so
+
+68
+00:03:47,530 --> 00:03:50,890
+使得系统的能量——如果这是相邻原子的
+that the energy of the world--
+if these were two spins,
+
+69
+00:03:50,930 --> 00:03:52,671
+两个自旋 i 和 j——
+i and j, of adjacent atoms--
+
+70
+00:03:53,240 --> 00:03:55,820
+大约等于某个常数乘以 σ
+would be some constant times sigma
+
+71
+00:03:55,860 --> 00:03:56,860
+i+1
+i plus 1
+
+72
+00:03:56,900 --> 00:03:59,271
+点乘 σ_i。
+dot sigma i approximately.
+
+73
+00:04:03,620 --> 00:04:05,716
+不，不是 i+1，是 j 和 i。
+No, not i plus 1-- j and i.
+
+74
+00:04:06,956 --> 00:04:08,540
+如果 j 和 i 是相邻原子，
+If j and i are adjacent atoms,
+
+75
+00:04:08,580 --> 00:04:12,080
+那么我们就必须对所有相邻原子对求和。
+then we would have to sum this over
+all the pairs of adjacent atoms.
+
+76
+00:04:14,714 --> 00:04:16,820
+这就是我们之前已经讨论过的
+Now we could-- this is
+the kind of interaction
+
+77
+00:04:16,860 --> 00:04:19,660
+氢原子中电子自旋与质子自旋之间的
+which we already discussed
+between the spin of the electron
+
+78
+00:04:19,700 --> 00:04:23,800
+那种相互作用。
+and proton in a hydrogen atom.
+
+79
+00:04:23,840 --> 00:04:28,080
+类似的相互作用至少在某些情况下，
+And a similar interaction
+is a good approximation,
+
+80
+00:04:28,220 --> 00:04:31,095
+对晶体中的情况是一个很好的近似。
+under some circumstance at least,
+to the situation in a crystal.
+
+81
+00:04:33,006 --> 00:04:34,080
+可能还有其他项，
+There may be other terms in
+
+82
+00:04:34,120 --> 00:04:37,880
+比如带有不同系数的次近邻相互作用等等，
+which you have next to nearest neighbors
+with a different coefficient and so on,
+
+83
+00:04:37,920 --> 00:04:40,158
+但我们不需要把事情搞得那么复杂。
+but we don't need to get the
+thing complicated that way.
+
+84
+00:04:41,588 --> 00:04:43,380
+此外还有一点。
+This then is one more point.
+
+85
+00:04:43,420 --> 00:04:45,260
+对于铁磁体，这个能量是负的。
+The energy is negative for ferromagnets.
+
+86
+00:04:45,300 --> 00:04:47,870
+这只是意味着它们排成一列时能量更低。
+That just means they like to be
+energies lower when they're lined up.
+
+87
+00:04:49,400 --> 00:04:52,100
+因此，只要给定常数 k 和这个哈密顿量，
+And so just given the constant
+k and with this Hamiltonian,
+
+88
+00:04:52,240 --> 00:04:55,660
+在这个近似下，你就拥有了对铁磁体的完整描述，
+you have a complete description within
+this approximation of the ferromagnet
+
+89
+00:04:55,700 --> 00:04:58,110
+而磁化强度的所有性质等等
+and all of the properties
+of the magnetizations
+
+90
+00:04:58,150 --> 00:05:00,673
+都应该能由此推导出来。
+and so on should come
+out of that situation.
+
+91
+00:05:01,628 --> 00:05:03,840
+这个问题至今从未被完全解决。
+This problem has never
+been completely solved.
+
+92
+00:05:03,880 --> 00:05:06,300
+如果你放入大量的自旋，
+That if you put a large
+amount-- number of spins,
+
+93
+00:05:06,340 --> 00:05:10,020
+哪怕是在立方晶格或面心立方晶格上，
+even on a cubic lattice, it should
+be a different face centered.
+
+94
+00:05:10,060 --> 00:05:11,120
+都没有区别。
+It doesn't make any difference.
+
+95
+00:05:11,676 --> 00:05:15,400
+写出这个哈密顿量，去求由此产生的热力学性质——
+And just write this Hamiltonian dot
+to find the thermodynamic properties
+
+96
+00:05:15,440 --> 00:05:16,670
+也就是说，
+that result from it-- that is,
+
+97
+00:05:16,710 --> 00:05:18,050
+找出所有的能级，
+to find all the energy levels
+
+98
+00:05:18,090 --> 00:05:21,060
+以及概率 e^{-E/kT} 的求和等等——
+and the probabilities e to
+the minus energy over kT sums
+
+99
+00:05:21,100 --> 00:05:24,016
+至今从未被精确求解过。
+and so on-- has never been exactly solved.
+
+100
+00:05:26,013 --> 00:05:29,835
+不过，我们可以通过一个简单例子来展示其中的一些问题，
+We will show some of the problems,
+though, by taking a simple example,
+
+101
+00:05:30,256 --> 00:05:34,000
+那就是所有原子都排成一条直线，即一维情况。
+which is that all the atoms are in a line,
+in a straight line, in one dimension.
+
+102
+00:05:34,040 --> 00:05:37,426
+而且我们可以很容易地将这些想法立即推广到高维。
+And we can easily extend the ideas
+immediately to higher dimensions.
+
+103
+00:05:38,756 --> 00:05:42,079
+但我们先来看一维情况，它们像往常一样沿直线排列，
+But let's take the case of one dimension
+and they're along a line as usual,
+
+104
+00:05:43,070 --> 00:05:45,420
+间距为 b，等等。
+spacing b and so forth.
+
+105
+00:05:45,460 --> 00:05:46,470
+然后让我们假设
+And then let us suppose
+
+106
+00:05:46,510 --> 00:05:49,030
+系统的相互作用能量
+that the energy of interaction of the
+
+107
+00:05:49,070 --> 00:05:52,406
+完全写成相同的形式。
+system is written in
+exactly the same form.
+
+108
+00:05:52,730 --> 00:05:54,660
+第 n 个原子和第 n+1 个原子
+The nth atom and the nth plus 1th atom
+
+109
+00:05:54,700 --> 00:05:57,980
+通过 σ_n 点乘 σ_{n+1} 发生相互作用。
+interact through sigma
+n dot sigma n plus 1.
+
+110
+00:05:58,020 --> 00:05:59,480
+在每一个这样的位置上，
+At each of these locations,
+
+111
+00:05:59,520 --> 00:06:02,899
+都有一个自旋，它有两种可能的状态：向上或向下。
+there's a spin which has two
+possible states, either up or down.
+
+112
+00:06:04,600 --> 00:06:09,721
+整个系统可以通过说明所有这些自旋是如何排列的来描述。
+And the whole system is described by
+telling how all those spins are arranged.
+
+113
+00:06:10,495 --> 00:06:13,160
+而能量算符，也就是系统的哈密顿量，
+But the energy operator, or
+the Hamiltonian of the system,
+
+114
+00:06:13,200 --> 00:06:14,718
+就只是相邻自旋的相互作用。
+is simply the interaction of neighbors.
+
+115
+00:06:15,204 --> 00:06:17,000
+我把常数 k 写成了 A/2，
+I've written the constant k as a over 2,
+
+116
+00:06:17,040 --> 00:06:19,540
+这样我们的方程在最后
+so that our equations will
+check to be the same equations
+
+117
+00:06:19,580 --> 00:06:21,901
+就会和之前用同一个 A 得到的方程一致。
+at the end as ones we had
+before with the same a.
+
+118
+00:06:22,580 --> 00:06:24,058
+这就是我把 2 放在那里的唯一原因。
+That's the only reason I put the 2 there.
+
+119
+00:06:24,875 --> 00:06:26,920
+现在，这个系统的最低能态是什么？
+Now, what is the lowest
+state of this system?
+
+120
+00:06:27,060 --> 00:06:31,187
+能量最低的状态是所有自旋都平行，比方说全都向上。
+The state of lowest energy is when all
+the spins are parallel, let's say, all up.
+
+121
+00:06:31,910 --> 00:06:34,672
+我用下面的态符号来表示它。
+I've indicated that by the
+following state symbol.
+
+122
+00:06:36,094 --> 00:06:38,290
+两端的点表示延伸，
+Dots representing things
+on each end, and plus,
+
+123
+00:06:38,330 --> 00:06:40,344
+而加号、加号、加号……作为简写，
+plus, plus, plus, plus, plus,
+representing, for short,
+
+124
+00:06:40,745 --> 00:06:43,360
+表示这个向上，这个向上，这个也向上。
+the statement that this is up,
+this is up, this is up, this is up.
+
+125
+00:06:43,400 --> 00:06:47,240
+至于省略号，请发挥想象力，知道两边都是这样。
+And the dots use your imagination
+and what goes on either side.
+
+126
+00:06:47,280 --> 00:06:48,706
+所以最低能态就是全部向上。
+So the lowest state of that all up.
+
+127
+00:06:50,290 --> 00:06:53,273
+现在很容易算出它的能量是多少，原因如下：
+Now, it's easy to figure out what
+the energy is for this reason.
+
+128
+00:06:54,260 --> 00:06:56,090
+虽然我们对 σ 做了很多推导，
+Although we did a lot
+of work with the sigmas,
+
+129
+00:06:56,560 --> 00:06:58,370
+但我们确实发现，
+we did find out
+
+130
+00:06:58,410 --> 00:07:02,020
+σ_a 点乘 σ_b 在数学上
+that sigma a dot sigma b was
+
+131
+00:07:02,060 --> 00:07:06,794
+等价于交换 a 和 b 的自旋，
+mathematically the same
+as exchanging the spins,
+
+132
+00:07:08,302 --> 00:07:09,985
+也就是交换它们的自旋特征，
+the spin character of a and b.
+
+133
+00:07:12,226 --> 00:07:13,590
+再减去“什么都不做”。
+Take away, do nothing.
+
+134
+00:07:14,810 --> 00:07:18,940
+如果你还记得，就很容易算出不同状态下的结果。
+If you remember, it's easy to work out,
+then, what happens on a different state.
+
+135
+00:07:18,980 --> 00:07:20,675
+例如，如果 a 和 b 都向上，
+For instance, if a and b are both up,
+
+136
+00:07:21,780 --> 00:07:23,825
+那么交换自旋后它保持原样。
+then exchanging the spins
+leaves it the way it is.
+
+137
+00:07:24,594 --> 00:07:25,780
+于是你得到两个正号（即 2 乘以原态）。
+So you get two positives.
+
+138
+00:07:25,820 --> 00:07:28,421
+再减去 1（保持原样），结果就是 1。
+And take away 1, leave it the
+way it is, and it just means 1.
+
+139
+00:07:29,750 --> 00:07:34,264
+所以这个算符作用在“上、上”态上，
+就是“上、上”态乘以 1，以此类推。
+So this operator on the up, up
+is up, up times 1, and so forth.
+
+140
+00:07:35,489 --> 00:07:37,280
+所以我把它写成了这种形式。
+So I have written this that way.
+
+141
+00:07:37,320 --> 00:07:38,856
+这里的 2 消掉了那个 2。
+And the 2 gets rid of this 2.
+
+142
+00:07:39,420 --> 00:07:41,260
+因为有 1，所以这里出现了一个 1/2。
+And there's a half here
+on account of the 1.
+
+143
+00:07:41,300 --> 00:07:43,260
+于是你就得到了这个自旋交换的公式。
+So you get this formula for spin exchange.
+
+144
+00:07:43,300 --> 00:07:45,151
+现在我们可以算出这里的能量是多少了。
+Now we can figure out
+what the energy is here.
+
+145
+00:07:45,900 --> 00:07:48,658
+因为这表示交换自旋并看会发生什么。
+Because this says to exchange
+the spins and see what happened.
+
+146
+00:07:49,065 --> 00:07:51,060
+如果你交换特定的一对自旋，
+If you exchange a
+particular pair of spins,
+
+147
+00:07:51,100 --> 00:07:54,060
+你会得到原来的态，这表明它是一个本征态。
+you get back the original state,
+showing that it's an eigenstate.
+
+148
+00:07:54,100 --> 00:07:56,760
+也就是说，它是所谓的定态。
+That is, it's what they
+call a stationary state.
+
+149
+00:07:56,800 --> 00:07:58,740
+H 不会改变它。
+That the H doesn't change it.
+
+150
+00:07:58,780 --> 00:08:00,193
+它再次产生相同的态。
+It produces the same state again.
+
+151
+00:08:00,569 --> 00:08:02,698
+但每个 P 只是乘以 1。
+But every P just multiplied by 1.
+
+152
+00:08:03,219 --> 00:08:05,765
+所以每一项都贡献 1。
+So there's a contribution
+of 1 for every such term.
+
+153
+00:08:06,141 --> 00:08:08,276
+每一项减去 1/2，就是 1/2。
+Take away 1/2 or 1/2 for every such term.
+
+154
+00:08:08,760 --> 00:08:12,047
+也就是说，系统在基态的能量是每个原子 -A/2。
+That is, the energy of the system in the
+ground state is minus a over 2 per atom.
+
+155
+00:08:12,916 --> 00:08:15,520
+我想以基态为基准来测量激发态的能量。
+I would like to measure the excited
+states above the ground state.
+
+156
+00:08:15,560 --> 00:08:19,201
+所以如果你们不介意，我把每个原子的能量平移 A/2。
+So if you don't mind, I'll shift
+the energy by a over 2 per atom.
+
+157
+00:08:19,564 --> 00:08:21,268
+这只是把那个 1/2 变成了 1。
+That just changed this half to a 1.
+
+158
+00:08:21,890 --> 00:08:24,260
+这样一来，最低能态的能量现在就是 0。
+So that now the energy
+of the lowest state is 0.
+
+159
+00:08:24,300 --> 00:08:27,181
+P 等价于 1，它被那个 1 抵消了。
+The P is equivalent to 1,
+and it's canceled by the 1.
+
+160
+00:08:27,861 --> 00:08:30,580
+好了，这就是系统的哈密顿量。
+All right, now that's the
+Hamiltonian of the system.
+
+161
+00:08:30,620 --> 00:08:32,317
+我们现在讨论激发态。
+We now discuss excited states.
+
+162
+00:08:34,271 --> 00:08:36,620
+除了全部向上之外，另一种可能存在的状态
+One possible type of
+state that could exist,
+
+163
+00:08:36,660 --> 00:08:40,052
+是其中某一个位置上的自旋向下。
+other than that they're all up, is
+that one of them is down somewhere.
+
+164
+00:08:41,745 --> 00:08:45,000
+现在那个态，我们可以写成这么长的一串，
+Now that state, we could indicate
+by writing this long thing,
+
+165
+00:08:45,040 --> 00:08:46,280
+点、点、点，加、加、加，
+dot, dot, dot, plus, plus, plus,
+
+166
+00:08:46,320 --> 00:08:47,820
+这一个向下，加、加、加，
+this one down, plus, plus, plus,
+
+167
+00:08:47,860 --> 00:08:51,433
+这些是一类基态，某个可能的基态。
+those are a type of base state,
+a certain possible base state.
+
+168
+00:08:52,099 --> 00:08:55,560
+不过为了简短，我只想用编号 x_5 来表示，
+For short, however, I would just like
+to indicate the number of the x5,
+
+169
+00:08:55,600 --> 00:08:57,460
+即那个翻转过来的自旋所在的位置，
+the position of that particular one,
+
+170
+00:08:57,500 --> 00:09:01,480
+这样我就不用到处写这么多加号了。
+which is upside down, so that I don't have
+to write all these pluss and signs around.
+
+171
+00:09:01,520 --> 00:09:03,741
+例如，x_7 会是相同的符号，
+x7 would, for instance,
+would be the same symbol,
+
+172
+00:09:04,080 --> 00:09:06,700
+只不过第 5 个是加号，而第 7 个是减号。
+except this would be plus,
+and this one would be minus.
+
+173
+00:09:09,858 --> 00:09:13,456
+交换 6 号和 5 号自旋的操作，
+The operation of exchanging
+spins for 6 and 5,
+
+174
+00:09:14,308 --> 00:09:16,900
+这是哈密顿量中的一项，
+which is one of the terms in here,
+
+175
+00:09:16,940 --> 00:09:20,502
+作用在 5 号态上就会产生 6 号态，这很明显。
+operating on number 5 will produce
+number 6, as is sort of evident.
+
+176
+00:09:21,080 --> 00:09:24,500
+如果我把这两个自旋的交换算符
+If I ask for the operation of
+exchange of spin of these two
+
+177
+00:09:24,903 --> 00:09:26,460
+作用上去，我只需把它们对调一下，
+and operate on, I just turn them around,
+
+178
+00:09:26,500 --> 00:09:29,977
+然后你就会看到你得到了我称之为
+ 6 的态，所以我们有这个事实。
+and then you see that you have the state
+which I call 6, so we have this fact.
+
+179
+00:09:30,428 --> 00:09:31,428
+现在让我们看看会发生什么，
+Now let's consider what happens
+
+180
+00:09:34,670 --> 00:09:39,349
+如果我们取哈密顿量的关键部分，
+if we take the key piece
+of the Hamiltonian,
+
+181
+00:09:39,626 --> 00:09:43,060
+即所有相邻对交换减去 1 的总和，作用在 x_5 上。
+the sum of the sum of all the exchanges
+of all pairs take away 1 on x5.
+
+182
+00:09:45,123 --> 00:09:50,620
+如果它要求交换这里的 7 和
+ 8，它们都向上，我交换它们，
+Well, if it says to exchange 7 and 8 here,
+and they're both up, and I exchange them,
+
+183
+00:09:50,660 --> 00:09:53,060
+这对 x_5 没有任何影响，而且那个 1
+it has no effect on x5
+whatever, and the 1,
+
+184
+00:09:53,100 --> 00:09:55,860
+实际上正好把它抵消了，所以那一项什么也不贡献。
+in fact, cancels that right out,
+so there's nothing for that.
+
+185
+00:09:55,900 --> 00:09:57,960
+事实上，这就是我把基态能量设为 0 的原因，
+In fact, that's the
+reason I take it from 0,
+
+186
+00:09:58,000 --> 00:10:00,040
+因为其他那些全向上的自旋不会产生任何影响。
+because the other ones that are
+all up don't make any difference.
+
+187
+00:10:01,040 --> 00:10:04,790
+然而，如果我交换 5 号和 6 号，
+However, it is so that if
+I exchange number 5 and 6,
+
+188
+00:10:05,636 --> 00:10:07,860
+那么我就得到 6 号态，正如刚才解释的。
+then I get number 6, as already explained.
+
+189
+00:10:07,900 --> 00:10:13,140
+但在这个求和中，还有 4 号和 5 
+号的交换，所以我还会得到 4 号态。
+But in this sum, there's also the exchange
+between 4 and 5, and so I get number 4.
+
+190
+00:10:14,037 --> 00:10:18,090
+而从这两项中，那两个 1 产生了 2x_5，
+But from those two terms,
+those two ones produce 2x5,
+
+191
+00:10:18,130 --> 00:10:21,390
+所以这就是这个算符作用的完整规则。
+so that's the complete rule
+of what this thing does.
+
+192
+00:10:22,298 --> 00:10:26,890
+于是你可以看到，哈密顿量（它就是这个乘以 A，
+And so you see that the Hamiltonian,
+which is just this times a,
+
+193
+00:10:26,930 --> 00:10:30,100
+或者 -A）具有这样的性质：
+or minus a, has this
+property that when it goes--
+
+194
+00:10:30,140 --> 00:10:33,309
+当它作用在 5 上时，会给你一定的振幅跳到 6 和 4，
+when an axon 5, it gives you
+some amplitude to be in 6 and 4,
+
+195
+00:10:34,146 --> 00:10:35,677
+先不管那里的常数。
+never mind the constant there.
+
+196
+00:10:36,520 --> 00:10:38,877
+这只是意味着存在一定的跃迁振幅，
+That just means that there's
+a certain amplitude to leap,
+
+197
+00:10:39,548 --> 00:10:43,236
+让这个自旋移动到相邻的位置，
+to have this spin move to a next position,
+
+198
+00:10:43,605 --> 00:10:46,340
+因为这正是这个交换操作所表达的。
+because this is exactly what
+this exchange operation says.
+
+199
+00:10:46,380 --> 00:10:49,340
+所以由于自旋之间的相互作用，
+So because of the interaction
+between the spins,
+
+200
+00:10:49,380 --> 00:10:52,059
+如果一个自旋向下，另一个就会变成向下。
+if one is down, another one will go down.
+
+201
+00:10:53,231 --> 00:10:57,470
+请大家注意，如果我把只有一个自旋向下的
+I wish you to note that if I
+take together the set of states
+
+202
+00:10:57,510 --> 00:11:00,340
+那一组态放在一起，它们只会在彼此之间混合。
+which have only one spin down,
+they'll only mix among themselves.
+
+203
+00:11:00,380 --> 00:11:03,380
+哈密顿量永远不会把它和更多自旋向下的态混合，
+The Hamiltonian will never mix it
+with something with more spins down,
+
+204
+00:11:03,520 --> 00:11:07,340
+因为在交换自旋时，你永远不会改变向下的总数目。
+because in exchanging spins, you never
+change the total number of downs.
+
+205
+00:11:07,380 --> 00:11:10,340
+因此，举例来说，一个有 7 个自旋向下的态，
+So, for example, a
+state with 7 spins down,
+
+206
+00:11:10,380 --> 00:11:13,810
+所有那些有 7 个自旋向下的态的集合，
+all those set of states with 7 spins down,
+
+207
+00:11:13,850 --> 00:11:16,410
+以某种方式组合起来，就是你所需要的全部，
+combined somehow, are
+the only ones you need,
+
+208
+00:11:16,450 --> 00:11:19,340
+因为哈密顿量永远不会把 7 个向下变成 6 个向下，
+because the Hamiltonian will
+never change 7 down to 6 down,
+
+209
+00:11:19,380 --> 00:11:22,340
+或者把 1 个向下变成 2 个向下
+，或者把 1 个向下变成没有向下。
+or 1 down to 2 down, or 1 down to no down.
+
+210
+00:11:22,380 --> 00:11:25,020
+所以这就是我们在这里需要关心的全部。
+So this is all we need
+to worry about here.
+
+211
+00:11:25,380 --> 00:11:26,380
+于是我们现在就有了
+And now we have, then,
+
+212
+00:11:26,446 --> 00:11:28,340
+和我们之前完全一样的理论，
+exactly the same theory as we had before
+
+213
+00:11:28,380 --> 00:11:31,380
+关于跃迁到不同状态的振幅，
+for an amplitude to go
+to different states,
+
+214
+00:11:31,520 --> 00:11:35,244
+我立刻按惯例写出处于第 n 个自旋向下
+and I write immediately the usual business
+as an amplitude to be in the condition
+
+215
+00:11:35,585 --> 00:11:37,130
+这一状态的振幅。
+that the nth spin is down.
+
+216
+00:11:38,336 --> 00:11:39,380
+然后你说我们想求能级，
+Then you say we want energy levels,
+
+217
+00:11:39,420 --> 00:11:41,350
+于是你按常规步骤走一遍，
+and you go through the usual thing
+
+218
+00:11:41,390 --> 00:11:43,340
+它等于时间上的指数函数乘以一些常数。
+that this is an exponential
+in time times some constants.
+
+219
+00:11:43,380 --> 00:11:45,650
+然后你会发现，这个陈述
+And then you find that this statement,
+
+220
+00:11:45,690 --> 00:11:49,380
+结合 H 的形式表明，能量乘以 a_5
+combined with the form of H,
+says that the energy times a5,
+
+221
+00:11:49,520 --> 00:11:52,340
+（由 c 的微分方程得出），
+from the differential equations for the c,
+
+222
+00:11:52,380 --> 00:11:56,340
+能量乘以 a_5 等于 -A a_6 减 A a_4。
+the energy times a5 is
+minus a a6 minus a a4.
+
+223
+00:11:56,380 --> 00:12:00,197
+这就是那两项，再加上 2A a_5。
+Those are these two
+things, plus actually 2 a5.
+
+224
+00:12:01,971 --> 00:12:03,380
+这正好就是我们的 E_0。
+That is exactly our e0.
+
+225
+00:12:04,396 --> 00:12:05,396
+在这个问题中它是 2A。
+It's 2a in this problem.
+
+226
+00:12:05,723 --> 00:12:08,430
+这里存在一定的振幅使 5 号位的自旋移动到 6，
+But there's a certain amplitude that
+the spin at number 5 will move to 6,
+
+227
+00:12:08,470 --> 00:12:10,648
+也有一定的振幅移动到 4，或者更确切地说，
+and a certain amplitude that
+it will move to 4, or rather,
+
+228
+00:12:11,523 --> 00:12:14,570
+抱歉，是从 4 来到 5，或者从 6 来到 5。
+come to 5 from 4, or come
+to 5 from 6, excuse me.
+
+229
+00:12:15,671 --> 00:12:17,340
+所以这和以前是完全一样的问题，
+So that's the same problem as before,
+
+230
+00:12:17,380 --> 00:12:21,332
+我们已经知道它的能量，即 2
+A - 2A cos(kb)。
+for which we know the energy,
+namely 2a minus 2a cosine kb.
+
+231
+00:12:21,850 --> 00:12:24,047
+老一套，同样的问题，同样的套路。
+Same disease, same problem, same torque.
+
+232
+00:12:24,498 --> 00:12:27,340
+对于很小的 k，它正比于 k^2 变化，等等。
+For small k, it varies proportional
+to k square, and so on.
+
+233
+00:12:27,380 --> 00:12:29,340
+我们得到了所谓的自旋波，
+We have what is called a spin wave,
+
+234
+00:12:29,380 --> 00:12:31,380
+也就是一个向下自旋在晶体中的传播。
+the propagation of a
+downspin through the crystal.
+
+235
+00:12:31,520 --> 00:12:35,516
+实际上这应该在三维中做，但道理是一样的。
+Actually, it should be done in three
+dimensions, but that's the same.
+
+236
+00:12:36,763 --> 00:12:40,984
+然而，我们现在想讨论如果存在两个这样的自旋会怎样。
+However, we now want to discuss what
+happens if there are two of these.
+
+237
+00:12:42,011 --> 00:12:44,115
+也就是说，假设有两个向下的自旋，那会怎样？
+That is, suppose there are
+two downspins, then what?
+
+238
+00:12:45,323 --> 00:12:50,134
+所以我从头再来一次，这次有两个向下的自旋。
+So I start all over again,
+this time with two downspins.
+
+239
+00:12:51,208 --> 00:12:52,380
+没错，两个向下的自旋。
+That's right, two downspins.
+
+240
+00:12:52,420 --> 00:12:54,600
+好的，现在基态系统需要
+OK, now the base state system requires
+
+241
+00:12:54,640 --> 00:12:58,114
+一个更完整、更复杂的描述。
+a more complete description,
+more complicated description.
+
+242
+00:12:58,899 --> 00:13:00,850
+一个典型的基态可能是加加加
+A typical base state
+might be plus plus plus
+
+243
+00:13:00,890 --> 00:13:03,340
+加加加减加加等等。
+plus plus plus minus plus plus and so on.
+
+244
+00:13:03,380 --> 00:13:06,340
+不过只有两个减号，因为只有两个向下。
+Only two minuses, however,
+because it's just two down.
+
+245
+00:13:06,380 --> 00:13:10,340
+这可以通过给出——现在这是一种完全不同的记号了。
+This can be described by giving-- this
+is a completely different notation now.
+
+246
+00:13:10,380 --> 00:13:14,340
+它里面有两个 x，用来说明这两个向下自旋在哪里。
+It has two x's in it, and it just
+says where the two downspins are.
+
+247
+00:13:14,380 --> 00:13:15,380
+我想这很明显，
+I think it's obvious, then,
+
+248
+00:13:15,420 --> 00:13:18,186
+系统的基态（至少对于两个向下自旋）
+that the base states of the system,
+at least with two downspins,
+
+249
+00:13:18,543 --> 00:13:22,390
+可以通过给出那两个碰巧具有向下自旋的
+can be described by giving the two
+positions of the location of those atoms,
+
+250
+00:13:22,430 --> 00:13:23,430
+原子的位置来描述。
+which happen to have the downspins.
+
+251
+00:13:23,470 --> 00:13:25,892
+这是一组可能的基态。
+That's a possible set of base states.
+
+252
+00:13:28,235 --> 00:13:32,340
+当然，在这个描述体系中，态 x
+_4, x_9 和态 x_9,
+In this system of description, of course,
+the state x4, x9, and the state x9,
+
+253
+00:13:32,380 --> 00:13:34,331
+x_4 是完全相同的态，
+x4 are exactly the same state,
+
+254
+00:13:34,783 --> 00:13:37,340
+因为它只是说在 4 和 9 处各有一个向下的自旋。
+because it simply says that
+there's a downspin at 4 and at 9.
+
+255
+00:13:37,380 --> 00:13:39,250
+至于你是先提 4 再提 9，
+And whether you mentioned
+the 4 before the 9
+
+256
+00:13:39,290 --> 00:13:41,340
+还是先提 9 再提 4，没有任何区别。
+or the 9 before the 4, there's no meaning.
+
+257
+00:13:41,380 --> 00:13:46,340
+此外，态 x_4, x_4 在这里没有任何意义。
+Also, the state x4, x4 has
+no meaning in this thing.
+
+258
+00:13:46,380 --> 00:13:48,229
+根本没有这样的东西。
+There isn't any such a thing.
+
+259
+00:13:49,116 --> 00:13:51,750
+在基态之中，只包含那些
+Among the base states are only those in
+
+260
+00:13:51,790 --> 00:13:55,340
+处于两个不同位置的态，
+which there are two different places,
+
+261
+00:13:55,380 --> 00:13:58,340
+而且你按什么顺序写它们都无所谓。
+and it doesn't make any sense which
+order you happen to write them in here.
+
+262
+00:13:58,380 --> 00:14:01,965
+两个位置相同的那种态根本不在我们的基态字典里，
+The one with both the same is just
+not in our dictionary of base state,
+
+263
+00:14:03,083 --> 00:14:06,210
+因为两个自旋在同一个地方同时向下是没有意义的。
+because that they're both down at
+the same place doesn't mean anything.
+
+264
+00:14:06,380 --> 00:14:07,380
+我们说那意味着它是向上的（或者说不可能）。
+We say that means it's up.
+
+265
+00:14:07,420 --> 00:14:08,420
+随你怎么说吧。
+Well, it's up to you.
+
+266
+00:14:08,460 --> 00:14:10,100
+但我在谈论两个向下的自旋，
+But I'm talking about two downs,
+
+267
+00:14:10,140 --> 00:14:13,340
+如果它们在同一个地方两个都向下，那是不可能的。
+and if they're two downs at the
+same place, it's an impossibility.
+
+268
+00:14:13,380 --> 00:14:14,380
+这没有任何意义。
+It doesn't mean anything.
+
+269
+00:14:14,520 --> 00:14:19,330
+现在，用我们通常做的那种完全相同的理论分析，
+Now, in exactly the same kind of
+theoretical analysis that we usually make,
+
+270
+00:14:19,370 --> 00:14:23,340
+我们可以通过给出处于给定条件的振幅来展开任何态。
+we can expand any state by giving the
+amplitude to be in a given condition.
+
+271
+00:14:23,380 --> 00:14:27,803
+这个 c_{nm} 现在表示在给定态中，发现
+This cnm now means the amplitude
+in a given state to discover
+
+272
+00:14:28,150 --> 00:14:32,340
+第 n 个原子自旋向下且第 m 个原子自旋向下的振幅。
+that the nth atom has a downspin
+and the mth has a downspin.
+
+273
+00:14:32,380 --> 00:14:37,340
+我们现在引入的复杂性并不是概念上的复杂。
+The complications that we're now
+making are not complications of idea.
+
+274
+00:14:37,380 --> 00:14:39,274
+它们只是记账（角标管理）上的复杂。
+They're merely bookkeeping.
+
+275
+00:14:39,683 --> 00:14:41,710
+而量子力学的复杂性之一，
+And one of the complexities
+of quantum mechanics is,
+
+276
+00:14:41,750 --> 00:14:43,380
+实际上就在于这种记账。
+in fact, just the bookkeeping.
+
+277
+00:14:44,021 --> 00:14:47,350
+所以你必须——它会变得越来越繁琐，带有大量角标，
+So you'll have to-- it gets more and
+more elaborate with lots of indices,
+
+278
+00:14:47,390 --> 00:14:49,340
+方程看起来总是非常吓人。
+and the equations always
+look very horrifying.
+
+279
+00:14:49,380 --> 00:14:51,380
+但有时其背后的思想其实并不比
+But sometimes the idea is really not very
+
+280
+00:14:51,420 --> 00:14:54,340
+你以前做过的复杂多少。
+elaborately more complicated
+than what you did before.
+
+281
+00:14:54,380 --> 00:14:57,360
+它只是需要大量的角标来描述而已。
+It just requires lots of
+indices to describe it.
+
+282
+00:14:58,108 --> 00:15:01,350
+所以我认为你们能理解，在我写出
+So I think that you can appreciate
+that after I take out from the--
+
+283
+00:15:01,390 --> 00:15:03,214
+c 的微分方程之后——
+write the differential
+equations for the c's.
+
+284
+00:15:03,635 --> 00:15:05,364
+假设我在寻找一个能级，
+Assume that I'm looking
+for an energy level
+
+285
+00:15:05,880 --> 00:15:09,109
+对时间的导数像往常一样变成 E。
+that the derivative with respect
+to time as usual becomes e.
+
+286
+00:15:09,520 --> 00:15:11,671
+c 被替换为 a_{nm}。
+The c's are replaced by the a sub nm.
+
+287
+00:15:13,541 --> 00:15:16,190
+这虽然不是一目了然的，但你可以坐下来
+And it is not obvious, but
+you will have to sit down
+
+288
+00:15:16,230 --> 00:15:18,999
+算出 H 作用在
+and figure out what the effect of the h
+
+289
+00:15:20,045 --> 00:15:23,948
+n 和 m 向下的态上的效果。
+is on a state with n and m down.
+
+290
+00:15:24,743 --> 00:15:26,285
+其实这并不难算。
+Well, it's not hard to figure out.
+
+291
+00:15:26,912 --> 00:15:28,710
+暂时假设 n 和 m 相距足够远，
+Supposing for a moment that
+n and m are far enough apart
+
+292
+00:15:28,750 --> 00:15:31,230
+这样我们就不用担心一些明显的麻烦。
+that we don't have to worry
+about some obvious trouble.
+
+293
+00:15:31,543 --> 00:15:35,939
+我们会看到，在这个位置上的交换操作
+We will see that the
+operation of exchange at
+
+294
+00:15:36,496 --> 00:15:40,340
+会把 n 移动到 n+1。
+this place will move this n to n plus 1.
+
+295
+00:15:40,380 --> 00:15:44,260
+因此有一个振幅是从 (n+1, m) 过来的。
+And so there's an amplitude
+that it has come from n plus 1m.
+
+296
+00:15:44,786 --> 00:15:47,185
+也有一个振幅是从 (n-1, m) 过来的。
+Also an amplitude that
+has come from n minus 1m.
+
+297
+00:15:47,674 --> 00:15:49,216
+或者也可能是另一个自旋移动了。
+Or it may have been the
+other one that moved.
+
+298
+00:15:50,186 --> 00:15:53,950
+所以也有一定的振幅是从 (n, m+1)
+So there's a certain amplitude
+that this is fed through m plus 1
+
+299
+00:15:53,990 --> 00:15:56,240
+以及 (n, m-1) 输送过来的。
+and n and also m minus 1 and n.
+
+300
+00:15:56,844 --> 00:15:58,100
+而且由于那些 -1
+And because of the minus 1s
+
+301
+00:15:58,140 --> 00:16:01,195
+总是跟在那些交换操作的后面，
+that we always have hanging
+behind those exchange operations,
+
+302
+00:16:01,630 --> 00:16:06,566
+我在这里有 4A 乘以 a_{nm}。
+I have 4a times a and m here.
+
+303
+00:16:08,276 --> 00:16:11,390
+这个方程是正确的，除非 n 等于 m——
+This equation is correct
+except if n is equal to m--
+
+304
+00:16:11,430 --> 00:16:14,340
+我不想要那样的方程，因为根本没有那样的态。
+I don't wish such an equation
+because there's no such a thing.
+
+305
+00:16:14,380 --> 00:16:20,340
+其次，如果 n 等于 m±1，那么其中一些项就会缺失。
+And next, if n is equal to m plus or minus
+1, then some of these terms are missing.
+
+306
+00:16:20,380 --> 00:16:24,350
+例如，如果它们俩恰好紧挨着，
+If it happens, for example, that the two
+of them are right next to each other,
+
+307
+00:16:24,390 --> 00:16:28,380
+那么就没有办法从上面那种情况跃迁下来。
+then there isn't any way that this could
+have gotten down from coming from above.
+
+308
+00:16:28,520 --> 00:16:33,122
+结果你会发现——记住规则很容易。
+So that it turns out that if--
+it's easy to remember what happens.
+
+309
+00:16:33,811 --> 00:16:38,330
+如果这里面的任何一项变成了类似 a_{66} 的东西，
+If any one of these things that
+are in here come out to be an a66,
+
+310
+00:16:38,370 --> 00:16:41,340
+也就是两个位置角标相同，直接把那一项扔掉。
+that is, have the same index in
+both places, just drop the term.
+
+311
+00:16:41,380 --> 00:16:42,380
+它不存在。
+It's not there.
+
+312
+00:16:43,613 --> 00:16:45,340
+所以除了两件事之外，这些都是正确的方程：
+So these are the right
+equations except for two things.
+
+313
+00:16:45,380 --> 00:16:48,020
+第一，当 n 和 m 相等时没有方程。
+That there's no equation
+when n and m are equal.
+
+314
+00:16:48,826 --> 00:16:52,390
+第二，如果其中任何一项碰巧出现两个角标相等，
+And if any one of these happens to
+come out with these indices equal,
+
+315
+00:16:52,430 --> 00:16:55,380
+它就应该被剔除——应该从方程中省去。
+it should have been thrown-- it should
+have been left out of the equation.
+
+316
+00:16:55,520 --> 00:16:57,552
+然而，现在如果
+Now, if, however,
+
+317
+00:17:00,017 --> 00:17:04,014
+我们忽略这些例外情况，
+we disregard the exceptions,
+
+318
+00:17:05,692 --> 00:17:07,340
+忽略我们必须对其中
+disregard the fact that
+we have to have certain--
+
+319
+00:17:07,380 --> 00:17:09,340
+少数方程稍作修改的事实。
+few of these equations slightly older.
+
+320
+00:17:09,380 --> 00:17:12,340
+毕竟，这里有数百万项。
+After all, there are
+millions of terms here.
+
+321
+00:17:12,380 --> 00:17:14,184
+这个系统是无穷大的。
+The thing is infinite.
+
+322
+00:17:14,839 --> 00:17:16,340
+有成千上万、数百万项。
+There are thousands and millions of terms.
+
+323
+00:17:16,380 --> 00:17:18,340
+所以作为初步的粗略近似，
+And so for a first rough approximation,
+
+324
+00:17:18,380 --> 00:17:20,100
+既然只有某些特殊的项
+since there's only certain special ones
+
+325
+00:17:20,140 --> 00:17:22,380
+会引起麻烦，我们就把它们忘掉吧。
+that have caused trouble,
+let's forget those.
+
+326
+00:17:22,520 --> 00:17:25,340
+这就是我们正在谈论的这种近似的基础，
+And that is the basis of this
+approximation that we're talking about,
+
+327
+00:17:25,380 --> 00:17:28,340
+即作为初步近似，我们忽略这些例外。
+that we disregard the exceptions
+as a first approximation.
+
+328
+00:17:28,380 --> 00:17:33,470
+结果，如果我假设这些方程对所有 n 和 m 都成立，
+It turns out, then, if I take these
+equations to be true for all n and m,
+
+329
+00:17:33,510 --> 00:17:39,270
+甚至对 n 和 m 相等也成立，那么解就不难找到了。
+even an equation for n and m equal,
+then the solution is not hard to find.
+
+330
+00:17:40,005 --> 00:17:43,426
+事实证明——我直接说出来，你们可以试着验证一下——
+It turns out-- and I'll just
+say it, you can try it and see--
+
+331
+00:17:43,973 --> 00:17:46,254
+它在 x_n 和 x_m 上都是指数函数，
+that it's exponential in both xn and xm,
+
+332
+00:17:46,586 --> 00:17:48,380
+而且它们的系数不必相等。
+and that the coefficients
+need not be equal.
+
+333
+00:17:48,520 --> 00:17:50,340
+所以我把它们叫做 k_1 和 k_2。
+So I call them k1 and k2.
+
+334
+00:17:50,380 --> 00:17:54,340
+如果你把这个解代入这里试试，你几乎能看出它是怎么运作的。
+So if you try the solution in here,
+you can almost see how it works.
+
+335
+00:17:54,380 --> 00:18:00,380
+如果 x_n 增加 1，我在这里就会
+得到一个额外的因子 e^{ikb}。
+If xn rises by 1, I get an
+extra factor e to the ikb here.
+
+336
+00:18:00,520 --> 00:18:05,777
+而在这里，n 减 1 时，我得
+到 e 的负 ik1b 次方。
+And here, where n lowers by
+1, I get e to the minus ik1b.
+
+337
+00:18:06,760 --> 00:18:08,866
+这就凑出了 cos(k1b)。
+That makes cosine k1b.
+
+338
+00:18:09,694 --> 00:18:12,340
+但从这两项来看，我只是移动了 xm，
+But from these two terms,
+I'm just moving the xm,
+
+339
+00:18:12,380 --> 00:18:18,380
+得到 k2b 的因子并凑出 cos(k2b)，
+而 4A 仍然留在这里。
+and I get factors of k2b and produce the
+cosine of k2b, and the 4a is still here.
+
+340
+00:18:18,500 --> 00:18:20,340
+于是能量就变成了这个样子。
+So that the energy turns out this way.
+
+341
+00:18:20,380 --> 00:18:25,340
+具体细节就留给你们去核对，
+因为我们不关心太琐碎的细节。
+I'll let you check that, because we're
+not interested in the great details.
+
+342
+00:18:25,380 --> 00:18:26,810
+但最终的结果就是，
+But it comes out, then,
+
+343
+00:18:26,850 --> 00:18:31,340
+总能量不过是 k1 的能量与 k2 的能量之和。
+that the energy is simply the sum of
+the energy for k1 and the energy for k2.
+
+344
+00:18:31,380 --> 00:18:33,340
+换句话说，我们可以这样理解：
+In other words, we can
+think of it this way,
+
+345
+00:18:33,380 --> 00:18:36,380
+系统里有两个粒子，也就是两个这样的自旋波。
+that there are two particles,
+two of these spin wave things.
+
+346
+00:18:36,520 --> 00:18:41,330
+其中一个处于动量 k1（或以 k1 传播），
+另一个处于 k2，
+And one of them is in momentum k1, or
+ray propagated k1, and the other is k2,
+
+347
+00:18:41,370 --> 00:18:42,560
+而整个系统的能量，
+and that the energy of the system is the
+
+348
+00:18:42,600 --> 00:18:44,340
+就是其中两个对象各自能量的总和。
+sum of the energies of
+the two objects in it.
+
+349
+00:18:44,380 --> 00:18:46,288
+事情就是这么简单。
+And that's all there is to it.
+
+350
+00:18:47,088 --> 00:18:49,340
+当然，我们在这里做了一些近似，
+Except that, of course, we
+have made some approximations,
+
+351
+00:18:49,380 --> 00:18:54,380
+至于这个近似的精确度，
+我现在无法也不想在这里讨论。
+which I cannot or do not wish to discuss
+the precision of this at this point.
+
+352
+00:18:54,520 --> 00:18:56,950
+但你们大概能猜到，如果晶体实际上非常大，
+But as you might guess, if the crystal is,
+
+353
+00:18:56,990 --> 00:19:00,310
+而你只有两个这样的激发，
+in fact, very big, and you
+have two of these things,
+
+354
+00:19:00,350 --> 00:19:03,340
+那么所谓出问题的时间或空间，
+the amount of time, so to speak, or space,
+
+355
+00:19:03,380 --> 00:19:06,340
+在整个体积中也就只占一个原子而已。
+which is in trouble, is just one
+atom out of the whole volume.
+
+356
+00:19:06,380 --> 00:19:08,340
+所以当只有两个激发时，这只是一个非常小的修正。
+So it's a very small correction
+when there's only two.
+
+357
+00:19:08,380 --> 00:19:09,840
+当它们的数量变多，
+When they get to be more,
+
+358
+00:19:09,880 --> 00:19:14,320
+使得单位体积内这种激发的密度相当可观时，
+so that there's an appreciable density
+of these things per unit volume,
+
+359
+00:19:14,360 --> 00:19:15,380
+我们就必须考虑这些修正了。
+then we have to worry
+about these corrections.
+
+360
+00:19:15,520 --> 00:19:17,850
+但对于数量较少、足够少的情况，
+But for small numbers,
+sufficiently small numbers,
+
+361
+00:19:17,890 --> 00:19:20,330
+单位体积内的数量相对较小，
+so that the number per unit
+volume is relatively small,
+
+362
+00:19:20,370 --> 00:19:24,340
+或者每个激发所对应的体积相当大，
+or the volume that corresponds to each
+one of the excitations is pretty high,
+
+363
+00:19:24,380 --> 00:19:26,340
+一个激发就很难碰到另一个。
+it's hard for it to find the other one.
+
+364
+00:19:26,380 --> 00:19:28,840
+也就是说，很难碰到 n 和 m 相等的位置，
+That is, to find the places
+where the n's and m's are equal,
+
+365
+00:19:28,880 --> 00:19:30,997
+它们对这些项的贡献也就相对较小。
+and their contribution to
+those is relatively small.
+
+366
+00:19:31,572 --> 00:19:34,140
+其实我发现，如果我没算错的话，
+I actually found out, I think,
+if I haven't made a mistake,
+
+367
+00:19:34,180 --> 00:19:37,252
+即使在这些限制条件下，我也能解出这个方程。
+that I could solve this equation
+even under these restrictions.
+
+368
+00:19:37,660 --> 00:19:38,660
+我顺手把它写了下来，
+But I happened to write it down
+
+369
+00:19:38,700 --> 00:19:40,763
+因为能解出来让我挺高兴的，
+because I was pleased by the
+fact that I could solve it,
+
+370
+00:19:41,199 --> 00:19:42,380
+但我觉得我们用不着它。
+but I don't think we need it.
+
+371
+00:19:42,520 --> 00:19:46,213
+不过它确实对应着这样一种图像：两个激发相遇，
+What it does correspond to, though, is
+this, that the two things come together,
+
+372
+00:19:46,617 --> 00:19:49,340
+它们有一定的概率相互碰撞
+but they have a certain chance
+of bouncing against each other
+
+373
+00:19:49,380 --> 00:19:50,380
+并彼此弹开。
+and bouncing back from each other.
+
+374
+00:19:50,420 --> 00:19:54,340
+也就是说它们有相互作用，
+表现得非常像有相互作用的真实粒子。
+It's that they interact, and they act very
+much like real particles with interaction.
+
+375
+00:19:54,380 --> 00:19:57,930
+但粒子散射理论
+But the theory of scattering
+of particles is to go
+
+376
+00:19:57,970 --> 00:19:59,924
+对今天想讲的内容来说就扯得太远了。
+too far for what I want
+to talk about today.
+
+377
+00:20:01,687 --> 00:20:05,270
+那么，这里还有一点必须说明，
+Well, this then is, there's two,
+some remark that has to be made,
+
+378
+00:20:06,799 --> 00:20:09,380
+如果你告诉我 k1 和 k2，那其实只有一个态。
+that if you tell me k1 and
+k2, there's only one state.
+
+379
+00:20:09,520 --> 00:20:12,780
+你不能说：第一个粒子动量为 k1、
+You can't say, let me say the
+first particle has momentum k1
+
+380
+00:20:12,820 --> 00:20:14,460
+第二个粒子动量为 k2，
+and the second one has k2,
+
+381
+00:20:14,500 --> 00:20:18,340
+与第一个为 k2、第二个为 k1 是不同的态。
+is a different state than the first
+one has k2 and the second one has k1.
+
+382
+00:20:18,380 --> 00:20:19,380
+并非如此。
+That's not the case.
+
+383
+00:20:19,420 --> 00:20:21,982
+k1 和 k2 只对应一个态，
+There's only one state, k1 and k2,
+
+384
+00:20:22,301 --> 00:20:25,352
+因为 xn 和 xm 的交换是全同的。
+because of the identity of
+the interchange of xn and xm.
+
+385
+00:20:27,688 --> 00:20:29,210
+而且，如果两个 k 相等，
+Furthermore, if the two k's are equal so
+
+386
+00:20:29,250 --> 00:20:32,128
+使得两者处于相同的状态，
+that both of them are
+in the same condition,
+
+387
+00:20:32,937 --> 00:20:35,124
+那也只有这样一个态，而不是两个。
+there's only one such state, not two.
+
+388
+00:20:35,557 --> 00:20:37,542
+我是说，两者处于相同状态时
+I mean, it's just one
+simple individual state
+
+389
+00:20:37,937 --> 00:20:40,045
+就只是单一的一个独立态。
+where both of them are
+in the same condition.
+
+390
+00:20:40,597 --> 00:20:44,340
+结果证明，这对应的就是玻色统计。
+So this, it turns out,
+corresponds to Bose's statistics.
+
+391
+00:20:44,380 --> 00:20:47,322
+这些粒子表现得就像玻色子。
+These particles will
+behave like Bose particles.
+
+392
+00:20:50,452 --> 00:20:53,880
+现在我想——这次讨论的重点，
+Now, I would like-- Now, the
+main point of this discussion,
+
+393
+00:20:53,920 --> 00:20:56,340
+其实有两个方面。
+which is not the main--
+it was really twofold.
+
+394
+00:20:56,380 --> 00:20:58,340
+第一，主要是向你们介绍自旋波。
+First, to tell you about
+spin waves, really.
+
+395
+00:20:58,380 --> 00:21:02,450
+第二，稍微展示一下这种波函数的形式，
+Second, to just show a little bit
+about the kind of wave function,
+
+396
+00:21:02,490 --> 00:21:05,470
+它是一个粒子行为与另一个粒子行为的乘积，
+which is a product of what one
+is do and what the other will do,
+
+397
+00:21:05,510 --> 00:21:07,380
+而总能量则是两者之和。
+and that the energy is the sum.
+
+398
+00:21:07,500 --> 00:21:10,750
+所以对于独立粒子，你们还记得，
+So with independent particles,
+the amplitude to get somewhere,
+
+399
+00:21:10,790 --> 00:21:12,173
+到达某处的振幅是各粒子振幅的乘积。
+you remember, was a product.
+
+400
+00:21:12,380 --> 00:21:13,380
+没错。
+And that's right.
+
+401
+00:21:13,420 --> 00:21:15,340
+而能量就是它们的和。
+And the energy is just the sum.
+
+402
+00:21:15,380 --> 00:21:17,279
+能量之所以是相加的，是因为
+The reason the energy is the sum is
+
+403
+00:21:17,842 --> 00:21:19,287
+能量是 e 的负 iEt/ℏ 次方中
+that the energy is the coefficient of e to
+
+404
+00:21:20,319 --> 00:21:23,340
+时间的系数，也就是频率。
+the minus is the coefficient
+of time and the frequency.
+
+405
+00:21:23,380 --> 00:21:26,091
+如果两个对象各自在做某种运动，
+And if two objects are doing something,
+
+406
+00:21:26,784 --> 00:21:30,530
+其中一个的振幅带因子 e^(E1t/ℏ)，
+and one of them is doing it with
+amplitude e to the e1t over h,
+
+407
+00:21:31,130 --> 00:21:33,380
+另一个带因子 e^(E2t/ℏ)，
+and the other is doing it with e2t over h,
+
+408
+00:21:33,420 --> 00:21:34,420
+如果两者同时到达的振幅
+and if the amplitude
+
+409
+00:21:34,460 --> 00:21:38,470
+等于各自到达振幅的乘积，
+that two things arrive is the product
+of the amplitudes that each one arrives,
+
+410
+00:21:38,510 --> 00:21:42,860
+那么两者到达的总振幅就是这两项的乘积，
+then the whole amplitude that the two
+arrive will be the product of these two,
+
+411
+00:21:42,900 --> 00:21:45,340
+如果把它写成单一频率的形式，
+which, if expanded in a single frequency,
+
+412
+00:21:45,380 --> 00:21:48,420
+就对应于两个频率之和的频率，
+corresponds to a frequency equal
+to the sum of the two frequencies,
+
+413
+00:21:48,460 --> 00:21:50,026
+也就是对应于两个能量之和的能量。
+or an energy corresponds
+to the sum of the energy.
+
+414
+00:21:50,556 --> 00:21:51,923
+所以这其实是个非常简单的想法。
+So it's really a very simple idea.
+
+415
+00:21:52,667 --> 00:21:56,229
+我绕了这么大一圈，只是想告诉你们一件简单的事：
+So it's a rather long-winded
+business to tell you a simple thing,
+
+416
+00:21:56,820 --> 00:21:58,343
+在这种情况下，
+that the particles, in this case,
+
+417
+00:21:58,602 --> 00:22:00,380
+当你不考虑相互作用时，
+that the-- when you don't
+worry about interaction,
+
+418
+00:22:00,420 --> 00:22:02,757
+你可以把每个粒子都独立地看待，
+you can think of each
+particle independently,
+
+419
+00:22:03,581 --> 00:22:05,642
+它们各自待在不同的态里，
+that they sit in the different states,
+
+420
+00:22:07,306 --> 00:22:09,380
+并拥有它们单独存在时所具有的能量。
+and they have the energies they
+would have had if they were alone.
+
+421
+00:22:10,744 --> 00:22:11,908
+此外，你还必须记住，
+In addition, they-- oh,
+but then you must remember
+
+422
+00:22:13,633 --> 00:22:19,340
+它们可能表现得像玻色子或费米子，
+这取决于具体问题。
+that they may behave like either Bose or
+Fermi particles, depending on the problem.
+
+423
+00:22:19,380 --> 00:22:23,390
+比如，如果这些激发是晶体中的电子，
+If these were electrons, excitations,
+for instance, in a crystal,
+
+424
+00:22:23,430 --> 00:22:26,340
+它们就必须表现得像费米子。
+they would have to behave
+like Fermi particles.
+
+425
+00:22:26,380 --> 00:22:30,173
+因为要说这个电子在这里、那个电子在那里，
+Because to say that this electron
+is here and that one is there,
+
+426
+00:22:30,510 --> 00:22:31,510
+或者反过来，我们就需要在振幅之间
+or vice versa, we need to have an
+
+427
+00:22:31,550 --> 00:22:33,380
+存在一个带负号的干涉。
+interference with a negative
+sign between the amplitudes.
+
+428
+00:22:33,520 --> 00:22:37,090
+而这所对应的唯一区别就是：
+And what that corresponds
+to is the only difference
+
+429
+00:22:37,130 --> 00:22:40,603
+两个电子不能处于完全相同的状态。
+that two of them cannot be in
+exactly the same condition.
+
+430
+00:22:41,497 --> 00:22:46,330
+因为如果两个 k 相等，
+且我们处于类似玻色子的情形，
+Because if the two k's were equal and we
+had the situation with Bose particles,
+
+431
+00:22:46,370 --> 00:22:49,139
+当我交换它们各自所在的位置时，
+if I exchange which one
+is in which location,
+
+432
+00:22:49,511 --> 00:22:51,240
+我应当改变波函数的正负号。
+I should change the sign
+of the wave function.
+
+433
+00:22:51,807 --> 00:22:54,344
+但如果两个 k 相等，我就没法做到这一点。
+But if the two k's are equal,
+I can't arrange such a thing.
+
+434
+00:22:56,269 --> 00:22:58,750
+所以对于费米子而言，
+So the two particles can't occupy exactly
+
+435
+00:22:58,790 --> 00:23:00,425
+两个粒子不能占据完全相同的态。
+the same state with their Fermi particles.
+
+436
+00:23:03,018 --> 00:23:04,600
+我想把这些想法应用一下，
+I want to make some applications of this
+
+437
+00:23:04,640 --> 00:23:08,371
+或者说介绍一些它们在有机化学中的应用。
+or describe some applications of
+these ideas to organic chemistry.
+
+438
+00:23:09,909 --> 00:23:15,810
+苯分子我们已经从某个角度稍微讨论过了，
+The molecule benzene we have already
+discussed a little from one point of view,
+
+439
+00:23:15,850 --> 00:23:19,020
+当时我们讲的是有一个由
+which was that there was a ring of
+
+440
+00:23:19,060 --> 00:23:23,340
+六个碳原子组成的环，每个位置连着氢，
+six carbons with two
+hydrogens at each location,
+
+441
+00:23:23,380 --> 00:23:25,749
+我就不再费事继续画下去了。
+which I wouldn't bother
+to continue to draw.
+
+442
+00:23:26,520 --> 00:23:30,807
+如果你算一下，会发现还缺少价键或电子对。
+And if you figure out, you're short
+valence bonds or pairs of electrons.
+
+443
+00:23:31,427 --> 00:23:34,340
+其中一种排列电子对的方式就像这里画的这样。
+And that one way of laying out the
+pairs of electrons is indicated here.
+
+444
+00:23:34,380 --> 00:23:37,340
+但还有另一种排列电子对的方式，
+But there's another way of laying
+out the pairs of electrons,
+
+445
+00:23:37,380 --> 00:23:41,340
+也就是那些形成额外价键的额外电子。
+the extra electrons that make
+the valence bond, the extra bond.
+
+446
+00:23:41,380 --> 00:23:42,822
+那就是这样。
+And that's this.
+
+447
+00:23:44,462 --> 00:23:47,090
+严格从数学上讲，如果我们再深入一些，
+Now strictly mathematically,
+if we got more involved,
+
+448
+00:23:47,130 --> 00:23:50,005
+既然这里涉及一对电子，
+since there's a pair of
+electrons involved here,
+
+449
+00:23:50,404 --> 00:23:52,460
+我们也可以想象这样一种情况：
+we could also imagine a situation in
+
+450
+00:23:52,500 --> 00:23:55,340
+其中一个电子在这里，另一个在这里。
+which one of these electrons
+was here and one was here.
+
+451
+00:23:55,380 --> 00:23:57,340
+而这里和这里各有一个双键。
+And there was a double bond here and here.
+
+452
+00:23:57,380 --> 00:23:59,230
+这些也是可能的态，
+And these would also be possible states,
+
+453
+00:23:59,608 --> 00:24:02,380
+只是能量与前面那些不同，必须把它们组合起来。
+but of a different energy than these,
+which would have to be combined.
+
+454
+00:24:02,800 --> 00:24:03,800
+上次我们讨论的时候，
+When we discussed it last time,
+
+455
+00:24:03,840 --> 00:24:06,265
+只取了这两个态，把其余的都忽略了。
+we just took these two states
+and forgot all the rest.
+
+456
+00:24:07,199 --> 00:24:08,950
+现在我们要从一个完全不同的角度来研究苯，
+Now we're going to
+tackle the benzene from a
+
+457
+00:24:08,990 --> 00:24:13,340
+采用一种不同的初始近似。
+completely different point of view,
+a different initial approximation.
+
+458
+00:24:13,380 --> 00:24:18,209
+你看，如果我们只从这两个态出发
+并不断改进，就能得到真实结果。
+You see, if we start with just these two
+and then improve it, we get the truth.
+
+459
+00:24:19,020 --> 00:24:21,049
+如果我们从现在要讲的出发点开始并不断改进，
+If we start from where we're
+going to start now and improve it,
+
+460
+00:24:22,192 --> 00:24:23,380
+同样也能得到真实结果。
+we'll get to the truth.
+
+461
+00:24:23,420 --> 00:24:25,440
+但如果我们不去费事改进它——
+But if we don't bother to
+improve it, which is, of course,
+
+462
+00:24:25,480 --> 00:24:26,480
+当然，人们通常都是这么干的——
+what you always do,
+
+463
+00:24:26,520 --> 00:24:29,380
+就会得到对同一情况的不同表象或描述。
+you get a different representation
+or description of the situation.
+
+464
+00:24:29,520 --> 00:24:33,350
+这个想法是考察这些额外的价电子，
+The idea is to consider
+these extra valence
+
+465
+00:24:33,390 --> 00:24:37,380
+它们的位置我们其实无法很好地确定，
+electrons whose position we
+can't really locate very well
+
+466
+00:24:37,420 --> 00:24:40,670
+因为它们在这里和那里之间来回翻转，
+甚至可能跑到别处。
+because it flip-flops between here and
+here and might even get involved here.
+
+467
+00:24:41,380 --> 00:24:45,090
+我们可以认为这额外的六个电子（三对），
+By saying that these
+extra six, three pair,
+
+468
+00:24:45,130 --> 00:24:50,340
+都在环上到处跑，其中任何一个都能出现在环上任何位置。
+are running around and any of
+them can be anywhere in the ring.
+
+469
+00:24:50,380 --> 00:24:53,380
+所以，我们不用原来的模型，而是这样做。
+So what we do instead of
+this model is the following.
+
+470
+00:24:53,766 --> 00:24:57,390
+现在在脑海里把这六个电子拿走，
+Now take off these six
+electrons in your mind
+
+471
+00:24:57,430 --> 00:24:59,584
+得到六次电离的苯。
+and have six ionized benzene.
+
+472
+00:25:00,678 --> 00:25:04,310
+这时所有其他的价键都完全满足了，
+Then all the other balance
+bonds are perfectly satisfied
+
+473
+00:25:07,653 --> 00:25:08,653
+一切都好。
+and everything is all right.
+
+474
+00:25:08,693 --> 00:25:11,340
+我们就不再进一步讨论那些价键了。
+And we don't discuss those any further.
+
+475
+00:25:11,380 --> 00:25:13,733
+现在往这个苯环里放一个电子。
+Now put one down in the benzene.
+
+476
+00:25:14,519 --> 00:25:17,740
+那么这个电子可以位于这里或这里，
+Then that one could be
+located here or here
+
+477
+00:25:17,780 --> 00:25:19,380
+或这里、这里、这里、这里。
+or here or here or here or here or here.
+
+478
+00:25:19,520 --> 00:25:21,287
+环上的基本空间态
+The basic space state in a ring has
+
+479
+00:25:22,688 --> 00:25:24,340
+从一个位置跳到另一个位置有一定的振幅。
+a certain amplitude to
+go from one to another.
+
+480
+00:25:24,380 --> 00:25:27,306
+我们假设它从这里跳到那里有一个振幅。
+We suppose it's an amplitude
+that it leaps from here to here.
+
+481
+00:25:27,950 --> 00:25:30,831
+因此它具有某些可能的能级。
+And so it has certain
+possible energy levels.
+
+482
+00:25:32,380 --> 00:25:33,380
+但这只是一个电子。
+But that's only one electron.
+
+483
+00:25:33,420 --> 00:25:34,420
+我再往里放另一个电子。
+I'll put another one there.
+
+484
+00:25:34,460 --> 00:25:38,340
+接下来就是你能想到的最荒谬的近似了。
+And now comes the most ridiculous
+approximation that you can think of.
+
+485
+00:25:38,380 --> 00:25:42,105
+即一个电子的行为不受另一个电子行为的影响。
+That what one is doing is not
+affected by what the other is doing.
+
+486
+00:25:43,354 --> 00:25:45,555
+毕竟，它们之间是有相互作用的。
+After all, they interact.
+
+487
+00:25:46,713 --> 00:25:48,340
+它们通过库仑势相互排斥。
+They repel each other through
+the coulomb potential.
+
+488
+00:25:48,380 --> 00:25:50,340
+其次，当它们都处于同一个格点时，
+Secondarily, when they're
+both at the same site,
+
+489
+00:25:50,380 --> 00:25:56,018
+能量必定与单个电子在那里时的两倍大不相同。
+they must have considerable different
+energy than twice one being there.
+
+490
+00:25:56,396 --> 00:25:59,340
+我是说，难道运气好到两个电子在一个地方时，
+I mean that the luck would be
+that when two are at one place,
+
+491
+00:25:59,380 --> 00:26:02,380
+能量恰好是一个电子在那里时的两倍吗？
+the energy is exactly twice what it
+would be if one is there and so on.
+
+492
+00:26:02,919 --> 00:26:07,380
+所以在这里使用独立粒子近似显然是不合理的。
+So that this approximation of independent
+particle here is obviously not legitimate.
+
+493
+00:26:07,520 --> 00:26:12,340
+尽管如此，有机化学家们还是做了这个近似。
+Nevertheless, the organic chemists
+have made this approximation.
+
+494
+00:26:12,380 --> 00:26:16,340
+我待会儿再向你们解释为什么以及怎么做，
+因为这很有意思。
+I'll explain to you later why and how,
+because it's an interesting thing.
+
+495
+00:26:16,380 --> 00:26:22,340
+用同样的方法，你可以分析更复杂的分子。
+In the same way, you can analyze
+more complicated molecules.
+
+496
+00:26:22,380 --> 00:26:27,380
+我来举例说明你需要建立什么样的方程。
+I would just illustrate the kind of
+thing that you would have to set up.
+
+497
+00:26:27,520 --> 00:26:29,340
+以萘为例，
+You take naphthalene, for example,
+
+498
+00:26:29,380 --> 00:26:31,390
+它有某种排列
+which has got some kind of a way
+
+499
+00:26:31,430 --> 00:26:33,340
+双键的方式，我大概画不对。
+of arranging the double
+bonds, which I probably won't.
+
+500
+00:26:33,380 --> 00:26:35,340
+我就知道我会猜错。
+I knew I'd fail to guess it right.
+
+501
+00:26:35,380 --> 00:26:38,320
+不管怎样，我们对萘做同样的处理。
+Anyway, we do the same
+thing with the naphthalene.
+
+502
+00:26:38,380 --> 00:26:39,380
+然后我们有，
+And then we have,
+
+503
+00:26:39,420 --> 00:26:45,380
+如果我们像这样把环上的原子编上号，
+if we label the atoms
+around the circle this way,
+
+504
+00:26:45,510 --> 00:26:50,340
+我们就会得到一组方程，比如对于这种跃迁，
+we would have a set of equations
+like a9 is equal to minus a,
+
+505
+00:26:50,380 --> 00:26:54,006
+如果你不考虑 E0，a9 就等于负 A
+for this flipping around, if
+you don't worry about the e0,
+
+506
+00:26:54,745 --> 00:26:58,340
+乘以 (a1 + a8 + a10)，
+minus a times a1 plus a8 plus a10,
+
+507
+00:26:58,380 --> 00:27:01,339
+因为这些位置中的任何一个都可以跳到 9 号位。
+because any one of these
+can come into there.
+
+508
+00:27:01,939 --> 00:27:04,380
+例如，另一个方程是 E·a1
+For instance, another
+equation would be ea1 is
+
+509
+00:27:05,081 --> 00:27:08,380
+等于负 A 乘以 (a2 + a9)。
+equal to minus a times a2 plus a9.
+
+510
+00:27:08,520 --> 00:27:11,750
+所以从分子的结构图，你就能看出
+And so from the diagram of
+the molecule you can see
+
+511
+00:27:11,790 --> 00:27:15,340
+如何写出全部 11 个方程——或者不管几个，
+how to write down all the 11
+equations or whatever it is,
+
+512
+00:27:15,380 --> 00:27:18,340
+10 个方程，如果能解的话就把它解出来。
+10 equations, and work
+the thing out if you can.
+
+513
+00:27:18,380 --> 00:27:19,380
+无论如何，
+But at any rate,
+
+514
+00:27:19,420 --> 00:27:21,750
+化学家们就是用这种方法分析了
+the chemists have analyzed in this way
+
+515
+00:27:21,790 --> 00:27:25,340
+不同几何构型分子的能级。
+the energy levels for different
+geometries of molecules.
+
+516
+00:27:25,380 --> 00:27:31,340
+让我举几个例子来说明我所讲的内容。
+Let me give a number of examples
+of how, of what I'm talking about.
+
+517
+00:27:31,380 --> 00:27:35,380
+先从最简单的例子开始，那就是乙烯，
+To take the very simplest example
+first, and that's ethylene,
+
+518
+00:27:35,520 --> 00:27:39,340
+它只有两个碳，两边各连两个氢。
+which is just two carbons
+and two h's on each side.
+
+519
+00:27:39,380 --> 00:27:42,340
+我们要讨论的是额外的两个电子，
+And we're discussing the extra
+two electrons, these two,
+
+520
+00:27:42,380 --> 00:27:45,050
+也就是构成双键的典型额外电子。
+which are the typical
+extras of a double bond.
+
+521
+00:27:46,053 --> 00:27:48,058
+因此我们有两个电子。
+So we have two electrons, therefore.
+
+522
+00:27:49,261 --> 00:27:51,340
+现在把它们拿走，从没有它们开始。
+Now take them off, start without them.
+
+523
+00:27:51,380 --> 00:27:52,380
+那你得到了什么？
+And then what do you got?
+
+524
+00:27:52,420 --> 00:27:55,340
+你得到了一个双势阱系统，就像“叮咚”两态系统。
+You got a two pit system,
+you know, a plink plonk.
+
+525
+00:27:55,380 --> 00:27:57,194
+电子要么在其中一个里，要么在另一个里。
+The electron can either
+be in one or the other.
+
+526
+00:27:57,695 --> 00:28:00,280
+如果你放回一个，就从放回一个开始。
+If you put one back,
+so start, put one back.
+
+527
+00:28:01,119 --> 00:28:02,340
+如果你只有一个电子，
+If you had only one electron,
+
+528
+00:28:02,380 --> 00:28:03,640
+那么这一个电子
+the possible energies for
+
+529
+00:28:03,680 --> 00:28:09,530
+可能的能量是 E0 - A 或 E0 + A，
+that one electron are either
+e0 minus a or e0 plus a,
+
+530
+00:28:09,570 --> 00:28:13,171
+到目前为止你们无疑已经很清楚了。
+as you are by this time undoubtedly aware.
+
+531
+00:28:14,932 --> 00:28:16,300
+好，现在我们有两个电子。
+Well, we have two electrons.
+
+532
+00:28:16,340 --> 00:28:17,340
+于是你说，很好。
+So you say, good.
+
+533
+00:28:17,380 --> 00:28:18,380
+如果我有两个电子，
+If I have two electrons,
+
+534
+00:28:18,420 --> 00:28:21,241
+我把第一个放在这个态，第二个放在那个态。
+I put the first one in this state
+and the second one in there.
+
+535
+00:28:21,380 --> 00:28:22,380
+不完全是这样。
+Not quite.
+
+536
+00:28:22,420 --> 00:28:24,142
+我们忘了一件事。
+We forgot something.
+
+537
+00:28:25,481 --> 00:28:27,082
+这些态中的每一个实际上都是双重的。
+Each one of these states is really double.
+
+538
+00:28:27,568 --> 00:28:31,380
+当我说电子有一个可能的态 E0 - A 时，
+The electron, when I say there's
+a possible state, e0 minus a,
+
+539
+00:28:31,450 --> 00:28:35,340
+我忘了告诉你们，电子的自旋可以向上或向下。
+I forgot to tell you that the spin of
+the electron can be either up or down.
+
+540
+00:28:35,380 --> 00:28:39,340
+所以实际上存在两个能量为 E0 - A 的可能态。
+So there really are two possible
+states of energy, e0 minus a.
+
+541
+00:28:39,380 --> 00:28:42,340
+如果我们忽略自旋力，它们的能量是相同的。
+If we disregard spin forces,
+they're the same energy.
+
+542
+00:28:42,380 --> 00:28:44,340
+而且有两个这样的态。
+And there are two such states.
+
+543
+00:28:44,380 --> 00:28:48,340
+所以我们画出能级图，然后画出占据它们的电子。
+So we draw a picture of our states and
+then draw the electrons occupying them.
+
+544
+00:28:48,380 --> 00:28:50,340
+放入第一个电子，我们把它放在这里。
+Put in the first electron,
+we put it in here.
+
+545
+00:28:50,380 --> 00:28:54,392
+放入第二个电子，我们把它放在同样的状态，
+Put in the second electron, we
+put it in the same condition,
+
+546
+00:28:54,480 --> 00:28:55,480
+但自旋方向相反。
+but with the spin the other way.
+
+547
+00:28:55,520 --> 00:28:59,390
+由于自旋的不同，我们确实可以
+We can really put two electrons
+in each characteristic level here
+
+548
+00:28:59,430 --> 00:29:00,697
+在每个特征能级里放入两个电子。
+because of the difference in spins.
+
+549
+00:29:01,500 --> 00:29:06,065
+因此，乙烯的能量是 2 倍的 (E0 - A)。
+The energy of the ethylene,
+therefore, is 2 times e0 minus a.
+
+550
+00:29:06,731 --> 00:29:09,228
+如果你愿意，可以把它叫做一个双键的能量。
+And you can call that the energy
+of a double bond if you want.
+
+551
+00:29:10,958 --> 00:29:14,883
+现在让我们继续把它与苯比较一下。
+Now let's continue to compare
+that, say, with benzene.
+
+552
+00:29:16,109 --> 00:29:19,574
+我们试着把有 6 个电子的苯
+We will try to compare the benzene
+
+553
+00:29:20,984 --> 00:29:25,380
+和 3 倍的这个能量作比较，
+case with 6 with 3 times this
+
+554
+00:29:25,420 --> 00:29:27,340
+因为苯通常被认为有 3 个双键。
+because this is supposed
+to have 3 double bonds.
+
+555
+00:29:27,380 --> 00:29:30,340
+我们已经知道它的能量应该低于 3 个双键，
+We already know the energy should
+be lower than 3 double bonds
+
+556
+00:29:30,380 --> 00:29:32,340
+因为我们之前研究过那种来回翻转。
+because of the flip-flop
+that we studied once before.
+
+557
+00:29:32,380 --> 00:29:34,340
+但让我们看看能否从这个新角度
+But let's see if we can
+get the same result,
+
+558
+00:29:34,380 --> 00:29:38,342
+得到同样“能量低于 3 个双键”的结果。
+that the energy is lower than 3 double
+bonds from this other point of view.
+
+559
+00:29:39,380 --> 00:29:40,380
+好，我们来处理苯。
+All right, we have to do benzene.
+
+560
+00:29:40,420 --> 00:29:43,510
+现在你们可能要我解 6 个方程 6 个未知数，
+Now you want me to do the
+6 equations and 6 unknowns,
+
+561
+00:29:44,010 --> 00:29:45,010
+但我打算避开
+but I am going to avoid
+
+562
+00:29:45,050 --> 00:29:49,340
+直接去解，因为我注意到一个小技巧，
+我们已经解过这个问题了。
+that by noticing some little trick
+that we've solved this problem.
+
+563
+00:29:49,380 --> 00:29:52,268
+我们解过无限长直链的情况。
+We've solved the case of an infinite line.
+
+564
+00:29:53,928 --> 00:29:57,139
+苯不是无限长直链，但它的 6 个原子围成了一个圆环。
+But the benzene is not an infinite
+line, but it's got 6 in a circle.
+
+565
+00:29:58,256 --> 00:30:01,600
+如果我暂时把圆环展开，说这是第 1 个、
+If for a moment I would open out the
+circle and say this is the first one,
+
+566
+00:30:01,640 --> 00:30:05,380
+第 2 个、第 3 个、第 4
+ 个、第 5 个、第 6 个。
+the second one, the third one, the
+fourth one, the fifth one, the sixth one.
+
+567
+00:30:06,415 --> 00:30:08,340
+但下一个又回到了第 1 个。
+But that this one is the first one again.
+
+568
+00:30:08,380 --> 00:30:09,380
+换句话说，
+Then in other words,
+
+569
+00:30:11,488 --> 00:30:16,380
+如果我把它想象成无限长直链，
+但要求解具有周期性，
+if I imagine it was an infinite line but
+insisted that the solution be periodic,
+
+570
+00:30:16,420 --> 00:30:19,281
+也就是在这里的振幅与在那里的振幅完全相同，
+that the amplitude to be here is
+exactly the same as to be there,
+
+571
+00:30:19,670 --> 00:30:23,340
+我就无疑得到了一个适用于圆环的解。
+I am undoubtedly got a solution
+which is valid for a circle.
+
+572
+00:30:23,380 --> 00:30:26,340
+这样我就能省下不少麻烦，
+因为我已经解过这个问题了。
+So I can save myself a lot of trouble
+because I solved the problem already.
+
+573
+00:30:26,380 --> 00:30:31,833
+比方说 0 号原子必须和 6 号原子相同。
+Let's say atom naught here
+has to be the same as atom 6.
+
+574
+00:30:33,547 --> 00:30:37,432
+于是我们有解：每个位置的振幅是 e^(ikbn)。
+So we have the solution that the amplitude
+in each position is e to the ikbn.
+
+575
+00:30:38,774 --> 00:30:44,311
+能量是 E0 - 2A cos(kb)。
+The energy is e naught minus 2a cosine kb.
+
+576
+00:30:45,374 --> 00:30:50,222
+但 n = 6 处的振幅必须与 0 处相同。
+But number n equals 6 has to
+have the same amplitude as 0.
+
+577
+00:30:51,378 --> 00:30:53,380
+6 是大 N 的一个例子。
+6 is an example of a capital N.
+
+578
+00:30:53,520 --> 00:30:55,352
+设大 N 为环上的原子数。
+Let capital N be the number in the ring.
+
+579
+00:30:56,516 --> 00:30:58,340
+在我们的例子中是 6。
+6 in our case.
+
+580
+00:30:58,380 --> 00:31:02,340
+那么 e^(ikbN) 必须等于 1。
+Then ikb capital N must be 1.
+
+581
+00:31:02,380 --> 00:31:06,340
+或者说 kbN 只能取 2π 的整数倍。
+Or kb has only possible
+values, a multiple of 2 pi.
+
+582
+00:31:06,380 --> 00:31:07,380
+设 s 为任意整数。
+Let s be any integer.
+
+583
+00:31:08,450 --> 00:31:10,056
+那么 kb 就是 2π/N 的整数倍。
+Then a multiple of 2 pi over n.
+
+584
+00:31:10,913 --> 00:31:13,340
+换句话说，能量由这个公式给出，
+In other words, the energies
+are given by this formula,
+
+585
+00:31:13,380 --> 00:31:16,992
+但 k 的取值被限制在这些数值上。
+but the values of k are
+restricted to these numbers.
+
+586
+00:31:18,515 --> 00:31:23,470
+要快速直观地表示这个计算的数值结果非常简单，
+It's very easy to represent quickly the
+numerical result of this calculation
+
+587
+00:31:23,510 --> 00:31:26,340
+因为余弦只要画个图就很容易看出来。
+because a cosine is simply easy to
+figure out by drawing a picture.
+
+588
+00:31:26,380 --> 00:31:30,380
+因此，我画一个圆，它的唯一作用就是表示这个能量。
+Therefore, I draw a circle whose purpose
+is only to represent this energy.
+
+589
+00:31:30,861 --> 00:31:32,340
+我不关心 E0 的位置。
+I'm not interested in the
+position of the e naught.
+
+590
+00:31:32,380 --> 00:31:35,198
+那是个常数，每次都很容易算出来。
+That's a constant that's
+easy to figure out each time.
+
+591
+00:31:35,846 --> 00:31:38,750
+我画一个圆和 cos(kb)，
+I draw a circle and cosine kb so
+
+592
+00:31:38,790 --> 00:31:41,953
+使得 kb 由这个角度来度量。
+that kb will be measured by this angle.
+
+593
+00:31:44,019 --> 00:31:46,340
+这个圆的半径是 2A。
+And the cosine, the
+circle has a radius 2a.
+
+594
+00:31:46,380 --> 00:31:48,700
+然后能量就由每个 kb 对应的圆上点的
+And then the energies
+will be represented by
+
+595
+00:31:48,740 --> 00:31:51,340
+竖直高度来表示。
+the vertical height of
+the points for each kb.
+
+596
+00:31:51,380 --> 00:31:52,380
+明白吗？
+All right?
+
+597
+00:31:52,847 --> 00:31:57,340
+这个条件说明 kb 必须是 2π/N 的整数倍。
+This case thing says that kb must be
+an integral multiple of 2 pi over n.
+
+598
+00:31:57,380 --> 00:32:02,896
+所以如果这代表 2π/N，比方说对于 N = 6，
+So if this represents 2 pi over
+n, let's say for n equals 6,
+
+599
+00:32:03,599 --> 00:32:07,379
+意味着这些角度必须是圆周的六分之一的整数倍。
+it means that the angles must be
+a multiple of a sixth of a circle.
+
+600
+00:32:07,748 --> 00:32:10,366
+换句话说，给自己画一个正 N 边形。
+In other words, draw yourself
+a polygon with n sides.
+
+601
+00:32:12,633 --> 00:32:13,809
+画一个正 N 边形。
+Draw a polygon with n sides.
+
+602
+00:32:14,608 --> 00:32:16,766
+那么这些顶点就是各种可能的 kb。
+Then these are the various possible kb's.
+
+603
+00:32:18,167 --> 00:32:19,340
+而这些就是可能的能量。
+And these are the energies possible.
+
+604
+00:32:19,380 --> 00:32:21,340
+实际上，这里存在简并。
+Actually, it's degenerate here.
+
+605
+00:32:21,380 --> 00:32:22,380
+这两个态能量相同。
+These are the same energy.
+
+606
+00:32:22,420 --> 00:32:25,340
+上面还有一对能量相同的态。
+And there's another one with
+two with the same energy.
+
+607
+00:32:25,380 --> 00:32:26,380
+还有另一个。
+Another one.
+
+608
+00:32:26,420 --> 00:32:29,031
+非常简单。
+It's very easy.
+
+609
+00:32:29,902 --> 00:32:30,902
+那么这些能量分别是多少呢？
+What are the energies then?
+
+610
+00:32:31,380 --> 00:32:34,077
+这个能级的能量是 E0 - 2A。
+The energy of this level is e0 minus 2a.
+
+611
+00:32:35,066 --> 00:32:37,340
+这两个能级的能量是 E0 - A，
+The energy of these two
+levels is e0 minus a
+
+612
+00:32:37,380 --> 00:32:41,380
+因为等边三角形有个有趣的特性。
+because of the funny thing
+about equilateral triangles.
+
+613
+00:32:41,520 --> 00:32:42,804
+这里是 E0 + A。
+This is e0 plus a.
+
+614
+00:32:43,579 --> 00:32:46,378
+而最上面是 E0 + 2A。
+And this is e0 plus 2a.
+
+615
+00:32:47,755 --> 00:32:51,340
+事实上，在苯中，我们有六个电子要放进去。
+Now, in fact, in benzene, we have
+six electrons to place in the thing.
+
+616
+00:32:51,380 --> 00:32:54,340
+它们当然会优先进入能量最低的态。
+And we would like to-- they, of course,
+go into the lowest possible energy.
+
+617
+00:32:54,380 --> 00:32:55,911
+所以我们放进一个。
+So we drop one in.
+
+618
+00:32:57,195 --> 00:32:59,358
+它就落到最底下的这个态里。
+And it goes down in here at this state.
+
+619
+00:32:59,628 --> 00:33:01,572
+我把一个自旋朝上放在这里。
+So I put one up this way here.
+
+620
+00:33:03,010 --> 00:33:04,010
+另一个朝下。
+Or down.
+
+621
+00:33:05,380 --> 00:33:06,380
+第三个。
+Three.
+
+622
+00:33:06,420 --> 00:33:08,013
+你得把它放到下一个能级。
+You have to put it in the next level.
+
+623
+00:33:08,482 --> 00:33:09,482
+第四个。
+Four.
+
+624
+00:33:09,522 --> 00:33:10,522
+朝下。
+Down.
+
+625
+00:33:10,562 --> 00:33:12,209
+好吧，至于放这里还是放上面，你不知道。
+Well, whether down here or
+up here, you don't know.
+
+626
+00:33:12,742 --> 00:33:14,380
+实际上，它真正去的是上面那个态。
+Actually, up there is
+where it really goes.
+
+627
+00:33:15,502 --> 00:33:17,340
+但那是因为有一点点相互作用，
+But that's for-- because I have
+a little bit of interaction,
+
+628
+00:33:17,380 --> 00:33:18,380
+带来了一些修正。
+I have some corrections.
+
+629
+00:33:18,420 --> 00:33:19,420
+不过没关系。
+But never mind.
+
+630
+00:33:19,460 --> 00:33:22,340
+然后接下来的两个落到这里和这里。
+Then the next one comes
+down here and down here.
+
+631
+00:33:22,380 --> 00:33:23,380
+这就是六个了。
+That's six.
+
+632
+00:33:24,380 --> 00:33:25,380
+第七个——我们没有第七个电子。
+The seventh one-- we
+don't have a seventh one.
+
+633
+00:33:25,420 --> 00:33:26,420
+如果有，它会到上面这里来。
+We'd go up in here.
+
+634
+00:33:26,510 --> 00:33:30,340
+无论如何，你看，苯的能量现在必定是 2 倍的
+At any rate, you see that the energy
+of the benzene must now be twice.
+
+635
+00:33:30,380 --> 00:33:33,231
+(E0 - 2A) 加上
+e0 minus 2a plus
+
+636
+00:33:34,062 --> 00:33:37,340
+4 倍的 (E0 - A)，
+four times e0 minus a,
+
+637
+00:33:37,380 --> 00:33:40,340
+算出来是 6E0 - 8A，
+which turns out to be
+six times e0 minus 8a,
+
+638
+00:33:40,380 --> 00:33:42,850
+也就是 3 倍的
+which turns out to be three
+
+639
+00:33:42,890 --> 00:33:45,594
+(2E0 - 2A)，再减去 2A。
+times 2e0 minus 2a plus minus 2a.
+
+640
+00:33:47,508 --> 00:33:53,380
+这一项就是一个双键的能量。
+This thing is the energy
+of a single double bond.
+
+641
+00:33:53,520 --> 00:33:56,119
+如果我们在化学理论中只用单一成键图，
+Three of them would be what we
+would have gotten had we used
+
+642
+00:33:56,880 --> 00:34:01,232
+得到的就是它的三倍。
+only this kind of a diagram in our
+theory of chemistry, a single bonding.
+
+643
+00:34:01,954 --> 00:34:03,340
+实际上，理论预言苯的能量
+Actually, the energy of
+benzene is to predict--
+
+644
+00:34:03,380 --> 00:34:06,340
+还要比这再低 2A。
+is predicted to be below by the 2a.
+
+645
+00:34:06,380 --> 00:34:10,490
+因此，通过测量苯的能量并与乙烯的能量比较，
+Thus, it is possible by
+measuring the energy of benzene,
+
+646
+00:34:10,530 --> 00:34:13,249
+就有可能确定 A。
+comparing it to the energy
+of ethylene to determine A.
+
+647
+00:34:14,210 --> 00:34:18,340
+在这种情况下算出来的 A 大约是 0.8 电子伏特，
+A comes out under those circumstances
+to be eight tenths of an electron volt,
+
+648
+00:34:18,380 --> 00:34:20,786
+或者如果你喜欢，也可以说是 18 千卡/摩尔。
+or if you prefer, 18 calories per mole.
+
+649
+00:34:22,306 --> 00:34:27,184
+现在我们可以讨论苯在光照下的激发，也就是激发态。
+Now we can discuss the excitations of
+benzene through light, the excited states.
+
+650
+00:34:28,354 --> 00:34:31,357
+如果我们去激发其中一个电子，会发生什么？
+What would happen if we go to
+excite one of these electrons?
+
+651
+00:34:31,669 --> 00:34:35,340
+我们会把它从这个态踢出去，放到上面这里。
+We would kick it up out of
+this state and put it up here.
+
+652
+00:34:35,380 --> 00:34:38,340
+所以要激发一个电子，毫无疑问最容易的是——
+So to excite an electron, it
+would undoubtedly easiest.
+
+653
+00:34:38,380 --> 00:34:42,380
+最低的激发能对应从这里跃迁到这里。
+The lowest energy of excitation would
+be a transition from here to here.
+
+654
+00:34:42,490 --> 00:34:47,823
+因此在紫外区会有一个对应于 2A 频率的吸收。
+So there'd be an absorption corresponding
+to frequency 2a in the ultraviolet.
+
+655
+00:34:49,493 --> 00:34:51,760
+或者可能有一个对应于 3A 的吸收，
+Or there might be an
+absorption corresponding
+
+656
+00:34:51,800 --> 00:34:54,450
+来自从这里跃迁到这里，
+to 3a coming from here to here,
+
+657
+00:34:54,490 --> 00:34:56,283
+或者从这里到这里，等等。
+or from here to here, and so on and so on.
+
+658
+00:34:57,120 --> 00:34:59,063
+这样你就可以计算出各种谱线。
+So you can calculate
+various spectral lines.
+
+659
+00:35:00,393 --> 00:35:03,390
+然后你可以看看这些谱线的间距是否对得上，
+Then you can see whether those
+spectral lines are at the right spacing
+
+660
+00:35:03,430 --> 00:35:07,314
+你会发现谱线的图样大致是正确的，
+and find that your pattern of spectral
+lines are more or less correct,
+
+661
+00:35:07,971 --> 00:35:11,380
+只不过 A 必须在 1.4 到 2.4 电子伏特之间。
+except that the A must be between
+1.4 and 2.4 electron volts.
+
+662
+00:35:11,520 --> 00:35:13,830
+也就是说，A 的数值是
+That is, the numerical value of A is three
+
+663
+00:35:13,870 --> 00:35:17,380
+算准苯结合能时所用数值的三倍。
+times what it was for getting
+the benzene binding right.
+
+664
+00:35:17,520 --> 00:35:20,881
+于是化学家们研究了许多分子，
+Now what the chemist
+does is many molecules,
+
+665
+00:35:21,703 --> 00:35:23,214
+总结出了一些经验规则：
+and then he gets empirical rules.
+
+666
+00:35:24,212 --> 00:35:29,340
+计算你能得到多少额外能量时，用某个值的 A；
+That for calculating how much extra energy
+you get, use such and such a value of A.
+
+667
+00:35:29,380 --> 00:35:33,350
+要算准环状或链状分子的光谱时，
+For getting the spectrum about
+right for rings and line,
+
+668
+00:35:33,390 --> 00:35:36,340
+就用另一个值的 A 和符号。
+use another value of A and sign.
+
+669
+00:35:36,380 --> 00:35:38,380
+你可能会说，这听起来有点荒唐。
+And you say, this sounds
+like some kind of absurdity.
+
+670
+00:35:38,520 --> 00:35:40,520
+从……的角度来看确实如此
+It is from the point of view of a
+
+671
+00:35:40,560 --> 00:35:44,266
+试图从第一性原理理解自然的物理学家。
+physicist who is trying to understand
+nature from first principles.
+
+672
+00:35:44,932 --> 00:35:46,060
+但化学家的问题是要提前猜测
+But the problem of the chemist is to guess
+
+673
+00:35:46,669 --> 00:35:49,150
+那些尚未合成或尚未完全理解的
+ahead of time what's going
+to happen with molecules
+
+674
+00:35:49,190 --> 00:35:52,340
+分子将会发生什么。
+that he hasn't made yet or
+doesn't understand completely.
+
+675
+00:35:52,380 --> 00:35:56,307
+他需要的是一系列经验法则。
+And what he needs is a
+series of empirical rules.
+
+676
+00:35:56,798 --> 00:35:58,790
+至于它们从何而来，并不重要。
+It doesn't make any difference
+from where they come.
+
+677
+00:36:00,008 --> 00:36:03,365
+因此他使用理论的方式与物理学家截然不同。
+So he uses the theory quite a
+different way than the physicist does.
+
+678
+00:36:03,916 --> 00:36:05,190
+他喜欢寻找那些
+So he likes to find the equations
+
+679
+00:36:05,230 --> 00:36:09,006
+大致带有某种真理影子的方程。
+which have some kind of a shadow
+perhaps of the truth in them, roughly.
+
+680
+00:36:09,919 --> 00:36:15,300
+然后通过适当修改常数
+Then by suitably altering the constants
+
+681
+00:36:15,598 --> 00:36:17,340
+并做一些经验修正，
+and making some empirical corrections,
+
+682
+00:36:17,380 --> 00:36:22,340
+比如在理论中为每个环加六等等，
+like for every ring, add six,
+and so forth to the theory,
+
+683
+00:36:22,380 --> 00:36:25,340
+他就能得到一套经验法则，
+he is able to then get
+a set of empirical rules
+
+684
+00:36:25,380 --> 00:36:28,380
+使他能够预测哪些不同物质会是稳定的，
+which will enable him to predict what
+different substances will be stable
+
+685
+00:36:28,520 --> 00:36:31,340
+以及它们在尚未制备的情况下会如何反应。
+and exactly how they would work
+in situations that he hasn't made.
+
+686
+00:36:31,380 --> 00:36:36,305
+从而帮助他发明新的合成方法与新物质等等。
+Help him in inventing syntheses
+and new substances and so on.
+
+687
+00:36:36,724 --> 00:36:41,720
+所以我们不能指责化学家在数学上完全——我是说，
+So we cannot criticize the chemists for
+their complete mathematical-- I mean,
+
+688
+00:36:41,760 --> 00:36:43,990
+从试图用第一性原理理解事物的角度来看，
+the whole way they do things
+is nuts from the point
+
+689
+00:36:44,030 --> 00:36:48,029
+他们整套做法简直是疯了。
+of view of trying to understand
+the thing from first principles.
+
+690
+00:36:48,606 --> 00:36:51,170
+它之所以不可能正确——当然，
+The reason that it can't be
+right-- and the reason, of course,
+
+691
+00:36:51,210 --> 00:36:55,190
+从结合能得到的 A 与从激发态得到的 A
+that the A that you get from the binding
+energies doesn't agree with the A
+
+692
+00:36:55,230 --> 00:36:59,340
+之所以不一致，是因为电子并非独立的，
+that you get from the excitations is
+that the electrons are not independent
+
+693
+00:36:59,380 --> 00:37:02,000
+你一开始推导的理论并不严格成立。
+and the theory that you started
+to work out is not legitimate.
+
+694
+00:37:03,112 --> 00:37:06,990
+但尽管如此，它或许能提供某种线索，
+But nevertheless, it might have
+some shadow of a clue as to more
+
+695
+00:37:07,030 --> 00:37:08,330
+大致指明事物是如何发展的。
+or less how things go.
+
+696
+00:37:08,895 --> 00:37:11,340
+于是凭着这些经验法则，加上关于例外的规则，
+So with these empirical rules
+plus rules about exceptions
+
+697
+00:37:11,380 --> 00:37:15,380
+再加上琢磨为什么薁（azulene）不符合等等，
+plus worrying about why azuline
+doesn't work and so forth,
+
+698
+00:37:15,789 --> 00:37:19,120
+有机化学家就在他必须研究的
+the organic chemist makes his way
+through the morass of complicated things
+
+699
+00:37:19,160 --> 00:37:20,160
+复杂事物的泥沼中摸索前行。
+that he has to study.
+
+700
+00:37:20,380 --> 00:37:21,380
+别忘了另一件事。
+Don't forget something else.
+
+701
+00:37:21,420 --> 00:37:23,340
+物理学家之所以能做到这一点
+The only reason that the
+physicist can do this
+
+702
+00:37:23,380 --> 00:37:25,480
+并真正从第一性原理进行计算，
+and really calculate
+from first principles is
+
+703
+00:37:25,520 --> 00:37:28,500
+是因为他从不去解包含 24 个电子的问题，
+because he never solves a
+problem with 24 electrons in it,
+
+704
+00:37:28,540 --> 00:37:31,380
+而只算氢原子和氦原子。
+but just the hydrogen
+atom and the helium atom.
+
+705
+00:37:31,520 --> 00:37:37,830
+他说——现在，
+And he says-- Now,
+
+706
+00:37:37,870 --> 00:37:41,654
+我想继续给你们展示几个例子。
+I would like to continue to
+show you a few more examples.
+
+707
+00:37:42,762 --> 00:37:48,255
+如果你要对更复杂的分子做这种计算，
+If you're going to do this kind of a
+calculation on more complicated molecules,
+
+708
+00:37:48,623 --> 00:37:51,140
+我再举另一个例子，就是丁二烯，
+I'll take one other
+example, which is butadiene,
+
+709
+00:37:51,565 --> 00:37:54,306
+它通常的价键图像看起来像这样。
+which the usual valence bond
+picture looks like this.
+
+710
+00:37:55,389 --> 00:38:00,550
+然后我们对对应于这两个键的
+And then we do exactly the same thing with
+
+711
+00:38:00,590 --> 00:38:03,340
+额外四个电子做完全相同的处理。
+the extra four electrons
+corresponding to these two bonds.
+
+712
+00:38:03,380 --> 00:38:04,380
+我们把它们拿掉。
+We take them off.
+
+713
+00:38:04,420 --> 00:38:07,340
+这样我们就得到一条线上的四个势阱系统。
+And then we have a four
+pit system in a line.
+
+714
+00:38:07,380 --> 00:38:12,340
+现在我想告诉你们，你们已经知道怎么解一条线了。
+And now I would just like to tell you
+that you already know how to solve a line.
+
+715
+00:38:12,380 --> 00:38:15,108
+你说，哦不，我只知道怎么解无限长的线。
+You say, oh no, I only know
+how to solve an infinite line.
+
+716
+00:38:15,516 --> 00:38:16,516
+看着。
+Watch.
+
+717
+00:38:16,556 --> 00:38:19,373
+设 n 为一条线上从这里 1 号开始的原子数。
+Let n be the number of atoms on
+a line starting with one here.
+
+718
+00:38:21,480 --> 00:38:22,480
+抱歉。
+Sorry.
+
+719
+00:38:22,520 --> 00:38:27,628
+假设——如果你写出位置 1 处振幅的方程，
+Suppose-- if you write the equations
+for the amplitude of position one,
+
+720
+00:38:28,520 --> 00:38:29,520
+就不会有这一项
+you would not have a term
+
+721
+00:38:29,560 --> 00:38:33,921
+表示从这个位置 0 传入的任何东西。
+that represents anything feeding
+from this position O here.
+
+722
+00:38:35,382 --> 00:38:39,830
+同样地，第 n 号的方程也会不同于
+And likewise, the equation for
+number n would differ from the one
+
+723
+00:38:39,870 --> 00:38:41,924
+我们用于无限长链的方程，
+that we used for an infinite run
+
+724
+00:38:42,522 --> 00:38:44,955
+因为没有东西从 n+1 传过来。
+because there would be
+nothing feeding from n plus 1.
+
+725
+00:38:45,901 --> 00:38:49,726
+但假设我们能得到无限长链的一个解，
+But suppose that we can obtain a
+solution for the infinite line,
+
+726
+00:38:50,763 --> 00:38:52,340
+它恰好具有这样的——
+which happens to have the probability--
+
+727
+00:38:52,380 --> 00:38:56,340
+性质：在原子 0 处的振幅为零。
+the property that the amplitude
+to be at atom O is zero.
+
+728
+00:38:56,380 --> 00:38:59,815
+并且在原子 n+1 处的振幅也为零。
+And the amplitude to be at
+atom n plus 1 is also zero.
+
+729
+00:39:01,177 --> 00:39:03,340
+这太棒了。
+That's just nuts.
+
+730
+00:39:03,380 --> 00:39:05,340
+n+1 处也为零。
+n plus 1 is also zero.
+
+731
+00:39:05,380 --> 00:39:09,340
+如果我们能找到一个使这两个振幅都为零的解，
+If we could get a solution so that
+those two amplitudes were zero,
+
+732
+00:39:09,380 --> 00:39:11,340
+你就会看到，我们从 1 到 n 求解的
+you would see that the set of equations
+
+733
+00:39:11,380 --> 00:39:13,380
+那组方程就完全正确了。
+that we're solving from
+1 to n are exactly right.
+
+734
+00:39:13,520 --> 00:39:17,390
+但你说我们做不到，因为我们找到的解
+But you say we can't because
+we found the solution
+
+735
+00:39:17,430 --> 00:39:20,131
+长得像 e 的 ikx_n 次方。
+that looks like e to the ikxn.
+
+736
+00:39:21,145 --> 00:39:23,026
+而它在各处的振幅大小都相同。
+And that is the same amplitude everywhere.
+
+737
+00:39:23,630 --> 00:39:26,340
+但你记得能量只依赖于 k，
+But you remember that the
+energy depends only on k,
+
+738
+00:39:26,380 --> 00:39:28,340
+所以对于相同的能量，另一个同样合法的解
+so that another solution
+that's equally legitimate
+
+739
+00:39:28,380 --> 00:39:30,380
+就是这个。
+for the same energy would be this.
+
+740
+00:39:30,520 --> 00:39:33,880
+而这两个解的任何叠加
+And any superposition of those two is
+
+741
+00:39:33,920 --> 00:39:37,303
+也是具有相同能量的可能解。
+also a possible solution
+with the same energy.
+
+742
+00:39:37,816 --> 00:39:39,340
+所以如果你把它代入，就会发现
+So you'll find, if you substitute it in,
+
+743
+00:39:39,380 --> 00:39:43,820
+sin(kx_n) 也是一个解，
+that the sine of kxn is also a
+
+744
+00:39:43,860 --> 00:39:48,340
+对应的能量是 E_0 - 2A cos(kb)。
+solution corresponding to
+energy e0 minus 2a cosine kb.
+
+745
+00:39:48,380 --> 00:39:50,340
+你只要把它代入方程试试就行了。
+You just try it in the equations.
+
+746
+00:39:50,380 --> 00:39:53,340
+而且通过适当选择 k，
+And by suitable choice of the k,
+
+747
+00:39:53,380 --> 00:39:55,380
+我就能让它在需要的地方为零。
+I can make this thing zero
+at the places required.
+
+748
+00:39:55,520 --> 00:39:58,340
+例如，在位置 0 处，它已经为零了。
+For instance, at the place
+zero, it's already zero.
+
+749
+00:39:58,380 --> 00:39:59,380
+这就是我为什么知道要取正弦函数。
+That's how I knew to take the sine.
+
+750
+00:39:59,420 --> 00:40:01,380
+我早就算到了。我知道自己在做什么。
+I'm getting ahead of it.
+I know what I'm doing.
+
+751
+00:40:01,420 --> 00:40:04,340
+也就是说，我们设 x_n 等于零。
+That is, xn is equal to zero, we'll say.
+
+752
+00:40:04,380 --> 00:40:06,340
+设 x_0 等于零。
+For x0 is equal to zero, we'll say.
+
+753
+00:40:06,380 --> 00:40:07,842
+这样就行得通。
+And that works.
+
+754
+00:40:08,754 --> 00:40:12,340
+然后 x_{n+1} 等于 b 乘以 (n+1)。
+And then xn plus 1 is
+equal to b times n plus 1.
+
+755
+00:40:12,380 --> 00:40:14,190
+于是你发现
+And so you find
+
+756
+00:40:14,230 --> 00:40:20,220
+sin(k(n+1)b) 必须等于零。
+that the sine of k times n
+plus 1b has to equal zero.
+
+757
+00:40:20,598 --> 00:40:21,598
+零。
+Zero.
+
+758
+00:40:21,638 --> 00:40:26,340
+这意味着 k 必须等于 n——kb 必须等于 n+1。
+Which means only that k must be equal
+to n-- kb must be equal to n plus 1.
+
+759
+00:40:26,380 --> 00:40:27,380
+不对。
+No.
+
+760
+00:40:29,036 --> 00:40:32,202
+必须是 π/(n+1) 的整数倍。
+Must be a multiple of pi over n plus 1.
+
+761
+00:40:32,877 --> 00:40:35,340
+这有点像我们之前对圆环得到的规律，只是规则略有不同。
+Which is something like what we had for
+a circle with a slightly different rule.
+
+762
+00:40:35,380 --> 00:40:39,071
+对于丁二烯的情况，这意味着什么呢？
+And what it says, if we take
+the case of butadiene, is this.
+
+763
+00:40:40,172 --> 00:40:43,200
+由于这里的 n+1 是 5，
+It says, since this n plus 1 is 5,
+
+764
+00:40:44,312 --> 00:40:48,004
+而且只有 1 个 π 而不是 2π，我们还是从圆开始。
+and there's only 1 pi instead of 2 pi,
+that we start with our circle again.
+
+765
+00:40:50,129 --> 00:40:55,310
+但把它分成 10 等份，
+But divided into-- divided
+into 10 equal parts,
+
+766
+00:40:55,350 --> 00:40:57,980
+角度对应于 1/10。
+the angles correspond to 1/10.
+
+767
+00:40:58,591 --> 00:41:00,744
+在 0 的位置画出这里和这里的点。
+Draw the points here and here at 0.
+
+768
+00:41:01,476 --> 00:41:04,611
+在中间等间距地画出 4 个点。
+And draw 4 in between equally spaced.
+
+769
+00:41:07,536 --> 00:41:12,847
+立刻注意到 s=0 即 k=0 的情况根本给不出任何态。
+Notice immediately that the case s equals
+0 means k equals 0 gives no state at all.
+
+770
+00:41:13,658 --> 00:41:16,950
+而且很容易验证 s=n+1 的情况，
+And it's easy to check that
+the case s equals n plus 1,
+
+771
+00:41:17,632 --> 00:41:21,138
+即 kb=π，同样也给不出解。
+giving kb equal pi always,
+gives again no solution.
+
+772
+00:41:21,581 --> 00:41:26,380
+所以这一端和那一端的这两个点没有意义。
+So these two at this end and at this end
+are not important-- of any significance.
+
+773
+00:41:26,520 --> 00:41:31,340
+真正的解是这四个，但每个只算一次。
+The actual solutions are these, this,
+this, and this, but each only once.
+
+774
+00:41:31,380 --> 00:41:32,380
+这边没有。
+Nothing over here.
+
+775
+00:41:32,865 --> 00:41:35,831
+因为我们把正负 k 组合起来，只构成一个态。
+Because we've taken the positive and
+negative k and it makes only one state.
+
+776
+00:41:37,056 --> 00:41:38,104
+总共只有四个态。
+There are only four states.
+
+777
+00:41:38,676 --> 00:41:39,943
+必须只有四个态。
+There must be only four states.
+
+778
+00:41:40,380 --> 00:41:41,380
+有四个势阱。
+There are four pits.
+
+779
+00:41:41,420 --> 00:41:42,420
+有四个基态。
+There are four base states.
+
+780
+00:41:43,380 --> 00:41:44,380
+这就是那四个态。
+These are the four states.
+
+781
+00:41:44,420 --> 00:41:47,340
+对于我们这个具体情况，这个角度是 36 度。
+For our particular case,
+this angle is 36 degrees.
+
+782
+00:41:47,380 --> 00:41:52,370
+那么这一项就是 -2A 乘以 cos(36°)，
+And this thing here is then minus
+2a times the cosine of 36 degrees,
+
+783
+00:41:52,410 --> 00:41:54,545
+算出来是 1.618。
+which turns out to be 1618.
+
+784
+00:41:56,671 --> 00:41:59,145
+古希腊人的黄金分割率。
+The golden mean of the G-- of the Greeks.
+
+785
+00:41:59,702 --> 00:42:02,340
+啊，数学真是充满奇迹。
+Ah, what wonders mathematics holds.
+
+786
+00:42:02,380 --> 00:42:07,050
+因此按照这个理论，古希腊人的黄金分割率
+So the golden mean of
+the Greeks is the lowest
+
+787
+00:42:07,090 --> 00:42:13,242
+对应着丁二烯分子的最低能态。
+energy state of the butadiene
+molecule, according to this theory.
+
+788
+00:42:14,871 --> 00:42:18,442
+现在我们可以计算填入四个电子时
+And now we can calculate the
+energy of the butadiene molecule
+
+789
+00:42:18,776 --> 00:42:19,776
+丁二烯分子的能量。
+when we put in four electrons.
+
+790
+00:42:21,460 --> 00:42:23,340
+我们要填入四个电子，
+With four electrons, which
+is what we've got to put in,
+
+791
+00:42:23,380 --> 00:42:25,340
+就把它们填入基态——最低的能级。
+we put them in the
+ground-- the lowest levels.
+
+792
+00:42:25,380 --> 00:42:28,040
+我想你们马上就能看出，你会得到
+And I think you see right away you get
+
+793
+00:42:28,080 --> 00:42:31,340
+2E_0 - 1.618A
+2e0 minus $1.68 times a
+
+794
+00:42:31,380 --> 00:42:36,380
+再加上 2(E_0 - 0.618A)。
+plus twice e0 minus 0.618a.
+
+795
+00:42:36,810 --> 00:42:41,710
+但每个电子都有两种自旋情况，所以是 4E_0，
+But two for each electron had
+the two spin cases, which is 4e0,
+
+796
+00:42:41,750 --> 00:42:44,600
+结果是减去 4.47A，
+it turns out, minus 4.47a,
+
+797
+00:42:44,640 --> 00:42:51,279
+这等于 2(2E_0 - 2A) - 0.47A。
+which is equal to twice
+2e0 minus 2a minus 0.47a.
+
+798
+00:42:51,824 --> 00:42:54,286
+换句话说，你这里的图像已经相当不错了。
+In other words, the picture that
+you have here is pretty good.
+
+799
+00:42:55,630 --> 00:42:56,630
+它只低了 0.47，
+It's only 47 hundredths lower
+
+800
+00:42:56,670 --> 00:42:59,330
+因为你允许它稍微跳到
+because you allow this thing to flip-flop
+
+801
+00:42:59,370 --> 00:43:02,120
+中间这个区域里来回翻转。
+a little bit into this
+intermediate region.
+
+802
+00:43:04,081 --> 00:43:06,346
+这在苯的情况中要重要得多。
+It was much more important
+in the case of benzene.
+
+803
+00:43:07,504 --> 00:43:10,931
+不管怎样，化学家的这套理论就是这样运作的。
+Anyway, that's the way the chemist--
+the theory of the thing would work.
+
+804
+00:43:12,767 --> 00:43:14,340
+化学家不仅可以使用能量，
+The chemist can also use
+not only the energies,
+
+805
+00:43:14,380 --> 00:43:17,340
+他还试图使用波函数。
+but he also tries to
+use the wave function.
+
+806
+00:43:17,380 --> 00:43:19,190
+在他算出给定条件下
+After he's figured out the amplitude to
+
+807
+00:43:19,230 --> 00:43:21,340
+找到电子的振幅之后，
+find the electrons in
+the given conditions,
+
+808
+00:43:21,380 --> 00:43:25,380
+他就能知道在这里、这里、这里和这里找到电子的概率。
+he can tell the probability of finding
+an electron here, here, here, and here.
+
+809
+00:43:25,520 --> 00:43:28,920
+电子较多的位置
+And those places where there
+are more electrons are more
+
+810
+00:43:28,960 --> 00:43:33,831
+更容易与那些需要电子的取代基发生反应。
+likely to be reactive with those
+substitutions which require an electron.
+
+811
+00:43:34,506 --> 00:43:38,350
+而另一些位置则更容易与那些
+And the other ones are more likely to
+be reactive with those substitutions
+
+812
+00:43:38,390 --> 00:43:41,380
+倾向于向体系提供额外电子的取代基反应。
+which have a tendency to yield
+an extra electron to the system.
+
+813
+00:43:41,520 --> 00:43:45,340
+因此他能判断出某个位置比另一个位置更活泼。
+So he can tell that one position
+is more reactive than another.
+
+814
+00:43:45,645 --> 00:43:47,340
+从而解释为什么当他取代一个氯原子时，
+And therefore, why, when he
+substitutes the chlorine,
+
+815
+00:43:47,380 --> 00:43:49,243
+它更有可能去这里而不是去那里？
+it's more likely to go here than here?
+
+816
+00:43:49,501 --> 00:43:50,897
+好吧，具体往哪边去我也不知道。
+Well, whichever way it goes, I don't know.
+
+817
+00:43:52,176 --> 00:43:55,350
+然后，在他取代了一个氯之后，如果愿意，
+So, and then after he substitutes one
+chlorine, he could, if he wanted to,
+
+818
+00:43:55,390 --> 00:43:59,380
+他可以全部重来一遍，用稍微不同的能量 E_0，
+start all over again and use a
+slightly different energy, e0,
+
+819
+00:43:59,520 --> 00:44:02,702
+以及稍微不同的振幅，因为这个位置已经不同了。
+and a slightly different amplitude
+because this site would be different.
+
+820
+00:44:03,569 --> 00:44:05,190
+然后再看看在其他位置
+And then see how the probabilities of
+
+821
+00:44:05,230 --> 00:44:07,340
+找到电子的概率是如何受到影响的。
+finding electrons in the
+other places are affected.
+
+822
+00:44:07,380 --> 00:44:11,390
+从而解释为什么当他在这里取代氯时，
+And thus explain why, when he
+substitutes the chlorine here,
+
+823
+00:44:11,430 --> 00:44:15,340
+隔两个的位置会变得更活泼，而相邻位置却不会等等。
+a site two away becomes more reactive, but
+not the next site or something like that.
+
+824
+00:44:15,380 --> 00:44:17,000
+所以他非常乐于尝试
+So he has a great delight in trying
+
+825
+00:44:17,040 --> 00:44:20,300
+用这个理论来理解这些现象。
+to understand these things
+by using this theory.
+
+826
+00:44:20,697 --> 00:44:22,337
+而且他确实取得了一定的成功。
+And he does get some partial success.
+
+827
+00:44:23,784 --> 00:44:27,340
+最重要的是，我举一两个成功的例子。
+The most important, I give two,
+some examples of the success.
+
+828
+00:44:27,380 --> 00:44:32,650
+其中一个非常有趣的环状结构
+A very interesting example of one of these
+
+829
+00:44:32,690 --> 00:44:38,340
+就是存在于叶绿素、血红蛋白、
+rings is the one that's in
+chlorophyll, in hemoglobin,
+
+830
+00:44:38,380 --> 00:44:41,274
+血红素分子，以及
+in the heme molecule, in the,
+
+831
+00:44:44,183 --> 00:44:48,337
+昆虫血液中那种蓝色色素里的环。
+in the coloring matter in
+insects juice, which is blue.
+
+832
+00:44:50,510 --> 00:44:51,510
+在叶绿素里，这里有一个镁原子，
+Here in chlorophyll is a magnesium here
+
+833
+00:44:51,550 --> 00:44:55,340
+外面还连着一些额外的基团。
+and certain extra things
+tied on the outside.
+
+834
+00:44:55,380 --> 00:44:57,170
+顺便说一下，这
+This, by the way,
+
+835
+00:44:57,210 --> 00:45:01,340
+是一条长链，大概只是把分子固定在某种结构上。
+is a long handle that just ties a
+molecule into some structure probably.
+
+836
+00:45:01,380 --> 00:45:05,460
+但有趣的是这个双键环，
+But the thing that's interesting
+is this ring of double bonds in
+
+837
+00:45:05,500 --> 00:45:08,340
+电子可以在其中以我们这里分析的方式绕行。
+which electrons can go around
+in the way that we analyze here.
+
+838
+00:45:08,380 --> 00:45:10,190
+我们可以找到激发态，
+And we can find the excited,
+
+839
+00:45:10,230 --> 00:45:12,350
+那里有很多能态，你可以找到激发
+there are many states and
+you can find the excitations
+
+840
+00:45:12,390 --> 00:45:15,380
+以及吸收谱线的特征。
+and the character of the absorption lines.
+
+841
+00:45:16,324 --> 00:45:18,340
+从而在某种程度上理解
+And thus understand the, to some extent,
+
+842
+00:45:18,380 --> 00:45:20,330
+这种分子的颜色，
+the color of this molecule
+
+843
+00:45:20,370 --> 00:45:22,340
+以及当你做各种取代时颜色如何变化。
+and how it's changed when you
+make various substitutions.
+
+844
+00:45:22,380 --> 00:45:23,871
+叶绿素非常浓烈的颜色
+The very strong color of chlorophyll
+
+845
+00:45:24,442 --> 00:45:30,340
+以及血红蛋白相应浓烈的颜色。
+and also the correspondingly
+strong color of the hemoglobin.
+
+846
+00:45:30,380 --> 00:45:34,340
+在叶绿素中，这里是镁。
+In the case of chlorophyll,
+this is magnesium.
+
+847
+00:45:34,380 --> 00:45:38,375
+在血红素中，这里是铁，周围也略有不同。
+In the case of heme, this is iron
+and these are slightly different.
+
+848
+00:45:39,199 --> 00:45:42,340
+在昆虫的血液中，那是铜。
+In the case of the insect's
+blood, that's copper.
+
+849
+00:45:42,380 --> 00:45:44,340
+同样，这些部分也略有不同。
+And again, these are slightly different.
+
+850
+00:45:44,380 --> 00:45:45,380
+这里没有这条长链。
+This long chain isn't here.
+
+851
+00:45:45,420 --> 00:45:48,577
+无论是在血红素里，还是在
+And either the heme or the, or the, the,
+
+852
+00:45:49,583 --> 00:45:52,340
+我记不起名字的昆虫血液物质里都是如此。
+the stuff in the insect's blood
+whose name I can't remember.
+
+853
+00:45:52,380 --> 00:45:56,450
+还有一种特殊的动物，被囊动物（海鞘），
+And then there's a special
+animal, a tuna cotta,
+
+854
+00:45:56,490 --> 00:45:59,380
+它体内有一种用于摄取氧气等的染料，
+who has a dye in him that he
+uses for oxygen uptake and so on,
+
+855
+00:45:59,520 --> 00:46:03,876
+与任何其他生物都不同，它的这里放的是钒。
+which is different than any other creature
+for which vanadium is placed in this.
+
+856
+00:46:05,010 --> 00:46:06,340
+大自然的奇迹，是吧？
+It's the wonders of nature, huh?
+
+857
+00:46:06,380 --> 00:46:11,425
+无论如何，这种结构以及各种染料和有色物质，
+At any rate, the structure of this and
+the dyes and the colored materials,
+
+858
+00:46:11,937 --> 00:46:14,340
+不仅是叶绿素，还有各种叶黄素等等，
+not only chlorophyll but the
+various xanthophylls and so on,
+
+859
+00:46:14,380 --> 00:46:18,275
+让树叶变红变黄的物质，都是通过这个来研究的。
+to make the leaves red and yellow,
+are all studied through this.
+
+860
+00:46:19,942 --> 00:46:23,060
+现在，我想再举一个这种理论
+Now, I would like to give one other
+illustration of the application of
+
+861
+00:46:23,100 --> 00:46:29,340
+在化学中应用的例子，这可能是最成功的，
+this kind of a theory in chemistry,
+which is probably the most successful.
+
+862
+00:46:29,380 --> 00:46:32,340
+我是说，在某种意义上是最准确的。
+I mean, the most accurate
+in a certain sense.
+
+863
+00:46:32,380 --> 00:46:33,380
+也是最早的。
+It's the earliest.
+
+864
+00:46:33,420 --> 00:46:36,340
+它是由休克尔在 1931 年提出的。
+It was made by Huckel in 1931.
+
+865
+00:46:36,380 --> 00:46:42,219
+它涉及的问题是：什么时候我们会得到特别强的结合？
+It has to do with the question, when do
+we get a particularly strong binding?
+
+866
+00:46:43,949 --> 00:46:46,600
+答案非常有趣。
+And the answer is this interesting one.
+
+867
+00:46:48,959 --> 00:46:53,340
+我不知道该擦掉哪部分。
+I don't know what to erase.
+
+868
+00:46:53,380 --> 00:46:57,281
+你看，我们记得这个理论其实相当粗糙。
+Suppose, you see, this theory, we
+remember, is really quite sloppy.
+
+869
+00:46:58,024 --> 00:47:00,340
+能从中得出任何结论都相当奇怪。
+And it's rather odd that
+we can get anything out.
+
+870
+00:47:00,380 --> 00:47:01,380
+但有一件事我们确实能得出来。
+But one thing we can get out.
+
+871
+00:47:01,420 --> 00:47:03,963
+如果我们先以苯为例。
+If we take the example first of benzene.
+
+872
+00:47:04,483 --> 00:47:08,380
+想象一系列物质，我们在其中放入越来越多的电子。
+And imagine a whole sequence of materials
+in which we put more and more electrons.
+
+873
+00:47:08,500 --> 00:47:11,340
+那时我们考虑的就是苯的电离，
+We would then be thinking of
+ionization of the benzene,
+
+874
+00:47:11,380 --> 00:47:14,100
+比如苯离子，负离子或正离子。
+like a benzene ion, negative
+ion or positive ion.
+
+875
+00:47:14,875 --> 00:47:16,600
+如果我们开始放入第一个电子，
+If we start to put the first electron in,
+
+876
+00:47:16,640 --> 00:47:21,340
+然后第二个电子，然后第三、第四、第五和第六个，
+then the second electron in, then
+the third, fourth, fifth, and sixth,
+
+877
+00:47:21,380 --> 00:47:23,340
+然后第七、第八个，以此类推，
+then the seventh, eighth, and so on,
+
+878
+00:47:23,380 --> 00:47:27,340
+并把能量画成电子数的函数，
+and plot the energy as a function
+of the number of electrons,
+
+879
+00:47:27,380 --> 00:47:30,340
+我们会得到像这样的图形。
+we get something like this.
+
+880
+00:47:30,380 --> 00:47:34,380
+当我们在最底下放入两个电子时，斜率很小。
+When we're putting the two in
+the bottom, we get a small slope.
+
+881
+00:47:34,430 --> 00:47:36,873
+我把它画出来，其实这条线上只有两个点。
+I'm drawing it, there's really
+only two points on the line.
+
+882
+00:47:37,380 --> 00:47:38,380
+但我们得到一条直线。
+But we get a line.
+
+883
+00:47:38,420 --> 00:47:40,014
+然后当我们放入额外的四个电子时，
+Then when we're putting the extra four in,
+
+884
+00:47:40,407 --> 00:47:42,340
+每一个都给出相同的额外贡献，
+each one gives the same
+extra contribution,
+
+885
+00:47:42,380 --> 00:47:43,980
+但比之前更高。
+but it's higher than it was before.
+
+886
+00:47:44,380 --> 00:47:45,380
+于是我们得到那样一条线。
+And we get a line like that.
+
+887
+00:47:45,420 --> 00:47:49,340
+然后忽略相互作用，当我们再放入接下来的四个电子时，
+And then when we put the next four
+in, disregarding interactions,
+
+888
+00:47:49,380 --> 00:47:52,340
+我们得到另一条那样的线，然后再放两个，以此类推。
+we get another line like that,
+and then more two, and so on.
+
+889
+00:47:52,380 --> 00:47:54,121
+于是我们得到一条折线。
+So we get a curve.
+
+890
+00:47:55,916 --> 00:47:58,620
+实际上，由于相互作用，这条曲线的整体弯曲
+Actually, the entire bend of
+this curve may be swung one way
+
+891
+00:47:58,660 --> 00:47:59,962
+可能会朝这边或那边偏转。
+or the other because of the interactions.
+
+892
+00:48:00,762 --> 00:48:02,190
+但真正有趣的是
+But the thing that's interesting is
+
+893
+00:48:02,230 --> 00:48:03,904
+曲线本质上的不连续性。
+essentially the
+discontinuity of the curve.
+
+894
+00:48:04,394 --> 00:48:05,580
+由于相互作用等因素，它随 n 大致均匀变化
+That the thing should vary more
+
+895
+00:48:05,620 --> 00:48:09,364
+是可以理解的。
+or less uniformly with n due to such
+things as interactions is understandable.
+
+896
+00:48:10,246 --> 00:48:12,080
+但事实证明，当你
+But what does turn out is that the one
+
+897
+00:48:12,120 --> 00:48:18,176
+刚刚填满一组具有相同能量的能级，
+where you have just finished filling a
+set of levels which have the same energy,
+
+898
+00:48:18,546 --> 00:48:20,220
+而现在必须明显向上跃迁才能找到
+and now must move appreciably up to find
+
+899
+00:48:20,260 --> 00:48:22,340
+下一个电子的另一组能级时——
+another set of levels
+for the next electron--
+
+900
+00:48:22,380 --> 00:48:26,383
+也就是其中一个阶段的终点——那是一个特别稳定的分子。
+that's the end of one of these things--
+is an especially stable molecule.
+
+901
+00:48:27,590 --> 00:48:30,842
+从这个理论中留下的这一点点东西，是最强大
+That little bit left over from
+the theory is the most powerful
+
+902
+00:48:31,759 --> 00:48:33,072
+也是最准确的结果。
+and most accurate result.
+
+903
+00:48:34,255 --> 00:48:37,350
+例如，这预测并解释了一些非常奇特的——
+For instance, this is predicted
+and explained the very peculiar--
+
+904
+00:48:37,390 --> 00:48:39,340
+一些非常奇特的化学事实。
+some very peculiar chemical facts.
+
+905
+00:48:39,380 --> 00:48:42,340
+举个非常简单的例子，取一个三元环，
+To take a very simple
+example, take a ring of three,
+
+906
+00:48:42,380 --> 00:48:45,340
+化学家能做出三元环并让它保持稳定，
+which is odd and believable that
+the chemist can make a ring of three
+
+907
+00:48:45,380 --> 00:48:48,300
+这听起来很奇怪，但确实如此。
+and have it stable, but it is.
+
+908
+00:48:49,279 --> 00:48:53,380
+如果你画三而不是七的圆，你会得到这样的能级。
+And if you draw the circle for three
+instead of seven, you get them like this.
+
+909
+00:48:54,696 --> 00:48:57,380
+现在，如果你在这里放入一个自旋向上和向下的电子，
+Now, if you put one electron in here this
+way and one electron in there that way,
+
+910
+00:48:57,520 --> 00:49:00,340
+你只放了所需的三个电子中的两个。
+you've got only two of the three
+electrons that you require.
+
+911
+00:49:00,380 --> 00:49:02,550
+第三个电子必须跑到上面很远的地方，
+The third electron has to
+go way up here, which is,
+
+912
+00:49:03,480 --> 00:49:06,460
+按照这种论证，它并不是特别稳定，
+as by this kind of argument,
+is not particularly stable,
+
+913
+00:49:06,500 --> 00:49:08,340
+而只有两个电子时则会特别稳定。
+whereas the two would
+be particularly stable.
+
+914
+00:49:08,380 --> 00:49:11,400
+于是我们有了某种壳层结构的概念，
+So we get the idea of a
+kind of shell structure,
+
+915
+00:49:11,440 --> 00:49:13,957
+即只有两个电子时比有三个电子时更稳定。
+that if there's only two electrons,
+it's more stable than with three.
+
+916
+00:49:14,380 --> 00:49:18,177
+事实确实如此，这种中性物质非常难制备，
+And it does turn out that the neutral
+material with this is very hard to make,
+
+917
+00:49:19,221 --> 00:49:21,340
+但它的正离子却相对容易。
+but that the positive
+ion is relatively easy.
+
+918
+00:49:21,380 --> 00:49:23,340
+也没那么容易，因为这个环太紧了，
+Not so easy because the ring is so tight
+
+919
+00:49:23,380 --> 00:49:26,380
+键角偏离正常角度，存在很大的张力。
+that there's a lot of stress
+in the bonds being off-angled.
+
+920
+00:49:26,520 --> 00:49:30,340
+出于某种我不理解的原因，你必须使它稳定下来。
+You have to stabilize it for some
+reason that I don't understand.
+
+921
+00:49:30,380 --> 00:49:32,340
+不过我想，其实谁也不真正理解。
+But nobody, I suppose, really does.
+
+922
+00:49:32,380 --> 00:49:33,380
+也许有人理解吧。
+Maybe they do.
+
+923
+00:49:33,420 --> 00:49:37,340
+不管怎样，如果你在角上接上三个苯环，就能得到这个离子。
+Anyway, if you put three benzene rings
+on the corners, then you do get this ion.
+
+924
+00:49:37,380 --> 00:49:38,380
+而且它确实是一个离子。
+And it is an ion.
+
+925
+00:49:38,420 --> 00:49:41,340
+同样地，对于五元环，
+In the same way, the five-fold,
+
+926
+00:49:41,380 --> 00:49:44,332
+我们来看看五元环，它很容易制备。
+let's look at the five-fold
+ring, which can easily be made.
+
+927
+00:49:45,402 --> 00:49:47,480
+但五元环
+But the five-fold ring
+
+928
+00:49:47,520 --> 00:49:51,340
+有五个这样的位置。
+has five such positions.
+
+929
+00:49:51,380 --> 00:49:55,340
+如果我们在下面放入两个电子，我们总共有五个电子要放。
+And if we put the two electrons in
+here, we have five electrons to put in.
+
+930
+00:49:55,380 --> 00:49:56,380
+再放一个。
+One more.
+
+931
+00:49:56,420 --> 00:49:58,380
+再放两个，三个。
+Two more. Three more.
+
+932
+00:49:58,420 --> 00:50:01,340
+那么下一个还能放进去。
+Then the next one will be able to go.
+
+933
+00:50:01,380 --> 00:50:03,340
+如果我们再多放一个电子使它变成六个，
+If we put one more
+electron and made it six,
+
+934
+00:50:03,380 --> 00:50:05,340
+就会得到一个特别稳定的结构，
+we would have an
+especially stable structure
+
+935
+00:50:05,380 --> 00:50:07,278
+因为接下来就必须向上跳跃了。
+because we now have to move a jump.
+
+936
+00:50:08,382 --> 00:50:09,382
+你看，不是定量的，而是定性的。
+See, not quantitative, but qualitative.
+
+937
+00:50:09,520 --> 00:50:12,120
+当你填满我们所说的壳层时，
+When you're finished filling
+what we call a shell,
+
+938
+00:50:12,160 --> 00:50:14,470
+即一组能量相近的能级，
+a set of levels of
+nearly the same energy so
+
+939
+00:50:14,510 --> 00:50:19,265
+使得在独立粒子模型中下一个电子必须处于更高能量。
+that the next one has to be a higher
+energy on the independent particle model.
+
+940
+00:50:19,739 --> 00:50:21,340
+尽管粒子实际上并不是独立的，
+Even though the particles
+are not really independent,
+
+941
+00:50:21,380 --> 00:50:24,293
+在自然界的许多情况下，似乎总是
+it always seems in many
+situations in nature
+
+942
+00:50:24,822 --> 00:50:28,058
+最后填满壳层的状态特别稳定。
+that the last-filled shell
+condition is especially stable.
+
+943
+00:50:28,996 --> 00:50:30,130
+于是这个分子，
+And this molecule, then,
+
+944
+00:50:30,170 --> 00:50:34,340
+五元环非常著名且容易制备，总是表现为负离子。
+the five-ring is well-known and easy
+to make and always acts negative ion.
+
+945
+00:50:34,380 --> 00:50:36,590
+而这个规则，关于这些的规则，
+And this rule, the rules for this,
+
+946
+00:50:36,630 --> 00:50:40,460
+这些过去不被理解的化学事实，
+we see which were chemical
+facts which were not understood,
+
+947
+00:50:40,500 --> 00:50:43,380
+在休克尔画出这张图时突然就被理解了。
+were understood suddenly by
+Hickel when he made this diagram.
+
+948
+00:50:43,450 --> 00:50:44,450
+就是这些图。
+It's these diagrams.
+
+949
+00:50:44,490 --> 00:50:50,340
+你可以很容易地验证，四元环不太行，八元环也不行。
+You can easily verify that a ring of four
+is not much good, nor a ring of eight.
+
+950
+00:50:50,380 --> 00:50:55,380
+但十元环，就像六元环一样，作为中性分子特别稳定。
+But a ring of ten, like the ring of six,
+is especially stable as a neutral object.
+
+951
+00:50:55,520 --> 00:51:00,690
+作为中性分子，十、十四和六，
+As neutral objects, the ten,
+the fourteen, and the six,
+
+952
+00:51:00,730 --> 00:51:02,009
+等等，都是很好的。
+and so on, are the ones that are good.
+
+953
+00:51:04,314 --> 00:51:05,314
+我想说，
+May I say
+
+954
+00:51:05,354 --> 00:51:11,340
+这种独立粒子近似在后面还会用到。
+that this approximation of independent
+particles is also used later on.
+
+955
+00:51:11,380 --> 00:51:15,883
+我们将讨论另外两种具有相同定性结果的情况。
+We'll discuss two other situations which
+have the same qualitative consequences.
+
+956
+00:51:16,524 --> 00:51:19,340
+如果我们把电子放到单个原子核周围，
+That if we put electron, if we
+find out with a single nucleus,
+
+957
+00:51:19,380 --> 00:51:21,330
+有原子核时，会发现
+with a nucleus, they will find
+
+958
+00:51:21,370 --> 00:51:24,380
+电子可以有许多不同的状态。
+that there are many different
+states an electron can have.
+
+959
+00:51:24,480 --> 00:51:26,880
+在真实的原子中，比如碳原子之类的，
+In a real atom, such as
+carbon or something like that,
+
+960
+00:51:27,290 --> 00:51:28,380
+有六个左右的电子。
+there are six or so electrons.
+
+961
+00:51:28,420 --> 00:51:32,350
+一种粗略、草率的讨论方式是说第一个放这里，
+And a rough, crude, sloppy way to discuss
+it is to say the first one goes here,
+
+962
+00:51:32,390 --> 00:51:34,846
+下一个放这里，再下一个放那里。
+the next one goes here,
+the next one goes there.
+
+963
+00:51:35,703 --> 00:51:39,135
+但其中特别好的唯一方面、关键方面，
+But the only aspect, the key aspect
+of this that's especially good,
+
+964
+00:51:39,644 --> 00:51:42,340
+是一个发现，也就是这里所描述的同一原理。
+is a discovery, the same
+principle that's described here.
+
+965
+00:51:42,380 --> 00:51:47,248
+那就是如果我们必须突然跳到相距很远的更高能级，
+That if we have to suddenly go to a
+higher level that's quite a distance away,
+
+966
+00:51:48,044 --> 00:51:50,911
+那么刚刚把东西填满的那个——
+then that one which has
+just filled a thing up,
+
+967
+00:51:51,456 --> 00:51:53,380
+把壳层填满，或者把能级填到某个高度——
+the shell up, or the levels
+up to a certain level,
+
+968
+00:51:53,520 --> 00:51:56,345
+就特别稳定。
+to a certain height, is especially stable.
+
+969
+00:51:56,957 --> 00:51:58,380
+而且事实上，原子会
+And that the atom, as a matter of fact,
+
+970
+00:51:59,235 --> 00:52:02,340
+夺取一个额外的电子或失去一个电子，以进入那个稳定的，
+will take an extra electron or lose an
+extra electron to get into that stable,
+
+971
+00:52:02,380 --> 00:52:04,340
+或者夺取两三个，以进入那个稳定的状态。
+or two or three, to get
+into that stable condition.
+
+972
+00:52:04,380 --> 00:52:06,340
+当然，我刚才向你们描述的，
+I have just described to you, of course,
+
+973
+00:52:06,380 --> 00:52:09,900
+正是原子——
+the key machinery of the fundamental
+properties of the atomic,
+
+974
+00:52:09,940 --> 00:52:11,380
+元素周期表基本性质的关键机制。
+of the periodic table.
+
+975
+00:52:11,520 --> 00:52:16,470
+惰性气体这些元素，就是壳层刚刚填满的那些，
+The elements, the inert gases, are those
+in which a shell has been just completed,
+
+976
+00:52:16,510 --> 00:52:19,340
+因此特别难以发生反应。
+and are especially hard to react.
+
+977
+00:52:19,380 --> 00:52:22,380
+当然，如你们所知，它们确实会与氟和氧等反应。
+They do react, of course, as you know,
+with fluorine and oxygen and so on.
+
+978
+00:52:22,520 --> 00:52:24,933
+但那些都是非常活泼的物质。
+But those are very active substances.
+
+979
+00:52:25,540 --> 00:52:28,003
+所谓的惰性气体几乎是惰性的。
+The inert gases, so-called,
+are nearly inert.
+
+980
+00:52:30,290 --> 00:52:35,660
+而两边多出或少一个电子的物质，
+The other-- another material that's one
+electron beyond on either side will lose
+
+981
+00:52:35,700 --> 00:52:37,640
+会失去或得到一个电子，以进入
+or gain an electron to get into
+
+982
+00:52:37,680 --> 00:52:41,271
+对应于填满壳层的那个特别稳定的状态。
+that especially stable condition that
+corresponds to filling up a shell.
+
+983
+00:52:42,230 --> 00:52:43,230
+另一个例子是在原子核中，
+Another example, in nuclei,
+
+984
+00:52:43,270 --> 00:52:47,340
+质子和中子彼此之间的相互作用非常强。
+the protons and neutrons interact
+with each other quite strongly.
+
+985
+00:52:47,380 --> 00:52:49,380
+事实上，它们也没有别的东西可以相互作用。
+In fact, they got nothing
+else to interact with.
+
+986
+00:52:51,008 --> 00:52:52,650
+尽管如此，独立粒子模型认为，
+Nevertheless, the
+independent particle model
+
+987
+00:52:52,690 --> 00:52:55,460
+你有一个包含 28 个粒子的原子核，
+that you have this kind of
+nucleus with 28 particles,
+
+988
+00:52:55,500 --> 00:52:58,380
+你只要一个接一个地往里放，就能找到一组能级。
+and you just put another one in and
+another one in and find a set of levels.
+
+989
+00:52:59,729 --> 00:53:04,000
+结果发现，如果你估计能级的位置
+It turns out that if you estimate
+the position of the levels
+
+990
+00:53:04,040 --> 00:53:06,380
+并寻找填满壳层的地方，
+and look for places
+where you fill the shell,
+
+991
+00:53:06,420 --> 00:53:10,340
+在某一点填满该壳层的原子核就特别稳定。
+the nuclei which have filled that shell
+at a certain point are especially stable.
+
+992
+00:53:10,380 --> 00:53:12,370
+这最初是通过经验发现的，
+This was first discovered
+empirically in the
+
+993
+00:53:12,410 --> 00:53:14,340
+被称为“幻数”。
+form of what were called magic numbers.
+
+994
+00:53:14,380 --> 00:53:17,340
+52 个中子特别稳定。
+52 neutrons is especially stable.
+
+995
+00:53:17,380 --> 00:53:21,380
+80 个中子或质子特别稳定。
+80 neutrons or protons
+is especially stable.
+
+996
+00:53:21,520 --> 00:53:24,560
+但后来玛丽亚·格佩特-梅耶
+But it was later understood
+by Maria Gupfit-Mayer
+
+997
+00:53:24,600 --> 00:53:28,230
+和延森各自独立地弄明白了什么样的相互作用
+and Jensen independently
+what kind of interactions
+
+998
+00:53:28,270 --> 00:53:30,790
+会产生这样一组能级，
+would produce a set of levels so
+
+999
+00:53:30,830 --> 00:53:33,298
+使得在 52 处有一个能隙，在 80 处有另一个能隙，
+that there was a gap at
+52 and another gap at 80,
+
+1000
+00:53:34,194 --> 00:53:38,340
+从而最终理解了原子核的壳层结构。
+and thus understanding ultimately
+the shell structure of the nuclei.
+
+1001
+00:53:38,380 --> 00:53:40,130
+所以我用了这个——
+So I have used this--
+
+1002
+00:53:41,117 --> 00:53:43,330
+虽然我们对独立电子了解不多，
+although we don't know much
+about independent electrons,
+
+1003
+00:53:43,370 --> 00:53:45,340
+我们已经理解了一些——
+we have understood a few--
+
+1004
+00:53:45,380 --> 00:53:48,900
+但我们还没有讨论电子之间的相互作用，
+but we haven't-- we haven't
+discussed the interactions of
+
+1005
+00:53:48,940 --> 00:53:50,380
+来看看这套计算中的误差到底有多大。
+electrons to see what the
+errors are in this calculus.
+
+1006
+00:53:50,520 --> 00:53:51,962
+不过，从这个角度出发
+Nevertheless, we can see a lot of
+
+1007
+00:53:52,660 --> 00:53:54,340
+我们也能看到许多物理现象。
+phenomena in physics
+from this point of view.
+
+1008
+00:53:54,380 --> 00:53:55,380
+非常感谢大家。
+Thank you very much.
+
+1009
+00:53:55,420 --> 00:53:57,230
+我第一次来，有几个问题想请教。
+那里的 K-B 是什么？
+Can you tell me the first time I
+have a few questions. What's K-B in
+
+1010
+00:53:57,270 --> 00:53:58,270
+那个
+that
+
+1011
+00:53:58,310 --> 00:54:05,310
+？
+?
+
+1012
+00:54:08,380 --> 00:54:09,380
+什么是什么？
+What's what?
+
+1013
+00:54:09,420 --> 00:54:10,420
+K-B 代表什么意思？
+What does K-B represent?
+
+1014
+00:54:10,460 --> 00:54:13,340
+哦，它就是原子与原子之间的相位差。
+Oh, it's just the phase
+difference from atom to atom.
+
+1015
+00:54:13,380 --> 00:54:17,380
+如果 B 是原子间距，
+那么 K 就是那个空间中的波数。
+If B were the spacing, then K was
+the wave number in that space.
+
+1016
+00:54:17,520 --> 00:54:21,340
+但我应该说明，B 本身并没有什么实际要求。
+But I should have said the B
+doesn't really require anything.
+
+1017
+00:54:21,380 --> 00:54:22,380
+只有 K-B 合在一起才有意义。
+Only K-B together means anything.
+
+1018
+00:54:22,420 --> 00:54:26,340
+它表示一个原子与相邻原子
+振幅之间的相位关系。
+And that's the phase relation of the
+amplitude of one atom and the next atom.
+
+1019
+00:54:26,380 --> 00:54:31,380
+我不太清楚。
+I don't know.
+
+1020
+00:54:31,520 --> 00:54:35,340
+这就是为什么 B 总是会消掉。
+And you have your-- That's
+why the B always cancels out.
+
+1021
+00:54:35,380 --> 00:54:41,340
+我只是忘了说，它其实无关紧要。
+I just-- I forgot to say that
+it doesn't make any difference.
+
+1022
+00:54:41,380 --> 00:54:43,340
+它只是原子与原子之间的相位差。
+It's just the phase
+difference from atom to atom.
+
+1023
+00:54:43,380 --> 00:54:46,340
+当它们处于空间中时，
+了解物理量如何随空间变化是很好的。
+But when they're in space, it's nice
+to know how things vary in space.
+
+1024
+00:54:46,380 --> 00:54:50,380
+但对于这些环状和链状分子，
+我们不太关心实际的间距。
+But for these rings and lines, we're
+not so interested in the actual spacing.
+
+1025
+00:54:50,420 --> 00:54:51,420
+抱歉。
+But I'm sorry.
+
+1026
+00:54:51,460 --> 00:54:54,340
+这就是你在这个圆圈里得到该角度的方式。
+That's how you get this
+angle in this circle.
+
+1027
+00:54:54,380 --> 00:54:55,380
+是的。
+Yeah.
+
+1028
+00:54:55,420 --> 00:54:57,380
+对，没错。
+Yeah. That's right.
+
+1029
+00:54:57,420 --> 00:55:00,340
+在这个式子上，你现在有两倍的 E 减 A。
+On this thing, you have now two E minus A.
+
+1030
+00:55:00,380 --> 00:55:01,380
+是的。
+Yes.
+
+1031
+00:55:01,420 --> 00:55:02,420
+两倍。
+Two.
+
+1032
+00:55:02,906 --> 00:55:04,340
+按照这个理论，它代表的是
+That represents, according to this theory,
+
+1033
+00:55:04,380 --> 00:55:08,450
+如果乙烯呈电中性时所具有的能量，
+the energy that the ethylene
+would have if it were neutral,
+
+1034
+00:55:08,490 --> 00:55:10,123
+也就是把这两个电子都放进去。
+if both these electrons are put in.
+
+1035
+00:55:10,557 --> 00:55:12,340
+因为对于第一个电子，这里有两个能态，
+Because the first electron,
+there are two states,
+
+1036
+00:55:12,380 --> 00:55:15,250
+即 E_0 加 A 和 E_0 减 A。
+E naught plus A and E naught minus A.
+
+1037
+00:55:15,562 --> 00:55:21,340
+第一个电子可以以自旋向下的方式
+放入这个能态。
+And the first electron can be placed
+in this state with a spin down.
+
+1038
+00:55:21,380 --> 00:55:24,340
+然后我放入下一个电子，
+也可以以自旋向上的方式放入这个能态。
+Then I put the next electron, and I can
+also put it in the state with spin up.
+
+1039
+00:55:24,380 --> 00:55:26,190
+所以这个体系的能量，
+So the energy of the thing,
+
+1040
+00:55:26,230 --> 00:55:32,282
+忽略电子间的相互作用，就是两倍的 E_0 减 A。
+disregarding the interaction between the
+electrons, is twice E naught minus A.
+
+1041
+00:55:33,380 --> 00:55:34,380
+就这么简单。
+That's all there was to that.
+
+1042
+00:55:34,420 --> 00:55:36,083
+刚才写在这里的，被擦掉了。
+That was here. It was erased.
+
+1043
+00:55:36,419 --> 00:55:39,316
+这就是乙烯的能量。
+And that's the energy of ethylene.
+
+1044
+00:55:39,702 --> 00:55:42,107
+我们也可以说，这就是一个双键的能量。
+And it's the energy of a
+double bond, we would say.
+
+1045
+00:55:42,934 --> 00:55:44,340
+事实上，化学家们正是这样做的，你看，
+In fact, that's what the
+chemist uses, you see,
+
+1046
+00:55:44,380 --> 00:55:48,340
+他们把乙烯的结合能作为双键的标准。
+as a standard for the double bond,
+is the binding energy of ethylene.
+
+1047
+00:55:48,380 --> 00:55:53,340
+所以我们也得用它作为标准
+去比较其他分子。
+So we would have to use this for our
+standard to compare the other things too.
+
+1048
+00:55:53,380 --> 00:55:57,196
+你看，有趣的地方在于苯的能量，
+You see, the thing that's interesting
+is that the energy of benzene,
+
+1049
+00:55:57,564 --> 00:56:01,340
+如果按三个双键来计算，结果并不正确。
+when calculated as though it were three
+double bonds, turns out not to be right.
+
+1050
+00:56:01,380 --> 00:56:03,173
+实际的能量要低得多。
+The actual energy is much lower.
+
+1051
+00:56:03,761 --> 00:56:08,091
+这额外降低的能量，
+就是苯环神秘稳定性的来源。
+And the extra lowering is the mysterious
+stability of the benzene ring.
+
+1052
+00:56:08,667 --> 00:56:10,340
+我们在计算苯环时发现，
+And we found out, when we
+calculated the benzene ring,
+
+1053
+00:56:10,380 --> 00:56:13,870
+我们得到的数值是三倍乙烯能量，
+然后怎么样？
+that we got the number for three
+times ethylene, which is what?
+
+1054
+00:56:14,380 --> 00:56:15,380
+再减去某一项。
+Minus something.
+
+1055
+00:56:15,420 --> 00:56:18,340
+它是三倍乙烯能量减去某一项，
+And the fact that it is three
+times ethylene minus something,
+
+1056
+00:56:18,380 --> 00:56:21,340
+这是一个需要解释的经验事实。
+is an empirical fact
+that has to be explained.
+
+1057
+00:56:21,380 --> 00:56:26,145
+你看，他们总是用乙烯作标准去比较其他分子。
+See, they always use ethylene as the
+standard to compare the other things too.
+
+1058
+00:56:26,520 --> 00:56:27,520
+比较什么？
+Of what?
+
+1059
+00:56:29,172 --> 00:56:30,340
+三键吗？
+Triple bonds?
+
+1060
+00:56:30,380 --> 00:56:31,380
+我研究的是双键。
+I work with doubles.
+
+1061
+00:56:31,420 --> 00:56:32,420
+我不记得当时怎么处理了。
+I don't remember what happened.
+
+1062
+00:56:32,460 --> 00:56:35,340
+我对三键的情况一无所知。
+I don't know anything about
+what happens with triple bonds.
+
+1063
+00:56:35,380 --> 00:56:37,340
+我不知道该怎么算。
+I don't know how you do that.
+
+1064
+00:56:37,380 --> 00:56:42,340
+我想——大概就是再多放两个——用笨办法来说，
+I think-- I suppose you just
+put two more-- in a stupid way,
+
+1065
+00:56:42,380 --> 00:56:44,340
+我会把另外两个电子放进这类轨道里，
+I would put two more electrons
+into this kind of a thing
+
+1066
+00:56:44,380 --> 00:56:46,380
+然后只得把两个放在这里面。
+and just have to put two up in here.
+
+1067
+00:56:46,520 --> 00:56:49,340
+但我自己也不太确定。
+But I'm not sure of myself.
+
+1068
+00:56:49,380 --> 00:56:54,340
+那些坐标轴是按你想要的方式画的吗？
+Are those axes the way you want them?
+
+1069
+00:56:54,380 --> 00:56:58,198
+是的，应该围绕 E 和 N。
+Yeah, it should be around the E and N.
+
+1070
+00:56:58,380 --> 00:56:59,380
+那是什么？
+What's that?
+
+1071
+00:56:59,420 --> 00:57:01,340
+做封面的时候上面有张动物的图片。
+There's a picture of the
+animal when you make a cover.
+
+1072
+00:57:01,380 --> 00:57:02,380
+是的。
+Yeah.
+
+1073
+00:57:02,420 --> 00:57:04,380
+在哪儿？在哪儿？
+Where? Where?
+
+1074
+00:57:04,420 --> 00:57:06,340
+我没看到什么 N 啊。
+I don't see any N.
+
+1075
+00:57:06,380 --> 00:57:08,053
+你在说什么呢？
+What are you talking about?
+
+1076
+00:57:08,611 --> 00:57:10,340
+你的坐标轴标成了 X 和 Y。
+Your ground are labeled as X and Y.
+
+1077
+00:57:10,380 --> 00:57:11,380
+哦，是啊。
+Oh, yeah.
+
+1078
+00:57:11,420 --> 00:57:13,380
+哦，是啊，那显然标歪了。
+Oh, yeah. That's obviously cockeyed.
+
+1079
+00:57:13,420 --> 00:57:15,380
+我刚才讲得太快，自己都不知道在说什么了。
+I was talking so fast, I didn't
+know what I was talking about.
+
+1080
+00:57:15,520 --> 00:57:20,285
+因为我有很多精彩内容想讲，
+想一股脑全塞进去。
+Because I had a lot of nice things
+to say, and I wanted to get them in.
+
+1081
+00:57:21,696 --> 00:57:23,340
+定性讨论这些东西的时候，
+It doesn't make any difference how
+fast you say some of these things,
+
+1082
+00:57:23,380 --> 00:57:26,340
+讲得多快其实都没什么关系。
+you know, when you're talking
+qualitatively about it.
+
+1083
+00:57:26,380 --> 00:57:28,340
+真正惹麻烦的是方程和公式。
+It's the equations and
+stuff that causes trouble.
+
+1084
+00:57:28,380 --> 00:57:29,380
+所以我搞混了。
+So I got mixed up.
+
+1085
+00:57:29,420 --> 00:57:30,420
+你说得对。
+You're right.
+
+1086
+00:57:30,460 --> 00:57:32,375
+这是个周年纪念系统。
+It's anniversary system.
+
+1087
+00:57:36,380 --> 00:57:37,380
+什么？
+What?
+
+1088
+00:57:37,420 --> 00:57:39,340
+是的，先生。非常感谢。
+Yes, sir. Thank you very much.
+
+1089
+00:57:39,380 --> 00:57:40,380
+是的，我们可以。
+Yes, we can.
+
+1090
+00:57:40,420 --> 00:57:42,380
+是的，是的。
+Yes. Yes.
+
+1091
+00:57:42,420 --> 00:57:43,787
+我本来想讲到这个的，但没来得及。
+I wanted to get to this,
+but I never made it.
+
+1092
+00:57:46,562 --> 00:57:47,562
+你想把下面这块黑板擦掉吗？
+You want to wash out
+the bottom board here?
+
+1093
+00:57:47,602 --> 00:57:49,380
+让我来擦吧。好，行。
+Let me wash out. Well, yeah.
+
+1094
+00:57:49,420 --> 00:57:50,420
+没讲到的内容，就是没讲到。
+What I didn't get to, I didn't get to.
+
+1095
+00:57:50,460 --> 00:57:53,146
+嗯，我们本来可以塞进去，但我没讲到。
+Well, we could stick it
+in, but I didn't get to it.
+
+1096
+00:57:53,531 --> 00:57:55,123
+我本来打算做两件事。
+I had two things I was going to do.
+
+1097
+00:57:55,508 --> 00:57:57,340
+我当时真是太糊涂了。
+It was really quite stupid of me.
+
+1098
+00:57:57,380 --> 00:57:58,380
+我本来想好这节课的重点。
+I thought the idea of the
+main point of the lecture.
+
+1099
+00:57:58,420 --> 00:58:00,380
+我不该担心这个的，不该纠结这个。
+I shouldn't have worried about this.
+I shouldn't have worried about this.
+
+1100
+00:58:00,420 --> 00:58:02,340
+但我本该永远把最重要的事情放在最前面。
+But I should always do the
+most important things first.
+
+1101
+00:58:02,380 --> 00:58:03,380
+你知道，我应该永远先讲最重要的内容。
+You know, I should always do
+the most important things first.
+
+1102
+00:58:03,420 --> 00:58:04,380
+但关于独立粒子模型的逻辑，
+But the logic of the independent model,
+
+1103
+00:58:04,420 --> 00:58:05,380
+我以为我能讲完化学、费米气体和这部分内容。
+I thought I was going to do the
+chemistry and the Fermi gas and this.
+
+1104
+00:58:05,420 --> 00:58:06,380
+你知道，我应该永远先讲最重要的内容。
+You know, I should always do
+the most important things first.
+
+1105
+00:58:06,420 --> 00:58:07,380
+但独立粒子模型的逻辑，我原以为能讲完。
+But the logic of the independent
+model, I thought, was going to do.
+
+1106
+00:58:07,420 --> 00:58:09,380
+但我没讲到。我没讲到。
+I didn't get to it. I didn't get to it.
+
+1107
+00:58:09,420 --> 00:58:11,340
+没讲到。本来可以塞进去，但我没讲到。
+I didn't get to it. Well, we could
+stick it in, but I didn't get to it.
+
+1108
+00:58:11,380 --> 00:58:12,380
+我本来打算做两件事。
+I had two things I was going to do.
+
+1109
+00:58:12,420 --> 00:58:13,420
+我当时真是太糊涂了。
+It was really quite stupid of me.
+
+1110
+00:58:13,460 --> 00:58:14,460
+你看，我在安排课程时犯了个错。
+See, I made a mistake in planning it.
+
+1111
+00:58:14,500 --> 00:58:16,479
+我不该纠结这些细枝末节。
+I shouldn't have worried about this, this.
+
+1112
+00:58:18,399 --> 00:58:21,340
+我本来应该讲费米气体的，
+那才是我真正想讲的。
+What I should have done is the Fermi
+gas, which is what I wanted to do.
+
+1113
+00:58:21,380 --> 00:58:24,340
+我以为我能把化学、费米气体和这个都讲了。
+And I thought I could do the
+chemistry and the Fermi gas and this.
+
+1114
+00:58:24,380 --> 00:58:28,058
+但我本该永远把最重要的事情放在最前面。
+But I should always do the
+most important things first.
+
+1115
+00:58:28,784 --> 00:58:29,784
+不过独立粒子模型的逻辑，
+But the logic of the independent model,
+
+1116
+00:58:30,682 --> 00:58:34,380
+我当时觉得值得先稍微介绍一下。
+I thought, was worth
+describing a little bit first.
+
+1117
+00:58:34,520 --> 00:58:36,048
+其实讲得非常好。
+It's very good, actually.
+
+1118
+00:58:36,380 --> 00:58:38,882
+讲了这些真的很好。
+It's very good to have done.
+
+1119
+00:58:39,697 --> 00:58:40,973
+只是可惜内容太多了。
+It's just too bad there is so much.
+
+1120
+00:58:41,596 --> 00:58:43,340
+也许你不该讲那么多化学。
+Maybe you shouldn't have
+done so much chemistry.
+
+1121
+00:58:43,380 --> 00:58:44,380
+我不知道。
+I don't know.
+
+1122
+00:58:44,925 --> 00:58:46,029
+嗯，不过确实很重要。
+Well, yeah, it's important.
+
+1123
+00:58:46,380 --> 00:58:49,340
+不，你看，你得向他们解释，
+这些知识是和现实世界相联系的。
+No, you see, you've got to explain to them
+that they're in contact with the world.
+
+1124
+00:58:49,380 --> 00:58:50,380
+对吧？
+Right?
+
+1125
+00:58:50,645 --> 00:58:52,340
+我的意思是，也许你不在乎化学，
+I mean, you don't care
+about the chemistry,
+
+1126
+00:58:52,380 --> 00:58:53,380
+但有很多化学家啊。
+but there are a lot of chemists.
+
+1127
+00:58:53,420 --> 00:58:59,340
+而且整本该死的书，从第 39 页之后，
+现在都对他们敞开大门了。
+And this whole goddamn book, after
+page 39, is now open to them.
+
+1128
+00:58:59,380 --> 00:59:01,340
+就是这些漂亮的圆圈图吗？
+Are these those pretty circle diagrams?
+
+1129
+00:59:01,380 --> 00:59:02,380
+我以前从来没见过这种图。
+I never saw those before.
+
+1130
+00:59:02,520 --> 00:59:06,315
+他们没画出来，但没错，
+就在这儿，属于同一个主题。
+They don't draw it, but yes,
+here, under the same subject.
+
+1131
+00:59:06,380 --> 00:59:07,380
+等一下。
+Wait a minute.
+
+1132
+00:59:07,420 --> 00:59:09,340
+4n+2 规则。
+The 4n plus 2 rule.
+
+1133
+00:59:09,380 --> 00:59:12,856
+我想他们画的就是那些漂亮的圆圈图。
+I think they made those
+pretty circle diagrams.
+
+1134
+00:59:13,484 --> 00:59:14,725
+它到底在哪一页？
+Where the hell is it?
+
+1135
+00:59:15,783 --> 00:59:17,340
+4n+2 规则中的芳香性。
+Aromaticity in the 4n plus 2 rule.
+
+1136
+00:59:17,380 --> 00:59:18,380
+看看这些。
+Look at these.
+
+1137
+00:59:18,420 --> 00:59:21,008
+你是说我们可以去读一读有机化学，
+然后搞清楚——
+You mean we could read and study
+organic chemistry and make some--
+
+1138
+00:59:21,453 --> 00:59:23,340
+不，你光看是搞不明白的。
+No, you can't make sense of it.
+
+1139
+00:59:23,380 --> 00:59:25,340
+你得掌握那个经验领域。
+You've got to get that empirical field.
+
+1140
+00:59:25,380 --> 00:59:26,380
+就是这儿。
+There you are.
+
+1141
+00:59:27,380 --> 00:59:28,380
+怎么样？
+How about that?
+
+1142
+00:59:28,420 --> 00:59:30,904
+负、正、正，我也不清楚。
+Minus, plus, plus, I don't know.
+
+1143
+00:59:31,380 --> 00:59:32,380
+老一套。
+Same story.
+
+1144
+00:59:32,420 --> 00:59:34,340
+2，1，负 1，2。
+2, 1, minus 1, 2.
+
+1145
+00:59:34,380 --> 00:59:35,380
+相等。
+Equal.
+
+1146
+00:59:35,496 --> 00:59:36,496
+相等。
+Equal.
+
+1147
+00:59:37,241 --> 00:59:39,340
+所以这是开头部分，第 39 页。
+So here's in the beginning, page 39.
+
+1148
+00:59:39,380 --> 00:59:41,340
+这些他们看不懂。
+They won't understand all this.
+
+1149
+00:59:41,380 --> 00:59:43,340
+没关系。
+It doesn't make any difference.
+
+1150
+00:59:43,380 --> 00:59:47,340
+因为等你翻到第 39 页——
+你看，前面这些都超出他们范围了。
+Because by the time you get to page
+39-- See, this is all beyond them.
+
+1151
+00:59:47,380 --> 00:59:50,340
+但等他们翻到第 39 页，就又接上了。
+But by the time they
+get to 39, it gets back.
+
+1152
+00:59:50,380 --> 00:59:52,380
+一切又都没问题了。
+Everything's all right again.
+
+1153
+00:59:52,420 --> 00:59:53,420
+你看，这就没问题了。
+See, that's all right.
+
+1154
+00:59:53,460 --> 00:59:55,204
+而且后面再也不会回到这个难点。
+And it never gets back to this.
+
+1155
+00:59:55,701 --> 00:59:57,490
+除了在最后一章，
+Except in the very last chapter in
+
+1156
+00:59:57,530 --> 01:00:00,852
+里面只说他们可以做一些修正。
+which it only says that they
+can make some corrections.
+
+1157
+01:00:01,380 --> 01:00:02,380
+所以这里有插图。
+So there's pictures.
+
+1158
+01:00:02,420 --> 01:00:05,100
+还有很多不错的习题。
+And then there's lots of nice problems.
+
+1159
+01:00:05,360 --> 01:00:06,360
+这一道。
+This one.
+
+1160
+01:00:06,400 --> 01:00:08,340
+所有这些不同情况都附有答案。
+All these different ones with answers.
+
+1161
+01:00:08,380 --> 01:00:09,380
+哇哦。
+Oh, boy.
+
+1162
+01:00:09,420 --> 01:00:10,420
+怎么样？
+How about that?
+
+1163
+01:00:10,460 --> 01:00:11,460
+所有这些不同情况都附有答案。
+All these different cases with answers.
+
+1164
+01:00:11,500 --> 01:00:16,502
+其中有些需要解三次方程之类的，很费功夫。
+Some of them are a lot of
+work solving cubics and so on.
+
+1165
+01:00:17,571 --> 01:00:20,340
+还有，你知道，各种例题。
+And, you know, examples.
+
+1166
+01:00:20,380 --> 01:00:22,340
+而且他们还算出了电荷密度。
+And also the charge
+densities they worked out.
+
+1167
+01:00:22,380 --> 01:00:23,380
+你也可以算出电荷密度。
+You can also work out a charge density.
+
+1168
+01:00:23,420 --> 01:00:25,380
+你可以看看这本书，找找那道题。
+You might look at this
+book to find the problem.
+
+1169
+01:00:25,520 --> 01:00:26,520
+好的。
+Yeah.
+
+1170
+01:00:26,660 --> 01:00:28,340
+比如，求丁二烯上的电荷密度。
+For the charge density on
+a butadiene, for example.
+
+1171
+01:00:28,380 --> 01:00:30,340
+但你算过了。
+But you did it.
+
+1172
+01:00:30,380 --> 01:00:32,340
+不，我没算过电荷密度。
+No, I didn't do the charge density.
+
+1173
+01:00:32,380 --> 01:00:33,380
+你算过吗？
+Did you?
+
+1174
+01:00:33,670 --> 01:00:34,670
+没有。
+No.
+
+1175
+01:00:35,380 --> 01:00:36,380
+嗯，我得把这四个电子放进去。
+Well, I have to put these four in.
+
+1176
+01:00:36,420 --> 01:00:38,670
+但你要做的是，得先说，好，
+But what you have to do
+is you have to say, well,
+
+1177
+01:00:38,710 --> 01:00:42,221
+在第一个能态中，在这里找到电子的概率是多少？
+what is the probability of finding
+an electron here in the first state?
+
+1178
+01:00:42,380 --> 01:00:43,380
+对。
+Yeah.
+
+1179
+01:00:43,420 --> 01:00:45,380
+然后乘以 2；在这个能态中也乘以 2。
+And double it. And in
+this state and double it.
+
+1180
+01:00:45,420 --> 01:00:46,420
+再把它们加起来。
+And add them together.
+
+1181
+01:00:46,460 --> 01:00:48,340
+哦，没错。这里、这里、还有这里都一样。
+Oh, that's right. Likewise
+here, likewise here, and here.
+
+1182
+01:00:48,380 --> 01:00:49,380
+当然，这个会等于那个。
+Of course, this will equal this.
+
+1183
+01:00:49,420 --> 01:00:50,420
+对。
+Yeah.
+
+1184
+01:00:50,460 --> 01:00:52,380
+而这个会和那个不同。那是当然的。
+And this will be different
+than that. So, of course.
+
+1185
+01:00:52,420 --> 01:00:54,380
+这些数字——对，这是个很好的问题。
+And the numbers are--
+Yeah, it's a nice problem.
+
+1186
+01:00:54,520 --> 01:00:55,740
+这些数字——戴夫，你讲到总结部分了吗？
+And the numbers-- You
+got to the summary, Dave.
+
+1187
+01:00:56,799 --> 01:00:57,799
+啊？
+Huh?
+
+1188
+01:00:57,839 --> 01:00:59,340
+你还没讲到——我完全没讲到总结部分。
+You hadn't gotten-- I didn't
+get to the summary at all.
+
+1189
+01:00:59,380 --> 01:01:00,380
+你完全没讲到，对吧？
+You hadn't gotten to it at all, did you?
+
+1190
+01:01:00,420 --> 01:01:02,380
+没有，但我觉得这节课非常成功。
+No, I didn't. It was a great success.
+
+1191
+01:01:02,420 --> 01:01:03,420
+而且之前还有个小测验。
+Also, there was a quiz.
+
+1192
+01:01:04,419 --> 01:01:05,419
+正好为这节课做了铺垫。
+Which prepared them for this.
+
+1193
+01:01:05,545 --> 01:01:06,545
+哦。
+Oh.
+
+1194
+01:01:06,585 --> 01:01:07,585
+嗯，我觉得这节课还算不错，
+Well, I think this is
+an all right lecture,
+
+1195
+01:01:07,625 --> 01:01:10,340
+虽然我没讲到我原本瞄准的——主要目标。
+even though I didn't get to
+what I was aimed-- my main aim.
+
+1196
+01:01:10,380 --> 01:01:13,236
+我的主要目标是——我压根没讲到。
+My main aim was-- I didn't ever got to it.
+
+1197
+01:01:14,075 --> 01:01:15,340
+嗯，我觉得所有学生都在认真——
+Well, I think all the
+students were carefully--
+
+1198
+01:01:15,380 --> 01:01:16,380
+今天孩子们真的都跟上你的思路了。
+The kids were with you today, really.
+
+1199
+01:01:16,420 --> 01:01:19,340
+学生们在认真抄写总结，以为自己记下了——
+The students were carefully copying down
+the summary thinking they were getting--
+
+1200
+01:01:19,380 --> 01:01:20,380
+好吧，我确实犯了个错。
+Well, I made a mistake.
+
+1201
+01:01:20,420 --> 01:01:22,380
+我也没办法。我就是控制不住。
+I can't help it. I just can't help it.
+
+1202
+01:01:22,520 --> 01:01:25,340
+但我不会停下来去讲那个了。
+But I'm not going to stop and do that.
+
+1203
+01:01:25,380 --> 01:01:27,380
+我要直接去讲薛定谔方程。
+I'm going to the shredding equation.
+
+1204
+01:01:30,380 --> 01:01:31,380
+我当时没时间了。
+I didn't have time.
+
+1205
+01:01:31,420 --> 01:01:33,380
+我在化学部分花的时间太多了。
+I just took enough time on the chemicals.
+
+1206
+01:01:33,520 --> 01:01:36,380
+我本来不该讲这个小插曲的。
+What I should have done is
+not done this thin thing.
+
+1207
+01:01:39,669 --> 01:01:42,339
+不过它确实有助于理解独立粒子模型。
+Although it helped to understand
+about the independence.
+
+1208
+01:01:42,757 --> 01:01:44,340
+它让他们重新脚踏实地了。
+It got them back on the ground.
+
+1209
+01:01:44,380 --> 01:01:45,380
+是的。
+Yeah.
+
+1210
+01:01:45,443 --> 01:01:47,302
+他们现在能跟上，是因为春季学期没怎么布置作业。
+The reason they're getting past now is
+they're not doing any work in spring.
+
+1211
+01:01:48,462 --> 01:01:49,462
+是的。
+Yeah.
+
+1212
+01:01:49,502 --> 01:01:50,680
+我带的那些学生——不过无论如何，
+My guys are-- But anyway,
+
+1213
+01:01:50,720 --> 01:01:52,340
+这挺好的，因为确实没那么多负担。
+it's nice because it doesn't
+have much to do, really.
+
+1214
+01:01:52,380 --> 01:01:53,380
+我是说，这相当容易理解。
+I mean, it's fairly easy to understand.
+
+1215
+01:01:53,420 --> 01:01:54,420
+这算是一次复习。
+It's a review.
+
+1216
+01:01:54,520 --> 01:01:55,520
+是的。
+Yeah.
+
+1217
+01:01:55,921 --> 01:01:59,340
+所以你说的头三件事，他们自己都已经做过了。
+So the first three things you
+said they had done for themselves.
+
+1218
+01:01:59,380 --> 01:02:00,380
+我明白了。
+I see.
+
+1219
+01:02:00,420 --> 01:02:02,380
+他们心里很有底。我明白了。
+And they felt very secure. I see.
+
+1220
+01:02:02,420 --> 01:02:03,660
+难怪他们那么开心——考试已经考完了吗，
+No wonder they were
+happily-- Done the exam yet,
+
+1221
+01:02:03,700 --> 01:02:05,270
+还是明天才考？挺好的。
+or are they going to do it tomorrow? Good.
+
+1222
+01:02:05,380 --> 01:02:06,380
+是的。
+Yeah.
+
+1223
+01:02:06,420 --> 01:02:08,380
+真是恰到好处。对，时机完美。
+It's just in time. Yeah,
+with perfect timing.
+
+1224
+01:02:08,420 --> 01:02:09,420
+简直就像我们提前计划好的一样。
+Almost as if we planned it.
+
+1225
+01:02:09,520 --> 01:02:12,262
+那该死的——到底在哪儿？
+Where the hell are the dam--
+
+1226
+01:02:12,667 --> 01:02:17,168
+这儿
+Here's
+
+1227
+01:02:19,777 --> 01:02:25,340
+是——
+the--
+
+1228
+01:02:25,380 --> 01:02:26,620
+让我看看能不能找到那些电荷密度，
+Let's see if I can find those charge
+
+1229
+01:02:26,660 --> 01:02:28,716
+好让你们看看结果是怎么算出来的。
+densities for you to
+see how they come out.
+
+1230
+01:02:29,568 --> 01:02:31,752
+嗯，这倒是个适合加里出的好测验题。
+Well, that's a good quiz for Gary to give.
+
+1231
+01:02:32,500 --> 01:02:33,500
+我们
+How
+
+1232
+01:03:41,644 --> 01:03:42,644
+得考虑多久？
+do we have to think of it?
+
+1233
+01:03:42,684 --> 01:03:44,380
+我们得考虑多久？我们得考虑多久？
+How long do we have to think of it?
+How long do we have to think of it?
+
+1234
+01:03:44,420 --> 01:03:45,420
+我们得考虑多久？
+How long do we have to think of it?
+
+1235
+01:03:45,480 --> 01:03:46,480
+我们得考虑多久？
+How long do we have to think of it?
+
+1236
+01:03:46,520 --> 01:03:48,840
+这道题有趣的地方在于，
+The problem is just
+it'll turn out amusingly
+
+1237
+01:03:48,880 --> 01:03:53,340
+它算出来每个电子处的电荷密度竟然相等。
+enough to give the equal
+density at each electron.
+
+1238
+01:03:53,380 --> 01:03:56,340
+杰瑞？
+Jerry?
+
+1239
+01:03:56,380 --> 01:03:57,380
+这很有趣。
+That's fun.
+
+1240
+01:03:57,420 --> 01:03:58,420
+是啊，挺有意思的。
+Yeah, it's fun.
+
+1241
+01:03:58,500 --> 01:04:02,820
+我猜下一次小测验几乎肯定
+I suppose that the next quiz would
+
+1242
+01:04:02,860 --> 01:04:09,036
+只会涉及上周二讲的内容。
+almost certainly just involve
+last Tuesday's last year.
+
+1243
+01:04:10,380 --> 01:04:11,380
+那是什么？
+What was that?
+
+1244
+01:04:11,420 --> 01:04:16,340
+周一那节课的笑话是，
+你不能拿去年周四的内容来出题。
+The joke on Monday's lecture is you
+can't ask one on Thursday's last year.
+
+1245
+01:04:16,380 --> 01:04:17,380
+哦，不，我是说周一。
+Oh, no, I mean Monday.
+
+1246
+01:04:17,420 --> 01:04:19,340
+它只能考上周四那节课的内容。
+It would have to be on
+last Thursday's lecture.
+
+1247
+01:04:19,380 --> 01:04:22,340
+对，但我们已经考过了，重点就在这儿。
+Yeah, but we've already, that's the point.
+
+1248
+01:04:22,380 --> 01:04:25,380
+嗯，我们差一点就赶上了。
+Well, we've come awful close.
+
+1249
+01:04:25,520 --> 01:04:29,304
+你觉得允许问一些关于文化的问题吗？
+You don't think it's allowed to ask
+any questions about culture, is it?
+
+1250
+01:04:29,344 --> 01:04:30,344
+我明白了。
+I see.
+
+1251
+01:04:30,384 --> 01:04:31,470
+当然允许，
+It's allowed as hell,
+
+1252
+01:04:31,510 --> 01:04:34,340
+只是我太清楚了，我那帮学生当时完全蒙圈了。
+except I know damn well that my guys
+were completely snowed in there.
+
+1253
+01:04:34,380 --> 01:04:35,380
+我明白了。
+I see.
+
+1254
+01:04:35,420 --> 01:04:37,340
+真的吗？他们确实蒙了。
+Really? They were.
+
+1255
+01:04:37,380 --> 01:04:38,380
+你现在不用再管你那帮学生了。
+You don't have your guys anymore.
+
+1256
+01:04:38,420 --> 01:04:40,340
+我明白了。你是说当时雾里看花一样？
+I see. You mean that
+was so snowy that light?
+
+1257
+01:04:40,380 --> 01:04:41,380
+我觉得那节课很棒，
+I thought it was great,
+
+1258
+01:04:41,420 --> 01:04:43,380
+但问题是他们以前从没听说过这些概念。真的？
+but the thing is that they never
+heard of any of these objects. Really?
+
+1259
+01:04:43,420 --> 01:04:44,420
+是的。
+Yeah.
+
+1260
+01:04:44,875 --> 01:04:46,340
+嗯，书里有详细展开，他们可以自己推导。
+Well, it's expanded in the
+book and they can prove it.
+
+1261
+01:04:46,380 --> 01:04:49,380
+不幸的是，因为你当时什么也没解释。
+Because you never explained
+anything, unfortunately.
+
+1262
+01:04:49,520 --> 01:04:55,340
+就连你最该讲的整流结也没讲。
+Even the one thing that you should have
+covered was the rectifying junction.
+
+1263
+01:04:55,380 --> 01:04:56,380
+是啊。
+Yeah.
+
+1264
+01:04:56,768 --> 01:05:00,340
+而且你讲得太轻描淡写、太快，
+擦黑板也擦得飞快。
+And you went over that so glibly and
+so quickly and erased things so fast.
+
+1265
+01:05:00,380 --> 01:05:01,380
+我明白了。
+I see.
+
+1266
+01:05:01,420 --> 01:05:04,620
+实际上，你当时有点卡壳，
+In fact, you were getting into
+a little bit of trouble and
+
+1267
+01:05:04,660 --> 01:05:08,380
+所以就含糊地带过去了，最后干脆一笔勾销。
+so you kind of swapped it over and
+then finally just flushed the thing.
+
+1268
+01:05:08,500 --> 01:05:09,500
+连那个也没讲进去。
+And even that didn't get in.
+
+1269
+01:05:09,593 --> 01:05:10,593
+我明白了。
+I see.
+
+1270
+01:05:10,633 --> 01:05:12,380
+对我们来说倒挺好。他们连整流结都没听懂。
+It was great for us. They didn't
+even get the rectifying junction.
+
+1271
+01:05:12,420 --> 01:05:13,420
+我明白了。
+I see.
+
+1272
+01:05:13,460 --> 01:05:16,540
+我当时没意识到
+I didn't realize I was
+
+1273
+01:05:16,580 --> 01:05:20,260
+我把那部分讲得这么乱，
+making such a mess of it,
+
+1274
+01:05:20,300 --> 01:05:25,340
+我还以为自己讲得挺好的呢。
+I thought I was doing all right.
+
+1275
+01:05:25,380 --> 01:05:27,340
+不是的，在覆盖同样内容的前提下，
+你不可能讲得更好了。
+It's not, you couldn't have done
+better and covered the same material.
+
+1276
+01:05:27,380 --> 01:05:29,340
+不，你只是要讲的内容太多了。
+No, you just had to see so much.
+
+1277
+01:05:29,380 --> 01:05:30,832
+但正因如此，对我来说才算大获成功。
+But that's why it was such
+a great success to me.
+
+1278
+01:05:31,380 --> 01:05:32,380
+因为这些内容本身就很有料。
+Because the material was .
+
+1279
+01:05:32,420 --> 01:05:33,420
+事实上，我当时都准备走了。
+In fact, I was going to have to go out.
+
+1280
+01:05:33,460 --> 01:05:35,340
+另一件让人胃疼的事是——
+The other thing about that's
+going to be a gastric.
+
+1281
+01:05:35,380 --> 01:05:36,380
+对，我知道。
+Yeah, I know that.
+
+1282
+01:05:36,420 --> 01:05:38,340
+嘿，讲得真棒，迪克。
+Hey, that was great, Dick.
+
+1283
+01:05:38,380 --> 01:05:43,067
+是啊，这确实又回到了正轨。
+Yeah, this was certainly back on the .
+
+1284
+01:05:43,868 --> 01:05:44,868
+那很不错。
+That was good.
+
+1285
+01:05:45,380 --> 01:05:46,380
+我刚跟大家都说了。
+I just told everybody.
+
+1286
+01:05:46,420 --> 01:05:47,420
+没什么。
+Nothing.
+
+1287
+01:05:47,460 --> 01:05:50,340
+我只是得把控好语速的平衡。
+I just have to get the
+balance of the speed.
+
+1288
+01:05:50,380 --> 01:05:51,380
+你这次意识到了吗？
+Did you know that this time?
+
+1289
+01:05:51,420 --> 01:05:53,380
+没有，是上次。哦，周一那次。
+No, last time. Oh, Monday.
+
+1290
+01:05:53,420 --> 01:05:54,420
+哦，是的。
+Oh, yes.
+
+1291
+01:05:54,460 --> 01:05:56,340
+周一那次确实。嗯，那次讲得不好。
+Monday you did. Yeah, well, that's bad.
+
+1292
+01:05:56,380 --> 01:05:57,380
+我当时没解释清楚。
+I didn't explain things very good.
+
+1293
+01:05:57,420 --> 01:05:58,420
+这其实并不复杂。
+This is not complicated.
+
+1294
+01:05:59,430 --> 01:06:00,430
+不，但今天讲得很好。
+No, but today was good.
+
+1295
+01:06:00,470 --> 01:06:01,470
+嗯，有个地方当时非常令人困惑。
+Well, there was a thing
+that was very confusing.
+
+1296
+01:06:01,510 --> 01:06:06,340
+你说，好，我们要用这种方式处理空穴。
+You said, well, we're going
+to treat the whole this way.
+
+1297
+01:06:06,380 --> 01:06:07,380
+但大家当然会从另一个角度去看。
+Well, of course, people
+look at it the other way.
+
+1298
+01:06:07,420 --> 01:06:09,340
+他们把图倒过来看。
+They pop the diagram upside down.
+
+1299
+01:06:09,380 --> 01:06:10,380
+所以你说那样可能会很生硬。
+So you said it could be rude.
+
+1300
+01:06:10,420 --> 01:06:12,470
+然后他们会去翻书，
+And they would look in a book,
+
+1301
+01:06:12,510 --> 01:06:15,210
+你讲的内容就会把他们彻底搞糊涂。
+and what you said is just going
+to have them completely confused.
+
+1302
+01:06:15,380 --> 01:06:16,380
+你当时一直没能真正解释清楚。
+You could never really explain that.
+
+1303
+01:06:16,420 --> 01:06:19,241
+那个要点本该解释清楚却没解释。
+That point wasn't explained,
+which should have been.
+
+1304
+01:06:19,542 --> 01:06:21,340
+而且整流结也本该解释清楚。
+And the rectifying junction
+should have been explained.
+
+1305
+01:06:21,380 --> 01:06:24,175
+至于其他内容你在哪儿讲，其实都无所谓。
+And then it didn't matter where
+you covered all the other things.
+
+1306
+01:06:25,007 --> 01:06:27,560
+你知道，今天虽然纯属巧合，
+You know, today, although
+it turned out by accident,
+
+1307
+01:06:27,600 --> 01:06:30,340
+你讲到了一部分内容，而我们正好在小测验里考了。
+the fact that you covered something
+and we gave them on the quiz.
+
+1308
+01:06:30,380 --> 01:06:31,380
+是啊，正好对上号了。
+Yeah, the area was coming in.
+
+1309
+01:06:31,420 --> 01:06:35,246
+那太棒了，因为就在那时，
+大家都听懂了一点，你知道吗。
+That was so great because that's
+when they all got some, you know.
+
+1310
+01:06:35,380 --> 01:06:36,380
+他们入门了。
+They got in.
+
+1311
+01:06:36,420 --> 01:06:37,420
+他们真的跟上了自己正在做的事。
+They really were following
+what they were doing.
+
+1312
+01:06:37,460 --> 01:06:40,340
+其实他们只听懂了你说的三句话，
+但已经产生共鸣了。
+Actually, they only knew three lines of
+what you said, but they made contact.
+
+1313
+01:06:40,380 --> 01:06:41,380
+没错。
+That's right.
+
+1314
+01:06:41,420 --> 01:06:42,420
+是的。
+Yeah.
+
+1315
+01:06:42,460 --> 01:06:44,254
+这真的把你讲的一切都串联起来了。
+And this really ties
+everything behind you.
+
+1316
+01:06:44,946 --> 01:06:47,340
+除此之外，这堂课本身无论如何也很精彩。
+Besides that, the lecture
+would have been good anything.
+
+1317
+01:06:47,380 --> 01:06:50,340
+讲这么多奇奇怪怪的分子很有意思。
+It's fun to have all
+these crazy molecules.
+
+1318
+01:06:50,380 --> 01:06:51,380
+是的。
+Yeah.
+
+1319
+01:06:51,420 --> 01:06:56,340
+还要一本正经地讨论“环丙基戊基阳离子”。
+And to have been talking about
+the cyclopropyl pentyl cation.
+
+1320
+01:06:56,380 --> 01:06:59,340
+这其中有种特别的乐趣，你知道。
+That's a certain glee in that, you know.
+
+1321
+01:06:59,380 --> 01:07:00,380
+这就是老套路。
+That's the old trick.
+
+1322
+01:07:00,420 --> 01:07:04,380
+你先抛出一个高深的大词，
+然后突然解释说其实没什么大不了的。
+You use a big word and you suddenly
+explain there's nothing to it.
+
+1323
+01:07:04,520 --> 01:07:07,340
+但我还是没讲到我原本打算讲的内容。
+But I didn't do what I intended.
+
+1324
+01:07:07,380 --> 01:07:08,380
+是的。
+Yeah.
+
+1325
+01:07:08,420 --> 01:07:10,340
+所以我才开始一直看表。
+That's why I started seeing
+looking at the watch.
+
+1326
+01:07:10,380 --> 01:07:12,340
+我当时就担心你能不能讲到那儿。
+I was worrying if you
+were going to get to it.
+
+1327
+01:07:12,380 --> 01:07:13,380
+我没讲到。
+I didn't get to it.
+
+1328
+01:07:13,420 --> 01:07:14,420
+挺好的。
+Good.
+
+1329
+01:07:14,460 --> 01:07:15,460
+你确实没讲到。
+You didn't.
+
+1330
+01:07:15,500 --> 01:07:19,217
+我可不会亲自感谢你把时间搞砸、
+错过了原定计划。
+I'm not going to thank you personally
+for screwing up and losing your ticket.
+
+1331
+01:07:19,380 --> 01:07:20,380
+哦，是啊。
+Oh, yeah.
+
+1332
+01:07:20,420 --> 01:07:24,340
+我觉得那非常精彩。
+I thought that was wonderful.
+
+1333
+01:07:24,380 --> 01:07:25,380
+是的。
+Yeah.
+
+1334
+01:07:25,420 --> 01:07:27,380
+为什么？嗯，我得想象一下。
+Why? Well, I have to imagine.
+
+1335
+01:07:27,420 --> 01:07:30,313
+你想把这个东西弄出来的时候，有什么问题吗？
+Is there a question when you
+want to get this thing out?
+
+1336
+01:07:30,353 --> 01:07:31,353
+你打算怎么把这个东西弄出来？
+How are you going to get this thing out?
+
+1337
+01:07:31,393 --> 01:07:32,393
+你打算怎么把这个东西弄出来？
+How are you going to get this thing out?
+
+1338
+01:07:32,433 --> 01:07:34,098
+你打算怎么把这个东西弄出来？
+你打算怎么把这个东西弄出来？
+How are you going to get this thing out?
+How are you going to get this thing out?
+

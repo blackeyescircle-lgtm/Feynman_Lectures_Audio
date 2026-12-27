@@ -1,0 +1,5876 @@
+﻿1
+00:00:00,714 --> 00:00:03,220
+第 60 讲，5 月 21 日，
+Lecture 6-0, May 21,
+
+2
+00:00:03,260 --> 00:00:07,360
+1964 年，对称性与守恒律。
+1964, Symmetry and Conservation Laws.
+
+3
+00:00:07,400 --> 00:00:12,470
+第 60 讲，5 月 21 日，
+Lecture 60, May 21,
+
+4
+00:00:12,510 --> 00:00:18,160
+1964 年，对称性与守恒律。
+1964, Symmetry and Conservation Laws.
+
+5
+00:00:18,200 --> 00:00:24,500
+这一讲的内容几乎与第 52 章完全相同。
+This lecture is nearly exactly
+identical with lecture, with chapter 52.
+
+6
+00:00:25,352 --> 00:00:27,500
+谢谢。
+Thank you.
+
+7
+00:00:55,220 --> 00:00:59,570
+这一讲实际上
+This lecture is
+
+8
+00:00:59,610 --> 00:01:06,006
+几乎完全等同于
+identical practically
+
+9
+00:01:07,592 --> 00:01:09,640
+第 52 章，
+to chapter
+
+10
+00:01:09,680 --> 00:01:12,277
+只是标题换了一下，仅此而已。
+52 with the title change, that's all.
+
+11
+00:01:13,949 --> 00:01:16,697
+我想讲一讲守恒律。
+I want to talk about conservation laws.
+
+12
+00:01:17,667 --> 00:01:19,440
+总的来说，在物理学中，
+In general, in physics,
+
+13
+00:01:19,480 --> 00:01:24,460
+守恒律非常强大，也非常重要，
+the conservation laws are terrifically
+powerful and very important,
+
+14
+00:01:24,500 --> 00:01:26,140
+因为它是我们用来
+because it's one of the methods by
+
+15
+00:01:26,180 --> 00:01:28,460
+理清复杂局面的一种方法，
+which we can disentangle
+complicated situations
+
+16
+00:01:28,500 --> 00:01:31,460
+而无需去求解所有中间细节。
+without solving all the
+intermediary details.
+
+17
+00:01:31,500 --> 00:01:35,270
+此外，在物理学的某些领域，
+In addition, there are
+realms of physics for
+
+18
+00:01:35,310 --> 00:01:38,460
+我们并不知道具体的详细定律，
+which we do not know the detailed laws
+
+19
+00:01:38,500 --> 00:01:44,460
+但仍可检验或预期某些守恒律依然成立。
+and yet can test or expect possibly
+that some of the conservation laws hold.
+
+20
+00:01:44,500 --> 00:01:48,460
+例如，如果我们知道经典力学
+或牛顿定律的详细规律，
+For instance, if we know the detailed laws
+of classical mechanics or Newton's laws,
+
+21
+00:01:48,500 --> 00:01:50,500
+我们就能推导出能量守恒，
+we can deduce the conservation of energy,
+
+22
+00:01:52,006 --> 00:01:55,466
+比如假设力存在相应的势能。
+assuming it potentially as a
+potential for the forces, for example.
+
+23
+00:01:55,732 --> 00:01:57,460
+但接着问题就来了，
+But then it turns out,
+
+24
+00:01:57,500 --> 00:02:01,580
+在某个其他领域，
+the question then comes up as
+to whether in some other realm,
+
+25
+00:02:01,620 --> 00:02:04,460
+比方说，在我们尚未理解所有电学定律之前，
+say, before we understand
+all the laws of electricity,
+
+26
+00:02:04,500 --> 00:02:09,460
+从历史上看，能量守恒还会成立吗？
+historically speaking, would the
+conservation of energy again hold?
+
+27
+00:02:09,500 --> 00:02:15,460
+我们难道不能借此
+寻找电学定律形式的线索吗？
+And could we not use that to get some clue
+as to the form of the laws of electricity?
+
+28
+00:02:15,500 --> 00:02:16,500
+当然，到了今天，
+And today, of course,
+
+29
+00:02:16,540 --> 00:02:20,460
+在量子力学中，我们正试图进一步理解自然，
+in the quantum mechanics and are
+trying to understand more about nature,
+
+30
+00:02:20,500 --> 00:02:25,460
+因此，守恒律有两种极其重要的用途。
+we have, therefore, two extremely
+important uses of conservation laws.
+
+31
+00:02:25,500 --> 00:02:29,400
+一种是用来理解大量的
+One is to understand a large amount
+
+32
+00:02:29,440 --> 00:02:33,460
+各种现象，而无需实际去计算一切，
+of many phenomena without
+actually calculating everything,
+
+33
+00:02:33,500 --> 00:02:36,150
+即便在我们对定律已有足够了解的情况下也是如此，
+even in situations where we know
+enough about the laws where,
+
+34
+00:02:36,190 --> 00:02:40,377
+比如薛定谔方程对量子电动力学已足够精确。
+say, a Schrodinger equation is accurate
+enough for the quantum electrodynamics.
+
+35
+00:02:41,000 --> 00:02:42,000
+但另一方面，
+But on the other hand,
+
+36
+00:02:42,040 --> 00:02:44,750
+还有一大片现象领域，
+there's this wide realm of phenomena for
+
+37
+00:02:44,790 --> 00:02:47,460
+我们在其背后没有任何好的基础理论，
+which we do not have any
+good theory underneath,
+
+38
+00:02:47,500 --> 00:02:51,460
+然而某些守恒律似乎依然有效，
+and yet certain of the
+conservation laws appear to be,
+
+39
+00:02:51,500 --> 00:02:55,460
+事实上，还多出了几个额外的守恒律。
+in fact, in addition a few
+extra ones, appear to be valid.
+
+40
+00:02:55,500 --> 00:02:59,750
+因此，很有必要讨论一下
+Now, it's therefore of interest
+
+41
+00:02:59,790 --> 00:03:02,590
+以何种方式，
+to discuss in what way,
+
+42
+00:03:02,630 --> 00:03:05,460
+守恒律的物理基础究竟是什么，
+what is the physical basis
+of the conservation laws,
+
+43
+00:03:05,500 --> 00:03:10,460
+而不是仅仅从我们已知的基本方程中推导出来。
+other than their derivation via the
+fundamental equations that we know.
+
+44
+00:03:10,500 --> 00:03:13,430
+也就是说，为什么在某种意义上，
+That is, what is the reason, so to speak,
+
+45
+00:03:13,470 --> 00:03:15,570
+守恒律在我们尚不完全知道定律的情况下
+that conservation laws
+might hold in situations
+
+46
+00:03:15,610 --> 00:03:17,460
+也可能会成立呢？
+where we don't know the complete laws?
+
+47
+00:03:17,500 --> 00:03:19,720
+事实证明，在量子力学中，
+It turns out that in quantum mechanics,
+
+48
+00:03:19,760 --> 00:03:21,250
+物理定律的对称性与守恒律之间
+there's a very interesting
+
+49
+00:03:21,290 --> 00:03:25,460
+存在着非常有趣
+and deep connection between
+the symmetry of physical laws
+
+50
+00:03:25,500 --> 00:03:27,460
+且深刻的联系。
+and the conservation laws.
+
+51
+00:03:27,500 --> 00:03:32,460
+我所说的物理定律的对称性，正如我们之前讨论过的，
+By the symmetry of physical laws, I
+mean, as we have discussed before this,
+
+52
+00:03:32,500 --> 00:03:36,460
+是指物理情境或物理定律的某种对称性。
+that certain symmetry of physical
+situations or physical laws.
+
+53
+00:03:36,500 --> 00:03:38,460
+它的意思是：可能存在这样一种情况，
+It means this: there may
+be a situation in which,
+
+54
+00:03:38,500 --> 00:03:42,460
+如果你对它做某种操作，不会产生任何物理上的差别。
+if you do something to the situation,
+it doesn't make any physical difference.
+
+55
+00:03:42,500 --> 00:03:44,150
+如果存在这样的情况，
+If there is such a situation,
+
+56
+00:03:44,190 --> 00:03:48,477
+那么在量子力学中，就会有某个量是守恒的。
+then it turns out that in quantum
+mechanics, something is conserved.
+
+57
+00:03:49,163 --> 00:03:51,460
+这就是我今天想要解释的，
+And that's what I would
+like to explain today,
+
+58
+00:03:51,500 --> 00:03:56,460
+仅仅是存在对系统做某种操作的可能性，
+that the mere existence of the possibility
+of doing something in the system,
+
+59
+00:03:56,500 --> 00:03:58,500
+而你知道这不应改变物理规律，
+which you know shouldn't
+change the physics,
+
+60
+00:03:58,827 --> 00:04:02,460
+就意味着有某个量是守恒的，它不随时间变化。
+implies that something is conserved,
+something is not changing with time.
+
+61
+00:04:02,500 --> 00:04:06,460
+当然，我说是“仅仅存在”，
+And, of course, I say the mere existence,
+
+62
+00:04:06,500 --> 00:04:09,460
+但其中隐含了态和振幅的存在
+but all the tacit assumptions
+of the existence of states
+
+63
+00:04:09,500 --> 00:04:11,460
+以及所有相关的假设，
+and amplitudes and all that goes into it,
+
+64
+00:04:11,500 --> 00:04:16,460
+但不需要知道振幅行为的详细力学定律。
+but not the detailed mechanical laws
+of the behavior of the amplitudes.
+
+65
+00:04:16,500 --> 00:04:18,460
+我是说，我们不必知道哈密顿量。
+I mean, we don't have
+to know the Hamiltonian.
+
+66
+00:04:18,500 --> 00:04:20,880
+我们只需要知道，对系统做某种操作
+All we have to know is that
+it doesn't make any difference
+
+67
+00:04:20,920 --> 00:04:22,460
+不会产生任何差别。
+if we do something to the system.
+
+68
+00:04:22,500 --> 00:04:24,460
+我从最简单的例子开始，
+I'll start with the simplest example,
+
+69
+00:04:24,500 --> 00:04:29,444
+那就是一个具有对称性的二态系统。
+which is a two-state
+system that has a symmetry.
+
+70
+00:04:29,849 --> 00:04:35,471
+例如氢分子离子，这里有一个质子，那里有一个质子，
+For example, the hydrogen molecular ion,
+which has a proton here and a proton here,
+
+71
+00:04:36,159 --> 00:04:41,260
+还有一个我们讨论过的单电子，
+它既可以在这里，也可以在那里。
+and a single electron, which we
+discussed, could either be here or here.
+
+72
+00:04:41,724 --> 00:04:43,580
+我们假设两个质子是全同的，
+And we suppose the two
+protons are identical and
+
+73
+00:04:43,620 --> 00:04:46,460
+并且电子与它们中任何一个的相互作用都相同。
+that the electron's interaction
+with either of them is the same.
+
+74
+00:04:46,500 --> 00:04:51,570
+因此，电子靠近 1 号质子所对应的态，
+So that the state corresponding to the
+electron on near proton number one,
+
+75
+00:04:51,610 --> 00:04:54,460
+我们之前用“1”来表示，
+which we have previously
+symbolized by one,
+
+76
+00:04:54,500 --> 00:04:57,460
+与态“2”之间存在一种关系，
+as a kind of a relationship
+to the state two,
+
+77
+00:04:57,500 --> 00:05:01,460
+态“2”代表电子在另一个位置，
+symbolized with the electron
+at the other position,
+
+78
+00:05:01,500 --> 00:05:04,366
+即一个是另一个的某种镜像反射。
+namely that one is a kind
+of reflection of the other.
+
+79
+00:05:04,658 --> 00:05:07,450
+让我们想象在它们中间有一面平面镜，
+Let us imagine that we have a
+plain mirror in between here,
+
+80
+00:05:07,490 --> 00:05:13,460
+我们来讨论如果对这个情境或世界做反射会发生什么。
+and we discuss what will happen to the
+situation, to the world, if we reflect it.
+
+81
+00:05:13,500 --> 00:05:17,460
+如果我们只是互换——物理情境不会改变，
+The physical situation will not be
+changed if we just interchange--
+
+82
+00:05:17,500 --> 00:05:18,630
+那只是互换了两个质子，
+that'll just interchange the two protons,
+
+83
+00:05:18,670 --> 00:05:23,510
+反射后的氢分子离子看起来——至少质子、
+and a reflected hydrogen molecular ion
+will look like-- the protons, at least,
+
+84
+00:05:23,550 --> 00:05:26,460
+作用力等等——看起来和未反射时完全一样。
+the forces and so on-- will
+look the same as not reflected.
+
+85
+00:05:26,500 --> 00:05:30,460
+具体的运动状态不必看起来一样。
+The particular states of
+motion need not look the same.
+
+86
+00:05:30,500 --> 00:05:32,850
+例如，在经典情况下，
+For instance, in the classical situation,
+
+87
+00:05:32,890 --> 00:05:35,460
+我可以干脆把电子放在这里。
+I could have simply
+placed the electron here.
+
+88
+00:05:35,500 --> 00:05:37,460
+那样一来，整个东西就变得不对称了。
+Then the thing has become unsymmetrical.
+
+89
+00:05:37,500 --> 00:05:42,289
+但我同样可以找到另一个可能的位置来放它，
+But I could equally well have found
+another possible place to put it,
+
+90
+00:05:42,793 --> 00:05:45,460
+它本身也是不对称的，但与前者存在对应关系。
+which itself is also unsymmetrical
+but bears a relation to the other.
+
+91
+00:05:45,500 --> 00:05:50,460
+所以态 1 是不对称的，态 2 在反射下也是不对称的。
+So state one is not symmetrical, and state
+two is not symmetrical under reflections.
+
+92
+00:05:50,500 --> 00:05:54,460
+但它们有这样一个性质：如果我反射态 1，就会得到态 2。
+But there is this property that if I
+reflect state one, I get state two.
+
+93
+00:05:54,500 --> 00:05:57,460
+也就是说，如果它在这里，我做一次反射，就会得到另一个。
+That is, if it were here and I make
+a reflection, I get the other one.
+
+94
+00:05:57,500 --> 00:05:59,460
+我们可以用这种方式来符号化。
+We can symbolize it this way.
+
+95
+00:05:59,500 --> 00:06:03,460
+我们用一个操作 P 来代表反射的概念。
+We represent by an operation
+P the idea of the reflection.
+
+96
+00:06:03,500 --> 00:06:06,420
+我们只需写出像这样的式子，
+And we simply write the
+kind of thing like this
+
+97
+00:06:06,460 --> 00:06:09,460
+用数学表达式来象征我们正在讨论的内容。
+to symbolize what we're talking
+about in a mathematical expression.
+
+98
+00:06:09,500 --> 00:06:12,430
+但这个想法非常清晰：如果我们反射态 1，
+But the idea is perfectly clear
+that if we reflect state one,
+
+99
+00:06:12,470 --> 00:06:14,460
+它就等于态 2。
+it's the same as state two.
+
+100
+00:06:14,500 --> 00:06:17,460
+如果我们反射态 2，它就等于态 1。
+If we reflect state two,
+it's the same as state one.
+
+101
+00:06:17,500 --> 00:06:19,230
+我们这样写，是为了
+And we write things this way so
+
+102
+00:06:19,270 --> 00:06:22,460
+能把它看作一个作用在态上的算符，
+that we can think of it as an
+operator that operates on our states,
+
+103
+00:06:22,500 --> 00:06:24,460
+甚至还能算出它的矩阵元。
+and we can even work out matrix elements.
+
+104
+00:06:24,500 --> 00:06:27,460
+例如，⟨1|P|2⟩ 是多少？
+For example, what is one P two?
+
+105
+00:06:27,500 --> 00:06:33,234
+如果 P|2⟩ 是 |1⟩，那么
+这就是 ⟨1|1⟩，也就是 1。
+Well, if P two is one, then
+this is one one, which is one.
+
+106
+00:06:33,876 --> 00:06:35,460
+那 ⟨1|P|1⟩ 又会是多少呢？
+And what would one P one be?
+
+107
+00:06:35,500 --> 00:06:41,460
+同样地，因为 P|1⟩ 是 |2⟩
+，这就会是 ⟨1|2⟩，也就是 0。
+Well, the same way since P one is two,
+this would be one two, which is zero.
+
+108
+00:06:41,500 --> 00:06:43,110
+所以你看，我们可以求出
+And so you see we can find the matrix
+
+109
+00:06:43,150 --> 00:06:45,460
+算符 P 在任意一对态之间的矩阵元，
+elements of the operator P
+between any pair of states,
+
+110
+00:06:45,500 --> 00:06:48,460
+只要我们从物理上知道它对系统做了什么。
+as long as we know physically
+what it does to the system.
+
+111
+00:06:48,500 --> 00:06:52,585
+因此，我们把这个算符 P 称为反射算符。
+So this operator P we'll
+call a reflection operator.
+
+112
+00:06:53,938 --> 00:06:58,560
+现在最重要的是，我们已经算出了这里所有的矩阵元，
+And now the main thing, or we've worked
+out all the matrix elements here,
+
+113
+00:06:58,600 --> 00:06:59,600
+不只是两个，
+not only two of them,
+
+114
+00:06:59,640 --> 00:07:02,460
+你可以把它们排成完整的表格，就像这样。
+but you can make the whole table
+of them that comes out like this.
+
+115
+00:07:02,500 --> 00:07:05,500
+1、2，1、2。
+One, two, one, two.
+
+116
+00:07:05,610 --> 00:07:07,245
+但现在我们想要
+But now we would
+
+117
+00:07:09,929 --> 00:07:11,926
+加上这样一个假设：
+like to add the assumption
+
+118
+00:07:12,930 --> 00:07:15,460
+物理规律与这个操作无关。
+that the physics is
+independent of this operation.
+
+119
+00:07:15,500 --> 00:07:18,710
+如果这边是个质子，而那边是个氯原子核之类的，
+If this were a proton and that were
+a chlorine nucleus or something,
+
+120
+00:07:18,750 --> 00:07:22,460
+那么它仍然会——好吧，物理规律就不同了。
+then it still would be-- well,
+the physics is different.
+
+121
+00:07:22,500 --> 00:07:24,460
+如果你把它掉个个儿，它就成了不同的东西。
+If you turn this around,
+it's a different thing.
+
+122
+00:07:24,500 --> 00:07:27,460
+但在物理规律完全相同的物理情境中，
+But in the physical circumstance
+in which the physics is the same,
+
+123
+00:07:27,500 --> 00:07:29,460
+我们可以预期会发生以下情况。
+we can expect the
+following thing to happen.
+
+124
+00:07:29,500 --> 00:07:34,570
+假设在某个给定时刻，我让系统处于 1 号态，
+Suppose at a given time I would start
+the system in the state number one,
+
+125
+00:07:34,610 --> 00:07:36,460
+比方说，或者任何其他态，
+say, or any other state,
+
+126
+00:07:36,500 --> 00:07:40,460
+但为了这个特定例子的目的，它必须是不对称的。
+but necessarily lopsided for the
+purpose of this particular example.
+
+127
+00:07:40,500 --> 00:07:42,460
+现在，随着时间的推移，
+Now, as time goes on,
+
+128
+00:07:42,500 --> 00:07:45,460
+你知道会有一定的振幅翻转到这里，又翻转回来等等。
+you know there's a certain amplitude to
+flip over here and flip back and so on.
+
+129
+00:07:45,500 --> 00:07:48,364
+如果你等待一段非常确定的时间，
+And if you wait a very
+definite amount of time,
+
+130
+00:07:48,683 --> 00:07:51,460
+当你在一段确定的时间间隔结束时完成观测，
+when you finish at the end of
+a definite interval of time,
+
+131
+00:07:51,500 --> 00:07:53,580
+情况是它既不完全在这里，也不完全在那里，
+the situation is it's
+neither here nor here,
+
+132
+00:07:53,620 --> 00:07:56,460
+而是有一个在这里的振幅，和一个在那里的振幅，
+but there's an amplitude to be
+here and an amplitude to be there,
+
+133
+00:07:56,500 --> 00:07:57,500
+这两个振幅不必相等。
+which need not be equal.
+
+134
+00:07:57,540 --> 00:07:59,460
+也就是说，最终的状态是不对称的。
+That is the final condition
+will be unsymmetrical.
+
+135
+00:07:59,500 --> 00:08:05,460
+例如，经过时间 t 后，处于态 1 的振幅
+For instance, after a time t, the
+amplitude might be the square root of 2/3
+
+136
+00:08:05,500 --> 00:08:07,460
+可能是根号下 2/3 之类的，
+or something to be in state one
+
+137
+00:08:07,500 --> 00:08:09,840
+而处于态 2 的是
+and some other amplitude
+
+138
+00:08:09,880 --> 00:08:15,460
+某个其他振幅。
+to be in state two.
+
+139
+00:08:15,500 --> 00:08:18,460
+如果你让它从这里开始的话。
+If you start it here.
+
+140
+00:08:18,500 --> 00:08:20,460
+现在，如果物理规律是对称的，
+Now, if the physics is symmetrical,
+
+141
+00:08:20,500 --> 00:08:23,057
+那么下面这个想法无疑应该是对的。
+certainly the following
+idea ought to be right.
+
+142
+00:08:23,706 --> 00:08:29,460
+如果我们从态 2 开始，
+That if we start in state two,
+
+143
+00:08:29,500 --> 00:08:31,460
+如果我们从态 2 开始，会发生什么？
+if we start in state two, what'll happen?
+
+144
+00:08:31,500 --> 00:08:34,460
+那将会完全一样，只是反过来了。
+Well, it'll be exactly
+the same, only backwards.
+
+145
+00:08:34,500 --> 00:08:37,710
+换句话说，如果我们在 t=0 时从态 2 开始，
+In other words, if we start
+at t equals zero in state two,
+
+146
+00:08:37,750 --> 00:08:42,850
+我们可以预期在时间 t 之后，
+我们得到的不是根号 2/3 的态 1，
+we can expect that after time t, that we
+will be not the square root of 2/3 of one,
+
+147
+00:08:42,890 --> 00:08:46,440
+当然，而是态 2，
+也不是 i 倍根号 1/3 的态 2，
+of course, but two, and not the
+i square root of 1/3 of two,
+
+148
+00:08:46,480 --> 00:08:49,460
+而是态 1，当然，因为它只是另一个的反射。
+but one, of course, because it's
+just a reflection of the other one.
+
+149
+00:08:49,500 --> 00:08:51,460
+如果世界是对称的，这一点很明显。
+That's if the world is
+symmetrical, this is clear.
+
+150
+00:08:51,500 --> 00:08:53,460
+好了，这就是这一讲的全部核心思想了。
+Now, that's all there is to this lecture.
+
+151
+00:08:53,500 --> 00:08:55,460
+从这里开始，我们来进行推导。
+From here on, we make deductions.
+
+152
+00:08:55,500 --> 00:09:00,460
+首先，我们必须把它用数学形式表达出来，
+First, we have to explain, express
+this rather in a mathematical form,
+
+153
+00:09:00,500 --> 00:09:03,460
+然后从那个表达式出发，
+我们可以做出各种各样的推论。
+and then from that expression, we
+can make all kinds of deductions.
+
+154
+00:09:03,500 --> 00:09:07,460
+这是算符代数等的一个有趣分支，
+It's an interesting branch of
+operator algebra and so on,
+
+155
+00:09:07,500 --> 00:09:09,710
+但物理思想
+but the physical idea is
+
+156
+00:09:09,750 --> 00:09:14,726
+并不比这更深奥了。
+no more deep than this.
+
+157
+00:09:15,727 --> 00:09:21,460
+首先，当然，让我们试着用一种抽象的方式来陈述，
+First, of course, let's try to
+state this in an abstract way,
+
+158
+00:09:21,500 --> 00:09:25,460
+不是这个具体的例子，而是某种一般性的东西。
+not this particular example,
+but something in general.
+
+159
+00:09:25,500 --> 00:09:29,942
+假设 P 是把 1 变成 2 的这个操作。
+Let's suppose that p is this
+operation which changes one to two.
+
+160
+00:09:31,183 --> 00:09:32,460
+那么我们会预期以下结果。
+Then we would expect the following.
+
+161
+00:09:32,500 --> 00:09:35,444
+假设我们在 t=0 时从某个态开始，
+Suppose that we start with
+some state at t equals zero,
+
+162
+00:09:35,981 --> 00:09:38,818
+比如一个态，ψ₀。
+a state, say, psi zero.
+
+163
+00:09:40,194 --> 00:09:42,548
+然后假设随着时间发展，
+And then suppose that as time develops,
+
+164
+00:09:43,955 --> 00:09:47,280
+它变成了另一个态，ψ(t)。
+it turns into another state, psi t.
+
+165
+00:09:48,191 --> 00:09:49,460
+现在，这就是我们的预期。
+Now, here's what we will expect.
+
+166
+00:09:49,500 --> 00:09:50,500
+难道不是这样吗？
+Is it not true?
+
+167
+00:09:50,576 --> 00:09:52,070
+如果我们从
+That if we were to start with
+
+168
+00:09:52,110 --> 00:09:56,460
+对称对应的态 Pψ₀ 开始，
+the symmetrical correspondent
+state, p psi zero,
+
+169
+00:09:56,500 --> 00:09:59,460
+不管它是什么——如果你愿意，可以叫它 ψ₀'。
+whatever that may be-- if you wish,
+you can call it psi nought prime.
+
+170
+00:09:59,500 --> 00:10:00,500
+它是一个不同的态。
+It's a different state.
+
+171
+00:10:00,540 --> 00:10:04,216
+在这个例子里，如果第一个是 1 号，它就是 2 号。
+It's number two in this example,
+if the first one was number one.
+
+172
+00:10:04,627 --> 00:10:06,460
+那么最终的态会是什么呢？
+Then what will the final state be?
+
+173
+00:10:06,500 --> 00:10:12,460
+最终的态应当就是把原来的最终态拿来，
+Final state ought to be what you get
+by taking the all other final state
+
+174
+00:10:12,500 --> 00:10:14,460
+然后对它做同样的对称操作所得到的态。
+and just doing the same
+symmetry operation.
+
+175
+00:10:14,500 --> 00:10:17,260
+所以物理世界对这个操作对称的条件，
+So the condition that
+the physical world is
+
+176
+00:10:17,300 --> 00:10:21,460
+就只是下面这个式子。
+symmetrical for this
+operation is simply this one.
+
+177
+00:10:21,500 --> 00:10:23,296
+如果那样，那么就总是这样。
+If that, then this always.
+
+178
+00:10:25,295 --> 00:10:27,480
+这和我们之前陈述的完全是一回事。
+And that's stating the same
+thing as we stated before.
+
+179
+00:10:28,347 --> 00:10:32,460
+现在，让我们更数学化地看看这意味着什么。
+Now, let's see what that implies,
+and still more mathematically.
+
+180
+00:10:32,500 --> 00:10:35,300
+我们已经发明了一套符号系统，
+We have already invented
+a system of notation to
+
+181
+00:10:35,340 --> 00:10:38,500
+用来描述 ψ(t) 和 ψ 之间的联系。
+describe the connection
+between psi of t and psi.
+
+182
+00:10:39,492 --> 00:10:44,460
+我们不用说“时间流逝”，
+而是有另一个符号，即 U(t, 0)。
+Instead of saying time passes, we have
+another symbol that says u of zero.
+
+183
+00:10:44,500 --> 00:10:48,460
+这里的 U 就是简单地表示时间流逝后发生了什么。
+Where u is a thing which simply
+says what happened that time passes.
+
+184
+00:10:48,500 --> 00:10:51,460
+它只是同一句话的另一种符号表示。
+It's just another symbol
+for the same words.
+
+185
+00:10:51,500 --> 00:10:54,460
+所以我可以说 ψ(t) 就是 U 作用在 ψ₀ 上。
+So I can say that psi t is u of psi zero.
+
+186
+00:10:54,500 --> 00:10:57,281
+而这一个，同理，
+And this one, by the same token,
+
+187
+00:10:58,933 --> 00:11:02,466
+是时间流逝作用在这里的结果。
+is the result of time passage on here.
+
+188
+00:11:03,197 --> 00:11:05,220
+也就是时间流逝作用在
+So the result of time passage
+
+189
+00:11:05,260 --> 00:11:09,598
+新态 Pψ₀ 上的结果。
+on the new state, p psi nought.
+
+190
+00:11:11,994 --> 00:11:15,460
+按照算符的定义，
+Which, by the definitions of operators,
+
+191
+00:11:15,500 --> 00:11:18,498
+我们想象它们按书写顺序从右往左依次作用。
+we imagine that they operate in the
+order in which they're written backwards.
+
+192
+00:11:19,923 --> 00:11:23,420
+所以这就只是 U 作用在 Pψ₀ 上。
+And so that's just u on p of psi nought.
+
+193
+00:11:23,697 --> 00:11:25,440
+而等式的这一边，
+But this side of the equation,
+
+194
+00:11:25,480 --> 00:11:30,424
+因为 ψ(t) 等于 U 乘
+以 ψ₀，所以就是 PUψ₀。
+since psi of t is u times
+psi nought, is pu psi nought.
+
+195
+00:11:30,500 --> 00:11:31,500
+这只是简单的代入。
+By just substitution.
+
+196
+00:11:31,540 --> 00:11:33,790
+因此，我们所做的这个陈述就是：
+And so this statement that we're making is
+
+197
+00:11:33,830 --> 00:11:37,460
+PU 作用在 ψ₀ 上等于 UP 作用在 ψ₀ 上，
+that pu on psi nought is
+the same as up psi nought,
+
+198
+00:11:37,500 --> 00:11:40,460
+而且无论我们从什么态开始，这对任何态都成立。
+which is true for any state
+no matter what we start with.
+
+199
+00:11:40,500 --> 00:11:42,760
+这意味着，既然某件事对任何态都成立，
+So that means, since something
+is true for any state,
+
+200
+00:11:42,800 --> 00:11:45,460
+我们就可以去掉态，只讨论算符本身。
+we can get rid of the state and
+talk about just the operators.
+
+201
+00:11:45,500 --> 00:11:48,399
+无论你对什么东西操作，如果你先做 P 再做 U，
+No matter what you operate on,
+if you first do p and then u,
+
+202
+00:11:48,774 --> 00:11:51,460
+得到的结果与先做 U 再做 P 是一样的。
+you'll get the same result as
+if you first do u and then p.
+
+203
+00:11:51,500 --> 00:11:55,460
+在抽象数学之外，让我们用物理语言复述一遍。
+In abstract mathematics, let's repeat
+what it says in physical terms.
+
+204
+00:11:55,500 --> 00:12:00,560
+它的意思是，如果你先取一个态，
+It means that if you first take a state
+
+205
+00:12:00,600 --> 00:12:05,460
+等一会儿，然后再对它做反射，
+and wait a while and then reflect it,
+
+206
+00:12:05,500 --> 00:12:07,530
+你得到的状态，与
+you'll get the same condition as
+
+207
+00:12:07,570 --> 00:12:10,460
+先反射这个态，然后再等一会儿是一样的。
+if you first reflect the
+state and then wait a while.
+
+208
+00:12:10,500 --> 00:12:11,500
+这就是它的意思。
+And that's what it says.
+
+209
+00:12:11,540 --> 00:12:12,540
+这很清楚。
+That's clear.
+
+210
+00:12:12,580 --> 00:12:14,030
+当然，这只有在物理情境
+That's only true, of course,
+
+211
+00:12:14,070 --> 00:12:17,460
+具有这种反射对称性时才成立。
+if the physical situation has
+the symmetry of this reflection.
+
+212
+00:12:17,500 --> 00:12:22,370
+如果一边更重，或者电荷比另一边多，那么当然，
+If one side were heavier, more charged
+than the other, then, of course,
+
+213
+00:12:22,410 --> 00:12:24,460
+如果我们得到不同的东西，它就不成立，
+it isn't true if we get a different thing,
+
+214
+00:12:24,500 --> 00:12:26,659
+因为反射后的态不会以同样的方式演化。
+if the reflected state
+doesn't behave the same way.
+
+215
+00:12:29,500 --> 00:12:33,460
+当然不只是 P，任何其他能想到的操作也可以。
+Not only p, of course, but any other
+operation it can be thought of.
+
+216
+00:12:33,500 --> 00:12:36,430
+有很多这样的操作，
+There are a large number
+of operations which could--
+
+217
+00:12:36,470 --> 00:12:38,570
+我们一般用 Q 来代替 P 称呼它们，
+we'll call them in
+general q instead of p--
+
+218
+00:12:38,610 --> 00:12:42,460
+我们可以把它们叫做不同种类的对称操作。
+which we could call symmetry
+operations of different kinds.
+
+219
+00:12:42,500 --> 00:12:45,340
+例如，在另一种情况下，
+For example, one might consider in another
+
+220
+00:12:45,380 --> 00:12:49,460
+人们可能会考虑绕某一轴旋转的操作。
+circumstance the proposition
+of rotation around an axis.
+
+221
+00:12:49,500 --> 00:12:53,872
+假设沿 z 方向有一个磁场，
+仅此而已，作用在某个原子上。
+Suppose there's a magnetic field along the
+z direction and that's all on some atom.
+
+222
+00:12:54,500 --> 00:12:56,070
+那么如果你绕 z 方向旋转，
+Then if you rotate around the z direction,
+
+223
+00:12:56,110 --> 00:12:58,460
+你怎么转动你的坐标系都不会有任何区别。
+it doesn't make any difference
+how you turn your coordinates.
+
+224
+00:12:58,500 --> 00:13:04,460
+所以 Q 可以是绕 z 方向的旋转，
+或者 y 方向，或者任何——
+And so q could be a rotation around the z
+direction, say, or a y direction or any--
+
+225
+00:13:04,500 --> 00:13:08,570
+如果有磁场就不行——旋转一个角度 φ，
+well, not if there's a
+field-- a bi-angle phi,
+
+226
+00:13:08,871 --> 00:13:11,460
+我可以这样写，或者那样写。
+which I could write this way or this way.
+
+227
+00:13:11,500 --> 00:13:14,710
+或者如果原子上根本没有磁场，
+Or if there's no magnetic
+field on the atom at all
+
+228
+00:13:14,750 --> 00:13:18,460
+且作用力是中心力，那么就没有特定轴。
+and the force is central,
+so there's no axes.
+
+229
+00:13:18,500 --> 00:13:19,500
+我们不考虑质子的自旋。
+We don't worry about
+the spin of the proton.
+
+230
+00:13:19,540 --> 00:13:22,460
+我们只把它看作一个点电荷，不操心别的。
+We just consider it a point
+charge without any worrying.
+
+231
+00:13:22,500 --> 00:13:27,164
+那么绕其他某个轴的旋转，比如就可以是 Q。
+Then rotations, for example, about
+some other axis might be the q.
+
+232
+00:13:27,515 --> 00:13:30,460
+Q 还有许多其他可能的例子。
+There are a lot of other
+possible examples of q.
+
+233
+00:13:30,500 --> 00:13:34,460
+例如，我们可以考虑一个系统，
+以及当我们平移它时会发生什么。
+For example, we might consider a system
+and what happens when we displace it.
+
+234
+00:13:34,500 --> 00:13:38,400
+举一个有趣的例子，你记得我们讲过一条原子链，
+To take an interesting one, you
+remember we had a chain of atoms,
+
+235
+00:13:38,440 --> 00:13:40,460
+一条无限长的原子链。
+an infinitely long chain of atoms.
+
+236
+00:13:40,500 --> 00:13:42,304
+当时我们正在研究它的态。
+And we were studying the states of that.
+
+237
+00:13:42,615 --> 00:13:44,460
+这里有一个很有趣的操作。
+Now there's an interesting operation here.
+
+238
+00:13:44,500 --> 00:13:48,460
+也就是说，我们可以考虑如果把每个态
+往后移动一格会发生什么。
+That is, we can think of what happens if
+we take each state and move it back one.
+
+239
+00:13:48,500 --> 00:13:51,710
+或者如果我们把它参照到一组
+Or if we refer this to
+a set of coordinates
+
+240
+00:13:51,750 --> 00:13:54,460
+向前移动了一个步长 b 的坐标系，
+which are moved forward by one step b,
+
+241
+00:13:54,500 --> 00:13:59,078
+这样我们就能定义一个平移一个原子间距 b 的操作。
+so we could invent the displacement
+by one atomic distance b.
+
+242
+00:13:59,894 --> 00:14:03,460
+现在，把整个系统向后平移 b，
+Now the operation of displacing the
+whole system, or rather the reference,
+
+243
+00:14:03,500 --> 00:14:07,196
+或者把参考系向前平移 b 的操作，
+or the system backwards by
+b or the reference forwards,
+
+244
+00:14:07,558 --> 00:14:13,460
+是一个对称操作，因为这个世界不会因此而改变。
+is a symmetry operation because
+this world is unchanged by that.
+
+245
+00:14:13,500 --> 00:14:15,880
+但一旦我们在里面放了一个杂质原子，
+But the moment that we
+had a false atom in here,
+
+246
+00:14:15,920 --> 00:14:20,460
+它的能量是 E₀+F 而不是 E₀，
+这就不再是一个允许的对称操作了。
+which had an energy e0 plus f instead of
+e0, that's no longer an allowed operation.
+
+247
+00:14:20,500 --> 00:14:22,460
+它是一个允许做的操作。
+It's an allowed operation.
+
+248
+00:14:22,500 --> 00:14:28,460
+但世界在它下面不再对称，DU=UD 也不再成立。
+But the world is not symmetrical under it,
+and it will not be true that du equal ud.
+
+249
+00:14:28,500 --> 00:14:31,710
+我想展示这件事的一个
+An interesting,
+
+250
+00:14:31,750 --> 00:14:36,790
+有趣而
+special consequence of this
+
+251
+00:14:36,830 --> 00:14:41,460
+特别的推论。
+thing I would like to show.
+
+252
+00:14:41,500 --> 00:14:47,263
+顺便说一下，首先，对于短时间间隔，
+我们曾把这个东西写成 1，
+First, by the way, for short intervals of
+time, we have written this thing as one,
+
+253
+00:14:47,688 --> 00:14:49,460
+也就是没有时间间隔时的情况。
+which it would be if there
+were no time interval.
+
+254
+00:14:49,500 --> 00:14:51,460
+就是让态保持不变。
+Just leave the state alone.
+
+255
+00:14:51,500 --> 00:14:57,460
+加上——我是说减去 (i/ℏ) 乘以
+短时间间隔再乘以 H。
+Plus, I mean, minus i over h times the
+time interval for short times times h.
+
+256
+00:14:57,500 --> 00:15:00,710
+如果你把这两项都展开到 Δt 的一阶，
+And if you'll expand both of these
+things out to the order delta t,
+
+257
+00:15:00,750 --> 00:15:04,460
+这也说明如果 Q 是对称算符（我把 P 换成 Q），
+this also says that if q is a
+symmetry operator, I change p to q.
+
+258
+00:15:04,500 --> 00:15:07,460
+那么 QH 就等于 HQ。
+Then qh equals hq.
+
+259
+00:15:07,500 --> 00:15:10,374
+如果 Q 是一个不改变物理规律的操作。
+If q is a thing which
+doesn't change the physics.
+
+260
+00:15:11,045 --> 00:15:15,098
+现在我来展示第一个定理。
+And now I show first theorem.
+
+261
+00:15:15,600 --> 00:15:16,600
+定理。
+Theorem.
+
+262
+00:15:16,640 --> 00:15:21,986
+如果 ψ_A 是一个具有确定能量的态，
+If psi a is a state of definite energy,
+
+263
+00:15:22,780 --> 00:15:25,500
+这意味着算符 H 作用在它上面
+that means that the operator h on it
+
+264
+00:15:25,540 --> 00:15:29,103
+会给出能量数值乘以同一个态。
+gives the number energy
+times the same state.
+
+265
+00:15:30,086 --> 00:15:34,570
+也就是说，如果 ψ_A 是定态能量态，
+That is, if psi a is a
+state of definite energy,
+
+266
+00:15:34,610 --> 00:15:40,261
+那么对称变换产生的态也具有相同的能量。
+then the symmetry produced
+state has the same energy.
+
+267
+00:15:40,643 --> 00:15:44,000
+比方说，这个新态 ψ'_A
+This new state, psi prime a, say,
+
+268
+00:15:44,813 --> 00:15:48,221
+与原来的态具有相同的能量。
+has the same energy as the old state.
+
+269
+00:15:49,500 --> 00:15:50,500
+为什么呢？
+Why?
+
+270
+00:15:50,540 --> 00:15:53,710
+这个嘛，如果物理规律没有任何区别，
+Well, heck, if the physics
+doesn't make any difference,
+
+271
+00:15:53,750 --> 00:15:55,560
+你从某个态出发，
+and you start with a certain state,
+
+272
+00:15:55,600 --> 00:15:58,460
+而且把系统翻转过来也没什么区别，
+and if it doesn't make any difference
+if you flip-flop the thing,
+
+273
+00:15:58,500 --> 00:16:02,460
+那么翻转后的态必然与原来的态能量相同。
+then the flip-flop state's got to have
+the same energy as the other state.
+
+274
+00:16:02,500 --> 00:16:05,120
+这既真实又显而易见，什么都好，
+That's true, clear, and everything else,
+
+275
+00:16:05,160 --> 00:16:09,460
+但我们还是用高明的数学戏法来证明一下。
+but let's try to prove it by our
+high-class mathematical shenanigans.
+
+276
+00:16:09,500 --> 00:16:15,460
+我们回到这些代数形式，看看能推导出什么。
+We start back here with these
+algebraic forms and see what we can do.
+
+277
+00:16:15,500 --> 00:16:19,460
+我这么做只是为了让大家练习摆弄符号，
+I do this only to get you to
+practice playing with symbols,
+
+278
+00:16:19,500 --> 00:16:21,200
+因为很多人都在这么做，
+because they find a lot of people doing
+
+279
+00:16:21,240 --> 00:16:22,460
+并且以为自己明白自己在做什么。
+that and thinking they
+understand what they're doing.
+
+280
+00:16:22,500 --> 00:16:24,460
+你们也可以加入这个行列。
+You might join the crew.
+
+281
+00:16:24,500 --> 00:16:27,280
+你看，从物理上很容易理解，
+Now, you see, it's easy to
+understand physically that
+
+282
+00:16:27,320 --> 00:16:29,460
+把它翻转过来，能量是一样的。
+if you flip it over it's the same energy.
+
+283
+00:16:29,500 --> 00:16:31,460
+但要严格证明它就没那么容易了。
+It isn't so easy to demonstrate it.
+
+284
+00:16:31,500 --> 00:16:33,460
+不过，其实也不算太难。
+However, it isn't too bad.
+
+285
+00:16:33,500 --> 00:16:38,570
+我们要证明态 Q ψ_A（我称之为 ψ'_A）
+We would like to prove that the state
+Q psi A, which I called psi A prime,
+
+286
+00:16:38,610 --> 00:16:40,690
+具有这样的性质：
+has the property
+
+287
+00:16:40,730 --> 00:16:47,380
+H 作用在 ψ'_A 上等于同一个 E
+that H on psi A is equal to the same E
+
+288
+00:16:47,420 --> 00:16:52,630
+乘以 ψ'_A，就像
+times psi A prime as there was
+
+289
+00:16:52,670 --> 00:16:54,460
+原来态 ψ_A 的能量 E 一样。
+originally the E for state psi A.
+
+290
+00:16:54,500 --> 00:16:55,500
+怎么证明？
+How?
+
+291
+00:16:55,540 --> 00:17:00,460
+直接把这个式子代入进去就行。
+Well, you substitute this thing.
+
+292
+00:17:00,500 --> 00:17:05,460
+好，那么 H Q ψ_A 等于什么？
+Okay, so H Q psi A is equal what?
+
+293
+00:17:05,500 --> 00:17:09,460
+H Q 总是等于 Q H。
+Well, H Q is always the same as Q H.
+
+294
+00:17:09,500 --> 00:17:15,460
+这很棒，因为我们知道 H ψ_A 是什么。
+And that's nice, because H
+psi A, we know what that is.
+
+295
+00:17:15,500 --> 00:17:16,500
+它就是 E ψ_A，
+That's just E psi A
+
+296
+00:17:16,540 --> 00:17:19,460
+因为这是问题陈述中的已知条件之一：
+because that's one of the given conditions
+of the statement of the problem,
+
+297
+00:17:19,500 --> 00:17:22,460
+ψ_A 本身具有能量 E。
+that psi A itself has energy E.
+
+298
+00:17:22,500 --> 00:17:24,460
+现在，对于一个数和一个算符，
+Now, a number in an operator,
+
+299
+00:17:24,500 --> 00:17:27,460
+你可以先用算符作用，再把数放进去。
+you can put the number in after
+you operate with the operator.
+
+300
+00:17:27,500 --> 00:17:31,460
+先乘算符再乘数，或者反过来都可以。
+You first multiply by the operator and
+then the number or the other way around.
+
+301
+00:17:31,500 --> 00:17:36,570
+看看前面定义，这就是 ψ'_A，
+And this just means, looking
+at what this was, psi prime,
+
+302
+00:17:36,610 --> 00:17:41,460
+所以 H ψ'_A 确实等于 E 乘以 ψ'_A。
+that H psi prime A is, in
+fact, E times psi prime A.
+
+303
+00:17:41,500 --> 00:17:47,460
+这只是用复杂的方式说了一件简单的事，
+It's just a complicated way
+of saying a simple thing,
+
+304
+00:17:47,500 --> 00:17:49,870
+但这是
+but it's
+
+305
+00:17:49,910 --> 00:17:56,460
+很好的符号练习。
+playing good games.
+
+306
+00:17:56,500 --> 00:17:59,460
+现在，我们来看另一种情况。
+Now, we turn to another situation.
+
+307
+00:17:59,500 --> 00:18:01,640
+关于这个定理，第一件很有趣的事是，
+Well, the first thing that's
+very interesting about this is
+
+308
+00:18:01,680 --> 00:18:03,607
+它似乎暗示着——
+that this would suggest,
+
+309
+00:18:04,364 --> 00:18:06,460
+这个定理似乎暗示着，
+this theorem would suggest,
+
+310
+00:18:06,500 --> 00:18:10,128
+如果系统具有高度对称性，它就总是高度简并的。
+that your systems are always very
+degenerate if they have high symmetry.
+
+311
+00:18:10,546 --> 00:18:12,560
+因为如果它有高度对称性，你就可以用
+Because if it has a high symmetry,
+then you can do this and that
+
+312
+00:18:12,600 --> 00:18:15,460
+各种花哨的算符对它做这做那，
+and the other thing to it
+with all these fancy operators
+
+313
+00:18:15,500 --> 00:18:18,460
+从而得到成百上千万个能量相同的不同态。
+and get millions of different
+states with the same energy.
+
+314
+00:18:18,500 --> 00:18:20,001
+但事实并非如此。
+That isn't the case.
+
+315
+00:18:20,703 --> 00:18:24,460
+实际情况是，大自然很聪明，她是这么做的：
+What happens is, clever,
+nature does it this way.
+
+316
+00:18:24,500 --> 00:18:27,710
+她不想——我也不知道该怎么说，我表达得太蠢了，
+She doesn't want to, I don't know
+what, well, I put it stupidly,
+
+317
+00:18:27,750 --> 00:18:31,460
+但在许多情况下，其实只有少数几个能级。
+but what happens is in many situations,
+there are only a few energy levels.
+
+318
+00:18:31,500 --> 00:18:34,532
+比方说，假设系统完全没有简并。
+Suppose, for example, the
+system is not degenerate at all.
+
+319
+00:18:35,570 --> 00:18:36,570
+假设我们有一个能级，
+Suppose we have a level
+
+320
+00:18:36,610 --> 00:18:39,460
+它在一个对称的系统中是非简并的。
+which is not degenerate on a
+system which is symmetrical.
+
+321
+00:18:39,500 --> 00:18:40,500
+这可能吗？
+Is that possible?
+
+322
+00:18:40,540 --> 00:18:41,540
+嗯，是的。
+Well, yes.
+
+323
+00:18:41,580 --> 00:18:44,430
+想想刚才擦掉的双态系统，
+Consider the two-state
+system which is erased now,
+
+324
+00:18:44,470 --> 00:18:49,471
+氢分子离子中在两个质子间来回翻转的电子。
+flip-flop back and forth between the two
+protons for the hydrogen molecular ion.
+
+325
+00:18:50,500 --> 00:18:52,460
+一开始有一个双重能级，
+There was a double level at the beginning,
+
+326
+00:18:52,500 --> 00:18:54,460
+但一旦考虑相互作用，它就分裂了，
+but it splits when you
+talk about the interaction,
+
+327
+00:18:54,500 --> 00:18:58,460
+每个能级都是单能级，于是它们都不再简并。
+and each level is a single level,
+so then neither of them degenerate.
+
+328
+00:18:58,500 --> 00:19:00,980
+那么，这必然意味着，我把算符作用在
+What that must imply,
+then, is that the new state
+
+329
+00:19:01,020 --> 00:19:05,500
+旧态上得到的新态，必须是同一个态。
+which I get by putting the operation
+on the old one must be the same state.
+
+330
+00:19:06,155 --> 00:19:08,430
+因为如果系统是非简并的，
+For if the system is not degenerate,
+
+331
+00:19:08,470 --> 00:19:12,530
+我就不可能通过这个操作造出新态，
+I can't make a new state by
+putting this operation on,
+
+332
+00:19:12,570 --> 00:19:16,460
+尽管表面上我找到了能量系统的新解。
+and yet I found a new solution,
+apparently, to the energy system.
+
+333
+00:19:16,500 --> 00:19:20,460
+如果这个态只能代表一个非简并能级，
+If this state can only represent
+a non-degenerate level,
+
+334
+00:19:20,500 --> 00:19:22,620
+即只有一个解的能级，
+that is a level which
+has only one solution,
+
+335
+00:19:22,660 --> 00:19:25,460
+那么这个态就必须和原来的态相同。
+if this thing is the same state as that.
+
+336
+00:19:25,500 --> 00:19:31,460
+所以在非简并系统中，如果能级非简并，
+So in a non-degenerate system, it's
+necessary, if the level is non-degenerate,
+
+337
+00:19:31,500 --> 00:19:34,030
+ψ'_A 就必须等于
+that psi A prime is equal to
+
+338
+00:19:34,070 --> 00:19:38,978
+ψ_A 乘以某个常数相位因子。
+some constant phase
+difference only from psi A.
+
+339
+00:19:39,600 --> 00:19:43,362
+它必须是同一个态，但相位不一定相同。
+It's got to be the same state, but
+we can't be sure it's the same phase.
+
+340
+00:19:43,613 --> 00:19:48,331
+换句话说，在非简并系统中，
+In other words, in a
+non-degenerate system,
+
+341
+00:19:48,771 --> 00:19:54,660
+单个能级总是具有这种性质：如果你作用 Q，
+a single energy level always has to have
+this property that if you operate a Q,
+
+342
+00:19:54,700 --> 00:19:59,258
+你会得到一个相位变化乘以原态。
+that you get a phase change
+times the original state.
+
+343
+00:19:59,554 --> 00:20:03,199
+我这么说不太妥当，讲义里写得更好，
+Now, I put it in an unfortunate
+way, it's put better in the notes,
+
+344
+00:20:03,524 --> 00:20:06,140
+因为这听起来好像只有
+because this implies
+this is only interesting
+
+345
+00:20:06,180 --> 00:20:08,520
+在非简并能级的情况下才有趣，
+in the case of a non-degenerate level,
+
+346
+00:20:08,560 --> 00:20:10,460
+但其实正好相反。
+but it is the other way.
+
+347
+00:20:10,500 --> 00:20:11,500
+我本可以这样开头。
+I could have started with this.
+
+348
+00:20:11,540 --> 00:20:12,960
+存在某些态，
+There are certain states which,
+
+349
+00:20:13,000 --> 00:20:16,460
+当你执行对称操作时，态本身不变，
+when you perform the operation,
+doesn't change the state.
+
+350
+00:20:16,500 --> 00:20:18,460
+只是乘上一个相位因子。
+It only multiplies it by a phase.
+
+351
+00:20:18,500 --> 00:20:19,962
+这些态特别有趣。
+Those are especially interesting.
+
+352
+00:20:20,718 --> 00:20:24,120
+其中一个性质是，如果没有简并，
+One of the properties is that
+if you do not have degeneracy,
+
+353
+00:20:24,844 --> 00:20:26,460
+态就必须具有这种性质，
+the state has to have this property,
+
+354
+00:20:26,500 --> 00:20:28,460
+但这只是众多有趣性质之一。
+but that's only one of the
+interesting properties.
+
+355
+00:20:28,500 --> 00:20:34,460
+即使在简并情况下，这类态也值得研究。
+It's worth our investigating states of
+this kind, even in degenerate situations.
+
+356
+00:20:34,500 --> 00:20:36,460
+所以我们要研究这类态。
+So we'll investigate states of this kind.
+
+357
+00:20:36,500 --> 00:20:39,259
+我来举个例子。
+Let me give an example.
+
+358
+00:20:39,728 --> 00:20:43,391
+当然，如果 Q 是反射算符 P，
+Certainly, the state number,
+if Q is the operator P,
+
+359
+00:20:43,918 --> 00:20:49,450
+而态 1 是 ψ_A，
+the reflection, and one is psi A,
+
+360
+00:20:49,490 --> 00:20:53,460
+这就不是那种情况，因为它会产生不同的态 2。
+this is not the case, because it
+produces two, which is a different state.
+
+361
+00:20:53,500 --> 00:20:56,460
+但请记住，真正的能级其实是什么。
+But remember what the energy
+levels, in fact, were.
+
+362
+00:20:56,500 --> 00:21:00,460
+有一些新态，我想我们称之为 I 和 II。
+There were some new states, which
+we called eins and psi, I think.
+
+363
+00:21:00,500 --> 00:21:05,570
+其中一个是态 1 和态 2 相加的线性组合，
+And one or the other of them was a linear
+combination of one and two added together,
+
+364
+00:21:05,610 --> 00:21:08,460
+比如再除以根号 2。
+divided by the square
+root of two, for instance.
+
+365
+00:21:08,500 --> 00:21:14,460
+现在看看把反射操作应用到态 I 上会怎样。
+Now let's see what happens if we apply
+the reflection operation to this state, I.
+
+366
+00:21:14,500 --> 00:21:19,460
+它等于根号 2 分之 1 乘以 P
+ 作用在 1 加 P 作用在 2。
+It's equal to one over the square root
+of two times P on one plus P on two.
+
+367
+00:21:19,500 --> 00:21:22,430
+嗯，写快一点方便快速理解。
+Well, it's fast writing
+for quick understanding.
+
+368
+00:21:22,470 --> 00:21:25,460
+它就是根号 2 分之 1 乘以态 2 加态 1。
+It's just one over the square
+root of two on two, one.
+
+369
+00:21:25,500 --> 00:21:31,460
+但 1 加 2 等于 2 加 
+1，是同一个态，所以等于 I。
+But one plus two is two plus one, and
+it's the same state, so it's equal to I.
+
+370
+00:21:31,500 --> 00:21:33,070
+这就是一个特殊的例子，
+So here's a special example
+
+371
+00:21:33,110 --> 00:21:36,460
+其中对称操作重现了同一个态。
+where a symmetry operation
+reproduces the same state.
+
+372
+00:21:36,500 --> 00:21:40,477
+这是那种情况的特例，只不过 δ 等于零。
+It's a special example of this case,
+except that delta is equal to zero.
+
+373
+00:21:40,819 --> 00:21:43,710
+另一个有趣的态——
+The other state that
+was interesting in the--
+
+374
+00:21:43,750 --> 00:21:49,235
+另一个感兴趣的态是态 II，即 1 减 2。
+another state of interest is the
+state two, which is one minus.
+
+375
+00:21:49,798 --> 00:21:55,241
+然后它就变成这个减去这个。
+And then it becomes this minus this.
+
+376
+00:21:55,744 --> 00:21:57,190
+当你把它翻转过来时，
+And when you turn it around,
+
+377
+00:21:57,230 --> 00:22:00,480
+它是根号 2 分之 1 乘以 2 减 1，
+it's the square root of two
+times this two minus one,
+
+378
+00:22:00,520 --> 00:22:02,460
+这正好是你出发时的态的反号。
+and that's just the backwards
+of the state you started with.
+
+379
+00:22:02,500 --> 00:22:05,500
+所以在这个例子中，δ 等于 π。
+So here's an example in
+which the delta is pi.
+
+380
+00:22:10,500 --> 00:22:15,898
+顺便说一下，对于操作 P，δ 只能是 0 或 π。
+Incidentally, for the operation P,
+the delta must either be zero or pi.
+
+381
+00:22:16,762 --> 00:22:18,460
+这里这两种情况我们都遇到了。
+And then we have both cases here.
+
+382
+00:22:18,500 --> 00:22:21,460
+P 乘以 P，如果我做两次 P 会怎样？
+P times P, what would
+happen if I did P twice?
+
+383
+00:22:21,500 --> 00:22:24,460
+如果我反射两次，我就回到了原来的位置。
+If I reflect twice, I'm right
+back where I was before.
+
+384
+00:22:24,500 --> 00:22:25,500
+我什么都没改变。
+I haven't done anything.
+
+385
+00:22:25,540 --> 00:22:27,269
+所以我得到了同一个态。
+So I have the same state.
+
+386
+00:22:27,661 --> 00:22:31,460
+因此，如果我分两步来看发生了什么：
+And so if I think of what
+happens in two steps.
+
+387
+00:22:31,500 --> 00:22:37,640
+如果 P ψ 等于 e^(iδ) ψ，
+If P psi equaled E to the I delta psi,
+
+388
+00:22:37,680 --> 00:22:39,460
+然后我再作用一次，
+and then I did it again,
+
+389
+00:22:39,500 --> 00:22:43,500
+数值提出来，我就得到 e^(2iδ)。
+the number comes through, and
+I just get E to the 2I delta.
+
+390
+00:22:44,042 --> 00:22:48,460
+所以 e^(2iδ) ψ 必须等于 ψ。
+So E to the 2I delta psi must be psi.
+
+391
+00:22:48,500 --> 00:22:52,460
+这意味着 2δ 等于 2π 的整数倍，
+And that means that 2I delta is
+equal to the multiple of 2 pi,
+
+392
+00:22:52,500 --> 00:22:57,307
+所以 δ 要么是 0，要么是 π。
+so either delta is zero or pi.
+
+393
+00:22:59,100 --> 00:23:02,460
+另一个涉及相位变化的例子是这样的。
+Another example where phase
+change is involved is this.
+
+394
+00:23:02,500 --> 00:23:06,460
+如果我们取右旋圆偏振光所代表的态，
+If we take the state represented by
+right-hand circularly polarized light,
+
+395
+00:23:06,500 --> 00:23:09,460
+我相信你们在某处已经证明过，
+I believe that somewhere along
+the line you demonstrated
+
+396
+00:23:09,500 --> 00:23:11,520
+如果你旋转坐标轴
+that if you rotate the coordinate axes,
+
+397
+00:23:11,560 --> 00:23:15,570
+（这与从旋转后的视角观察同一事物相同）
+which is the same thing as looking at
+the thing from a rotated point of view,
+
+398
+00:23:15,610 --> 00:23:19,132
+旋转一个角度 φ，那么这个态——
+by an angle phi, that the state,
+
+399
+00:23:19,531 --> 00:23:22,274
+右旋圆偏振态，仍然是同一个态。
+right-hand circular, is the same state.
+
+400
+00:23:22,901 --> 00:23:24,440
+当你换个角度看它时，
+The right-hand circular light
+is still right-hand circular
+
+401
+00:23:24,480 --> 00:23:25,500
+右旋圆偏振光依然是右旋圆偏振光。
+when you look at it at an angle.
+
+402
+00:23:25,540 --> 00:23:26,540
+它是同一个态。
+It's the same state.
+
+403
+00:23:26,580 --> 00:23:30,460
+但它有一个相位变化，等于 e^(iφ) 乘以原态。
+But it has a phase change, E
+to the I phi times the old one.
+
+404
+00:23:30,500 --> 00:23:32,460
+这就是一个对称操作的例子。
+So here's an example of an operation.
+
+405
+00:23:32,500 --> 00:23:33,500
+哎呀。
+Oops.
+
+406
+00:23:33,540 --> 00:23:39,360
+这应该是绕传播方向旋转角度 φ，
+This is supposed to be rotation by angle
+phi about the direction of propagation on
+
+407
+00:23:39,400 --> 00:23:42,350
+作用在右旋圆偏振光上等于
+right-hand circular light is equal to E to
+
+408
+00:23:42,390 --> 00:23:45,460
+e^(iφ) 乘以右旋圆偏振光。
+the I phi times the
+right-hand circular light.
+
+409
+00:23:45,500 --> 00:23:48,100
+这是旋转的另一个例子，
+This is an example, another
+example of a rotation,
+
+410
+00:23:48,140 --> 00:23:50,500
+一个产生相移的操作的例子。
+of an operation which
+gives us a phase shift.
+
+411
+00:23:53,500 --> 00:23:54,500
+好的。
+All right.
+
+412
+00:23:54,540 --> 00:23:56,460
+现在假设我们有这样一种情况，
+Now suppose that we have such a situation,
+
+413
+00:23:56,500 --> 00:23:57,657
+我们有一个态，
+that we have a state for
+
+414
+00:23:58,188 --> 00:24:01,784
+对称操作对它产生该态的倍数 e^(iδ)。
+which the symmetry operation
+produces a multiple of the state,
+
+415
+00:24:02,407 --> 00:24:06,460
+（即 e^(iδ) 倍）。
+E to the I delta.
+
+416
+00:24:06,500 --> 00:24:11,570
+我现在想证明一个我需要的定理，
+I would now demonstrate
+the V-theorem that I want,
+
+417
+00:24:11,610 --> 00:24:13,460
+那就是如果物理规律是对称的，
+which is that the delta
+doesn't change with time
+
+418
+00:24:13,500 --> 00:24:14,500
+那么 δ 不会随时间改变。
+if the physics of the
+situation is symmetric.
+
+419
+00:24:15,220 --> 00:24:21,460
+因为设 ψ_A 为时刻 t=0 时的态。
+Because let psi A be the
+state at time t equals 0.
+
+420
+00:24:21,500 --> 00:24:23,460
+当然，我们不妨记为 ψ(0)。
+Of course, let's say psi 0.
+
+421
+00:24:23,500 --> 00:24:24,829
+并设它满足
+And let it be so
+
+422
+00:24:25,095 --> 00:24:30,460
+Q ψ(0) 等于 e^(iδ) 乘以 ψ(0)。
+that Q of psi 0 is equal to
+E to the I delta times psi 0.
+
+423
+00:24:30,500 --> 00:24:35,500
+然后设 ψ(t) 为过了一段时间后演化出的态。
+Then let psi of t be the state
+that's developed after a while.
+
+424
+00:24:35,734 --> 00:24:36,734
+问题：
+Problem.
+
+425
+00:24:36,774 --> 00:24:41,000
+证明 Q ψ(t) 也等于
+To prove that Q of psi t is
+
+426
+00:24:41,040 --> 00:24:47,460
+e^(iδ) 乘以 ψ(t)。
+also E to the I delta times psi t.
+
+427
+00:24:47,500 --> 00:24:49,460
+这有点多余。
+It's kind of a waste.
+
+428
+00:24:49,500 --> 00:24:50,500
+书里都有。
+It's in the book.
+
+429
+00:24:50,540 --> 00:24:52,500
+好吧，我非常快地证一遍。
+All right. I'll do it very quickly.
+
+430
+00:24:52,540 --> 00:24:55,415
+我把 Q 作用在 ψ(t) 上。
+I take Q on psi t.
+
+431
+00:24:55,909 --> 00:24:59,410
+这等同于 Q U ψ(0)。
+That's the same as Q u psi 0.
+
+432
+00:24:59,710 --> 00:25:02,460
+这又等同于 U Q ψ(0)。
+That's the same as U q psi 0.
+
+433
+00:25:02,500 --> 00:25:03,500
+为什么？
+Why?
+
+434
+00:25:03,540 --> 00:25:05,560
+因为假设物理世界在操作 Q 下
+Because assuming that the world is
+
+435
+00:25:05,600 --> 00:25:08,620
+是对称的，
+symmetrical physically
+under the operation Q,
+
+436
+00:25:08,660 --> 00:25:10,460
+那么这就是那个伟大的论断。
+then this is that great statement.
+
+437
+00:25:10,500 --> 00:25:13,250
+现在，Q ψ(0) 是 e^(iδ) ψ(0)，
+Now, Q psi 0 is E to the I delta psi 0,
+
+438
+00:25:13,290 --> 00:25:17,500
+而数字总是可以提到算符前面。
+and numbers can always be put
+first before the operators.
+
+439
+00:25:18,866 --> 00:25:23,460
+但 U ψ(0) 等于 ψ(t)。
+But U psi 0 is equal to psi t.
+
+440
+00:25:23,500 --> 00:25:27,460
+换句话说，我证明了 Q ψ(t)
+ 等于 e^(iδ) ψ(t)。
+In other words, I proved it that
+Q psi t is E to the I delta psi t.
+
+441
+00:25:27,500 --> 00:25:28,500
+那么，这意味着什么？
+Now, what is that?
+
+442
+00:25:28,711 --> 00:25:30,555
+这就是一条守恒律，因为它表明
+That's a conservation law because it says
+
+443
+00:25:31,268 --> 00:25:33,570
+存在一个与该物理情景相关的数值，
+that there's a number
+associated with the situation
+
+444
+00:25:33,610 --> 00:25:35,460
+你可以在一开始就确定它。
+which you could determine
+in the beginning.
+
+445
+00:25:35,500 --> 00:25:39,810
+即当你旋转坐标系时，相位变化了多少。
+Namely, how much the phase changes
+when you rotate the coordinate system.
+
+446
+00:25:41,238 --> 00:25:43,282
+20 年后这个数值依然不变。
+This number is the same 20 years later.
+
+447
+00:25:45,244 --> 00:25:46,460
+这就是守恒律。
+And so is the conservation law.
+
+448
+00:25:46,500 --> 00:25:50,455
+对称性与守恒律之间的联系就在这里。
+And so the connection of symmetries
+to conservation laws is here.
+
+449
+00:25:52,511 --> 00:25:55,560
+例如，如果世界是这样的：
+For instance, if the world is such
+
+450
+00:25:55,600 --> 00:26:00,985
+反射不会造成任何区别，
+that reflections don't
+make any difference,
+
+451
+00:26:01,505 --> 00:26:04,460
+那么一个在反射下对称的态——
+then a state which is
+symmetric under reflection,
+
+452
+00:26:04,500 --> 00:26:07,710
+即反射后产生相同态（δ=0）的态，
+which produces the same state under
+reflection, for which delta is 0,
+
+453
+00:26:07,750 --> 00:26:13,148
+我们称之为偶宇称态，它将永远保持这一性质。
+which we call a state of even parity,
+will always have that property.
+
+454
+00:26:13,500 --> 00:26:14,650
+另一方面，
+On the other hand,
+
+455
+00:26:14,856 --> 00:26:18,930
+如果反射产生原态的负值，
+if the reflection produces the
+negative of the original state,
+
+456
+00:26:20,317 --> 00:26:22,460
+你记得反射只有这两种可能。
+you remember there were only those
+two possibilities for reflection.
+
+457
+00:26:22,500 --> 00:26:25,160
+我们称之为奇宇称态。
+We call that a state of odd parity.
+
+458
+00:26:25,906 --> 00:26:30,460
+如果世界的物理规律在反射对称下是对称的，
+And if the physical laws of the world were
+symmetrical under reflection symmetry,
+
+459
+00:26:30,500 --> 00:26:34,460
+我们就能推导出奇宇称态将永远保持为奇宇称态。
+we could deduce that an odd state
+would always remain an odd state.
+
+460
+00:26:34,500 --> 00:26:37,460
+这就叫做宇称守恒。
+And that's called the
+conservation of parity.
+
+461
+00:26:37,500 --> 00:26:38,500
+人们曾经相信
+It was once believed
+
+462
+00:26:38,540 --> 00:26:41,460
+物理定律在反射下是对称的，
+that the laws of physics were
+symmetrical under reflections,
+
+463
+00:26:41,500 --> 00:26:44,450
+但后来发现贝塔衰变定律
+but it has been found
+that the law of beta decay
+
+464
+00:26:44,490 --> 00:26:48,460
+以及与之相关的其他弱相互作用违反了这一定律。
+and the other weak interactions
+associated with it violate this law.
+
+465
+00:26:48,500 --> 00:26:52,460
+正宇称态可以转变为负宇称态，
+And the state of positive parity can
+turn into one of negative parity,
+
+466
+00:26:52,500 --> 00:26:56,460
+这仅仅意味着 U 与之并不——用我们的术语说——对易。
+which merely means that the U
+doesn't, as we say, commute.
+
+467
+00:26:56,500 --> 00:26:58,460
+我刚才忘了用这个正确的词。
+I forgot to use the right word.
+
+468
+00:26:58,500 --> 00:27:01,700
+如果两个算符无论按什么顺序相乘
+If two operators are such that
+it doesn't make any difference in
+
+469
+00:27:01,740 --> 00:27:05,473
+结果都没有任何区别，我们就说它们对易。
+which order you multiply
+them, we say they commute.
+
+470
+00:27:06,006 --> 00:27:07,460
+Q 和 U 不会——
+The Q and U will not--
+
+471
+00:27:07,500 --> 00:27:08,500
+反射操作
+the operation of reflection
+
+472
+00:27:08,540 --> 00:27:10,460
+和等待一段时间的演化操作不对易。
+and the operation of waiting
+a while do not commute.
+
+473
+00:27:10,500 --> 00:27:12,460
+这等同于说
+That means that's the same thing as saying
+
+474
+00:27:12,500 --> 00:27:15,315
+大自然在反射下并不是完全对称的。
+that the nature is not completely
+symmetrical under reflection.
+
+475
+00:27:16,093 --> 00:27:19,460
+但对于所有不涉及贝塔衰变的普通过程，
+But for all ordinary processes
+which don't involve this beta decay,
+
+476
+00:27:19,500 --> 00:27:21,460
+比如光的发射
+such as light emission
+
+477
+00:27:21,500 --> 00:27:24,460
+以及原子核内部物理，在极高的近似下，
+and internal nuclear physics
+to an excellent approximation,
+
+478
+00:27:24,500 --> 00:27:27,500
+一切都是成立的。
+there's no-- everything's all right.
+
+479
+00:27:28,220 --> 00:27:30,710
+也就是说，
+That is,
+
+480
+00:27:30,750 --> 00:27:34,180
+宇称
+the parity
+
+481
+00:27:35,573 --> 00:27:38,847
+是守恒的，
+is conserved,
+
+482
+00:27:39,280 --> 00:27:42,500
+我是说。
+I mean.
+
+483
+00:27:45,500 --> 00:27:46,500
+下面这一点书里没有。
+It isn't in the book, the following.
+
+484
+00:27:46,540 --> 00:27:51,610
+事实证明，如果情况——哦，
+It turns out that if the situation-- oh,
+
+485
+00:27:51,650 --> 00:27:52,650
+抱歉，算了，
+excuse me, never mind,
+
+486
+00:27:52,690 --> 00:27:57,542
+我就留着这个不擦了。
+I'll leave that up.
+
+487
+00:27:58,600 --> 00:28:00,460
+通过使用——
+It is possible by using--
+
+488
+00:28:00,500 --> 00:28:03,580
+守恒律及其与对称性联系的一大优势在于，
+one of the advantages of the conservation
+laws and its connection to symmetry is
+
+489
+00:28:03,620 --> 00:28:06,710
+我们往往只需利用对称性论证，
+that it's often quite possible
+to discover a great deal
+
+490
+00:28:06,750 --> 00:28:10,460
+就能发现关于波函数或解的大量性质
+about the character of the wave
+functions or the solutions--
+
+491
+00:28:10,500 --> 00:28:16,318
+（这一点书里也没有）。
+this is not in the book either--
+by using symmetry arguments.
+
+492
+00:28:16,908 --> 00:28:19,460
+如果系统没有简并或简并度不高，
+If the system is not very
+degenerate or too degenerate,
+
+493
+00:28:19,500 --> 00:28:21,460
+那么你看，我们就能推导出
+then we can deduce, you see,
+
+494
+00:28:21,500 --> 00:28:24,450
+它是偶宇称还是奇宇称等等，
+that the thing is an even
+or odd in parity and so on,
+
+495
+00:28:24,490 --> 00:28:26,460
+推导出态必须是这样的组合。
+that the states must
+be of this combination.
+
+496
+00:28:26,500 --> 00:28:28,399
+我们之前是通过解方程算出这一点的。
+We worked this out by solving an equation.
+
+497
+00:28:28,859 --> 00:28:32,039
+但现在我们本可以通过
+But now we could have worked these facts
+
+498
+00:28:33,182 --> 00:28:35,395
+关于态的对称性论证直接得出这些事实。
+out by arguments about
+the symmetry of the state.
+
+499
+00:28:35,714 --> 00:28:40,460
+如果你遇到足够对称的情况，这有时非常有用。
+And this is sometimes very useful if
+you have a symmetrical enough situation.
+
+500
+00:28:40,500 --> 00:28:44,460
+尽可能多地获取波函数的信息非常有用，
+To get as much information of the wave
+function as you can is very useful
+
+501
+00:28:44,500 --> 00:28:47,500
+因为有时方程相当难解。
+because sometimes it's quite
+hard to solve the equations.
+
+502
+00:28:51,227 --> 00:28:52,460
+我刚才指出过，
+It turns out, I pointed out,
+
+503
+00:28:52,500 --> 00:28:57,234
+如果这个能级是非简并的，它就必须具有这种性质。
+that if this level were not degenerate,
+that it must have this property.
+
+504
+00:28:58,812 --> 00:29:01,294
+而我正要说的书里没有的论断——
+And the statement that I was going
+to say that's not in the book,
+
+505
+00:29:01,756 --> 00:29:03,460
+我也懒得去证明它了，
+and which I will not bother to prove,
+
+506
+00:29:03,500 --> 00:29:07,460
+虽然我准备好了，但我不想浪费时间——
+although I prepared to do so, but
+I'm not going to waste the time,
+
+507
+00:29:07,500 --> 00:29:12,460
+就是如果一个态是简并的，它不必具有这种性质。
+is that if a state is degenerate,
+it need not have this property.
+
+508
+00:29:12,500 --> 00:29:14,460
+但在简并能级中，
+But in the degenerate levels,
+
+509
+00:29:14,500 --> 00:29:18,460
+总是可以选择基态的某些组合。
+certain combinations of base
+states can always be chosen.
+
+510
+00:29:18,500 --> 00:29:22,460
+你总能找到这样的组合，使得其中每一个都具有这种性质。
+You can always find such combinations
+that each one of them has this property.
+
+511
+00:29:22,500 --> 00:29:25,430
+所以如果系统具有对称性，
+So if the system has a symmetry,
+
+512
+00:29:25,470 --> 00:29:28,460
+你总能使用一组基态，使得
+you can always use a set of base
+states for which every one of the,
+
+513
+00:29:28,500 --> 00:29:32,460
+对称操作（而非不对称操作）
+for which the symmetry operations
+have this asymmetry operation,
+
+514
+00:29:32,500 --> 00:29:34,668
+在所有这些态上都具有这种性质。
+rather, has this property
+on all the states.
+
+515
+00:29:35,744 --> 00:29:38,460
+我举一个相当有趣的例子。
+I take an example that's
+rather interesting.
+
+516
+00:29:38,500 --> 00:29:41,710
+假设我们考虑这个操作 D：
+Suppose that we consider
+this operation D of the
+
+517
+00:29:41,750 --> 00:29:44,473
+将所有原子沿着链向后平移。
+displacement of all the
+atoms back along the chain.
+
+518
+00:29:45,820 --> 00:29:49,750
+我要讨论它，并展示我无需写出
+I'm going to discuss it and to show that I
+can figure out what the wave function for
+
+519
+00:29:49,790 --> 00:29:52,600
+我们之前写过的微分方程，
+that system has to be without ever
+having written the differential equation,
+
+520
+00:29:52,640 --> 00:29:54,206
+就能算出该系统的波函数必须是什么样子。
+which we wrote once before.
+
+521
+00:29:55,429 --> 00:29:56,500
+这部分内容书上没有。
+This is not in the book.
+
+522
+00:29:56,540 --> 00:29:59,780
+算符 D 作用在态 xn 上，
+The operation D on the state xn,
+
+523
+00:29:59,820 --> 00:30:05,543
+它代表位于原子 n 的电子，
+作用后得到位于 xn-1 的原子。
+which represents an electron at atom
+n, produces the atom at xn minus 1.
+
+524
+00:30:07,295 --> 00:30:09,460
+也就是得到位于 xn-1 的电子态。
+Produces the state, the
+electron at xn minus 1.
+
+525
+00:30:09,500 --> 00:30:11,283
+这就是平移操作应当产生的结果。
+That's what the displacement
+is supposed to do.
+
+526
+00:30:12,024 --> 00:30:15,790
+现在，如果我们尝试寻找能级的解，
+Now, if we try to find the
+solution for an energy level so
+
+527
+00:30:15,830 --> 00:30:18,460
+使 phi 写成如下求和形式：
+that phi in the form the sum
+
+528
+00:30:18,500 --> 00:30:20,830
+对 n 求和，系数为 an，
+over n of an
+
+529
+00:30:20,870 --> 00:30:24,636
+乘以态 x 的第 n 项，
+x to the nth,
+
+530
+00:30:25,525 --> 00:30:27,460
+那么根据系统的对称性，我们知道
+then we know from the
+symmetry of the thing
+
+531
+00:30:27,500 --> 00:30:31,460
+定态能量的解总可以这样选取：
+that the solutions for definite
+energy can always be chosen
+
+532
+00:30:31,500 --> 00:30:34,450
+使 D 作用在 phi 上等于某个因子，
+so that D on phi is equal to some factor,
+
+533
+00:30:34,490 --> 00:30:37,954
+即 e 的 i delta 次方乘以 phi，
+e to the i delta times phi,
+
+534
+00:30:39,715 --> 00:30:41,460
+这完全源于系统的对称性。
+from the symmetry of the thing.
+
+535
+00:30:41,500 --> 00:30:43,600
+如果我应用这一点，
+虽然我还没解任何方程，
+So if I apply that, I haven't
+solved any equations yet,
+
+536
+00:30:43,640 --> 00:30:48,460
+但我知道这对能级一定成立，
+因为世界是对称的。
+but I know that this is true for an energy
+level, because the world is symmetrical.
+
+537
+00:30:48,500 --> 00:30:51,430
+所以如果我把 D 作用到这个 phi 上，
+So if I apply that D of phi onto this,
+
+538
+00:30:51,470 --> 00:30:55,460
+就会得到 an 乘以 xn-1 的求和，
+I get the sum of an times xn minus 1,
+
+539
+00:30:55,500 --> 00:30:58,460
+因为这就是 D 对每一项的作用。
+because that's what D does
+to each one of the terms.
+
+540
+00:30:58,500 --> 00:31:00,460
+但根据这里的这个条件，
+But on account of this condition here,
+
+541
+00:31:00,500 --> 00:31:03,570
+这必须等于 e 的 i
+this must be e to the i
+
+542
+00:31:03,610 --> 00:31:07,490
+delta 次方乘以 an xn 的求和。
+delta times the sum of an xn.
+
+543
+00:31:08,147 --> 00:31:11,460
+现在，如果比较对应态的系数，
+Now, if you compare the coefficients
+of the corresponding states,
+
+544
+00:31:11,500 --> 00:31:15,460
+你会发现把求和中的指标加 1，
+you see that the state that you
+increase the index by 1 in the sum here,
+
+545
+00:31:15,500 --> 00:31:21,460
+就意味着 a(n+1) 必须等于
+e 的 i delta 次方乘以 an。
+then that means that an plus 1
+must be e to the i delta times an.
+
+546
+00:31:21,500 --> 00:31:25,460
+或者说——这里地方不太够，
+但我尽量写在下面——
+Or, there's not much room here,
+but I'll try to get it down here.
+
+547
+00:31:25,500 --> 00:31:30,596
+a(n+1) 必须等于
+e 的 i delta 次方乘以 an，
+An plus 1 must be e to
+the i delta times an,
+
+548
+00:31:31,157 --> 00:31:34,460
+这仅仅意味着 an 必须是某个常数。
+which means simply that
+an must be some constant.
+
+549
+00:31:34,500 --> 00:31:39,264
+这显然对每个 n 都成立，
+所以是常数乘以 e^(i n delta)。
+This is true for every n, you see, so it's
+some constant times e to the i n delta.
+
+550
+00:31:39,942 --> 00:31:44,139
+事实上，如果你一定要写准确，
+这个常数就是 a0。
+In fact, the constant is a nought,
+if you insist on getting that right.
+
+551
+00:31:46,420 --> 00:31:49,460
+而这确实就是我们之前求出的
+满足方程的振幅。
+And that's what we indeed found was the
+amplitudes that solved the equation.
+
+552
+00:31:49,500 --> 00:31:50,500
+我们发现它们正是这样变化的。
+We found that they varied this way.
+
+553
+00:31:50,540 --> 00:31:53,460
+实际上，我们当时用的 delta 叫 kb，
+In fact, the delta that we
+were using was called Kb,
+
+554
+00:31:53,500 --> 00:31:56,460
+但这没有任何区别。
+but that doesn't make any difference.
+
+555
+00:31:56,500 --> 00:31:58,790
+你们大概还记得，
+You also remember, probably,
+
+556
+00:31:58,830 --> 00:32:04,460
+虽然我们解的是每次只跃迁一步的情况，
+that although we solved the equations
+for the case when it jumps one step,
+
+557
+00:32:04,500 --> 00:32:07,430
+但我说过，即使它有跃迁两步的振幅，
+I said that if it had an
+amplitude for jumping two steps,
+
+558
+00:32:07,470 --> 00:32:08,500
+解也完全一样，
+the solution is exactly the same,
+
+559
+00:32:08,540 --> 00:32:11,460
+当时你们可能觉得很奇怪，
+为什么这不影响解的形式。
+which may have struck you as rather odd
+that it doesn't affect the solution.
+
+560
+00:32:11,500 --> 00:32:13,600
+但你看，原因就在于：
+But you see, the reason for that is
+
+561
+00:32:13,640 --> 00:32:16,460
+无论运动规律是什么，
+that no matter what the
+laws of motion would be,
+
+562
+00:32:16,500 --> 00:32:19,460
+无论多么复杂，
+只要它们在各处都相同，
+no matter how complicated, provided
+they're the same everywhere,
+
+563
+00:32:19,500 --> 00:32:23,460
+那么方程的解就必然具有这种特征。
+then this must be the character
+of the solution of the equation.
+
+564
+00:32:23,500 --> 00:32:29,460
+除此之外，除此之外，
+In addition to that, in addition to that,
+
+565
+00:32:29,500 --> 00:32:32,460
+这个系统还具有反射对称性。
+this system has a reflection symmetry.
+
+566
+00:32:32,500 --> 00:32:35,070
+如果你把整个系统绕原子 0 翻转过来，
+If you turn the whole
+thing over around atom O,
+
+567
+00:32:35,110 --> 00:32:36,460
+比如说，这不会造成任何区别。
+say, it wouldn't make any difference.
+
+568
+00:32:36,500 --> 00:32:41,460
+因此这要么使态保持不变，
+要么改变它的符号。
+And so that can either leave the
+state unchanged or change the sign.
+
+569
+00:32:41,500 --> 00:32:44,710
+于是你就会发现这意味着
+And so you find out that that implies
+
+570
+00:32:44,750 --> 00:32:49,460
+存在另一些解，其中 an 等于 a(-n)。
+that there exists other solutions
+in which a n equals a of minus n.
+
+571
+00:32:49,500 --> 00:32:53,460
+由此你可以证明，态 k 的能量
+And from that, you can show
+that the energy for the state k
+
+572
+00:32:53,500 --> 00:32:56,269
+和态 -k 的能量必须相同。
+and for the state minus
+k must be the same.
+
+573
+00:32:56,562 --> 00:33:00,460
+因为你记得，如果我们执行对称操作，
+Because you remember that if we
+perform an operation of symmetry,
+
+574
+00:33:00,500 --> 00:33:02,460
+它不会改变能量。
+it doesn't change the energy.
+
+575
+00:33:02,500 --> 00:33:04,790
+如果你执行反射操作，
+If you perform the
+operation of reflection,
+
+576
+00:33:04,830 --> 00:33:09,460
+它最终实际上对应于
+改变 delta 的符号。
+it corresponds really in the end to
+changing the sign of delta or event.
+
+577
+00:33:09,500 --> 00:33:11,630
+这意味着具有 -k 值的态
+And that means that the
+state with minus k values
+
+578
+00:33:11,670 --> 00:33:15,460
+和 +k 值的态总有相同的能量，
+这也是我们注意到的另一点。
+and plus k values always has the same
+energy, something else that we notice.
+
+579
+00:33:15,500 --> 00:33:17,460
+所以你看，不需要知道任何具体细节，
+仅凭这些对称性规则就能推出多少东西。
+So you see how much can be extracted
+
+580
+00:33:17,500 --> 00:33:21,782
+不需要知道任何细节，
+就能用对称性规则得出这么多结论。
+without knowing anything by
+using these symmetry rules.
+
+581
+00:33:24,362 --> 00:33:27,930
+现在我想把这种讨论专门应用到
+I would now like to specialize this to
+
+582
+00:33:27,970 --> 00:33:32,957
+转动的情况，而不是一般情况。
+the case of rotation instead
+of a general situation.
+
+583
+00:33:34,425 --> 00:33:37,930
+我考虑这样一种情况：
+我们想知道当把各种态
+I consider a situation in which
+we want to consider what happens
+
+584
+00:33:37,970 --> 00:33:42,460
+绕 z 轴转动角度 phi 时会发生什么。
+when we rotate by an angle phi
+around the axis z various states.
+
+585
+00:33:42,500 --> 00:33:46,460
+我们假设我所关心的物理情境——
+And we'll suppose that the physical
+situation that I'm interested in,
+
+586
+00:33:46,500 --> 00:33:51,460
+嗯，待会儿我们可以假设
+它对转动是对称的。
+well, later we can suppose that
+is symmetrical for rotations.
+
+587
+00:33:51,500 --> 00:33:52,500
+这没有任何区别。
+It doesn't make any difference.
+
+588
+00:33:52,540 --> 00:33:56,460
+在垂直方向上没有电场
+或任何破坏对称性的轴。
+There's no axis at right angles that
+has an electric field on it or anything.
+
+589
+00:33:56,500 --> 00:34:02,460
+现在这就是一个对称操作，
+对于某个我们感兴趣的态 psi，
+Now this is then a symmetry operation
+and on some state psi of some interest,
+
+590
+00:34:02,500 --> 00:34:06,460
+如果幸运的话，
+它等于 e^(i delta) 乘以 psi。
+it may be lucky that this
+is e to the i delta times c.
+
+591
+00:34:06,500 --> 00:34:09,710
+事实上，如果系统确实是对称的，
+In fact, if the thing
+is symmetrical, really,
+
+592
+00:34:09,750 --> 00:34:13,460
+那么能级总可以分解成
+then the energy levels can
+always be separated into states
+
+593
+00:34:13,500 --> 00:34:14,550
+具有这种性质的态，
+which have this property,
+
+594
+00:34:14,590 --> 00:34:15,590
+它们或许对应不同的 delta 值。
+perhaps the different values of delta.
+
+595
+00:34:15,630 --> 00:34:17,870
+第一件有趣的事——这和反射的情况
+The first thing that's
+interesting that's a little
+
+596
+00:34:18,850 --> 00:34:21,850
+有一点不同——那就是
+bit different than the
+case of reflections is
+
+597
+00:34:21,890 --> 00:34:24,111
+delta 是与 phi 有关的。
+that the delta is related to the phi.
+
+598
+00:34:24,626 --> 00:34:26,960
+如果这在一般情况下成立，
+If this is true in general,
+
+599
+00:34:27,000 --> 00:34:33,500
+绕 z 轴转动一个无穷小角度，
+就会产生一个相移，
+a rotation by an infinitesimal angle
+around psi would produce a shift,
+
+600
+00:34:33,540 --> 00:34:35,460
+即某种相位 delta。
+a phase delta of some sort.
+
+601
+00:34:35,500 --> 00:34:39,460
+这当然取决于 phi，
+因为我这里有一整族操作。
+This depends on phi, of course, because
+I have here a whole lot of operations.
+
+602
+00:34:39,500 --> 00:34:41,600
+这里我取 epsilon 的情况，
+Here, I take the case of epsilon,
+
+603
+00:34:41,640 --> 00:34:45,460
+也就是对应于无穷小转动的 delta。
+the delta that corresponds
+to an infinitesimal rotation.
+
+604
+00:34:45,500 --> 00:34:48,460
+当然，如果转动角度为零，
+delta 也为零。
+Of course, if the rotation is at
+angle zero, the delta is zero.
+
+605
+00:34:48,500 --> 00:34:54,460
+因此这个角度与它成正比
+是完全合理的，事实上也确实如此。
+So it's not unreasonable, and it's in
+fact true that the angle is proportional.
+
+606
+00:34:54,500 --> 00:34:57,460
+我把比例常数记下来——
+我是说，它是一阶的。
+And I'll call a constant proportionality--
+I mean, it's of first order.
+
+607
+00:34:57,500 --> 00:34:59,460
+它是 epsilon 量级的。
+It's of order epsilon.
+
+608
+00:34:59,500 --> 00:35:00,500
+delta 是 epsilon 量级的。
+Delta is of order epsilon.
+
+609
+00:35:00,540 --> 00:35:01,790
+当 epsilon 为零时它也为零，
+It's zero if epsilon is zero,
+
+610
+00:35:01,830 --> 00:35:04,460
+所以我从一阶近似展开开始。
+so I start out an expansion
+of the first approximation.
+
+611
+00:35:04,500 --> 00:35:09,219
+所以这对很小的 epsilon 成立。
+So this is supposed to be
+true for epsilons small.
+
+612
+00:35:10,103 --> 00:35:12,460
+或者如果你愿意，
+也可以写成 1 + i m epsilon。
+Or, if you want, you could
+write as 1 plus I m epsilon.
+
+613
+00:35:12,500 --> 00:35:15,460
+在我们这里要求的精度下，
+这没有任何区别。
+It doesn't make any difference to
+the accuracy that we have here.
+
+614
+00:35:15,500 --> 00:35:17,163
+那么，对于角度 phi 呢？
+What about the angle phi, then?
+
+615
+00:35:17,825 --> 00:35:21,460
+嗯，可以把 phi 想象成 75 个 epsilon。
+Well, phi could be imagined
+as to be 75 epsilons.
+
+616
+00:35:21,500 --> 00:35:23,460
+epsilon 非常小，比如十分之一度，
+Epsilon's very tiny,
+like a tenth of a degree,
+
+617
+00:35:23,500 --> 00:35:27,460
+如果 phi 是 7.5 度，
+那你就有 75 次操作。
+and if phi is 7 1/2 degrees,
+then you have 75 things.
+
+618
+00:35:27,500 --> 00:35:30,230
+所以 R(phi) 可以写成转动、
+So r phi can be written as rotate,
+
+619
+00:35:30,270 --> 00:35:34,460
+转动、再转动，每次转动一个很小的角度。
+rotate, rotate each time
+by a very small angle.
+
+620
+00:35:34,500 --> 00:35:38,460
+这意味着，如果你算一下——
+其实一眼就能看出来——
+And that means, if you figure it
+out, as you can practically see,
+
+621
+00:35:38,500 --> 00:35:43,460
+每次作用时，你都要乘以
+e 的 i m epsilon 次方。
+that it means that you multiply by e to
+the i m epsilon each time you operate.
+
+622
+00:35:43,500 --> 00:35:45,460
+你一共做 75 次这样的操作。
+And you do this for 75 operations.
+
+623
+00:35:45,500 --> 00:35:48,710
+换句话说，你得到
+e 的 i m 乘以 75 epsilon 次方，
+In other words, you get e
+to the i m times 75 epsilon,
+
+624
+00:35:48,750 --> 00:35:51,460
+这正是我们前面说的 phi。
+which is what we were
+talking about for phi.
+
+625
+00:35:51,500 --> 00:35:55,460
+所以当 epsilon 趋于零时，
+你真正需要讨论的只有这一个情况，
+So as epsilon goes to zero, it's the only
+case that you really have to discuss,
+
+626
+00:35:55,500 --> 00:35:57,460
+然后就能算出有限角度会发生什么。
+and then you can figure out
+what happens to finite angles.
+
+627
+00:35:57,500 --> 00:36:00,460
+不管怎样，我已经改进了这个公式。
+At any rate, I've improved the formula.
+
+628
+00:36:00,500 --> 00:36:03,460
+我知道相位必定与角度 phi 成正比。
+I know that the phase must be
+proportional to the angle phi.
+
+629
+00:36:03,500 --> 00:36:09,460
+现在我还注意到——
+我们刚刚发现了这一点——
+Now, I notice also that if I have
+-- we've just discovered this --
+
+630
+00:36:09,500 --> 00:36:13,467
+如果物理世界对绕 z 轴的转动是对称的，
+that if a physical world is symmetrical
+for rotations around the z-axis,
+
+631
+00:36:15,577 --> 00:36:18,430
+而且如果我有一个初始具有这种性质的态，
+and if I have a state which
+has this property initially,
+
+632
+00:36:18,470 --> 00:36:21,460
+那么它将永远保持这种性质。
+it will have this property always.
+
+633
+00:36:21,500 --> 00:36:23,180
+于是这个数 m，
+And the number m, then,
+
+634
+00:36:23,504 --> 00:36:27,489
+就是一个运动常数，不随时间改变。
+is a constant of the motion and
+doesn't change as time goes on.
+
+635
+00:36:27,755 --> 00:36:29,460
+它是一个重要的守恒量。
+It's an important conserved quantity.
+
+636
+00:36:29,500 --> 00:36:32,710
+在没有任何物理因素
+It's conserved in situations in
+which there's nothing physically
+
+637
+00:36:32,750 --> 00:36:35,460
+使 x 轴不同于 y 轴的情况下，
+它就是守恒的，
+that makes the x-axis
+different than the y,
+
+638
+00:36:35,500 --> 00:36:38,871
+此时你可以绕 z 轴转动
+而不改变物理规律。
+in which you can rotate around the
+z-axis without changing the physics.
+
+639
+00:36:40,107 --> 00:36:42,140
+数 m 乘以普朗克常数
+The number m multiplied
+by Planck's constant
+
+640
+00:36:42,180 --> 00:36:45,229
+就称为量子力学角动量。
+is called the quantum
+mechanical angular momentum.
+
+641
+00:36:46,255 --> 00:36:48,410
+“量子力学”这几个字其实可以去掉。
+The words "quantum
+mechanical" can be removed.
+
+642
+00:36:48,824 --> 00:36:50,460
+因为在非常大系统的极限下，
+Because in the limit
+of very large systems,
+
+643
+00:36:50,500 --> 00:36:53,460
+这个数就变成了经典角动量，
+this number becomes the
+classical angular momentum,
+
+644
+00:36:53,500 --> 00:36:58,320
+我想举两个例子来说明确实如此。
+and I'd like to illustrate two
+examples that show that it's so.
+
+645
+00:36:58,882 --> 00:37:03,460
+首先，对于右旋圆偏振光的转动，
+In the first place, for the rotations for
+right-hand circularly polarized light,
+
+646
+00:37:03,500 --> 00:37:05,460
+它会意味着——
+we would imply that the --
+
+647
+00:37:05,500 --> 00:37:10,470
+这套推导意味着角动量是
+一个单位的普朗克常数 ħ。
+this business would imply the angular
+momentum is one unit Planck's constant h.
+
+648
+00:37:10,510 --> 00:37:12,460
+而在——
+And in the --
+
+649
+00:37:12,500 --> 00:37:18,460
+事实上我们在第一学年就已经证明过，
+we have already demonstrated
+in the fact, in the first year,
+
+650
+00:37:18,500 --> 00:37:21,850
+右旋圆偏振光携带的角动量
+that right-circularly polarized
+light carries an angular
+
+651
+00:37:21,890 --> 00:37:24,592
+等于 1/omega 乘以能量。
+momentum of one over
+omega times the energy.
+
+652
+00:37:25,565 --> 00:37:28,430
+如果一个光子的能量是 ħ omega，
+If the energy of a photon is h-omega,
+
+653
+00:37:28,470 --> 00:37:30,460
+那么它携带的角动量就是这个，
+then the angular momentum
+to be carried would be this,
+
+654
+00:37:30,500 --> 00:37:32,571
+也就是 ħ，完全正确，正好吻合。
+which is h, which is right, which checks.
+
+655
+00:37:33,725 --> 00:37:36,230
+另一个显示经典角动量与量子角动量
+Another example which shows the
+connection between classical
+
+656
+00:37:36,270 --> 00:37:37,460
+之间联系的例子是这样的。
+and quantum angular momentum is this.
+
+657
+00:37:37,500 --> 00:37:42,460
+假设这里有一个中心，
+在非常大的尺度上，
+Suppose that there's a center here,
+and at a very large scale somewhere,
+
+658
+00:37:42,500 --> 00:37:46,204
+一个粒子正以动量 p 绕圆周运动。
+a particle is going around
+in a circle with momentum p.
+
+659
+00:37:46,756 --> 00:37:48,960
+我说的“大尺度”，
+是指它到转轴的距离
+By large scale, I mean the distances from
+
+660
+00:37:49,000 --> 00:37:52,318
+远大于波长。
+the axis are large
+compared to the wavelength.
+
+661
+00:37:52,956 --> 00:37:55,450
+虽然这是一条曲线，但粗略地说，
+Now, although it's a
+curve, roughly speaking,
+
+662
+00:37:55,490 --> 00:37:58,850
+我们可以说振幅按 e 的
+we could say that the
+amplitude varies as e
+
+663
+00:37:58,890 --> 00:38:02,102
+i p 乘以沿曲线距离除以 ħ 次方变化。
+to the ip times distance
+along the curve over h.
+
+664
+00:38:02,876 --> 00:38:05,460
+因为曲线非常平缓，
+几乎就像一条直线。
+Because the curve is so gradual,
+it's almost like a straight line.
+
+665
+00:38:05,500 --> 00:38:08,460
+振幅大概就是这样变化的。
+That's probably the way
+the amplitude varies.
+
+666
+00:38:08,500 --> 00:38:10,460
+其中 x 是沿这段弧的距离。
+So where x is the distance along here.
+
+667
+00:38:10,500 --> 00:38:14,460
+但让我们把它表示成
+从中心看过去的角度的函数。
+But let's express that then as a function
+of the angle as seen from the center.
+
+668
+00:38:14,500 --> 00:38:17,460
+好，x 等于 a theta。
+Well, x is equal to a theta.
+
+669
+00:38:17,500 --> 00:38:22,460
+所以这就是 e 的——或者用 phi，
+因为我想用和上面一样的角度。
+So this is e to the -- or phi, because
+I use the same angle as I want up there.
+
+670
+00:38:22,500 --> 00:38:23,500
+好吧？
+All right?
+
+671
+00:38:23,540 --> 00:38:28,460
+所以这等于 p a phi 除以 ħ。
+So this is equal to pA phi over h.
+
+672
+00:38:28,500 --> 00:38:32,460
+因此，它确实按 e^(i m phi) 变化，
+And so, in fact, it does
+go as e to the im phi,
+
+673
+00:38:32,500 --> 00:38:38,045
+其中 m 乘以 ħ 就是 p a，
+即动量乘以力臂半径。
+where m times h is pA, the
+momentum times the radius arm.
+
+674
+00:38:38,773 --> 00:38:41,430
+所以你看，在物体绕中心运动的
+经典极限下，
+And so, you see, in the classical limit
+of an object moving past the center,
+
+675
+00:38:41,470 --> 00:38:43,560
+振幅的变化率——
+the rate of change of the amplitude --
+
+676
+00:38:43,600 --> 00:38:47,571
+我是说，相位随角度变化的方式——
+I mean, the way the phase
+changes with angle --
+
+677
+00:38:48,307 --> 00:38:50,460
+前面的系数因子正是角动量。
+is the factor coefficient
+is the angular momentum.
+
+678
+00:38:50,500 --> 00:38:52,730
+因此把它叫做角动量
+So it's legitimate to
+call this angular momentum
+
+679
+00:38:52,770 --> 00:38:55,500
+并推广到所有量子力学情况
+是完全合理的。
+and generalize it to all the
+quantum mechanical cases.
+
+680
+00:39:01,372 --> 00:39:04,460
+还有一些其他有趣的联系——
+There are a few other items that
+connection -- which is very interesting --
+
+681
+00:39:04,500 --> 00:39:09,956
+在普通动量和空间位移之间
+the same kind of a connection can
+be made between ordinary momentum
+
+682
+00:39:10,875 --> 00:39:12,460
+也可以建立同样的联系。
+and displacement in distance.
+
+683
+00:39:12,500 --> 00:39:15,460
+这里我们转动一个角度，
+得到了角动量。
+Here we have an angle turning,
+and we get angular momentum.
+
+684
+00:39:15,500 --> 00:39:19,350
+我们也可以讨论把整个系统向右平移
+We can also talk about what happens if
+you move a whole system to the right,
+
+685
+00:39:20,156 --> 00:39:22,460
+一段有限距离会发生什么，
+从而得到普通动量，
+a finite distance, and
+obtain ordinary momentum,
+
+686
+00:39:22,500 --> 00:39:25,460
+或者等待一段时间，从而得到能量。
+or wait a certain while and obtain time.
+
+687
+00:39:25,500 --> 00:39:27,460
+但我想你们直接看书也能轻松看懂。
+But I think you can read that
+as easily as not directly.
+
+688
+00:39:27,500 --> 00:39:30,500
+所以我就不浪费时间进一步细讲了。
+So I wouldn't waste time
+describing it any further.
+
+689
+00:39:32,617 --> 00:39:34,440
+不过有一件事我想讲一下，
+There is one thing I
+would like to describe,
+
+690
+00:39:34,480 --> 00:39:37,280
+因为——虽然书里有，
+however, because -- it's in the book,
+
+691
+00:39:37,320 --> 00:39:41,492
+但我之后可能会多用一点——那就是：
+but I might want to use a little
+more about it -- and that is --
+
+692
+00:39:42,500 --> 00:39:46,460
+因为只要弄清楚无穷小角度发生了什么，
+that because everything
+can be figured out,
+
+693
+00:39:46,500 --> 00:39:49,460
+一切都可以推算出来，
+if what happens for infinitesimal
+angles is figured out,
+
+694
+00:39:49,500 --> 00:39:55,500
+人们习惯用另一种方式
+来写无穷小角度的 Rz。
+it is conventional to write the Rz for
+infinitesimal angles in another way.
+
+695
+00:39:56,528 --> 00:40:00,196
+就是把它写成 1（当 epsilon 为零时
+它就是 1），
+It's to write it as one, which it
+would be if the epsilon was zero,
+
+696
+00:40:00,934 --> 00:40:03,460
+再加上正比于 epsilon 的那一项，
+plus the piece proportional to epsilon,
+
+697
+00:40:03,500 --> 00:40:06,427
+当 epsilon 足够小时这是成立的。
+which is true when epsilon
+is sufficiently small.
+
+698
+00:40:07,500 --> 00:40:13,460
+为了让结果漂亮，这个常数——
+这个操作——
+And because this wanted to come out
+nicely, the constant -- this operation --
+
+699
+00:40:13,500 --> 00:40:17,460
+它当然是一个算符，作用在态上。
+and it's an operator, of course
+-- it operates on a state.
+
+700
+00:40:17,500 --> 00:40:18,500
+这个算符 1 使态保持不变。
+This operator one leaves the state alone.
+
+701
+00:40:18,540 --> 00:40:20,460
+这是一个作用在态上的算符。
+This is an operator on the state.
+
+702
+00:40:20,500 --> 00:40:24,460
+它带有相同的下标 z，
+表示绕 z 轴转动。
+And it's got the same index
+Z for rotation around Z.
+
+703
+00:40:24,500 --> 00:40:28,650
+但当 epsilon 非常小时，
+But it's approximately right
+for infinitesimal angles,
+
+704
+00:40:28,690 --> 00:40:30,460
+这是近似正确的。
+if epsilon is very small.
+
+705
+00:40:30,500 --> 00:40:32,460
+这就定义了这个算符 J。
+And this defines this operator J.
+
+706
+00:40:32,500 --> 00:40:35,460
+它就被称为角动量算符。
+And this is called the
+angular momentum operator.
+
+707
+00:40:35,500 --> 00:40:38,450
+如果你知道角动量算符的作用，
+If you know what the angular
+momentum operator does,
+
+708
+00:40:38,490 --> 00:40:41,460
+你就能算出 R(epsilon) 的作用，
+you can figure out what R of epsilon does,
+
+709
+00:40:41,500 --> 00:40:43,460
+从而也能算出 R(phi) 的作用。
+and thus you can figure
+out what R of phi does.
+
+710
+00:40:43,500 --> 00:40:47,460
+为了给你们解解闷，
+也讲点书上没有的，
+I think, for your amusement, just to have
+something different than in the book,
+
+711
+00:40:47,500 --> 00:40:52,095
+我来用 Jz 推出 R(phi) 的表达式，
+因为这挺有意思的。
+I'll work out what R of phi would do in
+terms of Jz, because it's rather cute.
+
+712
+00:40:53,696 --> 00:40:55,130
+你看，我们要做的，
+What we would have to do, we see,
+
+713
+00:40:55,170 --> 00:41:01,500
+就是把 1 + (i epsilon / ħ) Jz 
+乘上 75 次，我把次数记为 n，
+would be to multiply 1 epsilon over
+Hjz 75 times, which I'll call n,
+
+714
+00:41:01,540 --> 00:41:04,560
+其中 n epsilon 等于 phi，
+where n epsilon is equal to phi,
+
+715
+00:41:04,600 --> 00:41:08,460
+这样就能用 Jz 求出 Rz(phi) 是什么。
+if I wanted to find out what R
+of phi of Z was in terms of Jz.
+
+716
+00:41:08,500 --> 00:41:12,460
+当然，我要取 epsilon 趋于零的极限。
+I, of course, take the
+limit epsilon to zero.
+
+717
+00:41:12,500 --> 00:41:17,460
+现在如果我把它写出来，
+你可以想象所有这些因子都排开。
+Now, if I write this out, you can imagine
+all these factors being written out.
+
+718
+00:41:17,500 --> 00:41:20,710
+我只写其中几个，先别急。
+I'm only going to write a couple
+of them, just hold everything.
+
+719
+00:41:20,750 --> 00:41:24,460
+有好几百万个——好吧，
+有 n 个这样的因子一个接一个。
+There are millions -- well, there are n of
+these all run along, one after the other.
+
+720
+00:41:24,500 --> 00:41:28,460
+现在我用普通的乘法把它们乘起来。
+Now I multiply these together
+by ordinary multiplication.
+
+721
+00:41:28,500 --> 00:41:31,460
+首先，我从每个因子中都取 1。
+First, I take the 1 from every factor.
+
+722
+00:41:31,500 --> 00:41:32,500
+好。
+All right.
+
+723
+00:41:32,942 --> 00:41:35,460
+接下来，我取 epsilon 的一阶项。
+Next, I take the first order in epsilon.
+
+724
+00:41:35,500 --> 00:41:38,460
+这意味着我可以取这里的这一项，
+其余的都取 1，
+That means I can take it from either
+here, and then everybody else is 1,
+
+725
+00:41:38,500 --> 00:41:42,249
+或者取这里的，其余都取 1，
+或者取这里的，其余都取 1。
+or here, and everybody else is 1,
+or here, and everybody else is 1.
+
+726
+00:41:42,575 --> 00:41:48,460
+因此我得到 (i epsilon / ħ) Jz，
+但我有 n 种不同的取法。
+So, therefore, I get I epsilon over
+Hjz, but I can take it n different ways.
+
+727
+00:41:48,500 --> 00:41:49,500
+我可以这样挑出来。
+I can pick it out.
+
+728
+00:41:49,540 --> 00:41:51,960
+接下来，我要算 epsilon 平方项。
+Next, I want to determine epsilon squared.
+
+729
+00:41:52,000 --> 00:41:54,560
+我可以取这一项和那一项，
+I can either take it
+from here or from there.
+
+730
+00:41:54,600 --> 00:41:57,730
+其余都是 1；或者取这一项和那一项，
+And everybody else is 1, or
+from there, and from here,
+
+731
+00:41:57,770 --> 00:42:00,460
+还有这一项和那一项，如此等等。
+and from here, and from here,
+and da, da, da, da, da, da.
+
+732
+00:42:00,500 --> 00:42:02,840
+于是我得到 n 乘以 (n - 1)
+And so I get n times n minus
+
+733
+00:42:02,880 --> 00:42:07,460
+除以 2，再乘以 [(i ep
+silon / ħ) Jz]²。
+1 over 2 times I epsilon over Hjz squared.
+
+734
+00:42:07,500 --> 00:42:08,500
+这只是给你们助助兴。
+This is for your entertainment.
+
+735
+00:42:08,540 --> 00:42:10,460
+如果不想看也不用担心。
+Don't worry about it if you don't want to.
+
+736
+00:42:10,500 --> 00:42:11,825
+纯粹是为了好玩。
+It's just for the fun of it.
+
+737
+00:42:13,297 --> 00:42:16,050
+现在，当 n 趋于无穷而 epsilon 趋于 0 时，
+Now, if n goes to
+infinity and epsilon to 0,
+
+738
+00:42:16,090 --> 00:42:19,460
+与 n 相比，那个 1 就微不足道了。
+the 1 is unimportant compared to the n.
+
+739
+00:42:19,500 --> 00:42:22,460
+而 n epsilon 就是 phi。
+And n epsilon is phi.
+
+740
+00:42:22,500 --> 00:42:23,500
+这里有 n 的平方。
+And here is n squared.
+
+741
+00:42:23,540 --> 00:42:25,460
+n² epsilon² 就是 phi²。
+Epsilon squared is phi squared.
+
+742
+00:42:25,500 --> 00:42:27,460
+于是我们得到了一个了不起的公式：
+And so we have the remarkable formula.
+
+743
+00:42:27,500 --> 00:42:30,671
+Rz(phi) 等于 1，
+R phi of z is equal to 1,
+
+744
+00:42:30,985 --> 00:42:35,160
+加上 (i phi / ħ) Jz，
+plus I phi over Hjz,
+
+745
+00:42:35,200 --> 00:42:39,433
+加上 [(i phi / ħ) Jz]²
+plus I phi over Hjz squared,
+
+746
+00:42:39,696 --> 00:42:44,530
+除以 2 的阶乘，再加上 1 除以 3 的阶乘
+over 2 factorial, plus 1 over 3 factorial,
+
+747
+00:42:44,570 --> 00:42:48,500
+乘以 [(i phi / ħ) Jz]³，依此类推……
+I phi over Hjz cubed, plus...
+
+748
+00:42:50,349 --> 00:42:51,490
+谁能忍住
+Who can resist
+
+749
+00:42:52,121 --> 00:42:56,006
+不把这个式子写成
+writing this thing as
+
+750
+00:42:56,326 --> 00:43:01,460
+e 的 (i phi / ħ) Jz 次方呢？
+e to the i phi over Hjz?
+
+751
+00:43:01,746 --> 00:43:03,700
+但指数上放一个算符
+But then what in the blazes could it mean
+
+752
+00:43:03,740 --> 00:43:05,450
+到底是什么意思呢？
+if you have an operator
+up in an exponential?
+
+753
+00:43:05,490 --> 00:43:06,500
+答案是：
+Answer.
+
+754
+00:43:06,540 --> 00:43:11,329
+它的定义就是上面这个级数。
+It's defined to mean this.
+
+755
+00:43:11,794 --> 00:43:13,460
+这是记住这个公式的简写。
+It's a shorthand to remember the formula.
+
+756
+00:43:13,500 --> 00:43:14,500
+你写成这样，
+You write it like this.
+
+757
+00:43:14,540 --> 00:43:16,480
+它就等价于那个级数。
+And it's equivalent to that.
+
+758
+00:43:16,520 --> 00:43:17,520
+这挺巧妙的。
+It's kind of cute.
+
+759
+00:43:17,560 --> 00:43:20,232
+我展示给你们看，只是为了那些喜欢数学
+I only show it to you for
+those who like mathematics
+
+760
+00:43:20,718 --> 00:43:24,069
+并想继续把玩这个式子的同学。
+and want to continue
+to play around with it.
+
+761
+00:43:26,725 --> 00:43:28,520
+我还
+I've also
+
+762
+00:43:28,560 --> 00:43:33,015
+有个好东西。
+got another goodie.
+
+763
+00:43:33,531 --> 00:43:36,110
+我想
+I want to
+
+764
+00:43:36,150 --> 00:43:41,490
+给你们看看这个。
+show you this.
+
+765
+00:43:41,530 --> 00:43:45,740
+我们这里宣称，关于绕 z 轴转动角度的
+We claim here that all the knowledge
+of the rotations around the
+
+766
+00:43:45,780 --> 00:43:50,770
+全部知识，只要知道了 Jz 就能得到。
+angle around the z-axis can be obtained
+if knowledge of Jz is available.
+
+767
+00:43:50,810 --> 00:43:51,840
+证明如下。
+Proof.
+
+768
+00:43:51,880 --> 00:43:55,500
+R 的公式可以用 Jz 给出。
+The formula for R can
+be given in terms of Jz.
+
+769
+00:43:56,500 --> 00:43:57,500
+下一步。
+Next.
+
+770
+00:43:57,540 --> 00:43:59,860
+绕 x 轴的转动也可以这样定义，
+Rotations around x could be defined
+
+771
+00:43:59,900 --> 00:44:04,500
+只要你知道绕 x 轴转动的无穷小生成元。
+if you knew the infinitesimal
+generator for rotations around x.
+
+772
+00:44:04,540 --> 00:44:08,660
+也就是说，绕 x 轴转动角度 theta，
+That is, a rotation by
+angle theta around x,
+
+773
+00:44:08,700 --> 00:44:10,754
+如果 theta 足够小，
+if theta is sufficiently small,
+
+774
+00:44:12,667 --> 00:44:18,460
+可以展开为 1 + (i th
+eta / ħ) 加上高阶项，
+could be expanded as 1 plus I
+theta over H, plus higher terms.
+
+775
+00:44:18,500 --> 00:44:19,500
+再乘上那个算符。
+And that times the operator.
+
+776
+00:44:19,540 --> 00:44:24,249
+这就定义了所谓的 x 方向角动量算符。
+And that defines the so-called angular
+momentum in the x-direction operator.
+
+777
+00:44:26,515 --> 00:44:31,460
+因此，只要知道了这三个所谓的生成元——
+Therefore, all rotations can be described
+if the three so-called generators,
+
+778
+00:44:31,500 --> 00:44:34,520
+也就是生成转动集合
+operators that are generators
+of the set of rotations,
+
+779
+00:44:34,560 --> 00:44:37,372
+或转动群的算符——
+就能描述所有的转动。
+or the group of rotations, are known.
+
+780
+00:44:37,866 --> 00:44:41,464
+即绕 z 轴、x 轴和 y 轴的无穷小转动。
+Rotation, infinitesimal
+rotation around z, x, and y.
+
+781
+00:44:41,901 --> 00:44:44,270
+但你们知道，旋转有个很奇妙的性质
+But you know one of the wonderful
+things about rotations is
+
+782
+00:44:44,310 --> 00:44:46,560
+就是它们彼此之间不对易。
+that they do not commute with each other.
+
+783
+00:44:46,600 --> 00:44:49,280
+如果你先绕 x 轴转，再绕 y 轴转，
+That if you first rotate
+around x and then around y,
+
+784
+00:44:49,320 --> 00:44:52,460
+得到的结果会和先绕 y 轴
+再绕 x 轴转的结果不同。
+you get a different result than if you
+first rotate around y and then around x.
+
+785
+00:44:52,500 --> 00:44:58,110
+这意味着这些算符 jx、
+And that implies some connection
+between these operators jx,
+
+786
+00:44:58,150 --> 00:44:59,150
+jy 和 jz 之间存在某种联系。
+jy, and jz.
+
+787
+00:44:59,500 --> 00:45:01,374
+我想推导出这种联系。
+And I want to deduce that connection.
+
+788
+00:45:02,310 --> 00:45:03,500
+所以我先从这里开始，
+So I begin,
+
+789
+00:45:03,540 --> 00:45:09,740
+我必须讨论在角度非常小的情况下
+I must discuss the lack of commutivity
+of rotations in situations in
+
+790
+00:45:09,780 --> 00:45:12,500
+旋转的非对易性。
+which the angles are very small.
+
+791
+00:45:13,554 --> 00:45:19,150
+因为如果角度很小，我就能做很好的展开。
+Because if the angles are small,
+I have excellent expansions.
+
+792
+00:45:19,190 --> 00:45:20,190
+实际上，这太大了。
+In fact, that's too big.
+
+793
+00:45:20,230 --> 00:45:21,230
+但当角度很小时，对于旋转发生的变化
+But I have good expansions
+
+794
+00:45:21,270 --> 00:45:24,460
+我有很好的展开式。
+when the angles are small for
+what happens when rotations occur.
+
+795
+00:45:24,500 --> 00:45:28,310
+所以我需要找出的是，
+So what I need to find out is
+what the law of commutivity,
+
+796
+00:45:28,350 --> 00:45:33,460
+对于极小角度的旋转，它的对易律
+（我是说非对易律）是什么。
+or lack of commutivity, I mean, of
+rotations is for very tiny angles.
+
+797
+00:45:33,500 --> 00:45:35,960
+换句话说，如果我取一个小角度 ε，
+In other words, if I take
+a small angle, epsilon,
+
+798
+00:45:36,000 --> 00:45:40,930
+绕 x 轴旋转，然后再绕 y 轴旋转
+and rotate around the x-axis, and
+then rotate by another small angle,
+
+799
+00:45:40,970 --> 00:45:44,800
+另一个小角度 η，我知道得到的结果
+eta, around the y-axis, I know
+that I get a different result than
+
+800
+00:45:44,840 --> 00:45:47,460
+与先绕 y 轴转 η 再绕 x 轴转不同。
+if I first rotate by eta and then by x.
+
+801
+00:45:47,500 --> 00:45:51,874
+我也知道，如果角度太小，差别不大。
+I also know that if the angles are too
+small, it doesn't make much difference.
+
+802
+00:45:52,520 --> 00:45:54,460
+但随着角度变大，就会有一点微小的差异。
+But as the angles get bigger,
+there's a slight difference.
+
+803
+00:45:54,500 --> 00:45:56,520
+事实上，这个差异是二阶的。
+In fact, the difference
+is in second order.
+
+804
+00:45:56,560 --> 00:45:58,419
+它是 εη 量级的。
+It's of order epsilon eta.
+
+805
+00:45:58,872 --> 00:46:03,570
+所以我必须从一个旋转的几何事实开始，
+So I must begin with a fact about
+rotations, which is a fact about geometry,
+
+806
+00:46:03,610 --> 00:46:06,460
+在空中翻飞拍翅的鸟儿都懂这个道理，
+which birds know who
+flip and flap in space,
+
+807
+00:46:06,500 --> 00:46:10,460
+但我们在地上走的人
+却不太了解三维世界的这种性质。
+but we who walk on the ground are not
+so aware of the three-dimensional world.
+
+808
+00:46:10,500 --> 00:46:11,500
+但事实就是如此。
+But here it is.
+
+809
+00:46:11,540 --> 00:46:13,210
+这就是旋转之间的联系，
+This is the connection between rotates,
+
+810
+00:46:13,250 --> 00:46:16,460
+也就是绕 x 方向和 y 方向旋转的差异。
+the difference between rotating in
+the x-direction and the y-direction.
+
+811
+00:46:16,500 --> 00:46:18,352
+我更喜欢这样做。
+I prefer to do it this way.
+
+812
+00:46:19,423 --> 00:46:22,400
+先绕 x 方向旋转角度 ε，
+First rotate by an angle
+epsilon around the x-direction,
+
+813
+00:46:22,440 --> 00:46:25,001
+再绕 y 方向旋转角度 η。
+then by angle eta around the y-direction.
+
+814
+00:46:25,544 --> 00:46:27,460
+现在试着把它转回去。
+Now try to undo it.
+
+815
+00:46:27,500 --> 00:46:31,460
+简单的复原方法是先绕 y 轴转 -η，
+The easy way to undo it is first,
+next rotate by minus eta around y,
+
+816
+00:46:31,500 --> 00:46:34,520
+抵消刚才的操作，然后再绕 x 轴转 -ε。
+that undoes what you just did, and
+then by minus epsilon around x.
+
+817
+00:46:34,560 --> 00:46:35,560
+这很清楚。
+That's clear.
+
+818
+00:46:35,600 --> 00:46:38,610
+但如果我调换一下，不按正确顺序来做，
+But if I twist it around and
+don't do it in the right order,
+
+819
+00:46:38,650 --> 00:46:40,270
+如果我做的第三步是试图
+if the third thing I do is to try to
+
+820
+00:46:40,310 --> 00:46:43,850
+通过绕 x 轴转 -ε 来抵消最初的 x 旋转，
+undo the original x by going
+minus epsilon around x,
+
+821
+00:46:43,890 --> 00:46:47,910
+然后再绕 y 轴转 -η 来抵消 y 旋转，
+and then undo the y by
+going minus eta around y,
+
+822
+00:46:47,950 --> 00:46:51,460
+我最终会处于一种不同于“什么都没做”的状态。
+I'll end up in a different
+condition than nothing.
+
+823
+00:46:51,500 --> 00:46:53,460
+问题是，到底差多少？
+And the question is, how different?
+
+824
+00:46:53,500 --> 00:46:56,975
+答案是这个世界的一个事实，简单来说，
+And the answer is, a fact of the world,
+which is simply, you can only say it,
+
+825
+00:46:57,420 --> 00:47:01,460
+这是旋转的一个性质，
+你可以坐下来用几何学算出来。
+I mean, it's a property of rotations which
+you can sit down and work out by geometry.
+
+826
+00:47:01,500 --> 00:47:03,480
+就是这一系列操作的净结果，
+Is that the net result of this is,
+
+827
+00:47:03,520 --> 00:47:06,497
+至少在 ε 和 η 的二阶近似下，
+at least to the second
+order in epsilon and eta,
+
+828
+00:47:06,924 --> 00:47:11,455
+是绕 z 轴旋转了 εη 角度。
+a rotation by the angle
+epsilon eta around z.
+
+829
+00:47:11,500 --> 00:47:12,500
+它们是等价的。
+It's equivalent.
+
+830
+00:47:12,540 --> 00:47:13,540
+净结果就是这样。
+That the net result is that.
+
+831
+00:47:13,580 --> 00:47:15,730
+当 ε 和 η 太大时，这就不太准确了，
+When epsilon eta are too
+big, it gets less accurate,
+
+832
+00:47:15,770 --> 00:47:17,460
+但对小角度 ε 和 η 来说是成立的。
+but for small epsilon eta it's true.
+
+833
+00:47:17,500 --> 00:47:20,460
+这很有趣，我试着用一张小图、
+This is interesting, and
+I would try to demonstrate
+
+834
+00:47:20,500 --> 00:47:23,381
+一张大图来向你们演示。
+it to you with a little
+picture, a big picture.
+
+835
+00:47:24,338 --> 00:47:26,330
+这是坐标轴 x、y、z，
+Here's the axis, x, y, z,
+
+836
+00:47:26,370 --> 00:47:31,450
+我要试着向你们证明这是对的。
+and I'm going to try to
+show you that this is true.
+
+837
+00:47:31,490 --> 00:47:32,570
+我也不知道为什么我非得讲这个。
+Why I should have to
+do that, I don't know.
+
+838
+00:47:32,610 --> 00:47:37,460
+这本该是初等几何，
+只是我们从没学过旋转的几何学。
+That's supposed to be elementary geometry,
+only we never learn geometry of rotations.
+
+839
+00:47:37,500 --> 00:47:41,460
+我们只学过距离、平面之类的东西。
+We'd only study distances
+and planes and so on.
+
+840
+00:47:41,500 --> 00:47:45,700
+不管怎样，看，我打算研究点 O
+Anyhow, look, I'm going to
+consider what happens to the point
+
+841
+00:47:45,740 --> 00:47:49,460
+在这些操作之后会怎样，这就是点 O。
+O as a result of all this,
+where this is point O.
+
+842
+00:47:49,500 --> 00:47:52,150
+待会儿我再讲点 O' 会怎样，
+Later I'll talk about what
+happens to the point O prime,
+
+843
+00:47:52,190 --> 00:47:54,088
+如果你告诉我两个点发生了什么变化，
+and if you tell me what
+happens to two points,
+
+844
+00:47:55,097 --> 00:47:56,460
+就能算出这个旋转是什么。
+you can figure out what the rotation is.
+
+845
+00:47:56,500 --> 00:47:58,460
+只看一个点算不出来，因为不知道它怎么过去的，
+You can't from one point because
+you don't know how it got there,
+
+846
+00:47:58,500 --> 00:47:59,500
+但有两个点就可以。
+but you can do it with two.
+
+847
+00:47:59,540 --> 00:48:01,460
+所以我们从点 O 开始。
+So we start with point O.
+
+848
+00:48:01,500 --> 00:48:05,081
+首先我绕 x 轴旋转角度 ε。
+Now first I'm going to rotate
+my angle epsilon around x.
+
+849
+00:48:05,500 --> 00:48:07,460
+请别太在意正负号，
+Please don't worry about the signs,
+
+850
+00:48:07,500 --> 00:48:09,460
+因为我根本记不住它们的正负。
+because I can't possibly
+keep them straight.
+
+851
+00:48:09,500 --> 00:48:12,430
+所以别管角度是正还是负，那不是重点。
+So never mind the angle's plus
+or minus, that's not the point.
+
+852
+00:48:12,470 --> 00:48:15,244
+如果可能的话，你们自己可以理清正负号。
+You can get it straightened
+out yourself, if possible.
+
+853
+00:48:15,578 --> 00:48:18,880
+我的意思是，当然，如果一个是正，另一个就是负。
+I rotate, I mean, of course, if
+one is plus, the other is minus.
+
+854
+00:48:18,920 --> 00:48:21,460
+这没问题，但你得先确定第一个。
+That's okay, but you have
+to get the first one.
+
+855
+00:48:21,500 --> 00:48:23,460
+所以我旋转角度 ε。
+So I rotate my angle epsilon.
+
+856
+00:48:23,500 --> 00:48:25,210
+这把点 O 带到了下面的这个点，
+That brings the point O
+to the bottom point here,
+
+857
+00:48:25,250 --> 00:48:27,460
+我把它标为 1 号，用红色箭头表示。
+which I'm marking number one,
+indicated by the red arrow.
+
+858
+00:48:27,500 --> 00:48:30,460
+跟着彩色箭头看。
+Follow the colored arrows.
+
+859
+00:48:30,500 --> 00:48:32,460
+现在我绕 Y 轴旋转。
+Now I rotate around the axis Y.
+
+860
+00:48:32,500 --> 00:48:34,460
+点 1 会发生什么变化？
+What happens to the point one?
+
+861
+00:48:34,500 --> 00:48:35,500
+我旋转角度 η。
+I rotate by angle eta.
+
+862
+00:48:35,540 --> 00:48:37,440
+嗯，我只是把这个长度为 ε 的矢量
+Well, I just swing this vector,
+
+863
+00:48:37,480 --> 00:48:40,333
+绕着转过角度 η。
+whose length is epsilon,
+around through angle eta.
+
+864
+00:48:40,631 --> 00:48:42,530
+所以它只是移动了一小段距离，
+And so it just moves a little distance,
+
+865
+00:48:42,570 --> 00:48:45,990
+一个二阶距离，到达点 2，距离是 εη。
+a second-order distance, to the
+point two, a distance epsilon eta.
+
+866
+00:48:47,247 --> 00:48:49,240
+所以我们现在到了这边，距离为 εη。
+So here we are, over here at epsilon eta.
+
+867
+00:48:49,500 --> 00:48:50,500
+现在你们看到会发生什么了。
+And now you see what happens.
+
+868
+00:48:50,540 --> 00:48:53,460
+当我们绕 x 轴做负向旋转时，
+When we take the negative rotation on x,
+
+869
+00:48:53,500 --> 00:48:56,460
+我们把它拉回来距离 ε，
+we bring the thing back
+through the distance epsilon,
+
+870
+00:48:56,500 --> 00:49:01,383
+这把它带到了上面这里，
+离原位置大约 εη 的距离。
+and that puts it up here, about epsilon
+eta, away from the original position.
+
+871
+00:49:02,046 --> 00:49:06,460
+当我们做第三次改变时，
+还会有一个微小的三阶修正，
+And there's a tiny adjustment left of the
+third order when we make the third change,
+
+872
+00:49:06,500 --> 00:49:08,710
+因为如果我们把这个长度为 εη 的轴
+because if we rotate this axis whose
+
+873
+00:49:08,750 --> 00:49:11,550
+再旋转另一个角度 η，
+length is epsilon eta
+by another angle eta,
+
+874
+00:49:11,590 --> 00:49:13,460
+这并没有什么影响。
+it doesn't make any difference.
+
+875
+00:49:13,500 --> 00:49:15,460
+所以如果你愿意，可以忽略它。
+So you can forget it if you want to.
+
+876
+00:49:15,500 --> 00:49:18,480
+实际上，它稍微提高了包含项的精度，
+Actually, it slightly improves
+the precision of the included,
+
+877
+00:49:18,520 --> 00:49:19,520
+但这并不重要。
+but it doesn't make any difference.
+
+878
+00:49:19,560 --> 00:49:23,460
+很明显，最终位置相对点 O 发生了位移，
+The point is evident that the
+final position is displaced from O
+
+879
+00:49:23,500 --> 00:49:26,460
+并且在赤道上移动了 εη 的距离。
+and is on the equator by
+a distance epsilon eta.
+
+880
+00:49:26,500 --> 00:49:28,460
+在二阶近似下，它几乎就在赤道上。
+It's nearly on the
+equator to second order.
+
+881
+00:49:28,500 --> 00:49:29,500
+它就在赤道上。
+It's on the equator.
+
+882
+00:49:30,548 --> 00:49:35,291
+这样做时，显然如果我在这里做类似的操作，
+In doing this, it's clear that if
+I did something similar over here,
+
+883
+00:49:35,760 --> 00:49:37,460
+我也会得到同样的结果。
+I'm going to come out with
+the same kind of result.
+
+884
+00:49:37,500 --> 00:49:38,500
+只有两种可能。
+There's only two possibilities.
+
+885
+00:49:38,540 --> 00:49:40,460
+它要么移到这边，要么移到那边。
+It either moves over here or over there.
+
+886
+00:49:40,500 --> 00:49:41,500
+现在，它不可能移到这边。
+Now, it can't move over.
+
+887
+00:49:41,746 --> 00:49:44,460
+如果你顺着推演，它当然会以同样的角度移到那边。
+It moves over there, if you follow
+it out, by the same angle, of course.
+
+888
+00:49:44,500 --> 00:49:46,460
+你在这里得到另一个矩形。
+You get another rectangle over here.
+
+889
+00:49:46,500 --> 00:49:49,070
+所以这对应的就是整个球体
+And so what it corresponds to is the whole
+
+890
+00:49:49,450 --> 00:49:53,460
+绕 z 轴旋转了 εη 角度。
+sphere being rotated by angle
+epsilon eta around the z-axis.
+
+891
+00:49:53,500 --> 00:49:57,376
+好，这就是这个世界的一个事实。
+Okay, so this is a fact of the world.
+
+892
+00:49:57,908 --> 00:50:00,460
+现在，让我们为它找一个数学表达式。
+Now, let's find a mathematical
+expression for this.
+
+893
+00:50:00,500 --> 00:50:02,460
+那么，如果我从任意一个态开始，
+If I start with any state, then,
+
+894
+00:50:02,500 --> 00:50:05,460
+先绕 x 轴转角度 ε，再绕 y 轴转 η，
+and first rotate by angle epsilon
+around x, and then by eta around y,
+
+895
+00:50:05,500 --> 00:50:08,460
+然后绕 x 轴转 -ε，再绕 y 轴转 -η，
+and then by minus epsilon around
+x, and then by minus eta around y,
+
+896
+00:50:08,500 --> 00:50:13,460
+我应该在很近的近似下，得到绕 z 轴转角度 εη。
+I should get to the close approximation,
+the angle epsilon eta around z.
+
+897
+00:50:13,500 --> 00:50:17,450
+所以这一系列连续的算符应该产生这个结果。
+So that these series of operators
+in succession should produce this.
+
+898
+00:50:19,474 --> 00:50:23,460
+这里的这个算符是 1 + iεη jz / ħ。
+This operator here is 1 plus i
+epsilon eta j z over h cross.
+
+899
+00:50:23,500 --> 00:50:26,460
+为了书写方便，我把所有的 ħ 都省去了。
+I left out all the h crosses
+to simplify the writing.
+
+900
+00:50:26,500 --> 00:50:27,500
+最后再把它们补上就行。
+You put them in at the end.
+
+901
+00:50:27,540 --> 00:50:29,460
+也就是说，这个东西等于这个。
+That is, this thing is this.
+
+902
+00:50:29,500 --> 00:50:30,500
+那么这个是什么呢？
+And what is this?
+
+903
+00:50:30,540 --> 00:50:32,460
+它是个很可怕的乘积。
+It's a terrible product.
+
+904
+00:50:32,500 --> 00:50:35,402
+1 + iε jx 就是这个。
+1 plus i epsilon j x is this.
+
+905
+00:50:35,719 --> 00:50:40,560
+但还有其他项，比如 iε² jx² / 2，
+But there are terms also, i
+epsilon squared j x squared over 2,
+
+906
+00:50:40,600 --> 00:50:42,460
+我把它们省去了，因为我知道到最后，
+which I've left out
+because I know, in the end,
+
+907
+00:50:42,500 --> 00:50:44,460
+我要找的是 εη 量级的项，
+I'm looking for a term
+of order epsilon eta,
+
+908
+00:50:44,500 --> 00:50:48,481
+而不是 ε² 量级的项，所以我偷了个懒。
+not a term of order epsilon
+squared, so I cut a lot of corners.
+
+909
+00:50:49,029 --> 00:50:52,307
+你可以把它们写进去，它们都会抵消掉，
+因为那是正确的。
+You can put them in, they'll all
+cancel out because it's corrected.
+
+910
+00:50:52,630 --> 00:50:55,460
+接下来，我只是不想把它们全写出来。
+The next, but I just didn't
+want to write it all out.
+
+911
+00:50:55,500 --> 00:51:00,570
+那么下一个因子展开到所需阶数是 1 + iη jy，
+The next factor then to the first, to
+the necessary order is 1 plus i eta j y,
+
+912
+00:51:00,610 --> 00:51:05,419
+然后是 1 - iε jx，以及 1 - iη jy。
+then 1 minus i epsilon j
+x, and 1 minus i eta j y.
+
+913
+00:51:05,976 --> 00:51:08,430
+现在我们有四个因子要乘在一起，
+And now we have four factors
+to multiply together,
+
+914
+00:51:08,470 --> 00:51:10,132
+这只是一点代数运算。
+and it's a little business of algebra.
+
+915
+00:51:10,653 --> 00:51:13,460
+首先，把所有的 1 乘起来，得到 1。
+First, you take all the
+ones, and you get 1.
+
+916
+00:51:13,500 --> 00:51:15,460
+然后取所有的一阶项，
+Then you take all the
+terms in first order,
+
+917
+00:51:15,500 --> 00:51:21,102
+比如 -iη jy 和 +iη jy，它们相互抵消。
+such as minus i eta j y and
+plus i eta j y, they cancel out.
+
+918
+00:51:22,188 --> 00:51:23,460
+接下来是二阶项。
+The next things are in second order.
+
+919
+00:51:23,500 --> 00:51:26,460
+有各种各样的二阶项，我把它们这样写出来。
+There are various second order terms,
+and I've written them this way.
+
+920
+00:51:26,500 --> 00:51:28,040
+我从这里取一个，从这里取一个，
+I took one of these and one of these,
+
+921
+00:51:28,080 --> 00:51:30,460
+从这儿取一个，从那儿取一个，依此类推。
+one of these and one of these,
+this and that, and so on.
+
+922
+00:51:30,500 --> 00:51:33,460
+所以开头是，每种情况都有 i²。
+So it starts, i square each case.
+
+923
+00:51:33,500 --> 00:51:39,460
+ηε jy jx，你们看，下一项是 ηε jy jx。
+E to epsilon j y j x, you can see,
+eta epsilon j y j x, next term.
+
+924
+00:51:39,500 --> 00:51:44,460
+η² jy²，等等。
+Eta squared j y squared, and so on.
+
+925
+00:51:44,500 --> 00:51:48,460
+下一项，ηε jy jx，等等。
+Next term, eta epsilon j y j x, and so on.
+
+926
+00:51:48,500 --> 00:51:53,460
+再往下是这个乘那个，等等，
+每一对组合都算上。
+The next so on is this thing times that,
+and so on, and every combination of pairs.
+
+927
+00:51:53,500 --> 00:51:54,500
+我就这样把它们写出来了。
+And just wrote them out.
+
+928
+00:51:54,540 --> 00:51:55,540
+你们也能做到。
+You, too, can do this.
+
+929
+00:51:55,756 --> 00:51:58,710
+不过，关键在于这里的这些项应该被忽略，
+The thing, though, is that these
+terms here should be disregarded
+
+930
+00:51:58,750 --> 00:52:02,460
+因为我们只计算 εη 类型的项。
+because we're only calculating
+the term of type epsilon eta.
+
+931
+00:52:02,500 --> 00:52:05,460
+如果你把其他那些项也算进去，它们会抵消掉。
+If you had included these other
+things, they would cancel out.
+
+932
+00:52:05,500 --> 00:52:10,460
+所以这一项和这一项我们都不感兴趣。
+So this one and this one here
+are not of interest to us.
+
+933
+00:52:10,500 --> 00:52:15,460
+当你把所有这些化简后，它就变成了
+εη (jx jy - jy jx)。
+And when you simplify all this, it
+becomes epsilon eta j x j y minus j y j x.
+
+934
+00:52:15,500 --> 00:52:18,450
+做这个乘法时要小心，保持顺序正确，
+Watch out when you do this
+multiplication to keep the order right
+
+935
+00:52:18,490 --> 00:52:19,500
+因为这些东西是不对易的。
+because these things don't commute.
+
+936
+00:52:19,540 --> 00:52:20,540
+这正是我们想要找出来的。
+That's what we're trying to find out.
+
+937
+00:52:20,580 --> 00:52:22,460
+而这个就等于那个。
+And this equals that.
+
+938
+00:52:22,500 --> 00:52:28,460
+因此，jx jy - jy jx 必须等于 i jz。
+And therefore, j x j y minus j
+y j x, this thing must be i j z.
+
+939
+00:52:28,500 --> 00:52:30,323
+然后我把 ħ 放回去。
+And I put back the h.
+
+940
+00:52:32,430 --> 00:52:36,570
+我对 x、y、z 证明的结论
+对其他任意三个方向也同样成立，
+What I proved about x y and z is also
+demonstratable for any other three,
+
+941
+00:52:36,610 --> 00:52:40,460
+这三个 j 之间存在一组循环对易关系。
+and there's a cyclic set of
+relations among the three j's.
+
+942
+00:52:40,500 --> 00:52:43,710
+我之所以向你们指出这一点，
+I just point this out to you for
+
+943
+00:52:43,750 --> 00:52:48,450
+是为了那些将来可能会阅读并看到这些定律的人，
+those who someday may
+read and see these laws,
+
+944
+00:52:48,490 --> 00:52:52,460
+通常它们是从某些微分方程之类的东西推导出来的。
+and usually they're deduced from some
+differential equations or something.
+
+945
+00:52:52,500 --> 00:52:54,440
+但非常引人注目且重要的事实是，
+But the very dramatic
+and important fact is
+
+946
+00:52:54,480 --> 00:52:57,460
+它们仅仅取决于空间中旋转的性质。
+that they depend only upon the
+properties of rotation in space.
+
+947
+00:52:57,500 --> 00:53:01,460
+所以尽管这个推导对初学者来说抽象又困难，
+And so although this derivation is
+abstract and difficult for a beginner,
+
+948
+00:53:01,500 --> 00:53:07,460
+但它的优势在于表明，只要我们简单地假设
+it has the advantage that it
+shows that these laws will be true
+
+949
+00:53:07,500 --> 00:53:08,500
+物理情境不依赖于空间中的取向，
+if we can simply assume
+
+950
+00:53:08,540 --> 00:53:11,460
+这些定律就必定成立。
+that the situations do not
+depend on orientation in space.
+
+951
+00:53:11,500 --> 00:53:15,750
+而且没有理由怀疑角动量守恒，
+And that there's no reason that
+conservation of angular momentum,
+
+952
+00:53:15,790 --> 00:53:19,589
+并且 x 介子的角动量算符
+and that the angular momentum
+operators for x mesons,
+
+953
+00:53:20,062 --> 00:53:21,570
+也应当服从同样的定律，
+ought to obey the same laws,
+
+954
+00:53:21,610 --> 00:53:23,480
+只要我们做出物理假设：
+provided we make the physical assumption
+
+955
+00:53:23,520 --> 00:53:26,460
+这个世界在旋转下是对称的。
+that the world is
+symmetrical under rotations.
+
+956
+00:53:26,500 --> 00:53:29,920
+换句话说，这次讲座的目的就是尽可能地展示，
+In other words, the purpose
+of this lecture was to show,
+
+957
+00:53:29,960 --> 00:53:31,570
+有多少量子力学的内容
+and as far as possible,
+
+958
+00:53:31,610 --> 00:53:37,442
+可以从对称性原理中推导出来，
+how much of quantum mechanics can be
+deduced from the symmetry principles,
+
+959
+00:53:37,788 --> 00:53:41,460
+而不是从微分方程和具体定律中推导。
+rather than from the differential
+equations and specific laws.
+
+960
+00:53:41,500 --> 00:53:44,280
+主要原因是我们今天生活在一个
+The main reason is that
+we live today in an era in
+
+961
+00:53:44,320 --> 00:53:46,570
+我们还不知道所有定律的时代，
+which we do not know all the laws,
+
+962
+00:53:46,610 --> 00:53:50,550
+因此理解原理所能源自的
+and therefore it is important to
+understand the deepest place from
+
+963
+00:53:50,590 --> 00:53:51,590
+最深层根源就显得尤为重要。
+which principles can come.
+
+964
+00:53:52,602 --> 00:53:53,602
+非常感谢。
+Thank you very much.
+
+965
+00:53:57,220 --> 00:54:02,770
+谢谢
+Thank
+
+966
+00:54:02,810 --> 00:54:06,700
+大家
+you
+
+967
+00:54:06,740 --> 00:54:11,640
+非常
+very
+
+968
+00:54:11,680 --> 00:54:18,680
+感谢。
+much.
+
+969
+00:54:20,500 --> 00:54:21,500
+这不是给小孩子看的。
+This is not for the children.
+
+970
+00:54:21,540 --> 00:54:23,500
+没有习题。我知道。
+There are no problems. I know.
+
+971
+00:54:23,540 --> 00:54:24,540
+我知道。
+I know.
+
+972
+00:54:24,580 --> 00:54:26,460
+不，那只是为了好玩。
+No, that's just for the fun of it.
+
+973
+00:54:26,500 --> 00:54:28,460
+我总得放点东西进去找点乐子。
+I had to put something
+in for the fun of it.
+
+974
+00:54:28,500 --> 00:54:29,500
+当然。
+Sure.
+
+975
+00:54:29,540 --> 00:54:33,460
+我也准备了这个，但我没讲。
+I also had this prepared,
+but I didn't do it.
+
+976
+00:54:33,500 --> 00:54:37,460
+这是关于其中内容的非常详尽的书面推导。
+This is a very written out and detailed
+derivation of the stuff that's in it.
+
+977
+00:54:37,500 --> 00:54:38,500
+哦，带 λ 的。
+Oh, with lambda.
+
+978
+00:54:38,540 --> 00:54:41,710
+是啊，书里写得有点草率，
+Yeah, which is a little
+bit sloppy in the book,
+
+979
+00:54:41,750 --> 00:54:45,460
+不过就算不那样写可能也还行。
+although it's probably
+all right if it isn't.
+
+980
+00:54:45,500 --> 00:54:46,500
+你想试试一个既平庸又令人困惑的问题吗？
+You want to try your hand at a
+mundane and confusing problem?
+
+981
+00:54:46,540 --> 00:54:48,460
+我们已经为此争论好几个小时了。考虑一下钻石。
+We've been arguing about it for
+hours. Consider the diamond.
+
+982
+00:54:48,500 --> 00:54:49,500
+是啊。
+Yeah.
+
+983
+00:54:49,540 --> 00:54:51,460
+它真的很特别吗？也许有人可以做张小纸片。
+Is it real special? Maybe somebody
+could make a little sheet.
+
+984
+00:54:51,500 --> 00:54:52,500
+听着，你们能做一个……
+Listen, can you guys make a...
+
+985
+00:54:52,540 --> 00:54:54,460
+你们通常会发一些……我不知道这样怎么编进书里。
+you usually put out some... I don't know
+what it'll get in the book this way.
+
+986
+00:54:54,500 --> 00:54:55,500
+也许有人可以做张小纸片。
+Maybe somebody could make a little sheet.
+
+987
+00:54:55,540 --> 00:54:57,460
+是啊，听着，你们能做一个……你们通常会发一些。
+Yeah, listen, can you guys make
+a... You usually put out some.
+
+988
+00:54:57,500 --> 00:54:59,460
+这是咖啡馆。我不知道这样怎么编进书里，你知道的。
+This is a cafe. I don't know what it'll
+get in the book this way, you know.
+
+989
+00:54:59,500 --> 00:55:00,500
+也许有人可以做张小纸片。
+Maybe somebody could make a little sheet.
+
+990
+00:55:00,540 --> 00:55:02,460
+是啊，听着。你们能做一个……
+Yeah, listen. Can you guys make a...
+
+991
+00:55:02,500 --> 00:55:03,500
+你们通常会发一些。
+You usually put out some.
+
+992
+00:55:03,540 --> 00:55:05,460
+这是咖啡馆。是啊。
+This is a cafe. Yeah.
+
+993
+00:55:05,500 --> 00:55:06,500
+我不知道这样怎么编进书里，你知道的。
+I don't know what it'll get in
+the book this way, you know.
+
+994
+00:55:06,540 --> 00:55:08,460
+也许有人可以做张小纸片。是啊，听着。
+Maybe somebody could make a
+little sheet. Yeah, listen.
+
+995
+00:55:08,500 --> 00:55:09,500
+你们能做一个……
+Can you guys make a...
+
+996
+00:55:09,540 --> 00:55:11,500
+你们通常会发一些。这是咖啡馆。
+You usually put out some. This is a cafe.
+
+997
+00:55:11,540 --> 00:55:13,460
+我不知道这样怎么编进书里。
+I don't know what it'll
+get in the book this way.
+
+998
+00:55:13,500 --> 00:55:16,460
+也许有人可以做张小纸片。
+Maybe somebody could make a little sheet.
+
+999
+00:55:16,500 --> 00:55:17,500
+是啊，听着。
+Yeah, listen.
+
+1000
+00:55:22,500 --> 00:55:23,500
+它不需要总结。
+It doesn't need a summary.
+
+1001
+00:55:23,540 --> 00:55:25,460
+我们为什么需要总结？
+Why do we need one?
+
+1002
+00:55:25,500 --> 00:55:27,460
+这一章不需要总结，但是……
+This chapter doesn't
+need a summary, but...
+
+1003
+00:55:27,500 --> 00:55:28,500
+也许他们会……
+Maybe they would...
+
+1004
+00:55:28,540 --> 00:55:29,540
+有些人会喜欢的。
+Some of the guys would like it.
+
+1005
+00:55:29,580 --> 00:55:31,460
+如果你不想操心，就别管它。
+If you don't want to worry
+about it, don't worry about it.
+
+1006
+00:55:31,500 --> 00:55:32,500
+他们需要听听这方面的内容。
+They'll need to hear anything on it.
+
+1007
+00:55:32,540 --> 00:55:34,460
+我是说，这只是……这很难……
+I mean, it's just... It's hard to...
+
+1008
+00:55:34,500 --> 00:55:35,500
+这很难……
+It's hard to...
+
+1009
+00:55:35,540 --> 00:55:37,460
+这很难用来……就为了所有东西。
+It's hard to use... Just for everything.
+
+1010
+00:55:37,500 --> 00:55:38,500
+就为了所有东西。
+Just for everything.
+
+1011
+00:55:38,540 --> 00:55:40,460
+但他们可能想留着它。不错。
+But they might want to keep it. Nice.
+
+1012
+00:55:40,500 --> 00:55:41,500
+是啊，这不在另一章里。
+Yeah, this is not in the other chapter.
+
+1013
+00:55:41,540 --> 00:55:42,540
+不在。
+No.
+
+1014
+00:55:42,580 --> 00:55:44,460
+不过他们可能想留着它，为了我们的乐趣。
+Then they might want to keep
+it for fun of us, though.
+
+1015
+00:55:44,500 --> 00:55:45,500
+而且很难一直记笔记。
+And it's hard to keep getting notes on.
+
+1016
+00:55:45,540 --> 00:55:47,460
+随便谁……所以让我……
+Just anyone... So let me...
+
+1017
+00:55:47,500 --> 00:55:48,500
+你直接发给他们就行了。
+You just hand it out to them.
+
+1018
+00:55:48,540 --> 00:55:49,540
+所以我……
+So I...
+
+1019
+00:55:49,580 --> 00:55:51,460
+在最上面写上：这仅供文化兴趣参考。
+Put at the top that this is
+only for cultural interest.
+
+1020
+00:55:51,500 --> 00:55:53,460
+因为他们会担心这个。
+Because they worry about it.
+
+1021
+00:55:53,500 --> 00:55:55,460
+我只有这些东西给大家。
+I only have these things for everyone.
+
+1022
+00:55:55,500 --> 00:55:56,500
+是啊。
+Yeah.
+
+1023
+00:55:56,540 --> 00:55:59,460
+另一件事就是这个，比书里写得好多了。
+The other thing is this, which is
+written out much better than in a book.
+
+1024
+00:55:59,500 --> 00:56:01,460
+但我没讲它。
+But I didn't do it.
+
+1025
+00:56:01,500 --> 00:56:02,500
+你没来得及讲，是啊。
+You didn't get to it, yeah.
+
+1026
+00:56:02,540 --> 00:56:05,460
+我觉得做点不一样的事会更有趣。
+I thought it would be more
+fun to do something different.
+
+1027
+00:56:05,500 --> 00:56:06,500
+不好意思。
+Excuse me.
+
+1028
+00:56:06,540 --> 00:56:08,460
+嗯，好吧。
+Hmm. Okay.
+
+1029
+00:56:08,500 --> 00:56:09,500
+这是一个虚构的……
+This is a fiction of...
+
+1030
+00:56:09,540 --> 00:56:10,540
+是的。
+Yes.
+
+1031
+00:56:10,580 --> 00:56:12,460
+有些书里没有这个虚构内容。
+Some books don't have this fiction.
+
+1032
+00:56:12,500 --> 00:56:14,460
+有些书里有这个小斧头。
+Some books have this hatchet.
+
+1033
+00:56:14,500 --> 00:56:15,500
+是啊，那是错的。
+Yeah, that's wrong.
+
+1034
+00:56:15,540 --> 00:56:17,460
+有几个问题。
+A few questions.
+
+1035
+00:56:17,500 --> 00:56:20,460
+你能用我们已经知道的东西来解释这个吗？
+Can you explain this in terms
+of what we already know?
+
+1036
+00:56:20,500 --> 00:56:25,920
+就这一点而言，你们是知道的。
+In terms of this, you're aware of this.
+
+1037
+00:56:25,960 --> 00:56:29,200
+嗯，我做不到。
+Well, I can't do it.
+
+1038
+00:56:29,240 --> 00:56:35,620
+在我讲之前，请稍等，我想讲一下其中一份材料。
+Before I, just for a moment, I'm
+trying to tell one of the material.
+
