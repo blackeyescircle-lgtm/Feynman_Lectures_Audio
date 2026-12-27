@@ -4,8 +4,8 @@
 
 ## 收录内容
 
-- `Transcripts_And_Subtitles/Vol1_Freshman_1-52/`：第一卷全 54 讲（`01`–`52`，含 `34A`、`41A`）
-- `Transcripts_And_Subtitles/Vol2_Electromagnetism_and_Matter_S1-S41/`：第二卷全 41 讲（`S01`–`S41`）
+- `Vol1_Freshman_1-52/`：第一卷全 54 讲（`01`–`52`，含 `34A`、`41A`）
+- `Vol2_Electromagnetism_and_Matter_S1-S41/`：第二卷全 41 讲（`S01`–`S41`）
 
 ## 目录文件说明
 
