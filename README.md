@@ -23,3 +23,8 @@
 git lfs install
 git clone git@github.com:blackeyescircle-lgtm/Feynman_Lectures_Audio.git
 ```
+
+## 音频来源 (Audio Source)
+
+本仓库所有原始讲课音频均来自加州理工学院（Caltech）官方发布的《费曼物理学讲义》课程原始录音：
+- [The Feynman Lectures on Physics (Caltech)](https://www.feynmanlectures.caltech.edu/)
